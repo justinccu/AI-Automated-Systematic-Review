@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "3087052",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0fccdec8f7130ab6df554d848dc53925e7244a42e96a67155c0c46c994834547",
+ "abstract_chars": 1192,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:36:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns plasma cell differentiation in follicular lymphoma, not sentinel node assessment or vulval cancer, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 511,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record concerns plasma cell differentiation in follicular lymphoma, not sentinel node assessment or vulval cancer, so it clearly does not meet the review's population or index test criteria."
+}

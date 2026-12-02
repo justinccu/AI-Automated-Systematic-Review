@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "8396541",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fed869f069ff49c0ae0f4ac11e6ec1bd8f71a88ec37491b448e66609a143a9e6",
+ "abstract_chars": 949,
+ "latency_s": 21.95,
+ "timestamp": "2026-11-13T23:01:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns neuroendocrine carcinoma of the uterine cervix, not vulval cancer, and does not evaluate sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 563,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record concerns neuroendocrine carcinoma of the uterine cervix, not vulval cancer, and does not evaluate sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy, so it clearly fails the selection criteria."
+}

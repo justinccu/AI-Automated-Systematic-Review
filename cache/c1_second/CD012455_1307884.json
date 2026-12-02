@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012455",
+ "pmid": "1307884",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ca4ae882954490fbc9b578e45a994eb44af65205e367155483563e9776f691bb",
+ "abstract_chars": 1527,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:49:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is ocean sounds (white noise), not melatonin or another sleep-promoting agent comparator, and participants were studied after transfer from the ICU rather than while admitted to the ICU.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The intervention is ocean sounds (white noise), not melatonin or another sleep-promoting agent comparator, and participants were studied after transfer from the ICU rather than while admitted to the ICU."
+}

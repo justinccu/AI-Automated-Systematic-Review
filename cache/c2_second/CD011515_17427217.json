@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011515",
+ "pmid": "17427217",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "460d4cbcd8e09443f29beee7a4e047b0b715e300b5727a9edf9b3abf35561c18",
+ "abstract_chars": 1045,
+ "latency_s": 3.23,
+ "timestamp": "2026-11-30T02:47:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the diagnostic accuracy of EUS-guided FNA versus needle core biopsy for diagnosing pancreatic masses, not for assessing resectability with curative intent in pancreatic or periampullary cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 589,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the diagnostic accuracy of EUS-guided FNA versus needle core biopsy for diagnosing pancreatic masses, not for assessing resectability with curative intent in pancreatic or periampullary cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "15951310",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "314f8e43ba1a58b0aa8caad82a05a22c81e511b9c53acf373c5658b5c04e3780",
+ "abstract_chars": 1449,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:46:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT treats head louse infestation in participants aged 4 years and older, so it does not meet the criterion of children from birth to 24 months with clinically diagnosed ISD or cradle cap.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This RCT treats head louse infestation in participants aged 4 years and older, so it does not meet the criterion of children from birth to 24 months with clinically diagnosed ISD or cradle cap."
+}

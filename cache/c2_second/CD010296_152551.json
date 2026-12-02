@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "152551",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "11119b9ff71e67e76eda79683d7ebe6d500ddf0e3c0973b60a788dfb5942c5cb",
+ "abstract_chars": 1029,
+ "latency_s": 34.31,
+ "timestamp": "2026-11-13T22:52:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns open surgical repair of abdominal aortic aneurysms (1969-1976) rather than endovascular aneurysm repair (EVAR), and does not evaluate ultrasound for endoleak detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study concerns open surgical repair of abdominal aortic aneurysms (1969-1976) rather than endovascular aneurysm repair (EVAR), and does not evaluate ultrasound for endoleak detection."
+}

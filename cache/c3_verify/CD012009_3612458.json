@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "3612458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3d2018f72df150d6d364f0d875a089b8cb698ca82636864bf09e99069c67a715",
+ "abstract_chars": 1653,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-13T23:17:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the diagnostic accuracy of amylase in drain fluid for pancreatic leak in patients after pancreatic resection; it focuses on the surgical management of pancreatitis in children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the diagnostic accuracy of amylase in drain fluid for pancreatic leak in patients after pancreatic resection; it focuses on the surgical management of pancreatitis in children."
+}

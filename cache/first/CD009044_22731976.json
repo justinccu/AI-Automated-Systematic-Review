@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009044",
+ "pmid": "22731976",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a74c0bb2b6f9538a7bcc490a29fec425ad628f9f792071bf9690440140cb1b20",
+ "abstract_chars": 1006,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:27:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a qualitative/advocacy article on neurodiversity and does not report diagnostic test accuracy for any of the six included tools, so it clearly fails the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 767,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a qualitative/advocacy article on neurodiversity and does not report diagnostic test accuracy for any of the six included tools, so it clearly fails the selection criteria."
+}

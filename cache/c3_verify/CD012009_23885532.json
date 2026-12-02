@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "23885532",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5dee214886afb380f38b2c6e66c6c96c54db06903a509acf86590585250493b4",
+ "abstract_chars": 1269,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-13T23:16:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of pancreas divisum in a child with no pancreatic resection and no assessment of drain fluid amylase for diagnosing postoperative pancreatic leak, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of pancreas divisum in a child with no pancreatic resection and no assessment of drain fluid amylase for diagnosing postoperative pancreatic leak, so it clearly fails the population and index test criteria."
+}

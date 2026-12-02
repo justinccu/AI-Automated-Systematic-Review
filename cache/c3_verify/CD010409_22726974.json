@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "22726974",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "80736f0a0d000966adf6d8955420490d9d4343bed2602c2a4ac7c90d6f930590",
+ "abstract_chars": 1350,
+ "latency_s": 2.35,
+ "timestamp": "2026-11-13T22:59:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates ultrasound texture analysis for classifying lymph nodes, not sentinel node assessment using traceable agents compared with complete inguinofemoral lymphadenectomy in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates ultrasound texture analysis for classifying lymph nodes, not sentinel node assessment using traceable agents compared with complete inguinofemoral lymphadenectomy in women with vulval cancer."
+}

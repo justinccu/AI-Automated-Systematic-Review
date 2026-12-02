@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011140",
+ "pmid": "8374234",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b7eb1d15fb804872f26d6daac2d1eee0f8b4c7ef0593a1c17ca2c851f93eccc4",
+ "abstract_chars": 1307,
+ "latency_s": 3.29,
+ "timestamp": "2026-11-30T01:56:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares two cataract surgery techniques with different intraocular lenses, not the implantable miniature telescope, and involves cataract patients rather than people with end-stage AMD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 631,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study compares two cataract surgery techniques with different intraocular lenses, not the implantable miniature telescope, and involves cataract patients rather than people with end-stage AMD."
+}

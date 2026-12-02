@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "21986120",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "73317f2a300b31a37b2a220f71146c35932302975e5d46705df3f38a8f350b28",
+ "abstract_chars": 1147,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:47:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serum biomarkers rather than endometrial biomarkers, so it does not meet the review's requirement for endometrial biomarkers.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 508,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serum biomarkers rather than endometrial biomarkers, so it does not meet the review's requirement for endometrial biomarkers."
+}

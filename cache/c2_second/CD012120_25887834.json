@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012120",
+ "pmid": "25887834",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "66ee298f3abd8b0fb1be12bfe25744217330ad968edf5b215d9aa6e165f9c400",
+ "abstract_chars": 2116,
+ "latency_s": 3.45,
+ "timestamp": "2026-11-30T01:56:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a literature review of neuromuscular scoliosis management (surgical, pharmacological, and perioperative care), not an RCT of physical exercise training for SMA type 3.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 712,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a literature review of neuromuscular scoliosis management (surgical, pharmacological, and perioperative care), not an RCT of physical exercise training for SMA type 3."
+}

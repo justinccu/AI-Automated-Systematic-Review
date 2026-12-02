@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "6783515",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5048e8ba9e898b00afb886e050d39dbf8e362121f259bafc68480f09da83d8c",
+ "abstract_chars": 0,
+ "latency_s": 11.24,
+ "timestamp": "2026-11-13T22:51:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a serological study of Mycoplasma pneumoniae in children with acute respiratory tract infection, and with no abstract available it cannot be ruled out as potentially meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 352,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The title indicates a serological study of Mycoplasma pneumoniae in children with acute respiratory tract infection, and with no abstract available it cannot be ruled out as potentially meeting the selection criteria."
+}

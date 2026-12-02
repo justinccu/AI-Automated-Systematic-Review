@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008054",
+ "pmid": "9764636",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7653b41677645b0f99c556fdaf862559d4d76486efa8886032fa2abc1897c4ba",
+ "abstract_chars": 2129,
+ "latency_s": 3.94,
+ "timestamp": "2026-11-30T02:30:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes women with ASCUS or LSIL cytology who underwent HPV DNA testing and colposcopy with biopsy verification, plausibly meeting the population and reference standard criteria, though the abstract does not specify whether HC2 was the assay used.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1040,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The study includes women with ASCUS or LSIL cytology who underwent HPV DNA testing and colposcopy with biopsy verification, plausibly meeting the population and reference standard criteria, though the abstract does not specify whether HC2 was the assay used."
+}

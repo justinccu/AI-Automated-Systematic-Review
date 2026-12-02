@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009263",
+ "pmid": "20696299",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2baad007fdd5e29a7b75aa6db0a9ea61833bc0ab13984476b37be3e1006747e3",
+ "abstract_chars": 1739,
+ "latency_s": 4.44,
+ "timestamp": "2026-11-30T02:38:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates therapeutic SIRT with yttrium-90 in patients with unresectable hepatic malignancies, not diagnostic accuracy of \u00b9\u00b2\u00b3I-MIBG or \u00b9\u2078F-FDG-PET for neuroblastoma in children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 975,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates therapeutic SIRT with yttrium-90 in patients with unresectable hepatic malignancies, not diagnostic accuracy of \u00b9\u00b2\u00b3I-MIBG or \u00b9\u2078F-FDG-PET for neuroblastoma in children."
+}

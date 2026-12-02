@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008018",
+ "pmid": "22649148",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5987056b8c9918450dd59d3ce27b08b8da4fe22b7383aab5608a0fd07ee64b01",
+ "abstract_chars": 0,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:25:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title concerns GnRH agonists combined with chemotherapy for early breast cancer, which could plausibly be an RCT of GnRH analogues to prevent chemotherapy-induced ovarian failure, and the absence of an abstract means it cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 259,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The title concerns GnRH agonists combined with chemotherapy for early breast cancer, which could plausibly be an RCT of GnRH analogues to prevent chemotherapy-induced ovarian failure, and the absence of an abstract means it cannot be ruled out."
+}

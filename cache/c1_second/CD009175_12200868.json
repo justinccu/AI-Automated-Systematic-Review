@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "12200868",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cc307e418aa42b62fd18dfdad81cfcb26c64525cbbdb95536dc1027e4cc6bed6",
+ "abstract_chars": 2606,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:39:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a genomic codon-usage analysis of Streptococcus pneumoniae, not a study of clinical symptoms/signs for diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 862,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a genomic codon-usage analysis of Streptococcus pneumoniae, not a study of clinical symptoms/signs for diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

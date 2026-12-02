@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "9546230",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7645a31b11d2e549e7389e080115af2459061247754c04ccda1443bfbafd8788",
+ "abstract_chars": 1809,
+ "latency_s": 3.45,
+ "timestamp": "2026-11-13T23:25:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an experimental animal study in dogs with surgically created aneurysms, not a cross-sectional diagnostic accuracy study evaluating participants who received EVAR with both ultrasound and CT at regular intervals.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 861,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is an experimental animal study in dogs with surgically created aneurysms, not a cross-sectional diagnostic accuracy study evaluating participants who received EVAR with both ultrasound and CT at regular intervals."
+}

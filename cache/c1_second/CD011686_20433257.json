@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "20433257",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1a3194f9d187d3ecd44d587769ea58e17b495848f0e401abbc7b2f52b4a3d0ea",
+ "abstract_chars": 1463,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-13T22:41:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates conus medullaris level in skeletal dysplasia and does not assess the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 538,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates conus medullaris level in skeletal dysplasia and does not assess the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma."
+}

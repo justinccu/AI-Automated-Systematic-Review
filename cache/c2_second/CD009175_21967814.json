@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "21967814",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f34e545748bdf85463c02a250ce331127c70385c865f0778d627769c2fd27d40",
+ "abstract_chars": 1702,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T22:50:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in mice investigating asthma-like inflammation mechanisms, not a study of children with community-acquired pneumonia diagnosed with Mycoplasma pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 656,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in mice investigating asthma-like inflammation mechanisms, not a study of children with community-acquired pneumonia diagnosed with Mycoplasma pneumoniae."
+}

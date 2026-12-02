@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "23804410",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "31db3fc8a902b110584439666e0dfb7eaba9dd39976a4da44bd8e1a8636e26fd",
+ "abstract_chars": 1515,
+ "latency_s": 2.4,
+ "timestamp": "2026-11-13T23:16:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain fluid amylase on postoperative day 4 (\u226548 hours) for predicting clinically relevant pancreatic fistula after pancreaticoduodenectomy, which plausibly meets the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain fluid amylase on postoperative day 4 (\u226548 hours) for predicting clinically relevant pancreatic fistula after pancreaticoduodenectomy, which plausibly meets the review's diagnostic accuracy criteria."
+}

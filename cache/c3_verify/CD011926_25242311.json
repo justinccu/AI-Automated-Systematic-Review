@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25242311",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "aa9032ec3bc0e0d05b18b9cbfb663ec2501a5b83fac6725ae85f3f3238a98035",
+ "abstract_chars": 1029,
+ "latency_s": 2.37,
+ "timestamp": "2026-11-13T23:14:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of antenatal enterovirus infection, not a cohort or cross-sectional study evaluating a molecular assay's diagnostic accuracy against microbial cultures in neonates with suspected bacterial or fungal sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of antenatal enterovirus infection, not a cohort or cross-sectional study evaluating a molecular assay's diagnostic accuracy against microbial cultures in neonates with suspected bacterial or fungal sepsis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "10420124",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd37b331e5fa4ccd3a176d80a5b8a7867fd86b978ce6e2e3671747992eae3823",
+ "abstract_chars": 1158,
+ "latency_s": 2.5,
+ "timestamp": "2026-11-13T22:41:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a flexion-extension fluoroscopy protocol with SSEP monitoring rather than the NEXUS criteria or Canadian C-spine Rule specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 497,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a flexion-extension fluoroscopy protocol with SSEP monitoring rather than the NEXUS criteria or Canadian C-spine Rule specified in the selection criteria."
+}

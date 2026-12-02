@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "1267877",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "82899707ee904071e7a0360d2a16958c01b894525881816454fbc5077f5f422e",
+ "abstract_chars": 645,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T23:15:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study addresses pancreatic pseudocysts and their surgical management, not the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 505,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study addresses pancreatic pseudocysts and their surgical management, not the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection."
+}

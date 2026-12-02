@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009372",
+ "pmid": "9420435",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "28425d82e0f235e57e590a6363d7be106b9fa24507feccba891afc55c340c816",
+ "abstract_chars": 593,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:41:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report without contingency table data comparing CTA or MRA with IADSA in the same patients, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 368,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report without contingency table data comparing CTA or MRA with IADSA in the same patients, so it clearly does not meet the selection criteria."
+}

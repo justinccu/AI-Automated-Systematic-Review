@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012669",
+ "pmid": "15098863",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "595be21fffcf2274a9db001326482e3fd0aa14fe50eb0c809feea2fee262df3a",
+ "abstract_chars": 1931,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:50:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled patients with penetrating anterior chest trauma, whereas the review's selection criteria require patients with blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 745,
+  "completion": 34
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled patients with penetrating anterior chest trauma, whereas the review's selection criteria require patients with blunt trauma."
+}

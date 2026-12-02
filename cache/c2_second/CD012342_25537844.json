@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012342",
+ "pmid": "25537844",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ccd1534bf1063dd15d1bfa1f3adaf21bb6945660193feec462d5e012871c6f3a",
+ "abstract_chars": 1795,
+ "latency_s": 3.89,
+ "timestamp": "2026-11-30T01:56:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical practice guideline, not an RCT, non-RCT, or CBA, and it focuses on patients receiving chemotherapy or stem cell transplantation, which are explicitly excluded populations.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 799,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical practice guideline, not an RCT, non-RCT, or CBA, and it focuses on patients receiving chemotherapy or stem cell transplantation, which are explicitly excluded populations."
+}

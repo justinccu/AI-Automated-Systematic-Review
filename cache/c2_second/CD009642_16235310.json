@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "16235310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "637bdac5189a9c355363c8166ae083c3e03c92383037fd622e7d70cb296ce9b9",
+ "abstract_chars": 2568,
+ "latency_s": 4.17,
+ "timestamp": "2026-11-30T02:41:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a systematic review of spinal (intrathecal) lidocaine versus other local anaesthetics for transient neurologic symptoms, not an RCT of continuous perioperative intravenous lidocaine infusion for postoperative pain.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 877,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This record is a systematic review of spinal (intrathecal) lidocaine versus other local anaesthetics for transient neurologic symptoms, not an RCT of continuous perioperative intravenous lidocaine infusion for postoperative pain."
+}

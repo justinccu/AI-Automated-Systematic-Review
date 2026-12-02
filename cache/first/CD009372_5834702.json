@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009372",
+ "pmid": "5834702",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a4dfb93c245c655f2025f42a02d8944af6ab046cbb078809900f86923d7679a7",
+ "abstract_chars": 0,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-30T02:28:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates vascular malformations not visualized by angiography, which does not report CTA/MRA compared with IADSA in the same patients, and no abstract is available to suggest it meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 254,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The title indicates vascular malformations not visualized by angiography, which does not report CTA/MRA compared with IADSA in the same patients, and no abstract is available to suggest it meets the selection criteria."
+}

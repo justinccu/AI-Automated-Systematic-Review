@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "15605909",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "76dbfdb179b65c42a1d09392f9b85163fc174db6569e4103a2ae99a7b7f5fe35",
+ "abstract_chars": 944,
+ "latency_s": 4.08,
+ "timestamp": "2026-11-13T23:12:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a genetic case report of an X chromosome duplication and does not evaluate a molecular assay for diagnosing sepsis in neonates against microbial culture, so it clearly fails the index test and participant criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 575,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record is a genetic case report of an X chromosome duplication and does not evaluate a molecular assay for diagnosing sepsis in neonates against microbial culture, so it clearly fails the index test and participant criteria."
+}

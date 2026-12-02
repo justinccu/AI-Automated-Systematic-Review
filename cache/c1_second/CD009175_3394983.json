@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "3394983",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be0fecf1fc88d8a4411c54b4b9d24a04a3f3abadf5f5582c0b2424baf81a11b3",
+ "abstract_chars": 986,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-13T22:40:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is about hydrocarbon ingestion in a poison center population, not children with community-acquired pneumonia tested for M. pneumoniae, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 462,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study is about hydrocarbon ingestion in a poison center population, not children with community-acquired pneumonia tested for M. pneumoniae, so it clearly does not meet the selection criteria."
+}

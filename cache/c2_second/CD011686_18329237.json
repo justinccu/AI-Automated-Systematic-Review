@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "18329237",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1793b5100c1bff0bc5e3565544aeec7c3897018ffdf9f9934199131d6f57e577",
+ "abstract_chars": 1129,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-13T23:04:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a mediastinal neurofibroma (a non-traumatic tumor) in a child, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for cervical spine injury following blunt trauma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 520,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a mediastinal neurofibroma (a non-traumatic tumor) in a child, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for cervical spine injury following blunt trauma."
+}

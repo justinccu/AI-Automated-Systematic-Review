@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "3612458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a960a362c25f4ec3a756d1ae610ae1de786aa5c40302ae846559e1599b4db087",
+ "abstract_chars": 1653,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-13T23:12:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serum amylase for diagnosing pancreatitis in children, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serum amylase for diagnosing pancreatitis in children, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

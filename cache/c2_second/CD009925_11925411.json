@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009925",
+ "pmid": "11925411",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5163972f654312cdfe832c3b3a643f006a00ac40e0fffba50773dce7da137903",
+ "abstract_chars": 2229,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-30T02:43:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates second trimester maternal serum markers (14+1 to 17+0 weeks) for Down's syndrome screening against karyotyping reference standard, meeting the selection criteria despite also including first trimester NT measurements.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 818,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study evaluates second trimester maternal serum markers (14+1 to 17+0 weeks) for Down's syndrome screening against karyotyping reference standard, meeting the selection criteria despite also including first trimester NT measurements."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "18255128",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "16b467ccf05f05595daa58467e64cee066fbffaf052067bde1c003ae26ed7550",
+ "abstract_chars": 1805,
+ "latency_s": 2.58,
+ "timestamp": "2026-11-13T22:58:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The reference standard of histological examination after complete inguinofemoral lymphadenectomy was not applied to sentinel-node-negative patients (they were followed clinically), so the required comparison and two-by-two data cannot be obtained.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 787,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The reference standard of histological examination after complete inguinofemoral lymphadenectomy was not applied to sentinel-node-negative patients (they were followed clinically), so the required comparison and two-by-two data cannot be obtained."
+}

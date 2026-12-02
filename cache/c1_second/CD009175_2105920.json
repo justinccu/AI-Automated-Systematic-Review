@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "2105920",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8d3f50ce7fa1ba7dc2378389e4600e4a938fb56ce8330e8c12e4990473b7aead",
+ "abstract_chars": 2150,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:40:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about thoracic irradiation in Hodgkin's disease and does not address children with community-acquired pneumonia or the diagnosis of Mycoplasma pneumoniae using symptoms and signs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 757,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study is about thoracic irradiation in Hodgkin's disease and does not address children with community-acquired pneumonia or the diagnosis of Mycoplasma pneumoniae using symptoms and signs."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "12704745",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7edb22f2c263862b910bb5550aa58ca3e994b9c6aeb9de375bf5db32ceab0854",
+ "abstract_chars": 1728,
+ "latency_s": 4.41,
+ "timestamp": "2026-11-13T22:41:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record studies fetal cardiac Doppler blood flow in diabetic pregnancies, not imaging for pulmonary embolism in pregnant patients, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 628,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record studies fetal cardiac Doppler blood flow in diabetic pregnancies, not imaging for pulmonary embolism in pregnant patients, so it clearly does not meet the selection criteria."
+}

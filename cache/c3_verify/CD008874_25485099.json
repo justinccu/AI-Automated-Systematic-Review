@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "25485099",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bb6883505afe38d9c896e40186ee4e2f273bb9b5e0bde04dc778279385afa68b",
+ "abstract_chars": 1905,
+ "latency_s": 3.58,
+ "timestamp": "2026-11-30T03:10:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is restricted to obese patients (BMI>30) rather than apparently normal adults, and the index tests evaluated (age, short neck, neck circumference) are not among the specified airway physical examination tests (Mallampati, thyromental distance, etc.).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 883,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study population is restricted to obese patients (BMI>30) rather than apparently normal adults, and the index tests evaluated (age, short neck, neck circumference) are not among the specified airway physical examination tests (Mallampati, thyromental distance, etc.)."
+}

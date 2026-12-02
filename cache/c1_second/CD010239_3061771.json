@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010239",
+ "pmid": "3061771",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "20fefeb31f32f5fe211094f7273b2afe0ebb3ff6a700d594706243e141f98520",
+ "abstract_chars": 1339,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:44:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial randomized infants to artificial surfactant versus control, not to lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This trial randomized infants to artificial surfactant versus control, not to lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012069",
+ "pmid": "20807066",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "93699365642272ee176fd268dcd461abe3f6ca29f85b0242695e8f8699a30e49",
+ "abstract_chars": 1330,
+ "latency_s": 4.91,
+ "timestamp": "2026-11-30T03:10:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses dexmethylphenidate, which is a different active substance from methylphenidate, so it does not meet the criterion of methylphenidate administered at any dosage or formulation.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 780,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study assesses dexmethylphenidate, which is a different active substance from methylphenidate, so it does not meet the criterion of methylphenidate administered at any dosage or formulation."
+}

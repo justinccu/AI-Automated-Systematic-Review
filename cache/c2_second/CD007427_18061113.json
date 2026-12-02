@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007427",
+ "pmid": "18061113",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0193f00712bf44777fa08061b311d77631fc704bdb12ca8c335e9e64dedb62c2",
+ "abstract_chars": 2032,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-30T02:28:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical treatment outcomes study of a tendon transfer procedure, not a diagnostic test accuracy study comparing physical index tests against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 788,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical treatment outcomes study of a tendon transfer procedure, not a diagnostic test accuracy study comparing physical index tests against a reference standard."
+}

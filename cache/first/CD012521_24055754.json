@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012521",
+ "pmid": "24055754",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb8955695f8191c04c0583cfddd7473ae981c506dd7a96e838e6aa4f264e0ea4",
+ "abstract_chars": 2908,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:36:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a process evaluation of a text/IM information service, not an RCT or non-randomised interventional study using a social networking site, and it lacks a contraception uptake/adherence outcome with at least three months' follow-up.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 950,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a process evaluation of a text/IM information service, not an RCT or non-randomised interventional study using a social networking site, and it lacks a contraception uptake/adherence outcome with at least three months' follow-up."
+}

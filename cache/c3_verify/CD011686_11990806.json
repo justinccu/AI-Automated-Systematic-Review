@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "11990806",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "62a52e9183136f551390656f43efd0b076bf4d2a96fdd353fc1d1246942cfbdc",
+ "abstract_chars": 2041,
+ "latency_s": 2.2,
+ "timestamp": "2026-11-13T23:07:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates stereotactic targeting for deep brain stimulation in dystonia patients, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients with suspected cervical spine injury.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 788,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates stereotactic targeting for deep brain stimulation in dystonia patients, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients with suspected cervical spine injury."
+}

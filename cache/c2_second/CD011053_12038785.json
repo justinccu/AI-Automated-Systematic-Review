@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "12038785",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b2e66db4c9ba6ca32e3f57eeb70b79d9411faa51b4e9c7f40590c98d991c0f3",
+ "abstract_chars": 1108,
+ "latency_s": 46.8,
+ "timestamp": "2026-11-13T22:41:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This in vitro study of placental drug transfer does not involve diagnostic imaging (CTPA, lung scintigraphy, or MRA) or assessment of diagnostic accuracy for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 552,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This in vitro study of placental drug transfer does not involve diagnostic imaging (CTPA, lung scintigraphy, or MRA) or assessment of diagnostic accuracy for pulmonary embolism in pregnant patients."
+}

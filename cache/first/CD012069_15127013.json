@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "15127013",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "58307b5d3aa74c11b732cab662071c28cc63bffdf261d0e5372aa0b0ef3029d9",
+ "abstract_chars": 386,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-30T02:34:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report/series of an adolescent with ADHD experiencing an adverse event (stuttering priapism) associated with methylphenidate, which meets the non-randomised design and adverse event criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 449,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "This is a patient report/series of an adolescent with ADHD experiencing an adverse event (stuttering priapism) associated with methylphenidate, which meets the non-randomised design and adverse event criteria."
+}

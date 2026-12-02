@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "3711295",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "72b00b33f09957c4ebf1ac3d83089b372f8a217a04b7b5f059bb0d0676ce7e44",
+ "abstract_chars": 1674,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:35:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ELISAs for virulence properties of Campylobacter jejuni, not any of the review's index tests (urea breath test, serology, or stool antigen test) for H pylori infection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 610,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ELISAs for virulence properties of Campylobacter jejuni, not any of the review's index tests (urea breath test, serology, or stool antigen test) for H pylori infection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24647577",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0820970799386a25a99de14f6e0e4f07aa3dffc92a4585134edf1db831fe9485",
+ "abstract_chars": 1812,
+ "latency_s": 6.62,
+ "timestamp": "2026-11-13T23:19:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a tracer-comparison/methodology study of amyloid PET retention without a prospective MCI cohort or follow-up against a dementia reference standard, so it does not assess DTA of 18F-florbetapir for progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 878,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study is a tracer-comparison/methodology study of amyloid PET retention without a prospective MCI cohort or follow-up against a dementia reference standard, so it does not assess DTA of 18F-florbetapir for progression from MCI to dementia."
+}

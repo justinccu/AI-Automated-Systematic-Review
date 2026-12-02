@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "24434664",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df69a6e9d5f0b22bdd22dd3148cc5e470610b6bed24a23d2b7c656ada0ed5c64",
+ "abstract_chars": 1218,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:24:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of four pregnant women, not a randomized controlled trial, and thus clearly does not meet the selection criterion requiring RCTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 718,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of four pregnant women, not a randomized controlled trial, and thus clearly does not meet the selection criterion requiring RCTs."
+}

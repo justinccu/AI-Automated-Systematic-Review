@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "21515486",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "544382e809e89dda8bf52c77cad1afe17044b00e2bf5abe9dde993b2cfe7d5aa",
+ "abstract_chars": 1754,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:40:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports clinical symptoms and signs in children with pneumonia due to M. pneumoniae, which could plausibly allow construction of 2x2 tables, and the abstract lacks enough detail on recruitment (prospective/consecutive) and serology to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The study reports clinical symptoms and signs in children with pneumonia due to M. pneumoniae, which could plausibly allow construction of 2x2 tables, and the abstract lacks enough detail on recruitment (prospective/consecutive) and serology to rule it out."
+}

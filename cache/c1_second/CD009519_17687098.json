@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "17687098",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ecc94d7a4eaedf49e60bbfc8f4bba8e9a59b95ca5c0bc11eaab13090c801bdfc",
+ "abstract_chars": 1874,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-30T02:42:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Prospective study assessing diagnostic accuracy of integrated FDG-PET/CT for nodal staging in NSCLC patients with pathological confirmation, though the unit of analysis (lymph node stations) needs verification against the participant-level criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "Prospective study assessing diagnostic accuracy of integrated FDG-PET/CT for nodal staging in NSCLC patients with pathological confirmation, though the unit of analysis (lymph node stations) needs verification against the participant-level criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "25570142",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cdb16db20455f8d050866ca1f5a0abd0d4b27d88e4e369feb628bf5e7d1b2249",
+ "abstract_chars": 1539,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:42:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses 18F-florbetapir PET only as a feature in a cross-sectional multivariate discrimination analysis (AD vs CN/MCI) and does not evaluate the diagnostic test accuracy of florbetapir PET for progression from MCI to dementia with a clinical reference standard at follow-up.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 753,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This study uses 18F-florbetapir PET only as a feature in a cross-sectional multivariate discrimination analysis (AD vs CN/MCI) and does not evaluate the diagnostic test accuracy of florbetapir PET for progression from MCI to dementia with a clinical reference standard at follow-up."
+}

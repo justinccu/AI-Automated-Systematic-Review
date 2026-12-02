@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "21432599",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cc230c00937f47969c696f96b806d2b13d7d1ff6a5f599e09576626bbaa47d26",
+ "abstract_chars": 1310,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:34:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized crossover trial of methylphenidate in children with ADHD, and although it compares breakfast conditions rather than another ADHD drug, it provides a methylphenidate group with relevant clinical data that could plausibly contribute adverse event information, so it cannot be clearly ruled out at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 662,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "This is a randomized crossover trial of methylphenidate in children with ADHD, and although it compares breakfast conditions rather than another ADHD drug, it provides a methylphenidate group with relevant clinical data that could plausibly contribute adverse event information, so it cannot be clearly ruled out at title/abstract stage."
+}

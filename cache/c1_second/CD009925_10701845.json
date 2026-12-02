@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "10701845",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f8ace7d8d179ff258e0fb8173a08088b03fc1e28b787cb5096a843f47a8e56b9",
+ "abstract_chars": 1240,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:43:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates second trimester maternal serum screening (alphaFP and hCG with maternal age) for detecting trisomy 21, matching the review's population, timing, and test criteria, with affected pregnancies as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 481,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study evaluates second trimester maternal serum screening (alphaFP and hCG with maternal age) for detecting trisomy 21, matching the review's population, timing, and test criteria, with affected pregnancies as reference."
+}

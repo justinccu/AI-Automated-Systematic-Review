@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "22517194",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c89f36bac64c7db16ca6855d9e4bcf8b509f1dc705f96c3395d5fd21393c7ef1",
+ "abstract_chars": 784,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:42:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a PSEN1 mutation carrier with visual agnosia, not a prospectively defined cohort of people with MCI evaluated for progression to dementia using 18F-florbetapir.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 519,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a PSEN1 mutation carrier with visual agnosia, not a prospectively defined cohort of people with MCI evaluated for progression to dementia using 18F-florbetapir."
+}

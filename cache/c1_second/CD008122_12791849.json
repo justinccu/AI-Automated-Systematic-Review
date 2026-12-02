@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "12791849",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b76fe8cc23968c4bd05f470d423a9c42b46024969022876f1af6ec69177d698c",
+ "abstract_chars": 2353,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:15:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates rapid diagnostic tests detecting P. falciparum HRP2 against microscopy in symptomatic patients in malaria-endemic areas (Thailand and Peru), which plausibly meets the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 797,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study evaluates rapid diagnostic tests detecting P. falciparum HRP2 against microscopy in symptomatic patients in malaria-endemic areas (Thailand and Peru), which plausibly meets the review's selection criteria."
+}

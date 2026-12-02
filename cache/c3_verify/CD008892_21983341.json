@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21983341",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1e3106df969ee6207e10d0704c65bc42b3d8d30f83ab391b29f7b8eb45d9f2a9",
+ "abstract_chars": 1667,
+ "latency_s": 34.49,
+ "timestamp": "2026-11-13T22:47:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic biochemical study of E. coli OppA peptide binding, not a diagnostic accuracy study of an enteric fever RDT in febrile patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 712,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a basic biochemical study of E. coli OppA peptide binding, not a diagnostic accuracy study of an enteric fever RDT in febrile patients in endemic areas."
+}

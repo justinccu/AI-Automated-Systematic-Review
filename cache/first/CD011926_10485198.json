@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "10485198",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ddccf51e1e64016d55e0f46bcbc6a479028038ad11dccdabeb4c0d6af0ae74d6",
+ "abstract_chars": 0,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:37:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates whooping cough (pertussis), not neonatal sepsis, so the record clearly does not meet the participant/condition criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 248,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "The title indicates whooping cough (pertussis), not neonatal sepsis, so the record clearly does not meet the participant/condition criterion."
+}

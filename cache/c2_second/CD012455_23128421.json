@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012455",
+ "pmid": "23128421",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b5a8d2762f5928d75801bd81e2a186ffbe8959e9704800c8402e11e8d000f07a",
+ "abstract_chars": 1489,
+ "latency_s": 3.66,
+ "timestamp": "2026-11-30T03:05:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is preterm infants, not adults over the age of 16, and the intervention is morphine/RSI for intubation premedication rather than melatonin for sleep promotion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study population is preterm infants, not adults over the age of 16, and the intervention is morphine/RSI for intubation premedication rather than melatonin for sleep promotion."
+}

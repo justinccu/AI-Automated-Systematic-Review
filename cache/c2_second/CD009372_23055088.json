@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009372",
+ "pmid": "23055088",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8e28b85a42064383f2b1558136d586385b26ce9acfd2a3026ea0e638ac75a093",
+ "abstract_chars": 984,
+ "latency_s": 3.47,
+ "timestamp": "2026-11-30T02:39:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of subarachnoid hemorrhage from ICA dissection that does not compare CTA or MRA against IADSA for detecting vascular malformations in ICH patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 534,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of subarachnoid hemorrhage from ICA dissection that does not compare CTA or MRA against IADSA for detecting vascular malformations in ICH patients."
+}

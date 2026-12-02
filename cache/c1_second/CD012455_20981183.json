@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012455",
+ "pmid": "20981183",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d4e5e73efa0a60ea7d709ab948835a438a106008aca431ea5373500d254a6199",
+ "abstract_chars": 2341,
+ "latency_s": 1.58,
+ "timestamp": "2026-11-30T02:49:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates lactulose laxative prophylaxis for constipation, not melatonin versus a comparator for promoting sleep, so it clearly does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 847,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates lactulose laxative prophylaxis for constipation, not melatonin versus a comparator for promoting sleep, so it clearly does not meet the intervention criterion."
+}

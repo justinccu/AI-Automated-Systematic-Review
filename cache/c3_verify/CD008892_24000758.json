@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "24000758",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a398a4e283c3650b60f2a7ab691a0e29699ea076f265f6bc054fc0bf8c16ea95",
+ "abstract_chars": 1580,
+ "latency_s": 29.74,
+ "timestamp": "2026-11-13T22:47:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a food and surface Salmonella detection assay rather than a rapid diagnostic test in symptomatic persons with suspected enteric fever in endemic areas, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 722,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a food and surface Salmonella detection assay rather than a rapid diagnostic test in symptomatic persons with suspected enteric fever in endemic areas, so it clearly fails the population and index test criteria."
+}

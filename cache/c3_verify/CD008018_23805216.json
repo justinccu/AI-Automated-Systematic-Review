@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008018",
+ "pmid": "23805216",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1f6a14118856f0129ba19e980d6b7497841fa24469ba3e7d1475746d8afbc48f",
+ "abstract_chars": 1023,
+ "latency_s": 2.34,
+ "timestamp": "2026-11-30T03:09:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a meta-analysis of RCTs rather than a primary randomised controlled trial, so it does not meet the criterion that eligible studies be RCTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record is a meta-analysis of RCTs rather than a primary randomised controlled trial, so it does not meet the criterion that eligible studies be RCTs."
+}

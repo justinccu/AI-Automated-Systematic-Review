@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "25588289",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c026216f0631fb781554aa47052e481a6abac620ae90bca4555d48a183f54354",
+ "abstract_chars": 588,
+ "latency_s": 18.89,
+ "timestamp": "2026-11-13T23:07:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report of cervical tuberculosis does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 775,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This case report of cervical tuberculosis does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria."
+}

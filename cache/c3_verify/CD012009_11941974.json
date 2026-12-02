@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "11941974",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7cbe14b99566c9b19c599b5075f73301eff2b406028570d5baed837f9ea9ac6e",
+ "abstract_chars": 1329,
+ "latency_s": 4.15,
+ "timestamp": "2026-11-13T23:15:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns a pancreatic pseudocyst-portal vein fistula rather than the diagnostic accuracy of drain fluid amylase at \u226548 hours for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 679,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns a pancreatic pseudocyst-portal vein fistula rather than the diagnostic accuracy of drain fluid amylase at \u226548 hours for pancreatic leak after pancreatic resection."
+}

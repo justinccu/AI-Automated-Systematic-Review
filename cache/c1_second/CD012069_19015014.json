@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "19015014",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5e160336d3f610cd9fc8536441c39ec90d8d4dc06c839f6d80de054597954cca",
+ "abstract_chars": 2245,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:48:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised cohort study of methylphenidate in children/adolescents with ADHD assessing an adverse event (genomic damage), meeting the design, population, and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 836,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised cohort study of methylphenidate in children/adolescents with ADHD assessing an adverse event (genomic damage), meeting the design, population, and intervention criteria."
+}

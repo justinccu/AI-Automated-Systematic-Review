@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "10096323",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d32741a2836f5e2e54ada19469c3067cad710758354e11a72675a45b389ae847",
+ "abstract_chars": 1821,
+ "latency_s": 124.56,
+ "timestamp": "2026-11-13T22:44:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates imaging findings of thoracopancreatic fistula in pancreatitis patients, not the diagnostic accuracy of drain fluid amylase at 48 hours or more after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 707,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates imaging findings of thoracopancreatic fistula in pancreatitis patients, not the diagnostic accuracy of drain fluid amylase at 48 hours or more after pancreatic resection."
+}

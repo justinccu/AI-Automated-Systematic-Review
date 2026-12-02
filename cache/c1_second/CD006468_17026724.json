@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "17026724",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9179c088b5f714a6ed988c61f924a5c5dd1f540420a58e10160d92980c95c002",
+ "abstract_chars": 1170,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:37:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of DIC in metastatic prostate cancer, not a randomized controlled trial of anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 473,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of DIC in metastatic prostate cancer, not a randomized controlled trial of anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter."
+}

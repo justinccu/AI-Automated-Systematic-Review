@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "20846965",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "182a088dde364e0595b86f28ace229d4b0c0ebcdb4c44d50efe65958b9743406",
+ "abstract_chars": 1775,
+ "latency_s": 3.16,
+ "timestamp": "2026-11-13T23:05:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines spinal cord termination levels for anaesthesia safety using MRI in adults with vertebral disorders, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 637,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study examines spinal cord termination levels for anaesthesia safety using MRI in adults with vertebral disorders, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric trauma patients."
+}

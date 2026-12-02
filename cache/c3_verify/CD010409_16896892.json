@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "16896892",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "847b4316210fc6bbaa7cca391608e8760e4d36d407e7fbf65a8e0849bde44d8b",
+ "abstract_chars": 1130,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-13T22:58:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pediatric Hodgkin lymphoma and it does not evaluate sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 623,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study population is pediatric Hodgkin lymphoma and it does not evaluate sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy in women with vulval cancer."
+}

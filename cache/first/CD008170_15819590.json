@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "15819590",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a2f7e130c027b71734dea383c70eea6ecfc46a0236409cc76fbc80e6378919f8",
+ "abstract_chars": 1835,
+ "latency_s": 0.69,
+ "timestamp": "2026-11-30T02:25:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of antihypertensive drug effects on sexual function, not a randomized active-controlled double-blinded trial with at least six months follow-up reporting morbidity/mortality or blood pressure outcomes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of antihypertensive drug effects on sexual function, not a randomized active-controlled double-blinded trial with at least six months follow-up reporting morbidity/mortality or blood pressure outcomes."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD012009",
+ "pmid": "25563864",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9f0c6b86a552129f0290b0dd4768c7441dbc4626d8ab3fee1a2f3306b233ae17",
+ "abstract_chars": 1624,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:38:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase as a diagnostic predictor of pancreatic fistula after pancreaticoduodenectomy, but it uses POD 1 amylase rather than the 48-hour-or-more threshold, and the title/abstract do not provide enough information to rule out that later amylase measurements (\u226548h) were also assessed.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 733,
+  "completion": 76
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase as a diagnostic predictor of pancreatic fistula after pancreaticoduodenectomy, but it uses POD 1 amylase rather than the 48-hour-or-more threshold, and the title/abstract do not provide enough information to rule out that later amylase measurements (\u226548h) were also assessed."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010038",
+ "pmid": "21453636",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f8b11ce1bb9836d5fdaebadecdd02a64ca8e35dec1eee2daeee34df59e3d7094",
+ "abstract_chars": 625,
+ "latency_s": 2.87,
+ "timestamp": "2026-11-30T02:46:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns magnesium sulphate for neuroprotection in preterm birth, not a face-to-face intervention to inform or educate parents about early childhood vaccination.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 424,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This record concerns magnesium sulphate for neuroprotection in preterm birth, not a face-to-face intervention to inform or educate parents about early childhood vaccination."
+}

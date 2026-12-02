@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "25024608",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3ecbc04db5c782f1fbe26c1430e9092352b17366b089effd7126609b8734ac44",
+ "abstract_chars": 2357,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:38:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates amylase content in drain fluid at PODs 1, 3, and 5 for predicting clinically relevant POPF after pancreatectomy, which could plausibly meet the review's criteria for drain amylase at 48 hours or more.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 794,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study evaluates amylase content in drain fluid at PODs 1, 3, and 5 for predicting clinically relevant POPF after pancreatectomy, which could plausibly meet the review's criteria for drain amylase at 48 hours or more."
+}

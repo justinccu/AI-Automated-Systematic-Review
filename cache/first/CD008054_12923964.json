@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "12923964",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9a7364f11a0e781e7008bd546dc11c7e1b3cec7949d5b5633533c4a46748e10d",
+ "abstract_chars": 2124,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:25:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares punch biopsy with postoperative histology in women with LGSIL/HGSIL and does not evaluate HC2 HPV testing or repeat cytology as triage tests in ASCUS/LSIL women, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 877,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study compares punch biopsy with postoperative histology in women with LGSIL/HGSIL and does not evaluate HC2 HPV testing or repeat cytology as triage tests in ASCUS/LSIL women, so it clearly does not meet the selection criteria."
+}

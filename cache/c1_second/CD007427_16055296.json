@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007427",
+ "pmid": "16055296",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "279630b986da1549d2d7485d786152ceed5157d02ff99c20158f8781e8566435",
+ "abstract_chars": 2177,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:38:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (rat) biomechanical and histological study of tendon repair, not a diagnostic test accuracy study comparing a physical index test against a reference test in patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 705,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (rat) biomechanical and histological study of tendon repair, not a diagnostic test accuracy study comparing a physical index test against a reference test in patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "6537659",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb8a451021dcb71e0c097ef6590144fd21ead9eca6948ad8b620ee84cc81366d",
+ "abstract_chars": 0,
+ "latency_s": 0.76,
+ "timestamp": "2026-11-13T22:36:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns differential diagnosis of enlarged lymph glands in children, which clearly does not address sentinel node assessment in women with vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 287,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "The record concerns differential diagnosis of enlarged lymph glands in children, which clearly does not address sentinel node assessment in women with vulval cancer."
+}

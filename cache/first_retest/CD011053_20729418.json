@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011053",
+ "pmid": "20729418",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5f09ffea1ab495549befaf633a58dd2e4b1598a6aa0c144b23f8fc1f8ce24531",
+ "abstract_chars": 2110,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:38:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates pregnant patients suspected of PE undergoing CTPA and perfusion scanning with 3-month clinical follow-up as reference, matching the review's population, index tests, and reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "The study evaluates pregnant patients suspected of PE undergoing CTPA and perfusion scanning with 3-month clinical follow-up as reference, matching the review's population, index tests, and reference standard."
+}

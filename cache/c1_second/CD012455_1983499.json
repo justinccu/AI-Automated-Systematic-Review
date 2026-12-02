@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012455",
+ "pmid": "1983499",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dbf46d9ac5fc416ae59bde99393912d22030e9ba43095660b14199859e2d853d",
+ "abstract_chars": 866,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:49:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ethanol infusion and clomethiazol/haloperidol for alcohol withdrawal prophylaxis, not melatonin versus a comparator for promoting sleep in ICU adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 479,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ethanol infusion and clomethiazol/haloperidol for alcohol withdrawal prophylaxis, not melatonin versus a comparator for promoting sleep in ICU adults."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "10772578",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4774b76d9e19d52f8b342f121a750d7ca65df8483f1adfb5ba1bdceba38e958c",
+ "abstract_chars": 1246,
+ "latency_s": 1.65,
+ "timestamp": "2026-11-13T22:39:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of an antibody-based assay for S. paratyphi A in patients with paratyphoid fever, which could plausibly meet the criteria for enteric fever RDT evaluation in endemic-area symptomatic patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 554,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of an antibody-based assay for S. paratyphi A in patients with paratyphoid fever, which could plausibly meet the criteria for enteric fever RDT evaluation in endemic-area symptomatic patients."
+}

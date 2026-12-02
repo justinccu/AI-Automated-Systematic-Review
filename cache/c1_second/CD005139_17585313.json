@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "17585313",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "83463ac146319597ed1357e902c73a0382fd3d68a22f988959ac99263d2599db",
+ "abstract_chars": 1627,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:37:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-masked, multicentre trial comparing pegaptanib vs usual care in AMD patients with follow-up to week 54 (at least one year), directly relevant to the review's comparison of anti-VEGF versus control treatment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 865,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-masked, multicentre trial comparing pegaptanib vs usual care in AMD patients with follow-up to week 54 (at least one year), directly relevant to the review's comparison of anti-VEGF versus control treatment."
+}

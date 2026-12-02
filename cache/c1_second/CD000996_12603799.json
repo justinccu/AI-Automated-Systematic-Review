@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "12603799",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6cc8b55be037e13ce35c63dbc2f02125c1b7c5216ec541fe19d098013fabea16",
+ "abstract_chars": 1859,
+ "latency_s": 1.55,
+ "timestamp": "2026-11-30T02:36:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective descriptive case review, not a randomised controlled trial comparing ICS with placebo or no medication.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 33
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective descriptive case review, not a randomised controlled trial comparing ICS with placebo or no medication."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009263",
+ "pmid": "15368705",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d1220b8fa3fbd0f13cd73b7b7b8f925c072d81b43c79c0860d7d25ec66af244d",
+ "abstract_chars": 1403,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:41:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about peritoneal dialysis outcomes in renal transplant failure patients and does not evaluate 123I-MIBG scintigraphy or 18F-FDG-PET imaging for diagnosing neuroblastoma in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 883,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study is about peritoneal dialysis outcomes in renal transplant failure patients and does not evaluate 123I-MIBG scintigraphy or 18F-FDG-PET imaging for diagnosing neuroblastoma in children."
+}

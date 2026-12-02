@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008759",
+ "pmid": "18925306",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b0bf7e54c467b087896ccf0ec0b2f05b3b3508e1eac1af9c79fb9cc199fb154c",
+ "abstract_chars": 3491,
+ "latency_s": 3.39,
+ "timestamp": "2026-11-30T02:33:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates platelet count, spleen diameter, and platelet count-to-spleen diameter ratio against upper gastrointestinal endoscopy (reference standard) in cirrhotic patients without active bleeding, directly matching the index tests, reference standard, and population in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1371,
+  "completion": 77
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates platelet count, spleen diameter, and platelet count-to-spleen diameter ratio against upper gastrointestinal endoscopy (reference standard) in cirrhotic patients without active bleeding, directly matching the index tests, reference standard, and population in the selection criteria."
+}

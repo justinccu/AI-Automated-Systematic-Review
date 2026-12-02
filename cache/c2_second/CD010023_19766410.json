@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010023",
+ "pmid": "19766410",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6f843b66c337c5e9176403a9c352ed396cb7246b6f1a5abf865d0050d954aff6",
+ "abstract_chars": 2481,
+ "latency_s": 3.98,
+ "timestamp": "2026-11-30T02:45:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates plain radiograph measurements (LLFR/LLFV) against CT for assessing articular gap in distal radius fractures, not the diagnostic accuracy of CT, MRI, or bone scintigraphy for suspected scaphoid fractures in patients with negative radiographs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 920,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates plain radiograph measurements (LLFR/LLFV) against CT for assessing articular gap in distal radius fractures, not the diagnostic accuracy of CT, MRI, or bone scintigraphy for suspected scaphoid fractures in patients with negative radiographs."
+}

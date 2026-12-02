@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "11267733",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4a3918e303fb8ae3644a66c6f7a87183d985486f8090351ef8dc986401b2029e",
+ "abstract_chars": 1143,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:43:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates nitrofurantoin teratogenicity, not the accuracy of second trimester maternal serum markers for Down's syndrome detection against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 446,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates nitrofurantoin teratogenicity, not the accuracy of second trimester maternal serum markers for Down's syndrome detection against a reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "20626898",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e3c87393f84f98a3e8fb6eccf075b32095cef07f14b2b720e599118b836fd15",
+ "abstract_chars": 1726,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:38:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a facial skin transplant in a xeroderma pigmentosa patient and does not involve HPV testing, cytology triage, or cervical lesions, clearly failing the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 786,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a facial skin transplant in a xeroderma pigmentosa patient and does not involve HPV testing, cytology triage, or cervical lesions, clearly failing the selection criteria."
+}

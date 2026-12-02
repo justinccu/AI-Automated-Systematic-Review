@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010632",
+ "pmid": "18445747",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c65cf0abeebb20b0c1c875a312b327dd9fc6ea8c1ac91ef465b9b904d2a3d1bf",
+ "abstract_chars": 1201,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-30T02:51:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general narrative review of imaging techniques for dementia diagnosis, not a primary diagnostic accuracy study evaluating 18F-FDG PET for predicting conversion from MCI to dementia with delayed verification.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a general narrative review of imaging techniques for dementia diagnosis, not a primary diagnostic accuracy study evaluating 18F-FDG PET for predicting conversion from MCI to dementia with delayed verification."
+}

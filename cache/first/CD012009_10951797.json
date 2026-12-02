@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "10951797",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee6e2f764b8c0d9de48f2142d4ad015dd7e94faf7de324736c13e186ab69fefd",
+ "abstract_chars": 1678,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:38:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of pancreatic cystadenomas with no evaluation of drain fluid amylase for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 672,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of pancreatic cystadenomas with no evaluation of drain fluid amylase for diagnosing pancreatic leak after pancreatic resection."
+}

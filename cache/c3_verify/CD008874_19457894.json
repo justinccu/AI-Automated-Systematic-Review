@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "19457894",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2bf1a679a8e40789a31ac3a4e33c172f9eeb34783fa01e70131604ad10bfd138",
+ "abstract_chars": 1533,
+ "latency_s": 3.25,
+ "timestamp": "2026-11-30T03:09:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cohort study of NMBA avoidance as a risk factor for difficult intubation, not a diagnostic test accuracy study evaluating an airway physical examination index test (e.g., Mallampati, thyromental distance) against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 906,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a cohort study of NMBA avoidance as a risk factor for difficult intubation, not a diagnostic test accuracy study evaluating an airway physical examination index test (e.g., Mallampati, thyromental distance) against a reference standard."
+}

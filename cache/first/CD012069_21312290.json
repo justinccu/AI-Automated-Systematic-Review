@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "21312290",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e2c5cfb415350b7d550eecfbf89d176819c765b192e21ffa63cf5ccf295b19b4",
+ "abstract_chars": 1395,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:34:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT comparing methylphenidate with another intervention (amantadine) in children/adolescents with ADHD, and the review explicitly includes methylphenidate groups from such RCTs for adverse event assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 717,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This is an RCT comparing methylphenidate with another intervention (amantadine) in children/adolescents with ADHD, and the review explicitly includes methylphenidate groups from such RCTs for adverse event assessment."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012010",
+ "pmid": "16297323",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1ffb410fcc592aff6ccabdcc2fac0dc31de85029bceba9dabf2d90c8d3095680",
+ "abstract_chars": 1305,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-30T02:33:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial of reduced glutathione in patients already diagnosed with acute pancreatitis, not a diagnostic test accuracy study of serum amylase/lipase or urinary trypsinogen/amylase.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 632,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial of reduced glutathione in patients already diagnosed with acute pancreatitis, not a diagnostic test accuracy study of serum amylase/lipase or urinary trypsinogen/amylase."
+}

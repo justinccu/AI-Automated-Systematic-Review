@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008170",
+ "pmid": "11315826",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2a9e7fd4617f24c5fdb1a6e58a7dbc58bdfe9b7781029a66fd257417ff8d7ce0",
+ "abstract_chars": 1658,
+ "latency_s": 12.78,
+ "timestamp": "2026-11-30T03:09:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a descriptive baseline characteristics report of a diabetic subcohort without randomization outcome comparisons, so it does not report the required randomized active-controlled morbidity/mortality or blood pressure outcomes comparing first-line RAS inhibitors with other antihypertensive classes.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This record is a descriptive baseline characteristics report of a diabetic subcohort without randomization outcome comparisons, so it does not report the required randomized active-controlled morbidity/mortality or blood pressure outcomes comparing first-line RAS inhibitors with other antihypertensive classes."
+}

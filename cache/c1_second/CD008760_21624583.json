@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008760",
+ "pmid": "21624583",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6120094e2210623513715bf703c84da23bf51753adc17b73412723fdec319c4c",
+ "abstract_chars": 0,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:40:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of jejunal varices and melena without evaluating capsule endoscopy diagnostic accuracy against oesophago-gastro-duodenoscopy for oesophageal varices.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 299,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of jejunal varices and melena without evaluating capsule endoscopy diagnostic accuracy against oesophago-gastro-duodenoscopy for oesophageal varices."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009020",
+ "pmid": "16195065",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "262047f2ebad7a59c8180516c9918f1e4a1e2e14feef91cff0438455857d4f88",
+ "abstract_chars": 1228,
+ "latency_s": 1.65,
+ "timestamp": "2026-11-30T02:41:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares preoperative ultrasound to operative findings in patients with rotator cuff symptoms, which plausibly meets the review's criteria for a diagnostic accuracy study against surgery, and the abstract does not clearly rule it out (prospective design not stated but not excludable from title/abstract).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 567,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The study compares preoperative ultrasound to operative findings in patients with rotator cuff symptoms, which plausibly meets the review's criteria for a diagnostic accuracy study against surgery, and the abstract does not clearly rule it out (prospective design not stated but not excludable from title/abstract)."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "6537659",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "db10178c4c4e771aff68430691fe79e617e8f27f110cc38671d08328ba96df67",
+ "abstract_chars": 0,
+ "latency_s": 2.36,
+ "timestamp": "2026-11-13T23:00:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns differential diagnosis of enlarged lymph glands in children, clearly not sentinel node assessment with traceable agents in women with vulval cancer, so it fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 372,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record concerns differential diagnosis of enlarged lymph glands in children, clearly not sentinel node assessment with traceable agents in women with vulval cancer, so it fails the population and index test criteria."
+}

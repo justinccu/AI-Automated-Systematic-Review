@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012223",
+ "pmid": "7804105",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2f54be70310c4dc19be72a274971eba67dad2ff1b633235443be8355d190149f",
+ "abstract_chars": 1086,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:49:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-arm pilot study of 12 patients with no comparison group, so it is not a randomized or quasi-randomized trial as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 495,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a single-arm pilot study of 12 patients with no comparison group, so it is not a randomized or quasi-randomized trial as required by the selection criteria."
+}

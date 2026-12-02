@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009069",
+ "pmid": "22941865",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "579a93cfca2ed3609a09839ee82967c709b46c79421393dd0b95a7d5a4885fb0",
+ "abstract_chars": 1243,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:27:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional questionnaire survey of men, not a randomised controlled trial of HPV vaccination in females, so it clearly fails the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 503,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional questionnaire survey of men, not a randomised controlled trial of HPV vaccination in females, so it clearly fails the selection criteria."
+}

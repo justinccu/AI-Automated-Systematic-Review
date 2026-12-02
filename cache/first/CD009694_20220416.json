@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009694",
+ "pmid": "20220416",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1ddd3c1acbb798546d1148dd882bedc8816d089f7ad227f9aacb8d1cce02ed34",
+ "abstract_chars": 1682,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-30T02:29:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cohort study comparing CT angiography with a brain death reference standard (nuclear medicine perfusion scan) in patients meeting clinical neurological criteria, so it plausibly meets the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a cohort study comparing CT angiography with a brain death reference standard (nuclear medicine perfusion scan) in patients meeting clinical neurological criteria, so it plausibly meets the review's selection criteria."
+}

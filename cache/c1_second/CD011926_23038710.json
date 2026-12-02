@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "23038710",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8ba30de96d153bb5821d2f23a75d0157f40a35c8629b7aa7e650974b13b7a6fa",
+ "abstract_chars": 1622,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:41:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates molecular diagnosis of maternal syphilis in pregnant women, not molecular assays for sepsis in neonates as required by the review's participants and target condition.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates molecular diagnosis of maternal syphilis in pregnant women, not molecular assays for sepsis in neonates as required by the review's participants and target condition."
+}

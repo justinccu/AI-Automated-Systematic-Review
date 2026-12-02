@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010753",
+ "pmid": "11910258",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bf1baef46f6e7af391197ffe4ea7580cbf5a3e68208d9511a881af9bfbf7c329",
+ "abstract_chars": 1951,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-30T03:10:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Participants had a primary diagnosis of major depressive disorder rather than a primary diagnosis of insomnia as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 773,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "Participants had a primary diagnosis of major depressive disorder rather than a primary diagnosis of insomnia as required by the selection criteria."
+}

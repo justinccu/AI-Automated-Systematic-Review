@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008686",
+ "pmid": "11545760",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fb507d9e624904ddb3b3584b9ac6cc6732bfb111ffe2b944c13a1f310d99d4be",
+ "abstract_chars": 1720,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:39:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized trial of raloxifene for coronary events and breast cancer, not a diagnostic accuracy study of red flags for spinal malignancy in patients with low-back pain.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized trial of raloxifene for coronary events and breast cancer, not a diagnostic accuracy study of red flags for spinal malignancy in patients with low-back pain."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "16246399",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "912aa677d7934234f43de08dba5b959088f406f312a6d5f1f5e6423513fe40c6",
+ "abstract_chars": 2648,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-13T22:58:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares the size of metastases detected by SLN dissection versus complete node dissection rather than assessing diagnostic accuracy of sentinel node assessment against IFL histology, and provides no data for constructing two-by-two tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1011,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study compares the size of metastases detected by SLN dissection versus complete node dissection rather than assessing diagnostic accuracy of sentinel node assessment against IFL histology, and provides no data for constructing two-by-two tables."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "8739592",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bd6d6f8ec03380fb36c170a21aee7ac34a76899efd0729888bdc76acb7bbfa3f",
+ "abstract_chars": 808,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:41:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns prenatal diagnosis of thrombocytopenia-absent radius syndrome, not imaging for suspected pulmonary embolism in pregnancy, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 392,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This record concerns prenatal diagnosis of thrombocytopenia-absent radius syndrome, not imaging for suspected pulmonary embolism in pregnancy, so it clearly does not meet the review's selection criteria."
+}

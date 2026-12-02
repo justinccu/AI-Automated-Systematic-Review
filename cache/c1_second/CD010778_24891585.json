@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010778",
+ "pmid": "24891585",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ab6e1c96cc35c07c3a6ff2d576c2ad369de8116ad3cc529dc03caf809fabeb6",
+ "abstract_chars": 1243,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:45:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns periosteal chondrosarcoma, a surface lesion, not central low-grade chondrosarcoma of the long bones as required by the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 521,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study concerns periosteal chondrosarcoma, a surface lesion, not central low-grade chondrosarcoma of the long bones as required by the review's selection criteria."
+}

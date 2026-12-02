@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012083",
+ "pmid": "15930991",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "05dac8d9a37798735539d75c23ebf7295732be3d69e629a1fedf6da67062f07a",
+ "abstract_chars": 1952,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:35:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of staging and treatment of advanced esophageal cancer, not a diagnostic accuracy study of ultrasound for gastric tube placement confirmation.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a review of staging and treatment of advanced esophageal cancer, not a diagnostic accuracy study of ultrasound for gastric tube placement confirmation."
+}

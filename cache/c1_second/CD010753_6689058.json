@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "6689058",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c81c94529b0fee512d6eb22709eb3737a9e40fbaa89fe2559e012056bdec7190",
+ "abstract_chars": 1321,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:45:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"DSIP is a neuropeptide, not an antidepressant, so the intervention does not meet the criterion of any antidepressant as monotherapy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 502,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "DSIP is a neuropeptide, not an antidepressant, so the intervention does not meet the criterion of any antidepressant as monotherapy."
+}

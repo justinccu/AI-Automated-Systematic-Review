@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "15029735",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1eae7eab3171ede6905f05ce6d7597599793d0954b4c4f70f59c45609c77d6f8",
+ "abstract_chars": 1521,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-30T02:47:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines metallothionein expression in surgically obtained ovarian endometriosis tissue for proliferation/marker characterization, not an endometrial biomarker tested for non-invasive diagnosis against surgical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 577,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study examines metallothionein expression in surgically obtained ovarian endometriosis tissue for proliferation/marker characterization, not an endometrial biomarker tested for non-invasive diagnosis against surgical reference standard."
+}

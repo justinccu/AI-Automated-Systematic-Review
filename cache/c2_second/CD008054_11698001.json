@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008054",
+ "pmid": "11698001",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "72b5f26ac406d03741d7fba19e3176ab425186574f16675007fef43f4f085eda",
+ "abstract_chars": 1534,
+ "latency_s": 4.07,
+ "timestamp": "2026-11-30T02:29:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates HPV testing (Hybrid Capture II) in women with ASCUS/LSIL against histologic verification (biopsy), meeting the population and index test criteria, and it is unclear from the abstract whether repeat cytology was also assessed, so it cannot be ruled out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 925,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "The study evaluates HPV testing (Hybrid Capture II) in women with ASCUS/LSIL against histologic verification (biopsy), meeting the population and index test criteria, and it is unclear from the abstract whether repeat cytology was also assessed, so it cannot be ruled out."
+}

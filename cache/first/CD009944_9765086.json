@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009944",
+ "pmid": "9765086",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "57c994d0bcdefa8fd4c0448843dc87733ae7ce57794b065b7b0311cf8a31f30a",
+ "abstract_chars": 0,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:30:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the record cannot be ruled out against the inclusion criteria (EUS vs pathology for gastric cancer T/N staging).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 311,
+  "completion": 39
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the record cannot be ruled out against the inclusion criteria (EUS vs pathology for gastric cancer T/N staging)."
+}

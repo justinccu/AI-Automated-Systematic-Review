@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "15283054",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6000341bf3cae226288e358f97ec700648e6986c07831d72075761f587d9a180",
+ "abstract_chars": 1702,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:25:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study addresses ASC-H cytology and slide review methodology, not women with ASCUS or LSIL undergoing HC2 HPV testing and/or repeat cytology with colposcopy/biopsy verification.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 761,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study addresses ASC-H cytology and slide review methodology, not women with ASCUS or LSIL undergoing HC2 HPV testing and/or repeat cytology with colposcopy/biopsy verification."
+}

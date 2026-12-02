@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "25916563",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "83800dc9e01c8bf759c45700d8d42261ed91cc04fe63b9e7a76154a571e3a859",
+ "abstract_chars": 1166,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:38:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional correlational study of florbetapir PET with CSF biomarkers in HC/MCI/AD groups, not a diagnostic test accuracy study of progression from MCI to dementia with a clinical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 616,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional correlational study of florbetapir PET with CSF biomarkers in HC/MCI/AD groups, not a diagnostic test accuracy study of progression from MCI to dementia with a clinical reference standard."
+}

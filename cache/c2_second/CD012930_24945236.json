@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012930",
+ "pmid": "24945236",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "743044cc7ba4e6ea0ce3af004377a78f3632e82832dae37bbde2ec295f90c427",
+ "abstract_chars": 1925,
+ "latency_s": 2.89,
+ "timestamp": "2026-11-30T03:08:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective observational cohort study of prescribing practices, not a randomised controlled trial comparing once-daily LABA/LAMA FDC versus placebo.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective observational cohort study of prescribing practices, not a randomised controlled trial comparing once-daily LABA/LAMA FDC versus placebo."
+}

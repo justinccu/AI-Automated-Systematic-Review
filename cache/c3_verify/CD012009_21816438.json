@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "21816438",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "91d2425a7bc6d95845dd85c1eefab1722691a6a456952a712acdec8615cac75e",
+ "abstract_chars": 1411,
+ "latency_s": 2.66,
+ "timestamp": "2026-11-13T23:16:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase levels after postoperative day 3 (i.e., at 48 hours or more) in patients undergoing pancreatoduodenectomy for predicting pancreatic fistula, which plausibly meets the review's criteria for diagnostic accuracy of drain amylase for pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 646,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase levels after postoperative day 3 (i.e., at 48 hours or more) in patients undergoing pancreatoduodenectomy for predicting pancreatic fistula, which plausibly meets the review's criteria for diagnostic accuracy of drain amylase for pancreatic leak."
+}

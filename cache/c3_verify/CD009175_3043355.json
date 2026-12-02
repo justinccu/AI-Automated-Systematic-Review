@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "3043355",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3731739d8a907247b53d3c81c0652fa30d23e3ae759743b30eebc9e1e2977f2e",
+ "abstract_chars": 620,
+ "latency_s": 40.4,
+ "timestamp": "2026-11-13T22:52:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized treatment trial comparing antibiotics in adults with lower respiratory infections, not a diagnostic accuracy study of symptoms/signs against M. pneumoniae reference testing in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 556,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized treatment trial comparing antibiotics in adults with lower respiratory infections, not a diagnostic accuracy study of symptoms/signs against M. pneumoniae reference testing in children with community-acquired pneumonia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "20881570",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a72c053e808decd03aaa312c93255d7945037d78e2319768c43d37cae8753f8d",
+ "abstract_chars": 1487,
+ "latency_s": 2.17,
+ "timestamp": "2026-11-13T23:05:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates surgical approaches for rotational vertebral artery syndrome, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates surgical approaches for rotational vertebral artery syndrome, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric trauma patients."
+}

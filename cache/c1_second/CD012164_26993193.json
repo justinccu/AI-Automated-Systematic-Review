@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012164",
+ "pmid": "26993193",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "51386c5b2fb96686499b7bcb52e0f85722f733101fee8c1a2b2e6106fd1e7d16",
+ "abstract_chars": 2786,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:49:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This systematic review includes RCTs of surgical interventions such as subfascial endoscopic perforator surgery for chronic venous ulcers, so it is potentially relevant to the review question and cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 731,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This systematic review includes RCTs of surgical interventions such as subfascial endoscopic perforator surgery for chronic venous ulcers, so it is potentially relevant to the review question and cannot be excluded at title/abstract screening."
+}

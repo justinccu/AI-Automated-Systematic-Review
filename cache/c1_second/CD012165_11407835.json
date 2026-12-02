@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "11407835",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e21667744351799fb6c8d38782814e356686544abeea2c618b5c42a719db8137",
+ "abstract_chars": 0,
+ "latency_s": 1.67,
+ "timestamp": "2026-11-30T02:47:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns extrapelvic endometriosis associated with groin hernias, which does not match the target conditions of ovarian, peritoneal, or deep infiltrating endometriosis required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 270,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record concerns extrapelvic endometriosis associated with groin hernias, which does not match the target conditions of ovarian, peritoneal, or deep infiltrating endometriosis required by the selection criteria."
+}

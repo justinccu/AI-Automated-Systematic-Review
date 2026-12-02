@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009020",
+ "pmid": "11516533",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f89e4cdc6a46bd99b47129725f0fcd7921d2369bb68d80fe6e675dc9acc52c5c",
+ "abstract_chars": 787,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:40:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study comparing 3-D ultrasonography to intraoperative findings in preoperative patients with rotator cuff lesions appears to meet the criteria (US index test, surgery reference standard, suspected rotator cuff tears), and the abstract does not clearly indicate exclusion, so it should be included for full assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "This prospective study comparing 3-D ultrasonography to intraoperative findings in preoperative patients with rotator cuff lesions appears to meet the criteria (US index test, surgery reference standard, suspected rotator cuff tears), and the abstract does not clearly indicate exclusion, so it should be included for full assessment."
+}

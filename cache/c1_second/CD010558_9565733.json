@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "9565733",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "148627a712e05d1303caf514156a0ac82377fdb78b24104c0fa5568d9df5ca76",
+ "abstract_chars": 1564,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:15:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pharmacoeconomic analysis of SSRI augmentation versus placebo, not a randomized controlled trial of a psychological therapy for treatment-resistant depression.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a pharmacoeconomic analysis of SSRI augmentation versus placebo, not a randomized controlled trial of a psychological therapy for treatment-resistant depression."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "24665244",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "77e5b5ca051c0e06ad771927feaee3e94d89af533d3c80c247a76c597c13c8a2",
+ "abstract_chars": 1019,
+ "latency_s": 2.99,
+ "timestamp": "2026-11-30T03:10:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled only edentulous patients, who do not meet the participant criterion of adults without obvious airway abnormalities, so the record clearly falls outside the review's population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled only edentulous patients, who do not meet the participant criterion of adults without obvious airway abnormalities, so the record clearly falls outside the review's population."
+}

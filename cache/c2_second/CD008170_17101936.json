@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008170",
+ "pmid": "17101936",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3ab0c28a941380b6edf0040c2e6915c5b87a3f968c8b1b2396e36e0962c65813",
+ "abstract_chars": 2181,
+ "latency_s": 4.69,
+ "timestamp": "2026-11-30T02:30:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized active-controlled comparison of a first-line RAS inhibitor (lisinopril) versus other first-line antihypertensive classes (chlorthalidone, amlodipine) in hypertensive patients with nearly 5 years follow-up, and it cannot be ruled out at title/abstract screening despite being a post hoc subgroup analysis focused on glucose outcomes.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 900,
+  "completion": 94
+ },
+ "decision": "include",
+ "reason": "This is a randomized active-controlled comparison of a first-line RAS inhibitor (lisinopril) versus other first-line antihypertensive classes (chlorthalidone, amlodipine) in hypertensive patients with nearly 5 years follow-up, and it cannot be ruled out at title/abstract screening despite being a post hoc subgroup analysis focused on glucose outcomes."
+}

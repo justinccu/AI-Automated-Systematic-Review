@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "15033196",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7b8f440bb6fbeae7792a4d47ef942da3618a73da9018da97d97bae5969116540",
+ "abstract_chars": 1290,
+ "latency_s": 2.98,
+ "timestamp": "2026-11-13T23:01:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record studies fetal stroke diagnosed by fetal MRI, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record studies fetal stroke diagnosed by fetal MRI, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008054",
+ "pmid": "19828739",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8fc5ff120ee6f639f66caaffbe6ecad318b35c9d27a3e1a93c57ddd5e71f718a",
+ "abstract_chars": 1840,
+ "latency_s": 3.55,
+ "timestamp": "2026-11-30T03:09:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates HPV E6/E7 mRNA assays rather than the HC2 assay and does not enroll women specifically with ASCUS or LSIL cytology, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1018,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates HPV E6/E7 mRNA assays rather than the HC2 assay and does not enroll women specifically with ASCUS or LSIL cytology, so it clearly fails the selection criteria."
+}

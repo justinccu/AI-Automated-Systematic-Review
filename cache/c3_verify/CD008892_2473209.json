@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "2473209",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2cb953c18b09d4bab2c6079e3b00ec605eb7b52a640a9df3a9fb6888e239f1bc",
+ "abstract_chars": 1150,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-13T22:47:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record describes a diagnostic accuracy evaluation of an IgM-capture adherence test (a prototype rapid test) for typhoid in confirmed cases and febrile controls, and the title/abstract do not clearly exclude endemic-area symptomatic patients, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "The record describes a diagnostic accuracy evaluation of an IgM-capture adherence test (a prototype rapid test) for typhoid in confirmed cases and febrile controls, and the title/abstract do not clearly exclude endemic-area symptomatic patients, so it cannot be ruled out at title/abstract screening."
+}

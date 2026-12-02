@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "26299324",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "224f76b664c00cf15fa6dd28f87568e19cd8046d6f689fb62b84e03a4192d7ba",
+ "abstract_chars": 2199,
+ "latency_s": 3.49,
+ "timestamp": "2026-11-30T02:42:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT of continuous intraoperative IV lidocaine infusion versus saline placebo in adults undergoing surgery, which plausibly meets the intervention criteria even though the abstract focuses on immune outcomes rather than pain.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 805,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This is an RCT of continuous intraoperative IV lidocaine infusion versus saline placebo in adults undergoing surgery, which plausibly meets the intervention criteria even though the abstract focuses on immune outcomes rather than pain."
+}

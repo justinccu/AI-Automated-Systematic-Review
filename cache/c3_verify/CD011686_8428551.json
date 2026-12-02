@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "8428551",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5b60b47a6e1f08db32af4d82ade4845048829353056b96594ffb169ca0b51d41",
+ "abstract_chars": 1299,
+ "latency_s": 36.49,
+ "timestamp": "2026-11-13T23:11:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a 42-year-old woman with thalassemia-related spinal cord compression, not a study of NEXUS or Canadian C-spine Rule accuracy in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 655,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a 42-year-old woman with thalassemia-related spinal cord compression, not a study of NEXUS or Canadian C-spine Rule accuracy in pediatric blunt trauma patients."
+}

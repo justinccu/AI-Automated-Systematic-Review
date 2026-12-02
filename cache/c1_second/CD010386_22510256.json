@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010386",
+ "pmid": "22510256",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ca142e8bf2629737638b067f5cd22ebb434897ce2fa90bd9c5c32e7dc7a586cc",
+ "abstract_chars": 1272,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:44:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses FDG-PET, not the index test 11C-PIB-PET, so it clearly does not meet the review's requirement for baseline 11C-PIB-PET scanning.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 532,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study uses FDG-PET, not the index test 11C-PIB-PET, so it clearly does not meet the review's requirement for baseline 11C-PIB-PET scanning."
+}

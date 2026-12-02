@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "21749908",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f0be09a7e71e1d8efafc35f7cd93c4905db8d4a8313fb7d24a534b72d93f9a51",
+ "abstract_chars": 2000,
+ "latency_s": 3.15,
+ "timestamp": "2026-11-30T03:10:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Participants are prehospital emergency patients including those with face and neck injuries and other airway abnormalities, not apparently normal adults, and the study does not evaluate the specified index tests against a reference standard in a diagnostic accuracy design.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 976,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "Participants are prehospital emergency patients including those with face and neck injuries and other airway abnormalities, not apparently normal adults, and the study does not evaluate the specified index tests against a reference standard in a diagnostic accuracy design."
+}

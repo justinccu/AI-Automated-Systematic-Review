@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "9857935",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f600e51f4cc794e346908daddf06497cdba5c119b2f755afeba7b5c530cc308d",
+ "abstract_chars": 1441,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T02:39:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a biochemical review of troponin assays in acute coronary syndromes, not a diagnostic accuracy study comparing a cardiac test with coronary angiography in potential kidney transplant recipients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 523,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a biochemical review of troponin assays in acute coronary syndromes, not a diagnostic accuracy study comparing a cardiac test with coronary angiography in potential kidney transplant recipients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010239",
+ "pmid": "12200551",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "39faca7e6734924e424890f96578e936e85b9ce78cb83a019d84bdb438b762f0",
+ "abstract_chars": 2037,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:44:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares high-frequency oscillatory ventilation versus conventional mechanical ventilation and does not allocate infants to lower versus higher initial oxygen concentrations titrated to target saturations.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This trial compares high-frequency oscillatory ventilation versus conventional mechanical ventilation and does not allocate infants to lower versus higher initial oxygen concentrations titrated to target saturations."
+}

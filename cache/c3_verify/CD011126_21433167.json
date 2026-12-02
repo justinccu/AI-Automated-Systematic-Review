@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "21433167",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2c066d05006ac5867173eedc1b59e52699b757f9a7ee4825605d545a1072d989",
+ "abstract_chars": 2016,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T23:05:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates 2D/3D transvaginal ultrasound (not saline infusion sonography) for adenomyosis, a myometrial/junctional zone condition rather than focal intracavitary lesions, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1194,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates 2D/3D transvaginal ultrasound (not saline infusion sonography) for adenomyosis, a myometrial/junctional zone condition rather than focal intracavitary lesions, so it clearly fails the index test and target condition criteria."
+}

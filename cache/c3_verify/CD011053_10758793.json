@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "10758793",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1819e0010eed367a949982724bdc063103a48acd1b1c4b1cc78a5a48eb28e86b",
+ "abstract_chars": 1460,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-13T23:01:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record reports a case series of postpartum ovarian vein thrombosis rather than pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 655,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record reports a case series of postpartum ovarian vein thrombosis rather than pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "19911130",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "819a23ec898274f69629b5e5cd81b8a580fd5fa6bf6c550b0c27ff86baa36217",
+ "abstract_chars": 1028,
+ "latency_s": 2.5,
+ "timestamp": "2026-11-13T22:46:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an antigen discovery study using IVIAT to identify potential diagnostic targets, not a diagnostic accuracy study evaluating a rapid diagnostic test against a Grade 1 or Grade 2 reference standard in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is an antigen discovery study using IVIAT to identify potential diagnostic targets, not a diagnostic accuracy study evaluating a rapid diagnostic test against a Grade 1 or Grade 2 reference standard in symptomatic patients."
+}

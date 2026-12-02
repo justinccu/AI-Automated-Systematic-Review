@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010276",
+ "pmid": "19941710",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9e785c53323337d3ef3b1cd94f2d925b325dab3a7a5f7bd1e127672a9e95bbe3",
+ "abstract_chars": 684,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-30T02:46:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns pediatric vulvovaginal disorders rather than diagnostic tests for oral cancer or potentially malignant disorders of the lip and oral cavity.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 474,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This record concerns pediatric vulvovaginal disorders rather than diagnostic tests for oral cancer or potentially malignant disorders of the lip and oral cavity."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012930",
+ "pmid": "24534204",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "66ad2b3ddfc0ab30604f88c3ba18c581aade76518fc4706d1817066781d23d65",
+ "abstract_chars": 1830,
+ "latency_s": 7.04,
+ "timestamp": "2026-11-30T03:09:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized crossover trial of once-daily LABA/LAMA fixed-dose combination (QVA149: indacaterol/glycopyrronium) versus placebo in COPD patients, meeting the intervention and design criteria; the 3-week duration meets the minimum threshold (exclusion applies only to trials less than 3 weeks).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 761,
+  "completion": 88
+ },
+ "decision": "include",
+ "reason": "This is a randomized crossover trial of once-daily LABA/LAMA fixed-dose combination (QVA149: indacaterol/glycopyrronium) versus placebo in COPD patients, meeting the intervention and design criteria; the 3-week duration meets the minimum threshold (exclusion applies only to trials less than 3 weeks)."
+}

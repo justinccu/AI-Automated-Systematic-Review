@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011571",
+ "pmid": "20384673",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7edc60569d09d070048c501d10ae67f2238c0dd97dcc613ce3bc5bfc1512382b",
+ "abstract_chars": 1652,
+ "latency_s": 4.11,
+ "timestamp": "2026-11-30T02:55:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT compares mycophenolate mofetil vs methotrexate, which are immunosuppressive agents, not antistreptococcal interventions (tonsillectomy or systemic antibiotics) as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 714,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This RCT compares mycophenolate mofetil vs methotrexate, which are immunosuppressive agents, not antistreptococcal interventions (tonsillectomy or systemic antibiotics) as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010542",
+ "pmid": "22138940",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "163a0154856ba034fc8b47bd820cfc70e771a3a50b66291c4ce6c3459906cf17",
+ "abstract_chars": 767,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:32:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns hepatitis C, which is explicitly excluded by the selection criteria, and it is an editorial rather than a diagnostic accuracy study.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 419,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "The record concerns hepatitis C, which is explicitly excluded by the selection criteria, and it is an editorial rather than a diagnostic accuracy study."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010355",
+ "pmid": "12730818",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f3233ca51029453b9f82bea1b441737cf0d1be71797ad2486a274507cb7c9b01",
+ "abstract_chars": 1217,
+ "latency_s": 3.39,
+ "timestamp": "2026-11-30T02:48:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention studied is perioperative pneumoperitoneum, not non-invasive positive pressure ventilation (NIPPV), so it does not meet the intervention criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 548,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The intervention studied is perioperative pneumoperitoneum, not non-invasive positive pressure ventilation (NIPPV), so it does not meet the intervention criterion."
+}

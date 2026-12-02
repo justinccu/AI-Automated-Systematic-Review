@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "9168574",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be7990eaabbe5a0038855e23f80b178d23f4de8d443b0b5aaa2e27f9efe8c5cd",
+ "abstract_chars": 1235,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-30T02:43:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates second-trimester maternal serum double marker screening for trisomy 21 and reports detection and false-positive rates, which could plausibly meet the criteria for serum marker accuracy at 14-24 weeks.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 482,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study evaluates second-trimester maternal serum double marker screening for trisomy 21 and reports detection and false-positive rates, which could plausibly meet the criteria for serum marker accuracy at 14-24 weeks."
+}

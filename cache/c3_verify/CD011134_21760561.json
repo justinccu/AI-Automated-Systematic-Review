@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011134",
+ "pmid": "21760561",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "427e87a3251ae39c216072f4e1e6e9bff22721d424f2550b87d5fcd58ef4c163",
+ "abstract_chars": 2472,
+ "latency_s": 4.3,
+ "timestamp": "2026-11-30T03:10:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test evaluated is PET/CT imaging rather than blood CEA levels, so the study does not assess the diagnostic accuracy of CEA against a reference standard as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 990,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The index test evaluated is PET/CT imaging rather than blood CEA levels, so the study does not assess the diagnostic accuracy of CEA against a reference standard as required by the selection criteria."
+}

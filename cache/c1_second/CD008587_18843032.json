@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008587",
+ "pmid": "18843032",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f63fce7a225bd9060c6093c3236586ce9efc1178ef383ed91265c6440b35cd8c",
+ "abstract_chars": 1572,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:39:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates HPV (HCII) test accuracy against histologically confirmed CIN 2/3+ in a screening group and compares it with Papanicolaou cytology, plausibly meeting the comparative accuracy criteria pending confirmation of full verification.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 678,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study evaluates HPV (HCII) test accuracy against histologically confirmed CIN 2/3+ in a screening group and compares it with Papanicolaou cytology, plausibly meeting the comparative accuracy criteria pending confirmation of full verification."
+}

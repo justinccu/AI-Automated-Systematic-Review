@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "11336416",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14ad4ca35d252226c98ef29b8e574aabf0e68784d4186240dadd9b00dac8062e",
+ "abstract_chars": 1672,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-30T02:44:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares RADT for GAS with throat culture in patients (likely children in a pediatric practice) and reports data on negative RADT confirmed by culture, so it could plausibly meet the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The study compares RADT for GAS with throat culture in patients (likely children in a pediatric practice) and reports data on negative RADT confirmed by culture, so it could plausibly meet the review's diagnostic accuracy criteria."
+}

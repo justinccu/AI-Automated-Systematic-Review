@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010019",
+ "pmid": "27892890",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9ea772c9233d17346e7a767b73462ca06e4012caedfc318b4ba1e659bed273ba",
+ "abstract_chars": 1773,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-30T02:45:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares rivaroxaban versus antiplatelet therapy after TAVR, not outpatient versus inpatient treatment for acute pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 686,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This trial compares rivaroxaban versus antiplatelet therapy after TAVR, not outpatient versus inpatient treatment for acute pulmonary embolism."
+}

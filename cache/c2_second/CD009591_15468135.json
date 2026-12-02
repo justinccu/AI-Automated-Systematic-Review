@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "15468135",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eca8743888b4351022c7e72c4dbe4a67b459ebc6cc7bd4173341cce5858853af",
+ "abstract_chars": 885,
+ "latency_s": 3.47,
+ "timestamp": "2026-11-30T02:40:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective cytomorphological study of aspiration smears from endometriotic cysts, not a cross-sectional study or RCT evaluating the diagnostic accuracy of an imaging modality against surgical visualisation as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 560,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective cytomorphological study of aspiration smears from endometriotic cysts, not a cross-sectional study or RCT evaluating the diagnostic accuracy of an imaging modality against surgical visualisation as the reference standard."
+}

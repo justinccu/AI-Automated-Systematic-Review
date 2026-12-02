@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "4509817",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "684536ca4ab2d9f566751126fc163eb9f5a08f2ad80f4ca940f79186edf88988",
+ "abstract_chars": 0,
+ "latency_s": 1.61,
+ "timestamp": "2026-11-13T22:40:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a therapeutic treatment study of trimethoprim-sulfamethoxazole, not a diagnostic accuracy study of symptoms and signs for M. pneumoniae, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 309,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a therapeutic treatment study of trimethoprim-sulfamethoxazole, not a diagnostic accuracy study of symptoms and signs for M. pneumoniae, so it clearly does not meet the selection criteria."
+}

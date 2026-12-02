@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012551",
+ "pmid": "27380504",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d278296f72115197388d7d2b33bb5a16fdf5e66207edf555aad7819d219dcf57",
+ "abstract_chars": 1225,
+ "latency_s": 3.62,
+ "timestamp": "2026-11-30T03:06:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates a non-pharmacological intervention (ESWT) in men diagnosed with CP/CPPS and appears to be a randomised controlled trial comparing two groups, meeting the review's inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 513,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This study evaluates a non-pharmacological intervention (ESWT) in men diagnosed with CP/CPPS and appears to be a randomised controlled trial comparing two groups, meeting the review's inclusion criteria."
+}

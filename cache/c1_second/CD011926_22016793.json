@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "22016793",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "59d61c2f6028af63da9e88f4af35bf48d3fc84476abed6447e701edbb204ca97",
+ "abstract_chars": 2044,
+ "latency_s": 1.58,
+ "timestamp": "2026-11-13T22:41:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses molecular methods to characterize airway bacterial colonization in relation to BPD, not to evaluate diagnostic accuracy against microbial culture for suspected sepsis, so it does not meet the index test/reference standard diagnostic accuracy criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 662,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study uses molecular methods to characterize airway bacterial colonization in relation to BPD, not to evaluate diagnostic accuracy against microbial culture for suspected sepsis, so it does not meet the index test/reference standard diagnostic accuracy criterion."
+}

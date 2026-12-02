@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010657",
+ "pmid": "11793131",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1964e368fc2474d0d872027931ed22e3850576e2bd92e9612a0848b158748361",
+ "abstract_chars": 1495,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:41:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This retrospective cohort study compares DMSA scan and renal ultrasound with VCUG in children with febrile UTI, matching the review's population and index/reference test comparison.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 639,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "This retrospective cohort study compares DMSA scan and renal ultrasound with VCUG in children with febrile UTI, matching the review's population and index/reference test comparison."
+}

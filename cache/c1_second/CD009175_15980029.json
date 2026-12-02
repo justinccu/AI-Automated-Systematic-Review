@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "15980029",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2e58c333d11a7ec27d944a2db03c69d3cec9caf3453a25dc769c101d47a77fa6",
+ "abstract_chars": 1001,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:39:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited children with respiratory infection, used IgM serology for M. pneumoniae, and reported clinical signs (e.g., bronchial breathing, cervical lymphadenopathy) by M. pneumoniae status, so it could plausibly meet the criteria pending clarification of CAP-specific enrollment and 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 493,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited children with respiratory infection, used IgM serology for M. pneumoniae, and reported clinical signs (e.g., bronchial breathing, cervical lymphadenopathy) by M. pneumoniae status, so it could plausibly meet the criteria pending clarification of CAP-specific enrollment and 2x2 data."
+}

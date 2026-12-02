@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012567",
+ "pmid": "22920010",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3399b06d679166b9c4c857ce9f4f8a2afa1c1e7996ad74d5bee2a855a0dc1a55",
+ "abstract_chars": 967,
+ "latency_s": 10.8,
+ "timestamp": "2026-11-30T03:07:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a case report of mesenteric liposarcoma in a male patient, which does not involve women with advanced epithelial ovarian/fallopian tube/primary peritoneal cancer or assessment of tumour resectability with PET/CT or MRI.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record describes a case report of mesenteric liposarcoma in a male patient, which does not involve women with advanced epithelial ovarian/fallopian tube/primary peritoneal cancer or assessment of tumour resectability with PET/CT or MRI."
+}

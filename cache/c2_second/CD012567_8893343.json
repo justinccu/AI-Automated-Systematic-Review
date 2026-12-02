@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012567",
+ "pmid": "8893343",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3b037aa0d5f61850c7026bcf4bcf86f14d77858b71f06f5eef91262f8ec6f517",
+ "abstract_chars": 1752,
+ "latency_s": 5.26,
+ "timestamp": "2026-11-30T03:07:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on gastric and esophageal cancer, not advanced epithelial ovarian/fallopian tube/primary peritoneal cancer, and does not assess PET or MRI for tumour resectability.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 736,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on gastric and esophageal cancer, not advanced epithelial ovarian/fallopian tube/primary peritoneal cancer, and does not assess PET or MRI for tumour resectability."
+}

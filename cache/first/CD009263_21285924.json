@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009263",
+ "pmid": "21285924",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c51197ac7294fd2d80289e48f07215805b8cbb741984db4e8a89044714982425",
+ "abstract_chars": 1743,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:28:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a technical phantom/clinical validation study of a SPECT reconstruction algorithm in inflammation patients using 99mTc-HMPAO, not a diagnostic accuracy study of 123I-MIBG or 18F-FDG-PET in children with neuroblastoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 917,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a technical phantom/clinical validation study of a SPECT reconstruction algorithm in inflammation patients using 99mTc-HMPAO, not a diagnostic accuracy study of 123I-MIBG or 18F-FDG-PET in children with neuroblastoma."
+}

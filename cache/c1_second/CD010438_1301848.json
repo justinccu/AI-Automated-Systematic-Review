@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010438",
+ "pmid": "1301848",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bbc0a63e94d6c4b84b5ef6d6f37f780e14a910b40de1f865dc6e95f20763e7b9",
+ "abstract_chars": 932,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:44:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates YiQi HuoXue therapy in coronary heart disease patients, not TEG/ROTEM diagnostic accuracy for trauma-induced coagulopathy in adult trauma patients with bleeding.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 527,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates YiQi HuoXue therapy in coronary heart disease patients, not TEG/ROTEM diagnostic accuracy for trauma-induced coagulopathy in adult trauma patients with bleeding."
+}

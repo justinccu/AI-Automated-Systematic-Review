@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "11071992",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "23946659553ca295ec1e2594cb09181608dc7a4df543f9a0298a0a297f3eb404",
+ "abstract_chars": 0,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:39:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a study of coronary artery calcifications (a cardiac test) in patients on renal replacement therapy who are potential kidney transplant candidates, and the absence of an abstract means it cannot be ruled out against the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 253,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The title indicates a study of coronary artery calcifications (a cardiac test) in patients on renal replacement therapy who are potential kidney transplant candidates, and the absence of an abstract means it cannot be ruled out against the selection criteria."
+}

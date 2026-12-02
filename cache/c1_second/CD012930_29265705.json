@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "29265705",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "370a08ed380d747cc68a3af31859997dab2b149c4504c5863d695471ab6ec952",
+ "abstract_chars": 1742,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:51:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational nationwide follow-up study of prescribing patterns, not a randomised controlled trial comparing once-daily LABA/LAMA fixed-dose combination versus placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is an observational nationwide follow-up study of prescribing patterns, not a randomised controlled trial comparing once-daily LABA/LAMA fixed-dose combination versus placebo."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010038",
+ "pmid": "9424040",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "21434d070e2c3838e471de7980a08df2a042da9748fad109dddb6a03b55e4890",
+ "abstract_chars": 2239,
+ "latency_s": 3.77,
+ "timestamp": "2026-11-30T02:46:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT of a face-to-face case management intervention (home visits) delivered to parents of infants that measures childhood immunization uptake, plausibly meeting the inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 772,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is an RCT of a face-to-face case management intervention (home visits) delivered to parents of infants that measures childhood immunization uptake, plausibly meeting the inclusion criteria."
+}

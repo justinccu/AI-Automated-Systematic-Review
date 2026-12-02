@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "15976828",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b44072aa4a62ceb148a27899048907b31dfe17dbed65444be119d3394a2a5888",
+ "abstract_chars": 1140,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T22:45:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive case series of culture-confirmed enteric fever in children focusing on clinical features and antibiotic resistance, with no evaluation of a rapid diagnostic test's accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 535,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive case series of culture-confirmed enteric fever in children focusing on clinical features and antibiotic resistance, with no evaluation of a rapid diagnostic test's accuracy."
+}

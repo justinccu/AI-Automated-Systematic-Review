@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "8491133",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "81644bc285ecc2fa70e1f8491a293dced0d567daab4403dc0696ae8060037fc8",
+ "abstract_chars": 903,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:43:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares EUS with postoperative histopathological staging in 254 patients with histologically-proven gastric adenocarcinoma, meeting the sample size (\u226510), target condition, and index test/reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 491,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study compares EUS with postoperative histopathological staging in 254 patients with histologically-proven gastric adenocarcinoma, meeting the sample size (\u226510), target condition, and index test/reference standard criteria."
+}

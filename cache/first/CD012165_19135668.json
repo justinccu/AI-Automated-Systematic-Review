@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012165",
+ "pmid": "19135668",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a7ccc6434a0cf6bee686a9f73492ceb9229222a219729090407e1368603571a9",
+ "abstract_chars": 1912,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:34:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case-control study of gene/protein expression in eutopic and ectopic tissue that does not report diagnostic accuracy (sensitivity/specificity) of an endometrial biomarker against surgical diagnosis, so it does not meet the review's requirement for diagnostic test accuracy studies.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 686,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a case-control study of gene/protein expression in eutopic and ectopic tissue that does not report diagnostic accuracy (sensitivity/specificity) of an endometrial biomarker against surgical diagnosis, so it does not meet the review's requirement for diagnostic test accuracy studies."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "24237181",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d5f8de153e18c51c60f931977eea011cef4917534d04e24f02aed84dedfd0e7c",
+ "abstract_chars": 1997,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:41:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns pelvic ultrasound in prepubertal girls with precocious adrenarche and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1024,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study concerns pelvic ultrasound in prepubertal girls with precocious adrenarche and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy in women with AUB or subfertility."
+}

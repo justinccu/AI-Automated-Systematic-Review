@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008122",
+ "pmid": "12206045",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d2a32ec281c635c1906c94173bb9c730cc8e7af712f5632d255b131ba7b617c",
+ "abstract_chars": 0,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-30T02:14:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title describes a rapid dipstick test for detecting P. falciparum infection, which plausibly meets the criteria for RDT accuracy studies, and the absence of an abstract means it cannot be ruled out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 304,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The title describes a rapid dipstick test for detecting P. falciparum infection, which plausibly meets the criteria for RDT accuracy studies, and the absence of an abstract means it cannot be ruled out."
+}

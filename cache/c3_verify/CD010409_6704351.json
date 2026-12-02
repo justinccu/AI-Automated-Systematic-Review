@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "6704351",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3e6ae56a9524e6ae250adf8f28f23cd4ee43ae1428c3c734c5f0a8ec26ad1ac4",
+ "abstract_chars": 477,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T23:00:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates pelvic node dissection and prognostic factors in vulval carcinoma, not the diagnostic accuracy of sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates pelvic node dissection and prognostic factors in vulval carcinoma, not the diagnostic accuracy of sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy, so it clearly does not meet the selection criteria."
+}

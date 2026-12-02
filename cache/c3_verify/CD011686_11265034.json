@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "11265034",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4c8ab863d82001c2533b71bb5006c04404a4e71cf2bbf69070479a79dbd4c3d7",
+ "abstract_chars": 978,
+ "latency_s": 44.27,
+ "timestamp": "2026-11-13T23:08:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract does not specify patient age or identify the clinical decision rule, so it cannot be ruled out that the study includes pediatric patients and evaluates NEXUS or the Canadian C-spine Rule against an adequate reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The abstract does not specify patient age or identify the clinical decision rule, so it cannot be ruled out that the study includes pediatric patients and evaluates NEXUS or the Canadian C-spine Rule against an adequate reference standard."
+}

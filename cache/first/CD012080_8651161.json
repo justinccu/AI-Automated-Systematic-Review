@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "8651161",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2d2679afe39f8a081d8a0ed005966ed17be16a1cefa88365cc81bd49acbb90b9",
+ "abstract_chars": 2173,
+ "latency_s": 0.78,
+ "timestamp": "2026-11-30T02:35:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test evaluated is salivary IgG, which is not one of the review's specified index tests (urea breath test, serology [blood], or stool antigen test).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 737,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The index test evaluated is salivary IgG, which is not one of the review's specified index tests (urea breath test, serology [blood], or stool antigen test)."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "19020139",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "887e3d56e7203d7625fd772e8606175521b01d77c9584cb281d6f0b416e3e1a5",
+ "abstract_chars": 1978,
+ "latency_s": 4.71,
+ "timestamp": "2026-11-30T03:09:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Morbid obesity is not an obvious anatomical airway abnormality excluded by the criteria, and the study evaluates Mallampati-based index tests against difficult laryngoscopy/intubation reference standards in adults, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 954,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "Morbid obesity is not an obvious anatomical airway abnormality excluded by the criteria, and the study evaluates Mallampati-based index tests against difficult laryngoscopy/intubation reference standards in adults, so it plausibly meets the selection criteria."
+}

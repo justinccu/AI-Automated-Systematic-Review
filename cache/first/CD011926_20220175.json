@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "20220175",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8529617b22f89bfd849968674c76557567fa828e2abf6ec2174dae0ba6ba35f2",
+ "abstract_chars": 1979,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:37:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates pneumococcal carriage detection methods in nasopharyngeal specimens from infants, not molecular assays for diagnosis of culture-positive sepsis in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 616,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates pneumococcal carriage detection methods in nasopharyngeal specimens from infants, not molecular assays for diagnosis of culture-positive sepsis in neonates with suspected sepsis."
+}

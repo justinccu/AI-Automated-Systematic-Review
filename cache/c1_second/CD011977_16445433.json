@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011977",
+ "pmid": "16445433",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1b78032786ad980a5e0d38eb88ebb8c7fa2263ed0584326bef348cfbf55dfe51",
+ "abstract_chars": 2771,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:47:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of ARM pathogenesis and blue light hazard without reporting an RCT comparing blue-light filtering IOLs with non-blue-light filtering IOLs in cataract surgery participants.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 782,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of ARM pathogenesis and blue light hazard without reporting an RCT comparing blue-light filtering IOLs with non-blue-light filtering IOLs in cataract surgery participants."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010526",
+ "pmid": "2700179",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "57cbf7d9d9dbe141b814d89411f2b28efe5e1f5661116b056b720a21d155f36b",
+ "abstract_chars": 1243,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:45:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro shear bond strength study on extracted teeth, not a randomized controlled trial of cavity liners under Class I/Class II resin-based composite restorations in patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro shear bond strength study on extracted teeth, not a randomized controlled trial of cavity liners under Class I/Class II resin-based composite restorations in patients."
+}

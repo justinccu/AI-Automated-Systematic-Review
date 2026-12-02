@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "11385228",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "67003af23673548df36a03232fe3bc74d351b5c9045cb01b07ebd7c82060d02e",
+ "abstract_chars": 1300,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-13T22:36:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns Merkel cell carcinoma, not vulval cancer, so it clearly does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 553,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "The study concerns Merkel cell carcinoma, not vulval cancer, so it clearly does not meet the population criterion."
+}

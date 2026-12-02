@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008691",
+ "pmid": "17172251",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dd98ba7a377d7c17f8e6a0aaf07fa65210b2e3066690249e5b5c344d44983f51",
+ "abstract_chars": 449,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:26:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review/editorial introducing a journal section, not a diagnostic accuracy study comparing a cardiac test with coronary angiography in potential kidney transplant recipients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 316,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review/editorial introducing a journal section, not a diagnostic accuracy study comparing a cardiac test with coronary angiography in potential kidney transplant recipients."
+}

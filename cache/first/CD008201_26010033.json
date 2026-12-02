@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008201",
+ "pmid": "26010033",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b1a23da6a5e3d0b46fef2e17ca0b789f95af539237e0da81ee0cc01afe4ddb69",
+ "abstract_chars": 2556,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:26:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective cohort study, not an RCT, and it evaluates bridge therapy during warfarin interruption rather than a system-wide implementation intervention for thromboprophylaxis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 882,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective cohort study, not an RCT, and it evaluates bridge therapy during warfarin interruption rather than a system-wide implementation intervention for thromboprophylaxis."
+}

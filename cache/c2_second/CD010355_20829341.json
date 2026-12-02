@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010355",
+ "pmid": "20829341",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "811f977435b32b4619b671684d1a24628b0b578decd12266362915db202589a3",
+ "abstract_chars": 2046,
+ "latency_s": 3.35,
+ "timestamp": "2026-11-30T02:48:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is intraoperative mechanical ventilation strategy during one-lung ventilation, not non-invasive positive pressure ventilation in the immediate postoperative period after pulmonary resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The intervention is intraoperative mechanical ventilation strategy during one-lung ventilation, not non-invasive positive pressure ventilation in the immediate postoperative period after pulmonary resection."
+}

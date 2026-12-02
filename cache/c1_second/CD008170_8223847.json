@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "8223847",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3085d5bd9f799acea211b0bfb14f9135a9cb8b474b6df559d4cdae421652d889",
+ "abstract_chars": 1355,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:39:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blind, active-controlled trial comparing a RAS inhibitor (captopril) with another first-line class (carvedilol) in hypertensive patients for 6 months with blood pressure outcomes, so it plausibly meets the criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blind, active-controlled trial comparing a RAS inhibitor (captopril) with another first-line class (carvedilol) in hypertensive patients for 6 months with blood pressure outcomes, so it plausibly meets the criteria."
+}

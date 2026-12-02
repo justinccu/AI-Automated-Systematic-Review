@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012567",
+ "pmid": "15516444",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "39249e71bc8b8e01d3e12f7453c656109d3300edb215f52e804e8a4c941d7b38",
+ "abstract_chars": 886,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:50:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of abdominal compartment syndrome secondary to a benign ovarian mucinous cystadenoma, not a diagnostic accuracy study of PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 456,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of abdominal compartment syndrome secondary to a benign ovarian mucinous cystadenoma, not a diagnostic accuracy study of PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian cancer."
+}

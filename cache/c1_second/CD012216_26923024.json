@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26923024",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "edca21ec1bc291ae1c907d3cb2934002c11fc4f2f25521d8d752d82908b2d0cf",
+ "abstract_chars": 1709,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:42:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study uses 18F-florbetapir PET in a prospectively defined MCI cohort with follow-up to AD progression, which plausibly meets the DTA criteria and cannot be ruled out from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The study uses 18F-florbetapir PET in a prospectively defined MCI cohort with follow-up to AD progression, which plausibly meets the DTA criteria and cannot be ruled out from the title/abstract."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "22955035",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79abd11e973591d9b67adbcf4cfe17404bca2c9a959d193e061b3a73200fa233",
+ "abstract_chars": 1739,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:50:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised, placebo-controlled parallel-group trial of a once-daily LABA/LAMA fixed combination in adults with stable COPD lasting 28 days, which exceeds the 3-week minimum duration, so it plausibly meets all selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 775,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This is a randomised, placebo-controlled parallel-group trial of a once-daily LABA/LAMA fixed combination in adults with stable COPD lasting 28 days, which exceeds the 3-week minimum duration, so it plausibly meets all selection criteria."
+}

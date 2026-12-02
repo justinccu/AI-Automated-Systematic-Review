@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "17624098",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c12d2d10ba63a1cee842cbf3a493c282e1a6f685428e93aa97351b284866620",
+ "abstract_chars": 660,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:41:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report with literature review that does not evaluate 2D SIS or 3D SIS against hysteroscopy as a reference test, so it clearly fails the diagnostic test accuracy study design and index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report with literature review that does not evaluate 2D SIS or 3D SIS against hysteroscopy as a reference test, so it clearly fails the diagnostic test accuracy study design and index test criteria."
+}

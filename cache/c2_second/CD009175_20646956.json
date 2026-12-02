@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "20646956",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e02d10509af346718b5cd2ef2702a17eea60e7865526c230fbe83e774ce84427",
+ "abstract_chars": 1796,
+ "latency_s": 2.41,
+ "timestamp": "2026-11-13T22:49:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not confirm M. pneumoniae using serology (uses PCR and bacterial cultures on nasopharyngeal aspirates) and does not report clinical symptoms/signs data for constructing 2x2 tables for M. pneumoniae diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 722,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study does not confirm M. pneumoniae using serology (uses PCR and bacterial cultures on nasopharyngeal aspirates) and does not report clinical symptoms/signs data for constructing 2x2 tables for M. pneumoniae diagnosis."
+}

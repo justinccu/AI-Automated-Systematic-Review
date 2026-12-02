@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012347",
+ "pmid": "16608557",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e41607e6486559d9e954dbc14449254e799787be071ff3ad923d3ae2ca02afd4",
+ "abstract_chars": 1803,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:49:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a population-based cross-sectional survey, not a randomised controlled trial comparing psychological therapies for depression in COPD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 34
+ },
+ "decision": "exclude",
+ "reason": "This is a population-based cross-sectional survey, not a randomised controlled trial comparing psychological therapies for depression in COPD."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "10344349",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4c106ac06046faf25ec53d6e76b51cafafe0f1839f0adb3b703c1dec1dbe7ae9",
+ "abstract_chars": 1961,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:40:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in pregnant rats investigating vascular reactivity and thromboxane, not a diagnostic accuracy study of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant humans.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 775,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in pregnant rats investigating vascular reactivity and thromboxane, not a diagnostic accuracy study of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant humans."
+}

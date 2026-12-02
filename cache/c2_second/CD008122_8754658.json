@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008122",
+ "pmid": "8754658",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "41c7b8905d7c8ec0cdbb7395977e7559cfad81cfb286839f6e59ff50717c5581",
+ "abstract_chars": 1504,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-30T02:15:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on parasitic causes of fever of undetermined origin in hospitalized patients and does not evaluate the diagnostic accuracy of rapid diagnostic tests for P. falciparum malaria against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 654,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on parasitic causes of fever of undetermined origin in hospitalized patients and does not evaluate the diagnostic accuracy of rapid diagnostic tests for P. falciparum malaria against a reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "27044576",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3c1ff04b75265724cd1fe62dfd35b5df88196ce283fd58403ae5d5583b904b2d",
+ "abstract_chars": 2248,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:50:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a methodological/design paper about integrating a behaviour-change programme into the PHYSACTO study, not a report of a randomised comparison of once-daily LABA/LAMA FDC versus placebo on the review's outcomes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a methodological/design paper about integrating a behaviour-change programme into the PHYSACTO study, not a report of a randomised comparison of once-daily LABA/LAMA FDC versus placebo on the review's outcomes."
+}

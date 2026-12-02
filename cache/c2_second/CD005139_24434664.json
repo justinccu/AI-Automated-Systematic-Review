@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005139",
+ "pmid": "24434664",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df69a6e9d5f0b22bdd22dd3148cc5e470610b6bed24a23d2b7c656ada0ed5c64",
+ "abstract_chars": 1218,
+ "latency_s": 2.21,
+ "timestamp": "2026-11-30T02:25:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of four women, not a randomized controlled trial, and does not compare anti-VEGF agents versus each other or a control treatment for neovascular AMD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 785,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of four women, not a randomized controlled trial, and does not compare anti-VEGF agents versus each other or a control treatment for neovascular AMD."
+}

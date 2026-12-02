@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012010",
+ "pmid": "19346727",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "77a109a1b7f0ccdb3b0004d5851efdba1584ee9f63afea5103e1ede10432f535",
+ "abstract_chars": 816,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:34:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of ceftriaxone-associated pancreatitis, not a diagnostic test accuracy study evaluating serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of ceftriaxone-associated pancreatitis, not a diagnostic test accuracy study evaluating serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase against a reference standard."
+}

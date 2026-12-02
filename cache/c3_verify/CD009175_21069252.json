@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "21069252",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "49e9972c141fba90f8ef8c450b378911774f3e0ba3cc2125ba5887086eb9ae57",
+ "abstract_chars": 1442,
+ "latency_s": 4.14,
+ "timestamp": "2026-11-13T22:51:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively compares clinical findings in children with Mycoplasma pneumoniae pneumonia (ELISA-confirmed) versus other etiologies, potentially providing symptom/sign data for 2x2 tables, and the abstract does not clearly rule out eligibility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 757,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The study prospectively compares clinical findings in children with Mycoplasma pneumoniae pneumonia (ELISA-confirmed) versus other etiologies, potentially providing symptom/sign data for 2x2 tables, and the abstract does not clearly rule out eligibility."
+}

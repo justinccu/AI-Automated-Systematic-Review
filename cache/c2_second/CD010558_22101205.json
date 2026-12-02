@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010558",
+ "pmid": "22101205",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e523a63b155146df959e2d6e29064c80ef5ef5b2b7e47ab5ecef54cdeb2caac3",
+ "abstract_chars": 1566,
+ "latency_s": 3.6,
+ "timestamp": "2026-11-30T02:15:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This RCT protocol matches the selection criteria: adults aged 18-75 with ICD-10 diagnosed depression that has not responded to at least 6 weeks of adequate antidepressant treatment, comparing CBT as an adjunct to usual care (antidepressants) versus usual care alone, with depressive symptoms as the primary outcome.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 708,
+  "completion": 82
+ },
+ "decision": "include",
+ "reason": "This RCT protocol matches the selection criteria: adults aged 18-75 with ICD-10 diagnosed depression that has not responded to at least 6 weeks of adequate antidepressant treatment, comparing CBT as an adjunct to usual care (antidepressants) versus usual care alone, with depressive symptoms as the primary outcome."
+}

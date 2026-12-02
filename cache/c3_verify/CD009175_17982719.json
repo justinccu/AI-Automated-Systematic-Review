@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "17982719",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "372721cca714414d6d7b3d405029a9f9355f4be213181a80ea9abb52700e3ccf",
+ "abstract_chars": 1993,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:50:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not report clinical symptoms and signs in sufficient detail to construct 2x2 tables for the diagnosis of M. pneumoniae, as required by the selection criteria; it focuses on pathogen identification and antimicrobial optimization rather than diagnostic accuracy of clinical findings.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 962,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study does not report clinical symptoms and signs in sufficient detail to construct 2x2 tables for the diagnosis of M. pneumoniae, as required by the selection criteria; it focuses on pathogen identification and antimicrobial optimization rather than diagnostic accuracy of clinical findings."
+}

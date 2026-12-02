@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008686",
+ "pmid": "9567203",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "404b733b78252a0ee9677beb68942e6f52e3602a95ad992fa2232e71afd20ff3",
+ "abstract_chars": 941,
+ "latency_s": 1.73,
+ "timestamp": "2026-11-30T02:39:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a general narrative review of low back pain epidemiology and treatment that does not report diagnostic accuracy data comparing red flags/history and physical examination with imaging for spinal malignancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 394,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The record is a general narrative review of low back pain epidemiology and treatment that does not report diagnostic accuracy data comparing red flags/history and physical examination with imaging for spinal malignancy."
+}

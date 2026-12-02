@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "93774",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1224af195b6e7d7d70c1b2ee83500da52e78424fb6adac111c7a7c8ebc9d8fbc",
+ "abstract_chars": 738,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:42:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal physiology study on intestinal amylase and trypsin effects on pancreatic secretion, not a diagnostic test accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 424,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is an animal physiology study on intestinal amylase and trypsin effects on pancreatic secretion, not a diagnostic test accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

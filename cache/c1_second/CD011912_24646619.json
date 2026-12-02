@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011912",
+ "pmid": "24646619",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2909f29fc99264bc852bd7f28b4e5f22ca101edb9e636086f237661892f09269",
+ "abstract_chars": 1422,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:47:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This retrospective study evaluates pulse oximetry screening in newborns with echocardiography/clinical outcomes including CHD detection, and the title/abstract do not clearly rule out meeting the diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 743,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This retrospective study evaluates pulse oximetry screening in newborns with echocardiography/clinical outcomes including CHD detection, and the title/abstract do not clearly rule out meeting the diagnostic accuracy criteria."
+}

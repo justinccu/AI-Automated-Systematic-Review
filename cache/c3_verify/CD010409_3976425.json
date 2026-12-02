@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "3976425",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d80b4d136a06a7714d9eabce5f8a291216a1907671768932810d79bf38fe902f",
+ "abstract_chars": 413,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-13T23:00:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients with malignant lymphomas, not women with vulval cancer, and it does not evaluate sentinel node assessment against complete inguinofemoral lymphadenectomy as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 458,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients with malignant lymphomas, not women with vulval cancer, and it does not evaluate sentinel node assessment against complete inguinofemoral lymphadenectomy as required by the selection criteria."
+}

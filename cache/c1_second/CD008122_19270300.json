@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "19270300",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0177fef4ff1ef1752dac61c6c3ea0c0903b1d69ddd71f1beeed8fd378c27a92e",
+ "abstract_chars": 966,
+ "latency_s": 1.58,
+ "timestamp": "2026-11-30T02:15:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates RDT accuracy against expert microscopy as reference standard in patients aged \u22655 years presenting for routine malaria case management in an endemic country (Kenya), which plausibly meets the criteria for symptomatic ambulatory patients in a P. falciparum endemic area.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 536,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The study evaluates RDT accuracy against expert microscopy as reference standard in patients aged \u22655 years presenting for routine malaria case management in an endemic country (Kenya), which plausibly meets the criteria for symptomatic ambulatory patients in a P. falciparum endemic area."
+}

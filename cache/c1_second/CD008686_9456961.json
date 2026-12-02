@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008686",
+ "pmid": "9456961",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "92dc3ab4a7b30434c9ba7b5fdb331855d80b5d1bfbe599975056e22e71372729",
+ "abstract_chars": 2270,
+ "latency_s": 1.75,
+ "timestamp": "2026-11-30T02:39:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares clinical history findings (e.g., history of neoplasm) with lumbosacral radiographs in patients with low-back pain, which could plausibly meet the review's criteria for assessing red flags against spinal imaging, though the imaging modality (radiographs vs MRI/CT/myelography) requires full-text verification.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 691,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "The study compares clinical history findings (e.g., history of neoplasm) with lumbosacral radiographs in patients with low-back pain, which could plausibly meet the review's criteria for assessing red flags against spinal imaging, though the imaging modality (radiographs vs MRI/CT/myelography) requires full-text verification."
+}

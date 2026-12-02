@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012455",
+ "pmid": "23313567",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd51a6c3315b6286ad77dddf54594f2c1aafb5704101fc5b34a87e548aff480e",
+ "abstract_chars": 1657,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:35:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is in preterm infants, not adults over 16 admitted to the ICU, and does not evaluate melatonin versus a comparator for sleep promotion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 711,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study is in preterm infants, not adults over 16 admitted to the ICU, and does not evaluate melatonin versus a comparator for sleep promotion."
+}

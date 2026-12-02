@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "9828857",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0532ab7f71daafc1d5b93ee2c3f99472816daf393799d110409da7bbf2d31eb1",
+ "abstract_chars": 3053,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:37:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an immunopathology study of bronchial biopsies, not a randomised controlled trial comparing ICS with placebo or no medication.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 960,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is an immunopathology study of bronchial biopsies, not a randomised controlled trial comparing ICS with placebo or no medication."
+}

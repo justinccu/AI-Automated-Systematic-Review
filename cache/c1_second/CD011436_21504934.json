@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011436",
+ "pmid": "21504934",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1a7d26a7b2210450933b1d2fa6e747515cc84e203b0a702350f5b8d3abd1852f",
+ "abstract_chars": 1770,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:46:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective randomized trial in children evaluating ultrasound-guided TAP blocks (a peripheral nerve block) with relevant perioperative outcomes, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 641,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "This is a prospective randomized trial in children evaluating ultrasound-guided TAP blocks (a peripheral nerve block) with relevant perioperative outcomes, so it plausibly meets the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "17205427",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec12a8b501fcd7a2a5b64992a9aded3eb244cc39b47d29d6c3793883e4b88ed7",
+ "abstract_chars": 712,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:48:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative discussion of when a methylphenidate double-blind trial is indicated and does not report a non-randomised study of adverse events, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 509,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative discussion of when a methylphenidate double-blind trial is indicated and does not report a non-randomised study of adverse events, so it clearly does not meet the selection criteria."
+}

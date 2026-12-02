@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "8736140",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c005a431058842db31dc48094541afc97c8b6309c7252dc734e42cc7ddd6545c",
+ "abstract_chars": 612,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:35:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised patient series of children with DSM-III attention deficit disorder treated with methylphenidate that reports adverse events (side effects in 2 children), plausibly meeting the review's design, population, and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 505,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised patient series of children with DSM-III attention deficit disorder treated with methylphenidate that reports adverse events (side effects in 2 children), plausibly meeting the review's design, population, and intervention criteria."
+}

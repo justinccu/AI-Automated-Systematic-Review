@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "18572368",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e6f7c104c772c5f75af001e60c9e9c5b0f266106c9599fa59ea4539f17127643",
+ "abstract_chars": 2897,
+ "latency_s": 2.26,
+ "timestamp": "2026-11-13T22:54:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a longitudinal cohort study of clinical outcomes after EVAR and does not report a cross-sectional diagnostic accuracy comparison of ultrasound versus CT for endoleak detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1123,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record is a longitudinal cohort study of clinical outcomes after EVAR and does not report a cross-sectional diagnostic accuracy comparison of ultrasound versus CT for endoleak detection."
+}

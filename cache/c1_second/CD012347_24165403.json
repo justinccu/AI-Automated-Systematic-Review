@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012347",
+ "pmid": "24165403",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ad0d57a5ed460e9b3e3e943e12cbeab9f10d88580b6435e7a72ef2daaad265b3",
+ "abstract_chars": 1183,
+ "latency_s": 0.67,
+ "timestamp": "2026-11-30T02:49:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an exploratory descriptive survey, not a randomised controlled trial comparing a psychological therapy with a control condition, so it clearly fails the RCT design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 434,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is an exploratory descriptive survey, not a randomised controlled trial comparing a psychological therapy with a control condition, so it clearly fails the RCT design criterion."
+}

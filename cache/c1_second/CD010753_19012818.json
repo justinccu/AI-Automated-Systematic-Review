@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "19012818",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "93115704fa46b1857d36b8704ae3b55b58c52f3bc857f9881893e850d27f019f",
+ "abstract_chars": 1853,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:45:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates lisdexamfetamine (a stimulant, not an antidepressant) in adults with ADHD rather than a primary diagnosis of insomnia, so it clearly does not meet the population or intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 740,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates lisdexamfetamine (a stimulant, not an antidepressant) in adults with ADHD rather than a primary diagnosis of insomnia, so it clearly does not meet the population or intervention criteria."
+}

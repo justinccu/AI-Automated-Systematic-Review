@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012551",
+ "pmid": "11583367",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1e8b24d2d868dd4b0a91a7e98e16fade19b1686b4fb8d73969f555fe45d090d9",
+ "abstract_chars": 1766,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:36:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates terazosine, a pharmacological (alpha-blocker) intervention, which falls outside the review's scope of non-pharmacological interventions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates terazosine, a pharmacological (alpha-blocker) intervention, which falls outside the review's scope of non-pharmacological interventions."
+}

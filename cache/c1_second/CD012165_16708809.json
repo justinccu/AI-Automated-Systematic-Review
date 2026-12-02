@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "16708809",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6ded6684040a02559a986807e18e7f44b9beb488c20bf30a9fa108898d25b232",
+ "abstract_chars": 1064,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:47:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This cross-sectional diagnostic accuracy study evaluates endometrial aromatase cytochrome P450 in women with and without endometriosis, matching the review's target biomarker and population, though reference standard details are unclear from the abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 493,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This cross-sectional diagnostic accuracy study evaluates endometrial aromatase cytochrome P450 in women with and without endometriosis, matching the review's target biomarker and population, though reference standard details are unclear from the abstract."
+}

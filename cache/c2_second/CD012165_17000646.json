@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012165",
+ "pmid": "17000646",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "64d7552a2760c1efe92869c5cb441df66a9405de679f8236775ffc766c79d468",
+ "abstract_chars": 1325,
+ "latency_s": 3.05,
+ "timestamp": "2026-11-30T02:58:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares infertile endometriosis patients against fertile controls to investigate implantation/receptivity mechanisms rather than evaluating diagnostic accuracy against a surgical reference standard in women suspected of endometriosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 658,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study compares infertile endometriosis patients against fertile controls to investigate implantation/receptivity mechanisms rather than evaluating diagnostic accuracy against a surgical reference standard in women suspected of endometriosis."
+}

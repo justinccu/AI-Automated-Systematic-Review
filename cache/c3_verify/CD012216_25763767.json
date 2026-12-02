@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25763767",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f513a4d5c4fd0bf240b5b6b59fc6ed7586f26a2f324cb0b9d60ec007101ae605",
+ "abstract_chars": 828,
+ "latency_s": 8.61,
+ "timestamp": "2026-11-13T23:19:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in silico molecular dynamics/docking study of ligand binding to A\u03b2 protofibrils, not a DTA study of 18F-florbetapir PET in a prospectively defined MCI cohort with clinical follow-up against an accepted reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "This is an in silico molecular dynamics/docking study of ligand binding to A\u03b2 protofibrils, not a DTA study of 18F-florbetapir PET in a prospectively defined MCI cohort with clinical follow-up against an accepted reference standard."
+}

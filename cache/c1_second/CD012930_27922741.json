@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "27922741",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "45c13006da69b9447320f4979c05aa9c5c8020284031dc58852918d886dedaa6",
+ "abstract_chars": 1486,
+ "latency_s": 0.65,
+ "timestamp": "2026-11-30T02:50:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of mechanisms, not a randomised controlled trial comparing once-daily LABA/LAMA fixed-dose combination versus placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of mechanisms, not a randomised controlled trial comparing once-daily LABA/LAMA fixed-dose combination versus placebo."
+}

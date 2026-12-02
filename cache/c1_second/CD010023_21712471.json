@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010023",
+ "pmid": "21712471",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7faff2826f5aa85f91d223ffb3582765d11797782d75d92447c705c346eea6d7",
+ "abstract_chars": 2258,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:43:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MRI for assessing scaphoid viability in patients with established nonunion, not for diagnosing clinically suspected scaphoid fractures in patients with negative plain radiographs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 798,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MRI for assessing scaphoid viability in patients with established nonunion, not for diagnosing clinically suspected scaphoid fractures in patients with negative plain radiographs."
+}

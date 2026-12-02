@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "16597874",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "20a3f25923bc25195f1cbcd02bfcbd54289f3b2aff91e4ad0a1d9f9eaa55e700",
+ "abstract_chars": 1818,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:39:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a real-time PCR assay for pathogen detection rather than assessing the diagnostic accuracy of clinical symptoms and signs, and it does not report symptom/sign data to construct 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 706,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a real-time PCR assay for pathogen detection rather than assessing the diagnostic accuracy of clinical symptoms and signs, and it does not report symptom/sign data to construct 2x2 tables."
+}

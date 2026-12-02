@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "7299414",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "41966b53828e0f511c2087fa4fba38ba863502e6fd805710a162301e693a68bb",
+ "abstract_chars": 989,
+ "latency_s": 3.81,
+ "timestamp": "2026-11-13T22:51:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines seasonal mortality patterns from cerebrovascular disease and does not assess diagnostic accuracy of clinical symptoms or signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 511,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study examines seasonal mortality patterns from cerebrovascular disease and does not assess diagnostic accuracy of clinical symptoms or signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

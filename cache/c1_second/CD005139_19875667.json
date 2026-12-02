@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "19875667",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6c61d57a030de27bcc1566d30a404fc1ce61feaecb8d294296bf89554eea308d",
+ "abstract_chars": 2468,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:37:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective observational case series of consecutive patients, not a randomized controlled trial, and it compares pre- versus post-treatment rather than anti-VEGF versus control or another anti-VEGF agent as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1100,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective observational case series of consecutive patients, not a randomized controlled trial, and it compares pre- versus post-treatment rather than anti-VEGF versus control or another anti-VEGF agent as required by the selection criteria."
+}

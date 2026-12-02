@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "20103322",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "da1171e457ed83ae06a538e01b4f19d4c16a9fb6692bd2fde0ba19d98b77fe3f",
+ "abstract_chars": 1856,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:39:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates acute kidney injury after transapical aortic valve implantation and does not compare a cardiac test with coronary angiography for CAD detection in potential kidney transplant recipients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 652,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates acute kidney injury after transapical aortic valve implantation and does not compare a cardiac test with coronary angiography for CAD detection in potential kidney transplant recipients."
+}

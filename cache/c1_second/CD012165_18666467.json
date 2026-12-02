@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "18666467",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ffef695bbf9bee2f86c72b385c46c32e262aaef5be854eb032bd68d0305b7316",
+ "abstract_chars": 1121,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:47:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns ovarian carcinoma classification and tumor markers, not endometrial biomarkers for diagnosing endometriosis, so it clearly does not meet the review's target test and condition.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 471,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record concerns ovarian carcinoma classification and tumor markers, not endometrial biomarkers for diagnosing endometriosis, so it clearly does not meet the review's target test and condition."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "8918331",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7f6e08480dd33300623dad9ce99a829eaef9d37edeff78e55b8b2376cd7cc7b0",
+ "abstract_chars": 2177,
+ "latency_s": 2.87,
+ "timestamp": "2026-11-13T22:56:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves intraoperative transgastric ultrasound for atherosclerotic disease in patients undergoing open surgery, not post-EVAR patients, and does not evaluate endoleak detection or compare ultrasound with CT as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 825,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study involves intraoperative transgastric ultrasound for atherosclerotic disease in patients undergoing open surgery, not post-EVAR patients, and does not evaluate endoleak detection or compare ultrasound with CT as required by the selection criteria."
+}

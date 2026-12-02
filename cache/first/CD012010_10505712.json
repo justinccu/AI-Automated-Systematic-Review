@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012010",
+ "pmid": "10505712",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7be870ed985e4b076adb24f599360546e27a603a847f86e48122bd03874bbb62",
+ "abstract_chars": 1040,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:33:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study measures TNF receptors and CRP, not serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase, so it does not evaluate any of the review's index tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 509,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study measures TNF receptors and CRP, not serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase, so it does not evaluate any of the review's index tests."
+}

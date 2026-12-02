@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "19182742",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3f2a21ab4cce1875465f67077ce8a363f4da7044ff3851d3c1ae42e2ac938798",
+ "abstract_chars": 1114,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-13T22:46:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid test (Typhidot DOT EIA IgM, results within 1 hour) for typhoid fever in clinically suspected patients in Bangladesh (endemic area), which meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid test (Typhidot DOT EIA IgM, results within 1 hour) for typhoid fever in clinically suspected patients in Bangladesh (endemic area), which meets the selection criteria."
+}

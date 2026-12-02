@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008054",
+ "pmid": "17355305",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "54cb5b5e065c73462d3f71525b950fdc52ce9b7202ff54e1b644b09c1ee52b33",
+ "abstract_chars": 1237,
+ "latency_s": 3.23,
+ "timestamp": "2026-11-30T02:29:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes women with ASCUS and LSIL who underwent hrHPV DNA testing with colposcopy-directed biopsy verification and reports accuracy data for CIN2+ detection, and the abstract does not specify the HPV assay used, so HC2 use cannot be ruled out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 789,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study includes women with ASCUS and LSIL who underwent hrHPV DNA testing with colposcopy-directed biopsy verification and reports accuracy data for CIN2+ detection, and the abstract does not specify the HPV assay used, so HC2 use cannot be ruled out."
+}

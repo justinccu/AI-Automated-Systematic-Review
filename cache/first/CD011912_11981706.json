@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011912",
+ "pmid": "11981706",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "87740318b6b5e3b6a227e8f92ab9600f158393f24ec16ae821d0785794fefdf4",
+ "abstract_chars": 1396,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:33:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (piglet) study of cerebral NIRS monitoring during cardiac surgery, not a diagnostic accuracy study of pulse oximetry screening in asymptomatic newborn infants.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 736,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (piglet) study of cerebral NIRS monitoring during cardiac surgery, not a diagnostic accuracy study of pulse oximetry screening in asymptomatic newborn infants."
+}

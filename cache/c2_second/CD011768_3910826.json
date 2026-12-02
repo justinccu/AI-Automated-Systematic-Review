@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011768",
+ "pmid": "3910826",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d07a67178576a0f468d9a54cb121a2e51fa88015c944f29f92d0e8c4bac4de1",
+ "abstract_chars": 2410,
+ "latency_s": 3.74,
+ "timestamp": "2026-11-30T02:56:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about pig reproduction in a breeding program, not about educational interventions for improving complementary feeding practices of primary caregivers of children aged 24 months and under.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 838,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This record is about pig reproduction in a breeding program, not about educational interventions for improving complementary feeding practices of primary caregivers of children aged 24 months and under."
+}

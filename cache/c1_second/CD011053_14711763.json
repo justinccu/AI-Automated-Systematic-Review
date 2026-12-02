@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "14711763",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4022025ed1fbf46d053781495713af752936562a88e55ccb0d815fba744aa81c",
+ "abstract_chars": 1037,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:40:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a general review of thromboembolism in pregnancy without reporting diagnostic accuracy data for CTPA, lung scintigraphy, or MRA against a reference test, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 430,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record is a general review of thromboembolism in pregnancy without reporting diagnostic accuracy data for CTPA, lung scintigraphy, or MRA against a reference test, so it clearly does not meet the selection criteria."
+}

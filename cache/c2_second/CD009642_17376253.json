@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "17376253",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bfe68ce9e21a474423c8aa771360191f1a0e28f0bec1334e4b4e5952922d5599",
+ "abstract_chars": 1347,
+ "latency_s": 2.23,
+ "timestamp": "2026-11-30T02:41:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial examines lidocaine added to propofol to reduce injection pain during induction, not continuous perioperative IV lidocaine infusion for postoperative pain.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 652,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This trial examines lidocaine added to propofol to reduce injection pain during induction, not continuous perioperative IV lidocaine infusion for postoperative pain."
+}

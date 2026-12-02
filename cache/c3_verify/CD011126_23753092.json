@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23753092",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8ebd8b1f82d24b319c38a9012f197ec8a8e8de0a5b669500fc7eca75fb264222",
+ "abstract_chars": 346,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-13T23:06:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of ovarian torsion with hypothyroidism in a child and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of ovarian torsion with hypothyroidism in a child and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility."
+}

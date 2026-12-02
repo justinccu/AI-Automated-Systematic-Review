@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011926",
+ "pmid": "12791877",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "38a0cc709fea622c351b5b0c9f01643234bd399260a12dba4b56ac8666ecae1b",
+ "abstract_chars": 1397,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:38:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes a multilocus sequence typing system for characterizing and typing group B streptococcus strains, not a molecular assay evaluated for diagnosis of sepsis against microbial culture as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study describes a multilocus sequence typing system for characterizing and typing group B streptococcus strains, not a molecular assay evaluated for diagnosis of sepsis against microbial culture as required by the selection criteria."
+}

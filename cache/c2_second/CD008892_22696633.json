@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "22696633",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b8849859da6e318d173e6a3c6f835b59b0feacfb21a5ab2909d1c0d99f5a2273",
+ "abstract_chars": 813,
+ "latency_s": 5.08,
+ "timestamp": "2026-11-13T22:46:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report of enteric fever complications, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 476,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report of enteric fever complications, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "11156321",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5e71e51f9d0e1b82158afcfe80e0f49ef5d07a047db7f12500e4dfb28f69189c",
+ "abstract_chars": 1113,
+ "latency_s": 3.28,
+ "timestamp": "2026-11-13T22:57:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is colorectal cancer patients and the index test is MHC class II immunohistochemistry, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 671,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study population is colorectal cancer patients and the index test is MHC class II immunohistochemistry, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

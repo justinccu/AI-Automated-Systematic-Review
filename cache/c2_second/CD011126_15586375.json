@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "15586375",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1266d63b5f9afc9da8fabe97f4753963b85753ff39d1a7cfa744b306284348c7",
+ "abstract_chars": 0,
+ "latency_s": 2.5,
+ "timestamp": "2026-11-13T22:41:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns 3D power Doppler sonography of uterine vascular malformations, not 3D saline infusion sonography for diagnosing focal intracavitary lesions against hysteroscopy, so it clearly does not meet the index test or condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 601,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The record concerns 3D power Doppler sonography of uterine vascular malformations, not 3D saline infusion sonography for diagnosing focal intracavitary lesions against hysteroscopy, so it clearly does not meet the index test or condition criteria."
+}

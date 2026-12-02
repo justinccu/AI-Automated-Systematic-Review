@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "12201565",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4e0db1a202e77449f349c103d8050ccd1569d1886f03a4b888129ff614f0449a",
+ "abstract_chars": 2024,
+ "latency_s": 4.73,
+ "timestamp": "2026-11-13T23:15:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study measures gastric (not drain fluid) amylase and does not evaluate the diagnostic accuracy of drain fluid amylase for pancreatic leak, so it clearly fails the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 881,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study measures gastric (not drain fluid) amylase and does not evaluate the diagnostic accuracy of drain fluid amylase for pancreatic leak, so it clearly fails the index test criterion."
+}

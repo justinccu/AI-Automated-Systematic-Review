@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012120",
+ "pmid": "23994926",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "52edd603c6b0b2d7b8122860826cfcfdad9800523a09c2d91278897190398823",
+ "abstract_chars": 1196,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-30T01:56:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on camptocormia in Parkinson's disease, not on physical exercise training for spinal muscular atrophy type 3, so it does not meet the population or intervention criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 575,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on camptocormia in Parkinson's disease, not on physical exercise training for spinal muscular atrophy type 3, so it does not meet the population or intervention criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "1413932",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b7b97d646e05849267f1844cb4bc410043a0c32b098e42f18265aded62a663a3",
+ "abstract_chars": 1248,
+ "latency_s": 2.38,
+ "timestamp": "2026-11-13T22:57:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates treatment outcomes for gastric non-Hodgkin's lymphoma, not diagnostic accuracy of sentinel node assessment in vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates treatment outcomes for gastric non-Hodgkin's lymphoma, not diagnostic accuracy of sentinel node assessment in vulval cancer, so it clearly fails the population and index test criteria."
+}

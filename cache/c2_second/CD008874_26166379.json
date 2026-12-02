@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "26166379",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68d52dc29e6b814299524de229ff9030111deda6f19a3399cc02c1b9b484cde1",
+ "abstract_chars": 1840,
+ "latency_s": 4.77,
+ "timestamp": "2026-11-30T02:36:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses the modified LEMON criteria, which is not one of the specified index tests (Mallampati, Wilson risk score, thyromental distance, etc.), and the ED population includes patients with potential airway abnormalities, not the review's focus on apparently normal adults.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 909,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study uses the modified LEMON criteria, which is not one of the specified index tests (Mallampati, Wilson risk score, thyromental distance, etc.), and the ED population includes patients with potential airway abnormalities, not the review's focus on apparently normal adults."
+}

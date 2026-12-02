@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012233",
+ "pmid": "19209165",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ba9ebbf556fcf906d746e372076226be818b363e80add66874d01b89daaa98db",
+ "abstract_chars": 1761,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:14:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a natural history/prognostic study of small gallbladder polyps with no diagnostic accuracy data (no true/false positives/negatives) comparing TAUS or EUS against histopathology or repeated imaging.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 701,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a natural history/prognostic study of small gallbladder polyps with no diagnostic accuracy data (no true/false positives/negatives) comparing TAUS or EUS against histopathology or repeated imaging."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012347",
+ "pmid": "28610672",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fb08e0b2c36a7bcc34e926f82cf463b67c1d961cedf1f523f37d3ebec83fbc9b",
+ "abstract_chars": 1796,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-30T02:49:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational cross-sectional study of agoraphobic avoidance, not a randomised controlled trial of a psychological therapy for depression.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is an observational cross-sectional study of agoraphobic avoidance, not a randomised controlled trial of a psychological therapy for depression."
+}

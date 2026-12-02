@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012551",
+ "pmid": "23334883",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "685ef1cb4f02a83d17e35dac50cfca5a6f27644886143a80341a19a55c878879",
+ "abstract_chars": 1792,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:50:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-arm pilot study without a control group, not a randomised controlled trial as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is a single-arm pilot study without a control group, not a randomised controlled trial as required by the selection criteria."
+}

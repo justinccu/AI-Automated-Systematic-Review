@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20977540",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bcbaa54902d682d80e4504a542d9672ace5dd775ba4eb37d8883314e8f9bf1bf",
+ "abstract_chars": 1847,
+ "latency_s": 2.94,
+ "timestamp": "2026-11-13T23:13:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study performs molecular characterization (typing) of already-cultured S. aureus isolates rather than evaluating a molecular assay as a diagnostic index test against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 841,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study performs molecular characterization (typing) of already-cultured S. aureus isolates rather than evaluating a molecular assay as a diagnostic index test against microbial culture in neonates with suspected sepsis."
+}

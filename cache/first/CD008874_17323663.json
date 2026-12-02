@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "17323663",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e44685eef3c32c947960a43edbc20188200d38895187e96d1f752d3f95a5b2fb",
+ "abstract_chars": 1795,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:27:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is restricted to obese patients (BMI > 35), not the apparently normal adult patients without obvious airway abnormalities required by the selection criteria, and the primary index test is ultrasound soft tissue thickness rather than the listed airway examination tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 788,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study population is restricted to obese patients (BMI > 35), not the apparently normal adult patients without obvious airway abnormalities required by the selection criteria, and the primary index test is ultrasound soft tissue thickness rather than the listed airway examination tests."
+}

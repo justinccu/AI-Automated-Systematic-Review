@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "24210439",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "85a2dd7e893b570601a3758a2a77d13791b820451b844a58aa08aba228b630f0",
+ "abstract_chars": 592,
+ "latency_s": 2.79,
+ "timestamp": "2026-11-13T23:02:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pictorial review of imaging findings in female infertility, not a diagnostic accuracy study comparing 2D SIS and 3D SIS against hysteroscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 723,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a pictorial review of imaging findings in female infertility, not a diagnostic accuracy study comparing 2D SIS and 3D SIS against hysteroscopy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "16498123",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "82b10cc11fe18a5b5e94cc11795a280fee7fca851fb385644b13bb10e13e0179",
+ "abstract_chars": 1538,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:36:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a phantom dosimetry study measuring fetal radiation dose, not a diagnostic accuracy study of pregnant patients with suspected pulmonary embolism against a reference test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a phantom dosimetry study measuring fetal radiation dose, not a diagnostic accuracy study of pregnant patients with suspected pulmonary embolism against a reference test."
+}

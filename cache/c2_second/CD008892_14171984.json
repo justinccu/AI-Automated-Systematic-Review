@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "14171984",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df0f0a26c1a57d42ead2224903027f0ee26edc6d210c62981645080687f6e224",
+ "abstract_chars": 0,
+ "latency_s": 2.64,
+ "timestamp": "2026-11-13T22:44:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns Salmonella Typhimurium arthritis, not a diagnostic accuracy study of rapid diagnostic tests for Salmonella Typhi or Paratyphi A in febrile patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 347,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record concerns Salmonella Typhimurium arthritis, not a diagnostic accuracy study of rapid diagnostic tests for Salmonella Typhi or Paratyphi A in febrile patients in endemic areas."
+}

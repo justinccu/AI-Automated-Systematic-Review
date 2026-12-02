@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010239",
+ "pmid": "11389251",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3ddb02d844a90342ccd6a1ff42ae8e9215c3917a982117574696e269d480fea4",
+ "abstract_chars": 2878,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:44:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares ventilation modes (VG vs SIPPV/SIMV) rather than allocating infants to lower versus higher initial oxygen concentrations titrated to target saturations during birth resuscitation.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1047,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This trial compares ventilation modes (VG vs SIPPV/SIMV) rather than allocating infants to lower versus higher initial oxygen concentrations titrated to target saturations during birth resuscitation."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "20484605",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ee5b26f161bd554dcbed626b5108c4b51fd58a748563caa53ccd8f53c104b87e",
+ "abstract_chars": 1634,
+ "latency_s": 3.79,
+ "timestamp": "2026-11-13T22:46:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prevalence survey of Salmonella in poultry and eggs, not a diagnostic accuracy study of enteric fever RDTs in symptomatic patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 765,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a prevalence survey of Salmonella in poultry and eggs, not a diagnostic accuracy study of enteric fever RDTs in symptomatic patients in endemic areas."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "19436646",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b4a8b7187ff8cc6cceb9cde10f9915787ca37ec94179a4f84906209aba42c109",
+ "abstract_chars": 1299,
+ "latency_s": 3.89,
+ "timestamp": "2026-11-13T23:02:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological case-control study of DVT prevalence and risk factors in pregnant/puerperal women, not a diagnostic accuracy study of CTPA, lung scintigraphy, or MRA for pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological case-control study of DVT prevalence and risk factors in pregnant/puerperal women, not a diagnostic accuracy study of CTPA, lung scintigraphy, or MRA for pulmonary embolism."
+}

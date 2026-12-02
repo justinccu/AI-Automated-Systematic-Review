@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009694",
+ "pmid": "17532422",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b658470219b1205ee09c66710ed5ba83e6431ff6f41cbc29901129b2c3f3304d",
+ "abstract_chars": 1287,
+ "latency_s": 3.22,
+ "timestamp": "2026-11-30T02:42:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about ex vivo lung reconditioning and transplantation, not about CT angiography as a confirmatory test for brain death diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 569,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study is about ex vivo lung reconditioning and transplantation, not about CT angiography as a confirmatory test for brain death diagnosis."
+}

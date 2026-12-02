@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "1705062",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "de5dd39d7955b2d8da0e0fb347181cf79f6cc215a05987cd95025e276ce162d5",
+ "abstract_chars": 986,
+ "latency_s": 2.4,
+ "timestamp": "2026-11-13T22:58:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates prostate-specific antigen in prostatic cancer, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates prostate-specific antigen in prostatic cancer, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

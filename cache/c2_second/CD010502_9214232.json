@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "9214232",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bf5c05f91305b88cc469b10634340c0e0bd66adff7b473e0bc4e8fb76567c158",
+ "abstract_chars": 1229,
+ "latency_s": 6.86,
+ "timestamp": "2026-11-30T02:50:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates rapid tests for group B streptococcus (GBS) detection in pregnant women during labor, not rapid antigen detection tests for group A streptococcus (GAS) pharyngitis in children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 623,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates rapid tests for group B streptococcus (GBS) detection in pregnant women during labor, not rapid antigen detection tests for group A streptococcus (GAS) pharyngitis in children."
+}

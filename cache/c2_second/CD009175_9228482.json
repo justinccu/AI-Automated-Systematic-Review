@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "9228482",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cdb340d717c56a2ae28f1755aa23701886b92d4203bfc50597f07df31f17472e",
+ "abstract_chars": 908,
+ "latency_s": 3.47,
+ "timestamp": "2026-11-13T22:51:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on etiology and antibiotic treatment response and does not report clinical symptoms and signs data sufficient to construct 2x2 tables for diagnostic accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on etiology and antibiotic treatment response and does not report clinical symptoms and signs data sufficient to construct 2x2 tables for diagnostic accuracy."
+}

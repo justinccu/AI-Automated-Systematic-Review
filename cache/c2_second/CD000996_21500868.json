@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD000996",
+ "pmid": "21500868",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d2c56b01a2ebfd42b1087f2a288950277df92a7dd66a263e3f0b3b22c5d14d49",
+ "abstract_chars": 1312,
+ "latency_s": 6.34,
+ "timestamp": "2026-11-30T02:23:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record focuses exclusively on cystic fibrosis patients, who are explicitly excluded from the review, and it is a narrative review rather than a randomized controlled trial.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 540,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This record focuses exclusively on cystic fibrosis patients, who are explicitly excluded from the review, and it is a narrative review rather than a randomized controlled trial."
+}

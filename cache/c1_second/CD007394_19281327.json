@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "19281327",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5bbcf40f268e3538a6b9e0d043bb31df3f66851d1cabfb3766f79873b9bcd477",
+ "abstract_chars": 2229,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:38:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized trial comparing treatment strategies, not a diagnostic accuracy study assessing galactomannan detection against the EORTC/MSG reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 720,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized trial comparing treatment strategies, not a diagnostic accuracy study assessing galactomannan detection against the EORTC/MSG reference standard."
+}

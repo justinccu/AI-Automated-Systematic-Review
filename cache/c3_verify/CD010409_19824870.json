@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "19824870",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bb3af9f71027dd34dab76fb525a3390ac37d8d3b01edb479e4b958b938405380",
+ "abstract_chars": 1823,
+ "latency_s": 14.07,
+ "timestamp": "2026-11-13T22:59:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node biopsy with histological examination against full inguinofemoral lymphadenectomy in vulval cancer patients and reports sensitivity/specificity data, plausibly meeting the criteria for diagnostic accuracy comparison.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 759,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node biopsy with histological examination against full inguinofemoral lymphadenectomy in vulval cancer patients and reports sensitivity/specificity data, plausibly meeting the criteria for diagnostic accuracy comparison."
+}

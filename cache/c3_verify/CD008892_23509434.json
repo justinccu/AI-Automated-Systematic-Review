@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "23509434",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "10322e3bc114fdc36e43524c6a6e3c7393a52ec8601f433b97e74a9b04a591ca",
+ "abstract_chars": 1246,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-13T22:47:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This record describes development and evaluation of a rapid immunodiagnostic kit for detecting Salmonella Typhi in Indian patients, which could plausibly meet the criteria for enteric fever RDT diagnostic accuracy studies in endemic areas, and the abstract does not provide enough information to rule it out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "This record describes development and evaluation of a rapid immunodiagnostic kit for detecting Salmonella Typhi in Indian patients, which could plausibly meet the criteria for enteric fever RDT diagnostic accuracy studies in endemic areas, and the abstract does not provide enough information to rule it out."
+}

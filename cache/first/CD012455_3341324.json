@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012455",
+ "pmid": "3341324",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d6e5140c89e6a352affb99248257e5948d98834054039588fcd2cb9d7c06f9e9",
+ "abstract_chars": 1277,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:35:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves very-low-birth-weight neonates, not adults over 16 years admitted to the ICU, and does not evaluate melatonin.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This study involves very-low-birth-weight neonates, not adults over 16 years admitted to the ICU, and does not evaluate melatonin."
+}

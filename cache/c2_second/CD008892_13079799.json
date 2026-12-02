@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "13079799",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "efdc99dd3dc11b4630c95fa099dc023dd194525fef1c9b76eb96a6e1e23a4bb7",
+ "abstract_chars": 0,
+ "latency_s": 2.41,
+ "timestamp": "2026-11-13T22:44:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns detection of chronic typhoid carriers (asymptomatic) rather than diagnosis of acute enteric fever in symptomatic patients, and Vi haemagglutination is not a rapid diagnostic test.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 315,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record concerns detection of chronic typhoid carriers (asymptomatic) rather than diagnosis of acute enteric fever in symptomatic patients, and Vi haemagglutination is not a rapid diagnostic test."
+}

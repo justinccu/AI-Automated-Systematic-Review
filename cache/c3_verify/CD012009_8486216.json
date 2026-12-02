@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "8486216",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a58128e8a6980de50806cbbe51b1030dde8b016b279db4d8c7903bb7a4246b4e",
+ "abstract_chars": 983,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-13T23:17:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates hyperbaric oxygen therapy for peripancreatic abscess in severe acute pancreatitis, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates hyperbaric oxygen therapy for peripancreatic abscess in severe acute pancreatitis, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection, so it clearly does not meet the selection criteria."
+}

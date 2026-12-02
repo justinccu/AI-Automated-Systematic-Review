@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "12499740",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a8853060a996c6034744b4535f0dbd4e74616b2f85127b731f362def145b59c8",
+ "abstract_chars": 1344,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:43:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns laparoscopic ultrasound for staging gastrointestinal malignancies generally, not EUS for locoregional staging of primary gastric cancer, so it does not compare the index test (EUS) with pathology for gastric cancer T/N staging.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This record concerns laparoscopic ultrasound for staging gastrointestinal malignancies generally, not EUS for locoregional staging of primary gastric cancer, so it does not compare the index test (EUS) with pathology for gastric cancer T/N staging."
+}

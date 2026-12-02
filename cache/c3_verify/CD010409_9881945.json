@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "9881945",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d1fe4fd42706e803a148eb9b8b81a5212576f8dd2f765f6c34ac6c759a57331c",
+ "abstract_chars": 967,
+ "latency_s": 7.12,
+ "timestamp": "2026-11-13T23:01:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses occult metastases in lung cancer, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 570,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record addresses occult metastases in lung cancer, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012455",
+ "pmid": "11417267",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6a39fa859d9e80311f4641b13570e4d3906aeb19319eff052801a76aac8e734e",
+ "abstract_chars": 1726,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:49:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares GHB-ethanolamide with midazolam for sedation, not melatonin, and does not evaluate melatonin for sleep promotion in ICU adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 740,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This trial compares GHB-ethanolamide with midazolam for sedation, not melatonin, and does not evaluate melatonin for sleep promotion in ICU adults."
+}

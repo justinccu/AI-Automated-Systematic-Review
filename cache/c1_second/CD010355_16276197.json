@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010355",
+ "pmid": "16276197",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4945ec385a3603690bd6de126add3f1c69310612187f8540b540f8641d5d12d7",
+ "abstract_chars": 1473,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:44:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a pediatric patient receiving CPAP via endobronchial blocker for necrotizing pneumonia, not a randomised or quasi-randomised trial of NIPPV after pulmonary resection for lung cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 495,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a pediatric patient receiving CPAP via endobronchial blocker for necrotizing pneumonia, not a randomised or quasi-randomised trial of NIPPV after pulmonary resection for lung cancer."
+}

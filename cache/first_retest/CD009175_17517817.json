@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD009175",
+ "pmid": "17517817",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4010f9021e37451450bb06ef76acf39b1b2329f806d7928246775e06b3452be5",
+ "abstract_chars": 1897,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-13T22:38:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports clinical findings in children with M. pneumoniae respiratory infection confirmed by serology, and the title/abstract do not clearly rule out prospective consecutive recruitment of community-acquired pneumonia, so it could plausibly meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 713,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study reports clinical findings in children with M. pneumoniae respiratory infection confirmed by serology, and the title/abstract do not clearly rule out prospective consecutive recruitment of community-acquired pneumonia, so it could plausibly meet the selection criteria."
+}

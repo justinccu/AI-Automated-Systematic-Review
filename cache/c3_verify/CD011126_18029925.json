@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "18029925",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b7c9cacb6a93160fe6eb3fc0bd9efd1c5732d99159c7a60af3549bb62a568688",
+ "abstract_chars": 960,
+ "latency_s": 2.41,
+ "timestamp": "2026-11-13T23:04:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates sonography of cystic groin masses, not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 895,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates sonography of cystic groin masses, not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly fails the index test and population criteria."
+}

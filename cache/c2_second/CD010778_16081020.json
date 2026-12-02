@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010778",
+ "pmid": "16081020",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "15ba9cbebbf5032789ecdf60e4a75f1dd07083574966d5054ff3c3dfaf71a163",
+ "abstract_chars": 489,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-30T02:52:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns calcaneal tumors (a short bone of the foot, not long bones) and is a general review of various tumor types rather than a comparative study or case series of intralesional treatment versus wide resection for central low-grade chondrosarcoma of the long bones.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 433,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The record concerns calcaneal tumors (a short bone of the foot, not long bones) and is a general review of various tumor types rather than a comparative study or case series of intralesional treatment versus wide resection for central low-grade chondrosarcoma of the long bones."
+}

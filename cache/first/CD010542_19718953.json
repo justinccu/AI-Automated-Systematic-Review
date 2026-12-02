@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010542",
+ "pmid": "19718953",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e33316244becd61f13066dbfe50b14b5935b7fb9daf75d9e5dc400057a381da7",
+ "abstract_chars": 940,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:32:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates MRI/MR elastography rather than transient elastography, so it does not assess the index test required by the review.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 456,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates MRI/MR elastography rather than transient elastography, so it does not assess the index test required by the review."
+}

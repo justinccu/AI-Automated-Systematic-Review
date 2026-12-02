@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012165",
+ "pmid": "15733405",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a58abd3ea2bd8fb5084e911d7a9590f8b7680047a0361e5797e6403848ebceaa",
+ "abstract_chars": 1555,
+ "latency_s": 4.61,
+ "timestamp": "2026-11-30T03:10:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates endometrial biomarkers (MMP-9, TIMP-1) in surgically diagnosed endometriosis patients versus controls, and while diagnostic accuracy is not explicitly reported, the title/abstract does not provide enough information to rule out that accuracy data could be derived or that the design meets the cross-sectional criterion, so it should proceed to full-text screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 848,
+  "completion": 97
+ },
+ "decision": "include",
+ "reason": "The study evaluates endometrial biomarkers (MMP-9, TIMP-1) in surgically diagnosed endometriosis patients versus controls, and while diagnostic accuracy is not explicitly reported, the title/abstract does not provide enough information to rule out that accuracy data could be derived or that the design meets the cross-sectional criterion, so it should proceed to full-text screening."
+}

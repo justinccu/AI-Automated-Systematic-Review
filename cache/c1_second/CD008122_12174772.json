@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "12174772",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "19c677b82489c74d6609ea45bd95ce949f19db1f3f6ab81158144d8d496c2e78",
+ "abstract_chars": 1068,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-30T02:15:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares rapid diagnostic tests with microscopy in 742 consecutive outpatients with clinical suspicion of malaria in an endemic area (Uganda), matching the review's population, tests, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The study compares rapid diagnostic tests with microscopy in 742 consecutive outpatients with clinical suspicion of malaria in an endemic area (Uganda), matching the review's population, tests, and reference standard criteria."
+}

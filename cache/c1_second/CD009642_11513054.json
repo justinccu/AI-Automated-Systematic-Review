@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "11513054",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "545f0df5d9690ead8334d46129e44417e99e7c6ee8621606d77d3debf952d486",
+ "abstract_chars": 803,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:42:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses a single bolus of lidocaine (50 mg) via venous retention for propofol injection pain, not a continuous perioperative IV lidocaine infusion started before incision and continued through surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 463,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study uses a single bolus of lidocaine (50 mg) via venous retention for propofol injection pain, not a continuous perioperative IV lidocaine infusion started before incision and continued through surgery."
+}

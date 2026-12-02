@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "15974882",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0cf34164e9549120c150705de4fec4966c28e9c9a64ae341306b559e4591c846",
+ "abstract_chars": 1940,
+ "latency_s": 4.07,
+ "timestamp": "2026-11-13T22:58:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about pharmacologic prevention of preeclampsia, not about diagnostic imaging for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record is about pharmacologic prevention of preeclampsia, not about diagnostic imaging for pulmonary embolism in pregnancy."
+}

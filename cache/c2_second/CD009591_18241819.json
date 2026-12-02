@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "18241819",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "72eec9c8b8453221d9b9e3e87b6a8f98f2162d763d78ea0d0d916e9e8b1b90fa",
+ "abstract_chars": 1087,
+ "latency_s": 2.23,
+ "timestamp": "2026-11-30T02:40:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates postoperative oral contraceptives for preventing endometrioma recurrence rather than assessing the diagnostic accuracy of an imaging modality versus surgical findings.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 641,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates postoperative oral contraceptives for preventing endometrioma recurrence rather than assessing the diagnostic accuracy of an imaging modality versus surgical findings."
+}

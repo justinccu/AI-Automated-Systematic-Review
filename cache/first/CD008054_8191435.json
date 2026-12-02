@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "8191435",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cce481121c2d0d1ae4d50d708905e9cf9024a7c891acfeb5a04ffcf3c3636826",
+ "abstract_chars": 1028,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:25:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive registration of a mass screening programme reporting cytology/HPV morphology rates, not a diagnostic accuracy study of HC2 testing versus repeat cytology in women with ASCUS/LSIL verified by colposcopy and biopsy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 663,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive registration of a mass screening programme reporting cytology/HPV morphology rates, not a diagnostic accuracy study of HC2 testing versus repeat cytology in women with ASCUS/LSIL verified by colposcopy and biopsy."
+}

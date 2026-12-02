@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "7714062",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fa71f3b9cb1618e9eed533e2095e41b84e982514786f4c09ffd6d6cc2f6da0ee",
+ "abstract_chars": 1189,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:40:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the diagnostic accuracy of an enzyme immunoassay for detecting respiratory pathogens, not the accuracy of clinical symptoms and signs for diagnosing M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 549,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the diagnostic accuracy of an enzyme immunoassay for detecting respiratory pathogens, not the accuracy of clinical symptoms and signs for diagnosing M. pneumoniae in children with community-acquired pneumonia."
+}

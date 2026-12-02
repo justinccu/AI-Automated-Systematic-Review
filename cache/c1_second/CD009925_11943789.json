@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "11943789",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "932f7ca94c66b6211759f82f22b4308ca553f3f0a7daf8bcf868d3d8b911d6e1",
+ "abstract_chars": 974,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:43:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study estimates maternal age-specific prevalence of Down's syndrome from registry data and does not evaluate maternal serum test accuracy against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 429,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This study estimates maternal age-specific prevalence of Down's syndrome from registry data and does not evaluate maternal serum test accuracy against a reference standard."
+}

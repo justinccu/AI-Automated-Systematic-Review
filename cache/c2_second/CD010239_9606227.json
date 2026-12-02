@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010239",
+ "pmid": "9606227",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0cb242ba8388225327fae9aa74f310d9c665dad53edcb527067933b55930411a",
+ "abstract_chars": 3346,
+ "latency_s": 3.36,
+ "timestamp": "2026-11-30T02:47:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention compares two surfactant prophylaxis strategies rather than lower (FiO2 < 0.4) versus higher (FiO2 \u2265 0.4) initial oxygen concentrations titrated to target saturations.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1018,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The intervention compares two surfactant prophylaxis strategies rather than lower (FiO2 < 0.4) versus higher (FiO2 \u2265 0.4) initial oxygen concentrations titrated to target saturations."
+}

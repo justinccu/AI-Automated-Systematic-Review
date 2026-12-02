@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "24035123",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2cc1d48dbf415ce1fca26b41ed7ffe212cf61287a5f5ad3e65ac20241a74f0b7",
+ "abstract_chars": 1813,
+ "latency_s": 18.34,
+ "timestamp": "2026-11-13T23:10:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study explicitly enrolled only adult patients, failing the criterion requiring a pediatric population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 672,
+  "completion": 34
+ },
+ "decision": "exclude",
+ "reason": "The study explicitly enrolled only adult patients, failing the criterion requiring a pediatric population."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "434014",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d50a47e444b8b3602c2480e59515550079191ea3da38fdcde83670aad8399d4a",
+ "abstract_chars": 0,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:37:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns puerperal ovarian vein thrombophlebitis, not pulmonary embolism, and does not involve the index tests or population specified in the review.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 252,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The title concerns puerperal ovarian vein thrombophlebitis, not pulmonary embolism, and does not involve the index tests or population specified in the review."
+}

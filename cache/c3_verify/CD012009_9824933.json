@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "9824933",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b3234e5fbce21f8c428a8c4ca6920ea4fa6ae3d0b30bd380631a2eed4e2524a5",
+ "abstract_chars": 1373,
+ "latency_s": 4.97,
+ "timestamp": "2026-11-13T23:18:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized trial evaluating octreotide for pancreatic fistula prevention, not a diagnostic test accuracy study of amylase in drain fluid at 48 hours or more.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized trial evaluating octreotide for pancreatic fistula prevention, not a diagnostic test accuracy study of amylase in drain fluid at 48 hours or more."
+}

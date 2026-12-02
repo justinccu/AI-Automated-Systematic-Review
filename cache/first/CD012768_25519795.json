@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012768",
+ "pmid": "25519795",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "30f2a03e5bb602b9103050eb849f528c13e486e6c57f04533bfbf7c765af21fa",
+ "abstract_chars": 1350,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:36:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of Xpert for extrapulmonary TB using culture and a composite reference standard, and it also reports rifampicin resistance detection, matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 632,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of Xpert for extrapulmonary TB using culture and a composite reference standard, and it also reports rifampicin resistance detection, matching the review's selection criteria."
+}

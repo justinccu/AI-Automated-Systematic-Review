@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "11036801",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "60d6ffed5eb9f234f9cebe5f77c3805a3605466b0603ed905d78fdd1a67fa966",
+ "abstract_chars": 1139,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:34:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a follow-up (non-randomised continuation) study of children with ADHD on stimulant medication including methylphenidate, which could plausibly provide adverse event data and cannot be ruled out from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This is a follow-up (non-randomised continuation) study of children with ADHD on stimulant medication including methylphenidate, which could plausibly provide adverse event data and cannot be ruled out from the title/abstract."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "7223058",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "25d15c611492a1219a0f5b35197190a7c32be498713d5e54bd0da4c236b89547",
+ "abstract_chars": 0,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-30T02:41:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cutaneous endometriosis rather than imaging-based diagnosis of pelvic endometriosis, endometrioma, or DIE versus surgical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 388,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cutaneous endometriosis rather than imaging-based diagnosis of pelvic endometriosis, endometrioma, or DIE versus surgical reference standard."
+}

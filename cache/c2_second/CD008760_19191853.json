@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008760",
+ "pmid": "19191853",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4bcd94f207f14c4b2b597616edf00d53f132f63e1ea64662a6456458dc7134bd",
+ "abstract_chars": 1934,
+ "latency_s": 4.13,
+ "timestamp": "2026-11-30T02:34:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares tolerability, satisfaction, and acceptance of three endoscopy techniques but does not evaluate the diagnostic accuracy of capsule endoscopy against oesophago-gastro-duodenoscopy as a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 788,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study compares tolerability, satisfaction, and acceptance of three endoscopy techniques but does not evaluate the diagnostic accuracy of capsule endoscopy against oesophago-gastro-duodenoscopy as a reference standard."
+}

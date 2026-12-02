@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "1879196",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2dd6782e92b596cc0ba9916c3ac2fa804822ef4db18d10ba0b29113472d0081d",
+ "abstract_chars": 633,
+ "latency_s": 3.19,
+ "timestamp": "2026-11-13T22:46:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses an animal (mouse) model rather than symptomatic persons living in endemic areas, so it clearly fails the selection criterion requiring diagnostic accuracy studies in patients with fever or symptoms suggestive of enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 516,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study uses an animal (mouse) model rather than symptomatic persons living in endemic areas, so it clearly fails the selection criterion requiring diagnostic accuracy studies in patients with fever or symptoms suggestive of enteric fever."
+}

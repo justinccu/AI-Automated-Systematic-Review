@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "18490557",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e37d85afe1013e3e144d939c611d2007f2a4fd290fa7340588df9cc95a9edd8f",
+ "abstract_chars": 1583,
+ "latency_s": 2.39,
+ "timestamp": "2026-11-13T23:10:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective case series describing management and outcomes of pancreatic fistulas, not a diagnostic accuracy study evaluating drain fluid amylase against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 678,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective case series describing management and outcomes of pancreatic fistulas, not a diagnostic accuracy study evaluating drain fluid amylase against a reference standard."
+}

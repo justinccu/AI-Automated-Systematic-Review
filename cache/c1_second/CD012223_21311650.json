@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012223",
+ "pmid": "21311650",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "afd817e0dce37799cbfa039473819548efa652792d39ec454beb2c1fd7e8afe4",
+ "abstract_chars": 1418,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-30T02:49:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a non-randomized prospective trial of selective laser trabeculoplasty as primary therapy, not a randomized or quasi-randomized trial of a cyclodestructive procedure for refractory glaucoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 653,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a non-randomized prospective trial of selective laser trabeculoplasty as primary therapy, not a randomized or quasi-randomized trial of a cyclodestructive procedure for refractory glaucoma."
+}

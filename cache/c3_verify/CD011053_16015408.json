@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "16015408",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "162f27a41ba51c4454772264c1b543676ae249a9ee7b928bcb9838e72aea81c3",
+ "abstract_chars": 2221,
+ "latency_s": 45.59,
+ "timestamp": "2026-11-13T23:02:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients with amaurosis fugax (not pregnant patients suspected of pulmonary embolism) and MRA is used to assess carotid/cerebral vessels rather than as an index test for pulmonary embolism, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 943,
+  "completion": 78
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients with amaurosis fugax (not pregnant patients suspected of pulmonary embolism) and MRA is used to assess carotid/cerebral vessels rather than as an index test for pulmonary embolism, so it clearly fails the population and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010864",
+ "pmid": "9490336",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ad631657be428edab315f3ce50b77ad9d503005001d4517f0e00c445a42cade8",
+ "abstract_chars": 0,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:32:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title does not provide enough information to rule out the study, so it must be included for full-paper assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 325,
+  "completion": 40
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title does not provide enough information to rule out the study, so it must be included for full-paper assessment."
+}

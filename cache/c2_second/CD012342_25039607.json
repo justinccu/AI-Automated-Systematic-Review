@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012342",
+ "pmid": "25039607",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a064336c8cce98e4db0b483ddbe281be3a01f2a05f81e5e2ddbf0d4f8b023788",
+ "abstract_chars": 1487,
+ "latency_s": 2.2,
+ "timestamp": "2026-11-30T01:56:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates romiplostim (a thrombopoietin receptor agonist) as an alternative to platelet transfusion rather than comparing therapeutic-only versus prophylactic platelet transfusion policies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 805,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates romiplostim (a thrombopoietin receptor agonist) as an alternative to platelet transfusion rather than comparing therapeutic-only versus prophylactic platelet transfusion policies."
+}

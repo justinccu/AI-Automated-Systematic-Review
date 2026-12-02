@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012164",
+ "pmid": "22817861",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e25cf7983ef72f2339f79ba08cc671077d3b3b3317b2cd68b9541f1802dd07dd",
+ "abstract_chars": 2060,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:49:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns revascularization for diabetic peripheral arterial disease, not SEPS for venous leg ulcers, and is not an RCT of SEPS.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This record concerns revascularization for diabetic peripheral arterial disease, not SEPS for venous leg ulcers, and is not an RCT of SEPS."
+}

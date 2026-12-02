@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD006468",
+ "pmid": "17723127",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b3bbffe9731240331f6019bc6b1463757225d8c30ae1ce3ba76476346b330429",
+ "abstract_chars": 1990,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-30T02:26:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized placebo-controlled trial of LMWH (nadroparin) for thromboprophylaxis in cancer patients with CVCs, directly matching the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This is a randomized placebo-controlled trial of LMWH (nadroparin) for thromboprophylaxis in cancer patients with CVCs, directly matching the selection criteria."
+}

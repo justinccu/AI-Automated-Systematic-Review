@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012120",
+ "pmid": "8857729",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "90f31497dac05c368c538bf1ad9089b687e56c411d35804f6ea73b25aacdf2b2",
+ "abstract_chars": 1766,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T01:55:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a natural history/prognostic study of function loss in SMA II and III, not an RCT or quasi-RCT of physical exercise training lasting at least 12 weeks.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 625,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a natural history/prognostic study of function loss in SMA II and III, not an RCT or quasi-RCT of physical exercise training lasting at least 12 weeks."
+}

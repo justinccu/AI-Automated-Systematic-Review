@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009647",
+ "pmid": "594295",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b18c39b913e811a7283f604a26b61f7d0fb13e17f7fe6f6d14a178012aae9a39",
+ "abstract_chars": 755,
+ "latency_s": 1.83,
+ "timestamp": "2026-11-30T02:29:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns factors influencing serum potassium in treated hypertension and does not evaluate clinical symptoms, signs, or tests for diagnosing water-loss dehydration in people aged 65 and over.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 490,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study concerns factors influencing serum potassium in treated hypertension and does not evaluate clinical symptoms, signs, or tests for diagnosing water-loss dehydration in people aged 65 and over."
+}

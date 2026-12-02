@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "16768378",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1cc9b5543053d57f4621598eddf21355d2d8fcab55d6825d1e8f3df7fffd6bb6",
+ "abstract_chars": 1696,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:45:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not a randomised controlled trial of an antidepressant for insomnia in adults with a primary diagnosis of insomnia; it examines cholinergic blockade and memory consolidation.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is not a randomised controlled trial of an antidepressant for insomnia in adults with a primary diagnosis of insomnia; it examines cholinergic blockade and memory consolidation."
+}

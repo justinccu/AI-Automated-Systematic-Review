@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "17669579",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef9fd5597e6d5d6e834b5bd268f0f48d902165b00a93954146a129b32cbd7bf2",
+ "abstract_chars": 1087,
+ "latency_s": 2.35,
+ "timestamp": "2026-11-13T22:58:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record focuses on predicting preeclampsia using a nomogram and does not address the diagnostic accuracy of imaging tests for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This record focuses on predicting preeclampsia using a nomogram and does not address the diagnostic accuracy of imaging tests for pulmonary embolism in pregnancy."
+}

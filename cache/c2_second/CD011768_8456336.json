@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011768",
+ "pmid": "8456336",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a6564629ec7fb01c3cc0f5dbdb5007a5c2b5b60aff37202fb7b7f5ee55555d23",
+ "abstract_chars": 1397,
+ "latency_s": 3.5,
+ "timestamp": "2026-11-30T02:56:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses a non-randomised comparison of participating vs non-participating mothers rather than an RCT design as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study uses a non-randomised comparison of participating vs non-participating mothers rather than an RCT design as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008201",
+ "pmid": "15964002",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "139ca8b1d087db50342be8248d53c7c149775fa94de240e84de1f38c848e6b2d",
+ "abstract_chars": 1142,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-30T02:31:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective observational study of pregnant women, not an RCT of a system-wide intervention in hospitalized adult medical and surgical patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 613,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective observational study of pregnant women, not an RCT of a system-wide intervention in hospitalized adult medical and surgical patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010239",
+ "pmid": "25966608",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d4add46a272f2ed399d428bbcc76ce6836c9769d0ef61c3008c58b1f14d7852",
+ "abstract_chars": 1314,
+ "latency_s": 4.2,
+ "timestamp": "2026-11-30T02:47:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial comparing lower (room air) versus higher (100% oxygen) initial oxygen concentrations titrated to target oxygen saturations in preterm infants (<32 weeks) requiring resuscitation at birth, which directly matches the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 624,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial comparing lower (room air) versus higher (100% oxygen) initial oxygen concentrations titrated to target oxygen saturations in preterm infants (<32 weeks) requiring resuscitation at birth, which directly matches the selection criteria."
+}

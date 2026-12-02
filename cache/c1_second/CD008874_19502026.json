@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "19502026",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9a42eeda29d57ff3198f358a455f9f2601458a42801c16654b4b72f10af3a768",
+ "abstract_chars": 1277,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:40:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates the modified Mallampati test as an index test for predicting difficult intubation (a target condition with a relevant reference standard) in adult patients undergoing endotracheal intubation, so it could plausibly meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 706,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The study evaluates the modified Mallampati test as an index test for predicting difficult intubation (a target condition with a relevant reference standard) in adult patients undergoing endotracheal intubation, so it could plausibly meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "22949404",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0e6fd0f1179ea88d3d95d9822f3cb1bfa0c2d1e62a815f5b7aaa9ee03ca9ad44",
+ "abstract_chars": 1545,
+ "latency_s": 4.42,
+ "timestamp": "2026-11-13T23:14:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates viral PCR and clinical factors as predictors of bronchiolitis severity in infants, not the diagnostic accuracy of molecular assays for culture-positive sepsis in neonates, so it fails the participants, index test, and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study investigates viral PCR and clinical factors as predictors of bronchiolitis severity in infants, not the diagnostic accuracy of molecular assays for culture-positive sepsis in neonates, so it fails the participants, index test, and target condition criteria."
+}

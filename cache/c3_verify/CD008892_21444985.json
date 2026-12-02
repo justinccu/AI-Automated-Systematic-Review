@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21444985",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "91cb367f9c6220c0f6cae397e53a99616e6c76fb55e4a62c5ef6b971f6b3663e",
+ "abstract_chars": 1532,
+ "latency_s": 2.84,
+ "timestamp": "2026-11-13T22:46:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates commercial typhoid RDTs (TUBEX-TF, Typhidot) and a prototype ELISA in acute febrile illness patients from an endemic area against culture-confirmed reference standards, plausibly meeting the review's criteria for enteric fever RDT accuracy studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 80
+ },
+ "decision": "include",
+ "reason": "The study evaluates commercial typhoid RDTs (TUBEX-TF, Typhidot) and a prototype ELISA in acute febrile illness patients from an endemic area against culture-confirmed reference standards, plausibly meeting the review's criteria for enteric fever RDT accuracy studies."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011436",
+ "pmid": "28199752",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "63f657a97eac1e9dea7aade5616fe0852e70e2cc9b7ed9c43a479549a9cce1a1",
+ "abstract_chars": 1918,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:33:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled adults aged 18-65 years (living liver donors), not children, so it fails the pediatric population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 641,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled adults aged 18-65 years (living liver donors), not children, so it fails the pediatric population criterion."
+}

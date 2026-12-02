@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011768",
+ "pmid": "25639132",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b4039ca8843bfac1eaa19e817b0caf732af2d4586632b33a347068868e218f67",
+ "abstract_chars": 1692,
+ "latency_s": 1.69,
+ "timestamp": "2026-11-30T02:47:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract describes a complementary feeding education intervention for mothers of children aged 6-23 months that improved caregiver knowledge and practices, plausibly meeting the review's population and intervention criteria, though it does not explicitly state randomization.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 615,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "The abstract describes a complementary feeding education intervention for mothers of children aged 6-23 months that improved caregiver knowledge and practices, plausibly meeting the review's population and intervention criteria, though it does not explicitly state randomization."
+}

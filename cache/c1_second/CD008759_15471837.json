@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "15471837",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d6a9f94af73545d701ebfa6f56c0595d69539f9157dd73368c580531d1c99ce",
+ "abstract_chars": 1936,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-30T02:39:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates per-rectal portal scintigraphy as the index test, not platelet count, spleen length, or platelet count-to-spleen length ratio, so it does not meet the index test criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 859,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates per-rectal portal scintigraphy as the index test, not platelet count, spleen length, or platelet count-to-spleen length ratio, so it does not meet the index test criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "20432821",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "929e76e0cd060ef22ddcfd2a98b93fd509f0a481429491dc8794375020302498",
+ "abstract_chars": 1006,
+ "latency_s": 4.18,
+ "timestamp": "2026-11-13T23:05:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns glucocorticoid-induced osteoporosis and vertebral compression fractures in congenital adrenal hyperplasia, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 536,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns glucocorticoid-induced osteoporosis and vertebral compression fractures in congenital adrenal hyperplasia, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

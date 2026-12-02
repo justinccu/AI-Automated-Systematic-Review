@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "25943346",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4c02d6a3a96aed7461d29f24a5204ad1ee00d408b05cd7e8907489b3be4e5b0e",
+ "abstract_chars": 2328,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:38:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates imaging characteristics and safety of florbetapir PET in a cross-sectional comparison of AD, MCI, and CN subjects, without assessing progression from MCI to dementia against a reference standard, so it does not meet the DTA selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 914,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates imaging characteristics and safety of florbetapir PET in a cross-sectional comparison of AD, MCI, and CN subjects, without assessing progression from MCI to dementia against a reference standard, so it does not meet the DTA selection criteria."
+}

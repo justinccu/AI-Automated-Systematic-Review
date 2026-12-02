@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011380",
+ "pmid": "24053067",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3b3087dce59b42e111ff6003d5d1c838ce1d8b0f309d64d177a2938d2c76145e",
+ "abstract_chars": 1752,
+ "latency_s": 3.21,
+ "timestamp": "2026-11-30T02:54:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns pediculosis capitis (head lice) in schoolchildren aged 5-16 years, not infantile seborrhoeic dermatitis/cradle cap in children from birth to 24 months, so it clearly does not meet the population/condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 778,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The record concerns pediculosis capitis (head lice) in schoolchildren aged 5-16 years, not infantile seborrhoeic dermatitis/cradle cap in children from birth to 24 months, so it clearly does not meet the population/condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009044",
+ "pmid": "24396006",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "622b1749668a9151c77122d323c01b196b14fbd6f436e3b47795311481a870e5",
+ "abstract_chars": 1407,
+ "latency_s": 4.14,
+ "timestamp": "2026-11-30T02:37:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates neural correlates of social cognition using fMRI in children aged 10-18 years, not diagnostic test accuracy of any of the six included tools in preschool children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 867,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study investigates neural correlates of social cognition using fMRI in children aged 10-18 years, not diagnostic test accuracy of any of the six included tools in preschool children."
+}

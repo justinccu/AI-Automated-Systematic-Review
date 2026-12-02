@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "28947047",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b880834985a89a6190f19d5b1f4f62ed2cfee300f80bcd20b152e4802328d2be",
+ "abstract_chars": 2680,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:50:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational, non-interventional study, not a randomised controlled trial comparing once-daily LABA/LAMA FDC versus placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 946,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is an observational, non-interventional study, not a randomised controlled trial comparing once-daily LABA/LAMA FDC versus placebo."
+}

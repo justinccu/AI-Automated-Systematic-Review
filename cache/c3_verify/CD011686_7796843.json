@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "7796843",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "07eb0639b84ffdbe95e24ef834c274f98da33e5a9aea3803216c9db7f1a66838",
+ "abstract_chars": 1105,
+ "latency_s": 3.31,
+ "timestamp": "2026-11-13T23:25:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma, instead assessing neurophysiological/urodynamic findings in patients with established spinal cord injury.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma, instead assessing neurophysiological/urodynamic findings in patients with established spinal cord injury."
+}

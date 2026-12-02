@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011571",
+ "pmid": "20137493",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dc7b1768158d71f2d79cb89664bad07a94e39c314082246bc15889184edd9b8b",
+ "abstract_chars": 1695,
+ "latency_s": 6.5,
+ "timestamp": "2026-11-30T02:55:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract describes psoriasis patients with CWDB infection randomly assigned to antibiotic treatment versus systemic therapy without antibiotics, which plausibly meets the criterion of an RCT assessing antistreptococcal (antibiotic) interventions in psoriasis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The abstract describes psoriasis patients with CWDB infection randomly assigned to antibiotic treatment versus systemic therapy without antibiotics, which plausibly meets the criterion of an RCT assessing antistreptococcal (antibiotic) interventions in psoriasis."
+}

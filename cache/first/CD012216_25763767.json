@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "25763767",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a357024e2cf894a5700b74acf3303cf622ae20dad44d5af214945aeeafade18d",
+ "abstract_chars": 828,
+ "latency_s": 1.56,
+ "timestamp": "2026-11-13T22:38:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular dynamics/docking simulation study of ligand binding to A\u03b2 protofibrils, not a diagnostic test accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with clinical follow-up and a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular dynamics/docking simulation study of ligand binding to A\u03b2 protofibrils, not a diagnostic test accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with clinical follow-up and a reference standard."
+}

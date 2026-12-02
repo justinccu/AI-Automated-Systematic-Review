@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "19882195",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "33ade28cd4b82ffc6da2466b06ba0c696bf30a69981d6da433998194320b6b00",
+ "abstract_chars": 465,
+ "latency_s": 0.71,
+ "timestamp": "2026-11-30T02:49:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves gastrostomy tube placement, which is explicitly excluded by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 334,
+  "completion": 30
+ },
+ "decision": "exclude",
+ "reason": "The study involves gastrostomy tube placement, which is explicitly excluded by the selection criteria."
+}

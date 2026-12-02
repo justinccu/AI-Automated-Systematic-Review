@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "26642717",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "582d80542d1f19b29e31081610ee2c7287756d52c2808a872e567b1c7f964288",
+ "abstract_chars": 1510,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-13T22:46:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is a multiplex PCR, which is not a rapid diagnostic test (RDT) as required by the review's selection criteria for commercially available RDTs or prototypes.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The index test is a multiplex PCR, which is not a rapid diagnostic test (RDT) as required by the review's selection criteria for commercially available RDTs or prototypes."
+}

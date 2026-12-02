@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011768",
+ "pmid": "2321258",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c62c239b2304ef3086e3a3b19262508dc0f825fb27da2194e08f09a21bae6d70",
+ "abstract_chars": 527,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:33:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns helminth infections and anthelmintic treatment in goats, not educational interventions for caregivers' complementary feeding practices in infants, so it clearly does not meet the review's population or intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 389,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This record concerns helminth infections and anthelmintic treatment in goats, not educational interventions for caregivers' complementary feeding practices in infants, so it clearly does not meet the review's population or intervention criteria."
+}

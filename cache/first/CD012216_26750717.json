@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "26750717",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "87538d431884e00ac09c05ad348ab17ee0fb4c5da427b6bcfee579cf5e4ea315",
+ "abstract_chars": 2106,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:38:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines psychological impact of disclosing amyloid PET results in healthy older adults, not diagnostic test accuracy of 18F-florbetapir for progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study examines psychological impact of disclosing amyloid PET results in healthy older adults, not diagnostic test accuracy of 18F-florbetapir for progression from MCI to dementia."
+}

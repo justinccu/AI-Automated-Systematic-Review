@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "23357274",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef1b4cb8aec1f561757a9d0e336592ddb2db8414793d0ec2c90c47f0f14a296e",
+ "abstract_chars": 1693,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-13T23:05:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates an institutional age-specific cervical spine clearance protocol's effect on CT use and radiation exposure, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 625,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates an institutional age-specific cervical spine clearance protocol's effect on CT use and radiation exposure, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard."
+}

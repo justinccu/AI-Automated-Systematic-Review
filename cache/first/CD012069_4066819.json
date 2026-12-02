@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "4066819",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e08ec6587164ced6b2f1b651a2075921b143c8e29efded81574a3562cd7dd1c9",
+ "abstract_chars": 686,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:34:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports methylphenidate effects in boys with attention deficit disorder (ADHD) using a non-randomised design, and the title/abstract do not provide enough information to rule out eligibility (e.g., age, IQ, or co-intervention criteria).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 529,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The study reports methylphenidate effects in boys with attention deficit disorder (ADHD) using a non-randomised design, and the title/abstract do not provide enough information to rule out eligibility (e.g., age, IQ, or co-intervention criteria)."
+}

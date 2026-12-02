@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "8533452",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4f8d76b5c0aba0dc1de87dbf34fdd16c5065f220daeab118dac2a8008ca94bf8",
+ "abstract_chars": 774,
+ "latency_s": 19.55,
+ "timestamp": "2026-11-13T23:04:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of thrombotic complications in a pregnant woman with a vena cava filter, not a consecutive series of pregnant patients suspected of PE evaluated with CTPA, lung scintigraphy, or MRA against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of thrombotic complications in a pregnant woman with a vena cava filter, not a consecutive series of pregnant patients suspected of PE evaluated with CTPA, lung scintigraphy, or MRA against a reference standard."
+}

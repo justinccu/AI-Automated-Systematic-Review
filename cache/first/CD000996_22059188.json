@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD000996",
+ "pmid": "22059188",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "37c5279355cf66ace2b8db8137faf20dac47bd72ea67c529408332a2993f3029",
+ "abstract_chars": 1279,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:23:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of yellow nail syndrome, not a randomised controlled trial comparing inhaled corticosteroids with placebo or no medication.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 548,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of yellow nail syndrome, not a randomised controlled trial comparing inhaled corticosteroids with placebo or no medication."
+}

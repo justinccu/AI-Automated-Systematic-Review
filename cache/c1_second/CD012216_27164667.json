@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "27164667",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "31b9106e16fa2b0ddf780617c5e522567f95894cb67c90e933f6d1cddf7e76f5",
+ "abstract_chars": 1372,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:42:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia with a reference standard, but instead models rates of biomarker and cognitive change against CSF A\u03b242.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 613,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia with a reference standard, but instead models rates of biomarker and cognitive change against CSF A\u03b242."
+}

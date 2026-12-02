@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "7732332",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a477964d99d56deb72216b837d332ec76133ffc352b69c3b482c1494f6fa172a",
+ "abstract_chars": 1651,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:35:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines the association between H. pylori infection and TFA immune response using serology alone without evaluating any index test against the required reference standard (histopathology), so it does not meet the diagnostic accuracy study criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study examines the association between H. pylori infection and TFA immune response using serology alone without evaluating any index test against the required reference standard (histopathology), so it does not meet the diagnostic accuracy study criteria."
+}

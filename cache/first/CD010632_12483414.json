@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010632",
+ "pmid": "12483414",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ae48027f2141ca22c2997e494c313c01036fc7ac7c5b3c92f97020420c76908",
+ "abstract_chars": 2514,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:32:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates FDG PET in patients with Creutzfeldt-Jakob disease, not in people with MCI converting to Alzheimer's disease or other dementias, so it clearly does not meet the review's population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 838,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates FDG PET in patients with Creutzfeldt-Jakob disease, not in people with MCI converting to Alzheimer's disease or other dementias, so it clearly does not meet the review's population and target condition criteria."
+}

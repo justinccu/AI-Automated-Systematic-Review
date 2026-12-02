@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012083",
+ "pmid": "16256911",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "badba9d447b317a488486a6c8727fe3e0eabd1553c8945eb874b041b82e370c5",
+ "abstract_chars": 1143,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:35:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of percutaneous transesophageal gastrostomy tube placement, not a diagnostic accuracy study of naso-/orogastric tube placement with X-ray as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 480,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of percutaneous transesophageal gastrostomy tube placement, not a diagnostic accuracy study of naso-/orogastric tube placement with X-ray as reference standard."
+}

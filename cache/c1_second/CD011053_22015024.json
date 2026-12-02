@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "22015024",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eeebe577fbfeb878b72660a3d764cdd907ec6d06fa7756f584bf1048a05c4832",
+ "abstract_chars": 1647,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:40:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic science study of placental vascular tone in normal placentas, with no pregnant patients suspected of pulmonary embolism and no evaluation of CTPA, lung scintigraphy or MRA against a reference test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 643,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a basic science study of placental vascular tone in normal placentas, with no pregnant patients suspected of pulmonary embolism and no evaluation of CTPA, lung scintigraphy or MRA against a reference test."
+}

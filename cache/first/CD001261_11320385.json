@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "11320385",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f20ea5f2713b26d7c961c22cf01574a7c1bfbfa94a68aab8f1ec1b03cf99f14f",
+ "abstract_chars": 2106,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:23:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind randomized controlled trial comparing a typhoid Vi conjugate vaccine with saline placebo in children, directly meeting the review's eligibility criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 40
+ },
+ "decision": "include",
+ "reason": "This is a double-blind randomized controlled trial comparing a typhoid Vi conjugate vaccine with saline placebo in children, directly meeting the review's eligibility criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "5798950",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "19a5b12a3f1fd9700414ebd4edb92eb2da179e9a265b721eeb8b5ce3f717a7e5",
+ "abstract_chars": 0,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:40:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns enzyme activity distribution in lymphocytes of lymphatic tissues in humans and rodents, which clearly does not evaluate sentinel node assessment accuracy against inguinofemoral lymphadenectomy in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 305,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The title concerns enzyme activity distribution in lymphocytes of lymphatic tissues in humans and rodents, which clearly does not evaluate sentinel node assessment accuracy against inguinofemoral lymphadenectomy in vulval cancer."
+}

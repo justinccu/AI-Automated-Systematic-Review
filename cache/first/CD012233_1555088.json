@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012233",
+ "pmid": "1555088",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69fa5a32aab66cf9638033fabc5999c7b702582c5f36d2b05937975416de5bef",
+ "abstract_chars": 1461,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:14:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports diagnostic accuracy data (sensitivity and specificity) of transabdominal ultrasound for detecting gallbladder polypoid lesions against histopathology after cholecystectomy, which plausibly meets the index test and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "The study reports diagnostic accuracy data (sensitivity and specificity) of transabdominal ultrasound for detecting gallbladder polypoid lesions against histopathology after cholecystectomy, which plausibly meets the index test and reference standard criteria."
+}

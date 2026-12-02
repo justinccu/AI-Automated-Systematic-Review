@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "15146804",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eccb6a9bd2cb84329d751727b2cb6ecb21a822952f94bfb539d3dfec2d6d80e3",
+ "abstract_chars": 604,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:43:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns EUS evaluation of subepithelial tumors and thickened gastric folds, not the locoregional staging (T/N-stage) of primary gastric carcinoma against pathology, so it clearly fails the index test/reference standard comparison criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 416,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record concerns EUS evaluation of subepithelial tumors and thickened gastric folds, not the locoregional staging (T/N-stage) of primary gastric carcinoma against pathology, so it clearly fails the index test/reference standard comparison criterion."
+}

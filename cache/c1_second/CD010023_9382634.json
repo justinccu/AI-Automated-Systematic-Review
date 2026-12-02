@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010023",
+ "pmid": "9382634",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cf00722300c7332ea2f68f5c957090748daeaa1cd83ed3fd080c44ec141f0f73",
+ "abstract_chars": 570,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:43:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on scaphoid fracture pathomechanics, diagnosis and treatment without evaluating accuracy of CT, MRI or bone scintigraphy in a consecutive patient series, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 411,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on scaphoid fracture pathomechanics, diagnosis and treatment without evaluating accuracy of CT, MRI or bone scintigraphy in a consecutive patient series, so it clearly does not meet the selection criteria."
+}

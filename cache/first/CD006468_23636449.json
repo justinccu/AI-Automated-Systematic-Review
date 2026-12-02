@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006468",
+ "pmid": "23636449",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "660e3c6ac0846be4f5e9f330fcbfdc580db60cc62906e7b4e37993cd179010c2",
+ "abstract_chars": 1534,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:24:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled phase III trial comparing warfarin (VKA), LMWH, and no prophylaxis in cancer patients with central venous catheters, directly meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled phase III trial comparing warfarin (VKA), LMWH, and no prophylaxis in cancer patients with central venous catheters, directly meeting the selection criteria."
+}

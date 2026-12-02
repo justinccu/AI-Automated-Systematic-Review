@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "16373294",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3dfbf49f07fa9f20243cb10b7f17e7206d94a394bfc2b78abe2e4549d47622da",
+ "abstract_chars": 1101,
+ "latency_s": 2.89,
+ "timestamp": "2026-11-13T22:50:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is preterm infants assessed for bronchopulmonary dysplasia using an IL-6 biomarker, not children/adolescents with community-acquired pneumonia evaluated for M. pneumoniae via clinical symptoms and signs, so it clearly fails the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 708,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study population is preterm infants assessed for bronchopulmonary dysplasia using an IL-6 biomarker, not children/adolescents with community-acquired pneumonia evaluated for M. pneumoniae via clinical symptoms and signs, so it clearly fails the population and target condition criteria."
+}

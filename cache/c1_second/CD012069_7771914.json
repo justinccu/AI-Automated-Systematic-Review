@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "7771914",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6b1586e87c8a673011957551320ddef024444b84de2867c135347151c216833f",
+ "abstract_chars": 1152,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:48:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Although primarily an RCT, it reports methylphenidate data in children with ADHD (with comorbid tic disorder) under 20 years, and adverse event/tic data may be extractable as it is not clearly excluded by the criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "Although primarily an RCT, it reports methylphenidate data in children with ADHD (with comorbid tic disorder) under 20 years, and adverse event/tic data may be extractable as it is not clearly excluded by the criteria."
+}

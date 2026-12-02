@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010558",
+ "pmid": "13856519",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7415ceb29db086f4c28307ecaf88cccd03edfd96e90d0c9b0dfbc4643cb31cb4",
+ "abstract_chars": 0,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-30T02:15:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns pharmacological therapy (imipramine) rather than a psychological therapy for treatment-resistant depression, and no abstract is available to suggest otherwise.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 374,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record concerns pharmacological therapy (imipramine) rather than a psychological therapy for treatment-resistant depression, and no abstract is available to suggest otherwise."
+}

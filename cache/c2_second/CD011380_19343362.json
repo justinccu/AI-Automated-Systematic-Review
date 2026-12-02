@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011380",
+ "pmid": "19343362",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2785b76e0c23decdf039f3b709076d95677fb5b697a3bfcfd8160f38ff8a3086",
+ "abstract_chars": 972,
+ "latency_s": 3.6,
+ "timestamp": "2026-11-30T02:54:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT treats head louse infestation, not infantile seborrhoeic dermatitis/cradle cap, so the condition is outside the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This RCT treats head louse infestation, not infantile seborrhoeic dermatitis/cradle cap, so the condition is outside the review's selection criteria."
+}

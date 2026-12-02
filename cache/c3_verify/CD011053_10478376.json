@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "10478376",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "aefaa3b9435f747c415b3104a778a97d376d622f983893cd3029889990c0e1cf",
+ "abstract_chars": 1159,
+ "latency_s": 3.05,
+ "timestamp": "2026-11-13T23:01:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report addresses brainstem involvement in eclampsia/HELLP syndrome and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population, index test, and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "This case report addresses brainstem involvement in eclampsia/HELLP syndrome and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population, index test, and target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012080",
+ "pmid": "10720121",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7af166a7c6d51774e1295b9859b55d281ac1f32c2d969a944cbf1480fee24480",
+ "abstract_chars": 1733,
+ "latency_s": 3.93,
+ "timestamp": "2026-11-30T03:01:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates gastric lipase secretion physiology in pancreatic insufficiency and does not evaluate the diagnostic accuracy of urea breath test, serology, or stool antigen test for H. pylori infection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 663,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study investigates gastric lipase secretion physiology in pancreatic insufficiency and does not evaluate the diagnostic accuracy of urea breath test, serology, or stool antigen test for H. pylori infection."
+}

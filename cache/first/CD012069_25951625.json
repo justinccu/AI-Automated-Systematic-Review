@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "25951625",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9a523b49cd00fb49679ec184d4d745e643ced93e227ac6201730e1777a43a770",
+ "abstract_chars": 1458,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:34:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised cross-sectional/cohort analysis of inpatients with hyperkinetic disorders receiving methylphenidate, and the abstract does not provide enough information to rule out meeting the ADHD diagnosis, age, or intellectual capacity criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised cross-sectional/cohort analysis of inpatients with hyperkinetic disorders receiving methylphenidate, and the abstract does not provide enough information to rule out meeting the ADHD diagnosis, age, or intellectual capacity criteria."
+}

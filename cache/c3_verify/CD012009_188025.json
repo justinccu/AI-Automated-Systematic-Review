@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "188025",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dfd0c93d657d876e2eb5896e41739d848191fa8ea6017b01823a50bbe9f0b896",
+ "abstract_chars": 1096,
+ "latency_s": 8.5,
+ "timestamp": "2026-11-13T23:16:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines amylase in pleural effusions associated with chronic pancreatitis and pseudocysts, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection, so it does not meet the index test or population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 653,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study examines amylase in pleural effusions associated with chronic pancreatitis and pseudocysts, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection, so it does not meet the index test or population criteria."
+}

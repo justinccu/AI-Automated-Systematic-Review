@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "26260858",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "392ec78c866b0d2ac3daf457d78a9a248a4d40b2100ddb42a8eaf95093cfe822",
+ "abstract_chars": 1626,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:23:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a veterinary vaccine trial in pigs against Salmonella Typhimurium, not a human typhoid fever vaccine trial, so it does not meet the population/intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 577,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a veterinary vaccine trial in pigs against Salmonella Typhimurium, not a human typhoid fever vaccine trial, so it does not meet the population/intervention criteria."
+}

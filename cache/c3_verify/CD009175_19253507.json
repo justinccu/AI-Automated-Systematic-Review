@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "19253507",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9c8948222f2f473d04d6ad6e1ee1206fe02f3cf6e91177e1ad254e94e7718df4",
+ "abstract_chars": 2048,
+ "latency_s": 4.96,
+ "timestamp": "2026-11-13T22:51:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study of children with CAP confirms M. pneumoniae using serology (with PCR) and reports clinical symptoms and signs by M. pneumoniae status, so it plausibly meets the criteria for constructing 2 x 2 tables and cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 889,
+  "completion": 77
+ },
+ "decision": "include",
+ "reason": "This prospective study of children with CAP confirms M. pneumoniae using serology (with PCR) and reports clinical symptoms and signs by M. pneumoniae status, so it plausibly meets the criteria for constructing 2 x 2 tables and cannot be excluded at title/abstract screening."
+}

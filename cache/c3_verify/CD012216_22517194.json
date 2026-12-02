@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "22517194",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "989567326a45a0f5be376ad879cda36ea4777b5e124bb758b2cb4d805930c86f",
+ "abstract_chars": 784,
+ "latency_s": 2.94,
+ "timestamp": "2026-11-13T23:18:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a PSEN1 mutation carrier, not a prospectively defined cohort of people with MCI assessed with 18F-florbetapir PET for progression to dementia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 635,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a PSEN1 mutation carrier, not a prospectively defined cohort of people with MCI assessed with 18F-florbetapir PET for progression to dementia, so it clearly fails the selection criteria."
+}

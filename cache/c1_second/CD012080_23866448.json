@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "23866448",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2a6a797a4c5fe8aa450a80b591acb4cd69255cf4132e9cfc69d9ed5cd17347b5",
+ "abstract_chars": 1965,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:49:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates the C14 urea breath test against histopathology as the reference standard in patients suspected of H pylori infection, matching the review's index test and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "The study evaluates the C14 urea breath test against histopathology as the reference standard in patients suspected of H pylori infection, matching the review's index test and reference standard criteria."
+}

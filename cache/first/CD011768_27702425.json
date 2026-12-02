@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011768",
+ "pmid": "27702425",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d43d233659119da58eba8f7bc6556d642eaba84cc10e4d6ba81cb168012b392d",
+ "abstract_chars": 1759,
+ "latency_s": 0.8,
+ "timestamp": "2026-11-30T02:33:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cluster randomised trial of a nutrition education intervention for caregivers of children aged 0-23 months, with the agriculture intervention available to both arms, plausibly meeting the RCT and intervention/comparator criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 635,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a cluster randomised trial of a nutrition education intervention for caregivers of children aged 0-23 months, with the agriculture intervention available to both arms, plausibly meeting the RCT and intervention/comparator criteria."
+}

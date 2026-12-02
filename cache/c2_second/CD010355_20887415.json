@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010355",
+ "pmid": "20887415",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "289106a974101dd941080e903151ddd0456335309ab8968998ce9c5c1e347406",
+ "abstract_chars": 1762,
+ "latency_s": 3.61,
+ "timestamp": "2026-11-30T02:48:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares intraoperative mechanical ventilation strategies (tidal volume reduction during one-lung ventilation) between COPD and healthy-lung patients, not postoperative NIPPV versus no intervention or conventional respiratory therapy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study compares intraoperative mechanical ventilation strategies (tidal volume reduction during one-lung ventilation) between COPD and healthy-lung patients, not postoperative NIPPV versus no intervention or conventional respiratory therapy."
+}

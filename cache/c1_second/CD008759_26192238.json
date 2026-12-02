@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "26192238",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8e56fe6dc105247d58f73670790403e89f2badca78dc192f8700ef6f85831c5f",
+ "abstract_chars": 1659,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:40:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates platelet count, spleen thickness/length, and platelet count-to-spleen ratio against endoscopy for diagnosing oesophageal varices in cirrhosis patients, which plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 928,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The study evaluates platelet count, spleen thickness/length, and platelet count-to-spleen ratio against endoscopy for diagnosing oesophageal varices in cirrhosis patients, which plausibly meets the selection criteria."
+}

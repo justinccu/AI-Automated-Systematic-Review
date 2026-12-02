@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "12201019",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d750d5d645e60d0ccd793a8e31edbfb7fcb23cb35ef7755d3dd83cd0e5b0a647",
+ "abstract_chars": 1125,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:39:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study measures IgG subclass levels in pneumonia patients and does not report clinical symptoms/signs for diagnosing M. pneumoniae with 2x2 table data, clearly failing the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 525,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study measures IgG subclass levels in pneumonia patients and does not report clinical symptoms/signs for diagnosing M. pneumoniae with 2x2 table data, clearly failing the selection criteria."
+}

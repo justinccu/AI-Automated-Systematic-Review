@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "15822514",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "05eba57c12a9fa01089f57ddc2ffe1f6aef259c69230c6dab20d318722075248",
+ "abstract_chars": 458,
+ "latency_s": 2.59,
+ "timestamp": "2026-11-13T23:04:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record reports ovarian sclerosing stromal tumor cases and does not evaluate 2D or 3D saline infusion sonography for intracavitary lesions, so it fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 783,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record reports ovarian sclerosing stromal tumor cases and does not evaluate 2D or 3D saline infusion sonography for intracavitary lesions, so it fails the index test and population criteria."
+}

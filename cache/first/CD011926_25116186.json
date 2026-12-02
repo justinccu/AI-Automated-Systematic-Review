@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "25116186",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "935a52128e2856ce1116e2e4f40bb61350ade7ed5150641ff1b7250c970c9ab2",
+ "abstract_chars": 1801,
+ "latency_s": 1.57,
+ "timestamp": "2026-11-13T22:38:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns dengue virus surveillance in patients with suspected dengue, not molecular assays for culture-positive bacterial or fungal sepsis in neonates.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 679,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This study concerns dengue virus surveillance in patients with suspected dengue, not molecular assays for culture-positive bacterial or fungal sepsis in neonates."
+}

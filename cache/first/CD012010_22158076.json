@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012010",
+ "pmid": "22158076",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "949959c8c4d2ec09831f7cf11946c0bc361f47b843331e0ccd71efd559ab9afa",
+ "abstract_chars": 1488,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:34:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic science study in rat zymogen granules and lysosomes examining mechanisms of pancreatitis, not a diagnostic test accuracy study evaluating serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase against a clinical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a basic science study in rat zymogen granules and lysosomes examining mechanisms of pancreatitis, not a diagnostic test accuracy study evaluating serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase against a clinical reference standard."
+}

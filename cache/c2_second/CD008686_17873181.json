@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008686",
+ "pmid": "17873181",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d93dcec72ebe4ff42b11a35ce2a12e16c3f687733971d4afcf2a1f6439300b53",
+ "abstract_chars": 1729,
+ "latency_s": 3.98,
+ "timestamp": "2026-11-30T02:32:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a clinical practice guideline on palliative care for lung cancer patients and does not assess the diagnostic accuracy of red flags (history/physical examination) versus imaging for spinal malignancy in low-back pain patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 619,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This record is a clinical practice guideline on palliative care for lung cancer patients and does not assess the diagnostic accuracy of red flags (history/physical examination) versus imaging for spinal malignancy in low-back pain patients."
+}

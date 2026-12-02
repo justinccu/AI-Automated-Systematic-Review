@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "22452244",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "344ffbe1efc1dced82e50401d3320033da00db505e52f614115c7030691877e5",
+ "abstract_chars": 1068,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-13T22:38:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns acute pancreatitis in children and does not evaluate amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 469,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This record concerns acute pancreatitis in children and does not evaluate amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

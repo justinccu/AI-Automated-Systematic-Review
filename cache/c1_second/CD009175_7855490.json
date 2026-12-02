@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "7855490",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "55bce05c74ddf00703c002d2ff5df9376ea32183aa97b69a2eee5b01ae210b54",
+ "abstract_chars": 1323,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:40:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title/abstract do not clearly rule out the criteria\u2014it is a prospective 4-year study of children with community-acquired pneumonia assessing etiology and severity, but it does not specify whether M. pneumoniae was tested or whether clinical symptoms/signs data sufficient for 2x2 tables were reported, so it cannot be excluded on title/abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 571,
+  "completion": 83
+ },
+ "decision": "include",
+ "reason": "The title/abstract do not clearly rule out the criteria\u2014it is a prospective 4-year study of children with community-acquired pneumonia assessing etiology and severity, but it does not specify whether M. pneumoniae was tested or whether clinical symptoms/signs data sufficient for 2x2 tables were reported, so it cannot be excluded on title/abstract alone."
+}

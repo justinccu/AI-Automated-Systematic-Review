@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "21897484",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "64440782628b35838dc873b21f97590445da3feb602092643790173677fc6ae1",
+ "abstract_chars": 9902,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:39:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of commercial enteric fever rapid antibody tests (TUBEX, Typhidot) in febrile patients in endemic sub-Saharan African sites, using blood culture as reference standard, which meets the review's population, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 4286,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of commercial enteric fever rapid antibody tests (TUBEX, Typhidot) in febrile patients in endemic sub-Saharan African sites, using blood culture as reference standard, which meets the review's population, index test, and reference standard criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010019",
+ "pmid": "27886530",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be2b7ecea7ba2e193da20651335314b477a23c7c1d5ff58888a55a5083fcb218",
+ "abstract_chars": 1500,
+ "latency_s": 3.47,
+ "timestamp": "2026-11-30T02:45:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a post-hoc analysis comparing anticoagulant drugs (rivaroxaban vs conventional therapy) rather than an RCT comparing outpatient versus inpatient treatment settings for acute PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 668,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a post-hoc analysis comparing anticoagulant drugs (rivaroxaban vs conventional therapy) rather than an RCT comparing outpatient versus inpatient treatment settings for acute PE."
+}

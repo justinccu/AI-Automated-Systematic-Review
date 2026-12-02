@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011602",
+ "pmid": "19403033",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a0e38c7e36537c6138809ed278cb5c10b57eefd1f17c59b23a973cf50ea24fa4",
+ "abstract_chars": 0,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:33:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract available, so the record cannot be ruled out against the criteria (ultrasonography, alcoholic liver disease, liver biopsy reference standard) and must be included for full-text assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 352,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "No abstract available, so the record cannot be ruled out against the criteria (ultrasonography, alcoholic liver disease, liver biopsy reference standard) and must be included for full-text assessment."
+}

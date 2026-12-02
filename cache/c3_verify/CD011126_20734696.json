@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "20734696",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c1401df09c3ff64fa94ea1564b6a766cfbfe3864397ce03bb73a49df5f836da9",
+ "abstract_chars": 1790,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-13T23:05:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses prevalence of polycystic ovaries with transvaginal ultrasonography and biochemical tests, not the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy for focal intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1112,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study assesses prevalence of polycystic ovaries with transvaginal ultrasonography and biochemical tests, not the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy for focal intracavitary lesions."
+}

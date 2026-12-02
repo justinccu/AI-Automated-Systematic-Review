@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "24410617",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f18e7572d16d46bce415d661b333330a51400e031a4a444ea732fa927497cdf2",
+ "abstract_chars": 1032,
+ "latency_s": 5.29,
+ "timestamp": "2026-11-13T23:14:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This narrative review addresses viral pneumonia epidemiology in children, not a primary study evaluating molecular assays against microbial cultures for diagnosing sepsis in neonates, so it fails the participants, index test, and design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This narrative review addresses viral pneumonia epidemiology in children, not a primary study evaluating molecular assays against microbial cultures for diagnosing sepsis in neonates, so it fails the participants, index test, and design criteria."
+}

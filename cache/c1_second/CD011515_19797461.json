@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011515",
+ "pmid": "19797461",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bc4ad1dbce8b51c03d0c5ef1e93bbb53df373977531be8c1b620f4a55fbb02db",
+ "abstract_chars": 410,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:44:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record discusses autoimmune pancreatitis as a mimic of pancreatic cancer and does not report diagnostic accuracy of MRI, PET, PET-CT, or EUS for assessing resectability in pancreatic/periampullary cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 357,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This record discusses autoimmune pancreatitis as a mimic of pancreatic cancer and does not report diagnostic accuracy of MRI, PET, PET-CT, or EUS for assessing resectability in pancreatic/periampullary cancer."
+}

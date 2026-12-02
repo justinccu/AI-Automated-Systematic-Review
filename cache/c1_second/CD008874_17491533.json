@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "17491533",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "86b7aa1cde760c0969e2a1a300b238012114c2215d890e1b22662433e0673fa3",
+ "abstract_chars": 1787,
+ "latency_s": 1.69,
+ "timestamp": "2026-11-30T02:40:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective pilot study of 14 obese patients does not appear to be a diagnostic test accuracy study of the specified airway examination tests against a reference standard in apparently normal adults, and obesity/anatomic challenges suggest a population with possible airway abnormalities.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This retrospective pilot study of 14 obese patients does not appear to be a diagnostic test accuracy study of the specified airway examination tests against a reference standard in apparently normal adults, and obesity/anatomic challenges suggest a population with possible airway abnormalities."
+}

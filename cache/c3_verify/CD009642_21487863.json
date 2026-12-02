@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009642",
+ "pmid": "21487863",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3ec00c490c095043f6e799f7107adbf1859f3f5f5346d3a5c4087dc77e5ac334",
+ "abstract_chars": 2048,
+ "latency_s": 3.53,
+ "timestamp": "2026-11-30T03:10:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is a single intravenous lidocaine injection rather than a continuous infusion started before incision and continued at least until the end of surgery, so it fails the intervention criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 840,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The intervention is a single intravenous lidocaine injection rather than a continuous infusion started before incision and continued at least until the end of surgery, so it fails the intervention criterion."
+}

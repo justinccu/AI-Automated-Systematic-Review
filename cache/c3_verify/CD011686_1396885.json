@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "1396885",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e6a25ebf6188b63873bfd85e7c0f364b1bd6922d0455b9d0b9c833a17f75c8fd",
+ "abstract_chars": 928,
+ "latency_s": 35.58,
+ "timestamp": "2026-11-13T23:08:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes an infant with erythroleukaemia presenting with paraparesis due to an epidural tumour, not pediatric blunt trauma, and does not evaluate the accuracy of NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This case report describes an infant with erythroleukaemia presenting with paraparesis due to an epidural tumour, not pediatric blunt trauma, and does not evaluate the accuracy of NEXUS criteria or Canadian C-spine Rule."
+}

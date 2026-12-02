@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "11275457",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "43a9b9adb86c69040d4fb611bc02bb9c3f336d56ba6ec4d7a8dd497cb255fd00",
+ "abstract_chars": 1514,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:48:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised cohort study of children with ADHD receiving stimulant (methylphenidate) therapy examining seizure risk, which could plausibly meet the review's criteria for non-randomised studies of adverse events.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 727,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised cohort study of children with ADHD receiving stimulant (methylphenidate) therapy examining seizure risk, which could plausibly meet the review's criteria for non-randomised studies of adverse events."
+}

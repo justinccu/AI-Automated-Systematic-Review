@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "21899975",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6ef794e8a2da6bc7300dddadc523493150d67431e255e7657bb98e999a24d141",
+ "abstract_chars": 1125,
+ "latency_s": 66.24,
+ "timestamp": "2026-11-13T23:14:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children (not neonates) with suspected Clostridium difficile infection (not suspected sepsis), and the index tests are evaluated for detecting CDI in stool samples rather than for diagnosing culture-positive bacterial or fungal sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 689,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study population is children (not neonates) with suspected Clostridium difficile infection (not suspected sepsis), and the index tests are evaluated for detecting CDI in stool samples rather than for diagnosing culture-positive bacterial or fungal sepsis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008760",
+ "pmid": "17827950",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e2fb2fbb53a887f8dad646a8bd65d5ab1def9e7b3c554f6f6fbc0166edb71116",
+ "abstract_chars": 1106,
+ "latency_s": 1.53,
+ "timestamp": "2026-11-30T02:40:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract reports that PillCam ESO capsule endoscopy has been used for screening and surveillance of oesophageal varices in patients with cirrhosis, so it may plausibly meet the review's diagnostic accuracy criteria and cannot be ruled out from title/abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 490,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The abstract reports that PillCam ESO capsule endoscopy has been used for screening and surveillance of oesophageal varices in patients with cirrhosis, so it may plausibly meet the review's diagnostic accuracy criteria and cannot be ruled out from title/abstract alone."
+}

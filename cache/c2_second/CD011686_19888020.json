@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "19888020",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d7529e97d0ee5e9f118f7f4b0b62064e45574191bc2e96cc4ef321b6eee06aa",
+ "abstract_chars": 1201,
+ "latency_s": 36.66,
+ "timestamp": "2026-11-13T23:05:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey study of current practices and expert opinions regarding cervical spine clearance protocols, not a diagnostic accuracy study evaluating the NEXUS criteria or Canadian C-spine Rule against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a survey study of current practices and expert opinions regarding cervical spine clearance protocols, not a diagnostic accuracy study evaluating the NEXUS criteria or Canadian C-spine Rule against a reference standard."
+}

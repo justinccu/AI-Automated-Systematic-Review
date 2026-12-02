@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009786",
+ "pmid": "16600779",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ad1d6dbe1ddede52080549f4a42593498a02a3c810308acef126a024b1ad2d0b",
+ "abstract_chars": 1942,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:29:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns gonadoblastoma risk and gonadectomy in Turner syndrome, not the diagnostic accuracy of laparoscopy for determining resectability in advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study concerns gonadoblastoma risk and gonadectomy in Turner syndrome, not the diagnostic accuracy of laparoscopy for determining resectability in advanced ovarian cancer."
+}

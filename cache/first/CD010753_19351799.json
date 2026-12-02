@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "19351799",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abcf1d0ed7a523f4a82092be6ec07322d0b4a41cf5d54a1ba977b5f6cf0ea69c",
+ "abstract_chars": 1438,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:32:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational study of ecstasy effects on sleep/mood, not an RCT of an antidepressant for insomnia in adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 556,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is an observational study of ecstasy effects on sleep/mood, not an RCT of an antidepressant for insomnia in adults."
+}

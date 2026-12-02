@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "12552209",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "037e537f2637723432d89440d3826285632f72241734c44df65217b35a79921b",
+ "abstract_chars": 1655,
+ "latency_s": 0.74,
+ "timestamp": "2026-11-30T02:42:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares two concentrations of intrathecal (spinal) lidocaine, not continuous perioperative intravenous lidocaine infusion versus placebo/no treatment or thoracic epidural analgesia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This trial compares two concentrations of intrathecal (spinal) lidocaine, not continuous perioperative intravenous lidocaine infusion versus placebo/no treatment or thoracic epidural analgesia."
+}

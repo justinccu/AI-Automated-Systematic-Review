@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "22679539",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "58904b6efb16b1eb9d3321085ea0e184f36d6b9c271c494cac8e5f76281db600",
+ "abstract_chars": 1785,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-30T02:42:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This randomized controlled trial compares continuous perioperative IV lidocaine infusion started before incision and continued to skin closure versus no treatment in adults undergoing surgery, meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "This randomized controlled trial compares continuous perioperative IV lidocaine infusion started before incision and continued to skin closure versus no treatment in adults undergoing surgery, meeting the review's selection criteria."
+}

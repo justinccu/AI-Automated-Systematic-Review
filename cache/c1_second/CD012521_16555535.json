@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012521",
+ "pmid": "16555535",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "30a0e198d859c77ea8cfe95904f5c06f0b424a10163ecf88ffb5ab8417697057",
+ "abstract_chars": 910,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:49:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional observational study of social networks, not an RCT or non-randomised intervention using social networking sites to promote contraception.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 480,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional observational study of social networks, not an RCT or non-randomised intervention using social networking sites to promote contraception."
+}

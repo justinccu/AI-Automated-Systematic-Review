@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "7738761",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "65ec028028770f02a70fd9cbb56b406564e4509d88b791d6c71ce14e519affee",
+ "abstract_chars": 1671,
+ "latency_s": 2.98,
+ "timestamp": "2026-11-13T23:17:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The population (pediatric pancreatic trauma patients) and index test (ERCP) do not match the review criteria of amylase in drain fluid after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The population (pediatric pancreatic trauma patients) and index test (ERCP) do not match the review criteria of amylase in drain fluid after pancreatic resection."
+}

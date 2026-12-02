@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "6782721",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1fd81de4c8ff2bd54094c59f349c7da615990ae8abb88c0d42644bb5e46fafad",
+ "abstract_chars": 0,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:39:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a study of bone marrow culture in chronic salmonellosis, which does not concern diagnostic accuracy of rapid diagnostic tests for acute enteric fever.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 277,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a study of bone marrow culture in chronic salmonellosis, which does not concern diagnostic accuracy of rapid diagnostic tests for acute enteric fever."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012233",
+ "pmid": "16035679",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "76ab476b61cb3983deb9d50ba83bb896495ef3b53a7e921f1c0d333cc7122a11",
+ "abstract_chars": 1606,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:15:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report and literature review of heterotopic gastric mucosa without reporting diagnostic accuracy data (true/false positives and negatives) for TAUS or EUS against the specified reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 671,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a case report and literature review of heterotopic gastric mucosa without reporting diagnostic accuracy data (true/false positives and negatives) for TAUS or EUS against the specified reference standard."
+}

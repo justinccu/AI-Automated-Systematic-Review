@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008122",
+ "pmid": "12965937",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dd05663c812f89a31dd25bb77b1a16018e6722c79fd6302262aaeaadf0846f01",
+ "abstract_chars": 341,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:14:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a serology/immunology study of antibody recognition of MSP-2 variants, not a diagnostic accuracy study comparing an RDT with microscopy or PCR in symptomatic patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 340,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a serology/immunology study of antibody recognition of MSP-2 variants, not a diagnostic accuracy study comparing an RDT with microscopy or PCR in symptomatic patients."
+}

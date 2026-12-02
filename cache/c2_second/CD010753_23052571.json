@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010753",
+ "pmid": "23052571",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6c223b826c233f8fb464844da7e6586997806d795cceb31cb79381ee04f68bc5",
+ "abstract_chars": 1660,
+ "latency_s": 3.99,
+ "timestamp": "2026-11-30T02:52:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of healthy subjects, not adults with a primary diagnosis of insomnia as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 649,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of healthy subjects, not adults with a primary diagnosis of insomnia as required by the selection criteria."
+}

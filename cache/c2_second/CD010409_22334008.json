@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "22334008",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dae0509f1d2824e82d52fb6cd94e15eff5c79791aad5d84cf5212560125c2f49",
+ "abstract_chars": 0,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-13T22:56:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns lung cancer lymph node mapping from a radiation oncology perspective, not sentinel node assessment for groin lymph node involvement in vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 322,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The record concerns lung cancer lymph node mapping from a radiation oncology perspective, not sentinel node assessment for groin lymph node involvement in vulval cancer."
+}

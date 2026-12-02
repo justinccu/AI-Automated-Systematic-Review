@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "25745091",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2a9e59d22a11347444df36ec51c35ae3c5f206e1d16d85e1ba936e66adefe320",
+ "abstract_chars": 2140,
+ "latency_s": 5.0,
+ "timestamp": "2026-11-13T23:14:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates image analysis methods for tracking longitudinal amyloid changes and treatment effects rather than assessing the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 874,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates image analysis methods for tracking longitudinal amyloid changes and treatment effects rather than assessing the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia."
+}

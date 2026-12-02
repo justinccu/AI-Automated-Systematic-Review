@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "16721859",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b7927dd1e458f43c5daba2e80914ddc8f803a8e85f96fbd1d91946d6e59cc991",
+ "abstract_chars": 902,
+ "latency_s": 2.93,
+ "timestamp": "2026-11-13T23:12:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates CMV DNA detection for congenital CMV infection rather than molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it clearly falls outside the review's target condition and index test scope.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 552,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates CMV DNA detection for congenital CMV infection rather than molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it clearly falls outside the review's target condition and index test scope."
+}

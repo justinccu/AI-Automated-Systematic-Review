@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD005139",
+ "pmid": "26778329",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e73d1df329e7fbd68aa8501d0a5b17e5e8a93802f8adc7768d87a5119dbba745",
+ "abstract_chars": 2173,
+ "latency_s": 3.92,
+ "timestamp": "2026-11-30T03:09:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective cohort analysis within the CATT trial examining CME as a prognostic marker rather than an RCT comparing anti-VEGF agents versus each other or control, so it fails the selection criterion requiring randomized controlled trials.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1226,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective cohort analysis within the CATT trial examining CME as a prognostic marker rather than an RCT comparing anti-VEGF agents versus each other or control, so it fails the selection criterion requiring randomized controlled trials."
+}

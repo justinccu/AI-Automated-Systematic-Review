@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012120",
+ "pmid": "12370885",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6480431a38eed5e5fba707726ddf53f87591d2fc29e3907eb901ef0377523c27",
+ "abstract_chars": 1796,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T01:55:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cohort study of an environmental control system, not an RCT/quasi-RCT of physical exercise training in SMA type 3.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a cohort study of an environmental control system, not an RCT/quasi-RCT of physical exercise training in SMA type 3."
+}

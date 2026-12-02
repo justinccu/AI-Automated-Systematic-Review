@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "21986120",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "05f141db8a6c0f3a62d6ce25c3609a75de420ee054a2adf3ce4b9e56749e4a08",
+ "abstract_chars": 1147,
+ "latency_s": 5.32,
+ "timestamp": "2026-11-30T02:41:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serum biomarkers (a blood test), not an imaging modality, and uses healthy controls rather than surgical visualisation as the reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 650,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serum biomarkers (a blood test), not an imaging modality, and uses healthy controls rather than surgical visualisation as the reference standard, so it clearly does not meet the selection criteria."
+}

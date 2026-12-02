@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012347",
+ "pmid": "27624705",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dbd7cf76fb37da406f4690477ee6b373b6d648fb429381106d65e39b1224a422",
+ "abstract_chars": 1869,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-30T02:35:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective observational analysis of measurement responsiveness and MCIDs, not a randomised controlled trial comparing psychological therapy with a control condition.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 777,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective observational analysis of measurement responsiveness and MCIDs, not a randomised controlled trial comparing psychological therapy with a control condition."
+}

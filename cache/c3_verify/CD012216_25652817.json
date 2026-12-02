@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25652817",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "70304eb5446802d36f74863e45bc60bbec11ec200782c84fa13fea4550799af5",
+ "abstract_chars": 1733,
+ "latency_s": 9.52,
+ "timestamp": "2026-11-13T23:19:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study only compares two PET quantification methods for SUVR agreement and does not assess diagnostic accuracy of 18F-florbetapir PET for progression from MCI to Alzheimer's or other dementias against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 867,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study only compares two PET quantification methods for SUVR agreement and does not assess diagnostic accuracy of 18F-florbetapir PET for progression from MCI to Alzheimer's or other dementias against a clinical reference standard."
+}

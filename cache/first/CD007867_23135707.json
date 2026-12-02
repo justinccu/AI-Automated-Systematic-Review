@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007867",
+ "pmid": "23135707",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f66ea99f7d6c283e2a4fcaadddaa190d700496daf0ec8c2f8af6f6db3ef4dc58",
+ "abstract_chars": 1509,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:25:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective before-after cohort study, not a randomized or quasi-randomized controlled trial, and it does not compare prescribed hypocaloric versus standard nutrition support.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 632,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective before-after cohort study, not a randomized or quasi-randomized controlled trial, and it does not compare prescribed hypocaloric versus standard nutrition support."
+}

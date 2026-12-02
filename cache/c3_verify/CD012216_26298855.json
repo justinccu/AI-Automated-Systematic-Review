@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26298855",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b274142561eaf4204f81860a64de44df5f8323f12e7c49fa9107a1863e2a0bc7",
+ "abstract_chars": 1519,
+ "latency_s": 8.9,
+ "timestamp": "2026-11-13T23:20:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a multi-modality machine-learning classifier (MRI, FDG-PET, and florbetapir PET combined) for cross-sectional AD/MCI vs control discrimination rather than the DTA of 18F-florbetapir PET alone for predicting progression from MCI to dementia against a clinical reference standard such as NINCDS-ADRDA or DSM-IV.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 800,
+  "completion": 98
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a multi-modality machine-learning classifier (MRI, FDG-PET, and florbetapir PET combined) for cross-sectional AD/MCI vs control discrimination rather than the DTA of 18F-florbetapir PET alone for predicting progression from MCI to dementia against a clinical reference standard such as NINCDS-ADRDA or DSM-IV."
+}

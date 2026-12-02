@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "15188834",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b7c947e731f82fcefb7b93f76932f1f5d7eeff1e350180916ab84bdb2fe5edc0",
+ "abstract_chars": 1679,
+ "latency_s": 4.2,
+ "timestamp": "2026-11-13T22:41:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ovarian response to ovulation induction using ultrasound and laboratory tests, not the diagnostic accuracy of 2D SIS versus 3D SIS for focal intracavitary lesions with hysteroscopy as reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1013,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ovarian response to ovulation induction using ultrasound and laboratory tests, not the diagnostic accuracy of 2D SIS versus 3D SIS for focal intracavitary lesions with hysteroscopy as reference standard."
+}

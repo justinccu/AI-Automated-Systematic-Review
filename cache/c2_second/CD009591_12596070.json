@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "12596070",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cdbee4ec4547884a8d2225a8e5730aa109ae07f6fedc181b568891578b0be60e",
+ "abstract_chars": 1578,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-30T02:40:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of pulmonary metastases from endometrial stromal sarcoma, not a diagnostic accuracy study of imaging for endometriosis in women suspected of the condition.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of pulmonary metastases from endometrial stromal sarcoma, not a diagnostic accuracy study of imaging for endometriosis in women suspected of the condition."
+}

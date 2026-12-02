@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "2483249",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0e1781d9de68d3c8fd1320f73a4a86434aeee62e74bfad2dccdb02c0888703a4",
+ "abstract_chars": 0,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-13T22:35:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The Widal test is a conventional serological agglutination test, not a commercially available rapid diagnostic test or prototype for enteric fever, and the record concerns standardisation rather than diagnostic accuracy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 276,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The Widal test is a conventional serological agglutination test, not a commercially available rapid diagnostic test or prototype for enteric fever, and the record concerns standardisation rather than diagnostic accuracy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "20075654",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "415eaa9e37f7aeba158d0f86014fbdfac2411302835467dd0aa4a86cf3719332",
+ "abstract_chars": 0,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-30T03:00:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on aripiprazole-induced adverse events after stimulant discontinuation rather than adverse events of methylphenidate treatment itself.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 420,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on aripiprazole-induced adverse events after stimulant discontinuation rather than adverse events of methylphenidate treatment itself."
+}

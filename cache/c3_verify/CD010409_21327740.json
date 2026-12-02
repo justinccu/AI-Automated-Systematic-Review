@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "21327740",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "df2db45b9b7dc1c02707d7166f9f0db28a3bee7c2c1777fe28cb8fca4227bd8d",
+ "abstract_chars": 996,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T22:59:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of penile melanoma in a male patient, not a diagnostic accuracy study of sentinel node assessment in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 589,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of penile melanoma in a male patient, not a diagnostic accuracy study of sentinel node assessment in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

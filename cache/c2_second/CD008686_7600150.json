@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008686",
+ "pmid": "7600150",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "75572e1b85a43c90dac9ff0766ab2370b01953a9838ff94114b0943a937e7f56",
+ "abstract_chars": 1132,
+ "latency_s": 3.48,
+ "timestamp": "2026-11-30T02:32:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical case report of a single patient with a known cervical aneurysmal bone cyst, not a diagnostic accuracy study comparing red flags/history and examination findings against imaging in low-back pain patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 500,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical case report of a single patient with a known cervical aneurysmal bone cyst, not a diagnostic accuracy study comparing red flags/history and examination findings against imaging in low-back pain patients."
+}

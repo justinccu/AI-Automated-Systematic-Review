@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009020",
+ "pmid": "11702350",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1219b6e21cf3bb9f1f08bf192abf4601486d289f7ed2b41d29329a0a7fc7eb36",
+ "abstract_chars": 0,
+ "latency_s": 4.64,
+ "timestamp": "2026-11-30T02:36:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates this is a critically appraised topic on ultrasonography accuracy for rotator cuff tears, which could plausibly meet the inclusion criteria, and without an abstract, there is insufficient information to exclude it.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 360,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The title indicates this is a critically appraised topic on ultrasonography accuracy for rotator cuff tears, which could plausibly meet the inclusion criteria, and without an abstract, there is insufficient information to exclude it."
+}

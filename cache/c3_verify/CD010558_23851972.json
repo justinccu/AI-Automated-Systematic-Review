@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010558",
+ "pmid": "23851972",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5795a7dabe1fdcf2c142072af5805b77d6cfe21e40bafc3c07e7110acdcaeb0f",
+ "abstract_chars": 1670,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-30T02:16:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a mixed-methods study of patient experiences within a trial, not an RCT evaluating the effectiveness of a psychological therapy for treatment-resistant depression.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 752,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a mixed-methods study of patient experiences within a trial, not an RCT evaluating the effectiveness of a psychological therapy for treatment-resistant depression."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "14699594",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "513eacf1a8af6c71e710f6d2def4c1eb5447dc51aaed88e31a6390af1f098d58",
+ "abstract_chars": 1613,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:42:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates plasmapheresis for hyperlipidemic pancreatitis and does not assess amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 649,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates plasmapheresis for hyperlipidemic pancreatitis and does not assess amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

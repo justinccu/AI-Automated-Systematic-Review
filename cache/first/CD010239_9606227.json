@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010239",
+ "pmid": "9606227",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0cb242ba8388225327fae9aa74f310d9c665dad53edcb527067933b55930411a",
+ "abstract_chars": 3346,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:31:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares surfactant prophylaxis strategies (immediate bolus vs postventilatory aliquot), not lower versus higher initial oxygen concentrations titrated to target saturations during resuscitation.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 893,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This trial compares surfactant prophylaxis strategies (immediate bolus vs postventilatory aliquot), not lower versus higher initial oxygen concentrations titrated to target saturations during resuscitation."
+}

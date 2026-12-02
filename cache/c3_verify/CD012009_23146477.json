@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "23146477",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3fb7f8b19cb40a89f83769096c44b040b7b582ab6fca8fdd7dc1bebd50aefe75",
+ "abstract_chars": 1898,
+ "latency_s": 3.16,
+ "timestamp": "2026-11-13T23:16:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates blood (serum) amylase for diagnosing vascular graft thrombosis after pancreas transplantation, whereas the review requires drain fluid amylase for diagnosing pancreatic leak after pancreatic resection, so it clearly fails the index test, target condition, and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 830,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates blood (serum) amylase for diagnosing vascular graft thrombosis after pancreas transplantation, whereas the review requires drain fluid amylase for diagnosing pancreatic leak after pancreatic resection, so it clearly fails the index test, target condition, and population criteria."
+}

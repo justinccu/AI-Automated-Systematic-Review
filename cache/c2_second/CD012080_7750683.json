@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012080",
+ "pmid": "7750683",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1a56b7007267b3e792a5ef5738fd63ed55b3df680482982cd19a7da4b796ae4b",
+ "abstract_chars": 1379,
+ "latency_s": 6.27,
+ "timestamp": "2026-11-30T03:02:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This diagnostic accuracy study evaluates the 13C-urea breath test (index test) against histopathological examination with standard and Giemsa staining (reference standard) in 95 patients suspected of H. pylori infection, directly meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "This diagnostic accuracy study evaluates the 13C-urea breath test (index test) against histopathological examination with standard and Giemsa staining (reference standard) in 95 patients suspected of H. pylori infection, directly meeting the selection criteria."
+}

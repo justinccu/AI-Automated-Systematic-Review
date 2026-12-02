@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "23146477",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bebde4c21dfcae446831d141f2109d97d148ffeb8fea11251880d6eda0d36cc9",
+ "abstract_chars": 1898,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-13T22:38:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates blood amylase for vascular graft thrombosis in pancreas transplantation, not drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 696,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates blood amylase for vascular graft thrombosis in pancreas transplantation, not drain fluid amylase for pancreatic leak after pancreatic resection."
+}

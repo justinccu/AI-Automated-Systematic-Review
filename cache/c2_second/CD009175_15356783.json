@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "15356783",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "89ce1eb3542fc48a842ec13bc507fbfa93720f1630085a220c08f7810a191577",
+ "abstract_chars": 1342,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-13T22:48:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study prospectively recruits children with CAP and confirms M. pneumoniae, but the abstract describes only etiology prevalence and does not report clinical symptoms or signs data sufficient to construct 2x2 diagnostic accuracy tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 611,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study prospectively recruits children with CAP and confirms M. pneumoniae, but the abstract describes only etiology prevalence and does not report clinical symptoms or signs data sufficient to construct 2x2 diagnostic accuracy tables."
+}

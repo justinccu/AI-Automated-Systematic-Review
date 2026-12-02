@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "18379504",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "da7ece75e0c312dabb54e90affedf304dc4d4c3e682eb560421e083bf9abad8c",
+ "abstract_chars": 661,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:37:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates evoked potentials in myofascial pain syndrome patients and does not assess the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for cervical spine injury.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 396,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates evoked potentials in myofascial pain syndrome patients and does not assess the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for cervical spine injury."
+}

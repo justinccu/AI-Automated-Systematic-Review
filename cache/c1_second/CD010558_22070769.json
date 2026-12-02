@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "22070769",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fb550a4e3868c43ea84d8b6a619a5988ce20984768fb5d93b7756eb6898f9e38",
+ "abstract_chars": 1952,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:15:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pilot/feasibility study of acupuncture versus counseling and usual GP care, not an RCT of psychological therapy for treatment-resistant depression meeting the review's inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 702,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a pilot/feasibility study of acupuncture versus counseling and usual GP care, not an RCT of psychological therapy for treatment-resistant depression meeting the review's inclusion criteria."
+}

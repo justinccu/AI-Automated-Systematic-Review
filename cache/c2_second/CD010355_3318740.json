@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010355",
+ "pmid": "3318740",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "857f050aef94490e9259a6a0ba8f1bd2555e8cc0a5ef70a8a5a8e6d8c5fed588",
+ "abstract_chars": 797,
+ "latency_s": 8.39,
+ "timestamp": "2026-11-30T02:48:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares intraoperative ventilation techniques (conventional one-lung ventilation vs high-frequency jet ventilation) during thoracic surgery rather than non-invasive positive pressure ventilation in the immediate postoperative period after pulmonary resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 433,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This trial compares intraoperative ventilation techniques (conventional one-lung ventilation vs high-frequency jet ventilation) during thoracic surgery rather than non-invasive positive pressure ventilation in the immediate postoperative period after pulmonary resection."
+}

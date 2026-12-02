@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "893293",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8c8fd3c25b50d5fe2ce6cc570093082af49ca4a7f7d86f294e43c567f402f0ba",
+ "abstract_chars": 1274,
+ "latency_s": 4.86,
+ "timestamp": "2026-11-13T23:11:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates respiratory reflexes in adult cervical cord-injured patients and does not evaluate the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma, clearly failing the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 601,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study investigates respiratory reflexes in adult cervical cord-injured patients and does not evaluate the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma, clearly failing the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "14571810",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b5cd729b13640e62b335c6e8c6c8ce6e7aad300fa090600cbb51ed6bec3360bd",
+ "abstract_chars": 1373,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:38:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates amylase in drainage fluid for diagnosing pancreatic anastomotic leak after pancreaticoduodenectomy, which could plausibly meet the review's criteria, and the abstract does not specify timing or design details sufficient to exclude it.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 533,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The study evaluates amylase in drainage fluid for diagnosing pancreatic anastomotic leak after pancreaticoduodenectomy, which could plausibly meet the review's criteria, and the abstract does not specify timing or design details sufficient to exclude it."
+}

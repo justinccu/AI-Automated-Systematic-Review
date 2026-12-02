@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012567",
+ "pmid": "8265466",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6cc7402196b1862ebf6d8f4ad8a40f9d61b5f24598bb31093f6b0fd8286a5f86",
+ "abstract_chars": 646,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:36:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pediatric case report of a benign ovarian mucous cystadenoma, not a diagnostic accuracy study of PET/CT or MRI for resectability in advanced epithelial ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 431,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a pediatric case report of a benign ovarian mucous cystadenoma, not a diagnostic accuracy study of PET/CT or MRI for resectability in advanced epithelial ovarian cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "18786938",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "491fa2ecfd3c1cc0dc46a219dca2becc85a20ec47f36ef47e52871926794cfca",
+ "abstract_chars": 1928,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:45:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a RADT (Becton-Dickinson Link 2 Strep A) against throat culture in children with pharyngitis seen in private offices and a pediatric outpatient clinic, matching the review's population, test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 698,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study evaluates a RADT (Becton-Dickinson Link 2 Strep A) against throat culture in children with pharyngitis seen in private offices and a pediatric outpatient clinic, matching the review's population, test, and reference standard criteria."
+}

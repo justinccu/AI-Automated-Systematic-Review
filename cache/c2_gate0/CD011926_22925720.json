@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011926",
+ "pmid": "22925720",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "76cf7017934bf1d12045b59c6f40a483d5346a3c97f3f1be83fa1e78c2586c85",
+ "abstract_chars": 1581,
+ "latency_s": 4.3,
+ "timestamp": "2026-11-30T01:55:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates rapid antibody tests for HIV infection in infants and children, not molecular assays for diagnosing bacterial or fungal sepsis in neonates.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 635,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates rapid antibody tests for HIV infection in infants and children, not molecular assays for diagnosing bacterial or fungal sepsis in neonates."
+}

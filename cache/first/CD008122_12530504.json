@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008122",
+ "pmid": "12530504",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f1d19eb3914d054276d68752ce879285279c5dd840ee997c52d079ff272e538c",
+ "abstract_chars": 1430,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:14:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates acridine orange fluorescence microscopy as an alternative to Giemsa staining, not a rapid diagnostic test, so it does not address the review's intervention of RDTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates acridine orange fluorescence microscopy as an alternative to Giemsa staining, not a rapid diagnostic test, so it does not address the review's intervention of RDTs."
+}

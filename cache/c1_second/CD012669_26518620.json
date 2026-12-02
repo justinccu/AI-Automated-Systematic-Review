@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012669",
+ "pmid": "26518620",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "658220099d53bed972917b0143180ad44453ca166a4451f9168c64b7725b99f1",
+ "abstract_chars": 2415,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:50:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report, not a prospective or retrospective diagnostic cohort study providing 2x2 diagnostic accuracy data, so it fails the eligibility criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 794,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report, not a prospective or retrospective diagnostic cohort study providing 2x2 diagnostic accuracy data, so it fails the eligibility criteria."
+}

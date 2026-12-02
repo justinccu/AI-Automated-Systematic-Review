@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012233",
+ "pmid": "26260756",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "280e32cb95c57a1cf4d003f09e1ed06a7c11e17f4efcb9063331d87ff02738d0",
+ "abstract_chars": 1249,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:15:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines visceral obesity as a risk factor for gallbladder polyps and does not report diagnostic accuracy data (true/false positives and negatives) for TAUS or EUS, so it fails the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 705,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study examines visceral obesity as a risk factor for gallbladder polyps and does not report diagnostic accuracy data (true/false positives and negatives) for TAUS or EUS, so it fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010355",
+ "pmid": "19325478",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5f8dc963c472407c1450b74e544acadd5ef8650bbe19c888969ac182da967e91",
+ "abstract_chars": 1913,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:44:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention compared is high-frequency percussive ventilation versus CPAP during surgery, not non-invasive positive pressure ventilation in the immediate postoperative period after pulmonary resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The intervention compared is high-frequency percussive ventilation versus CPAP during surgery, not non-invasive positive pressure ventilation in the immediate postoperative period after pulmonary resection."
+}

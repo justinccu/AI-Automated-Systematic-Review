@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009020",
+ "pmid": "2045394",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c1c4d349d813cd05b55028e3ae93fb6b9601ebef4f0b43ea601bba40ad6bb424",
+ "abstract_chars": 707,
+ "latency_s": 4.68,
+ "timestamp": "2026-11-30T03:10:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates ultrasonography (an index test) against intraoperative findings (the reference standard) in patients with suspected rotator cuff lesions, meeting the selection criteria; the other screener erred because the presence of arthrography as an additional comparator does not disqualify the US data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 575,
+  "completion": 81
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates ultrasonography (an index test) against intraoperative findings (the reference standard) in patients with suspected rotator cuff lesions, meeting the selection criteria; the other screener erred because the presence of arthrography as an additional comparator does not disqualify the US data."
+}

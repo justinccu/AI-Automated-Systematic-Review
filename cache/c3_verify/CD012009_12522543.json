@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "12522543",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "442c0fc0cd6e27b06b1da3546e0b4e3ab158acf8aace7fc06b48733b3b295ce4",
+ "abstract_chars": 1728,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-13T23:15:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a pancreatic retention cyst treated with pancreaticojejunostomy, not a diagnostic accuracy study of amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a pancreatic retention cyst treated with pancreaticojejunostomy, not a diagnostic accuracy study of amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

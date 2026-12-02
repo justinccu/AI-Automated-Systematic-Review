@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008122",
+ "pmid": "11125340",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b834f652bea42e56cf30029b646104afb9c6c21f9d190a16ca83ccf0d2c20a5b",
+ "abstract_chars": 1145,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:14:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns epidemic typhus, not rapid diagnostic tests for P. falciparum malaria, so it clearly does not meet the review's population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 484,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The record concerns epidemic typhus, not rapid diagnostic tests for P. falciparum malaria, so it clearly does not meet the review's population and target condition criteria."
+}

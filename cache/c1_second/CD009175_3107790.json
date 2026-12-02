@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "3107790",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c59541e430c38ae8639934df67e31d4f0ca3b3f3b7415ee6ab5be69220904602",
+ "abstract_chars": 715,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:40:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an outbreak surveillance study of acute respiratory tract infections in a rural village, not a prospective consecutive study of children with community-acquired pneumonia reporting symptom/sign accuracy data for 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 435,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is an outbreak surveillance study of acute respiratory tract infections in a rural village, not a prospective consecutive study of children with community-acquired pneumonia reporting symptom/sign accuracy data for 2x2 tables."
+}

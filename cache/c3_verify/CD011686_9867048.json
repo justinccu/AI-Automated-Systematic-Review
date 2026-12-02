@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "9867048",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "88b5c759be1a5fa5a50aaf86fbd44a0afe8e8d13f9def3c6630d827e94211fdf",
+ "abstract_chars": 1534,
+ "latency_s": 3.0,
+ "timestamp": "2026-11-13T23:11:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses interrater agreement for a local EMS clearance protocol rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and the population is predominantly adults.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 711,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study assesses interrater agreement for a local EMS clearance protocol rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and the population is predominantly adults."
+}

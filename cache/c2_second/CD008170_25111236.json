@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008170",
+ "pmid": "25111236",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b3dcda06c941414005b82640c84ce5c0bcf4d6c0c6c38789b94f16321d5978bb",
+ "abstract_chars": 2210,
+ "latency_s": 3.69,
+ "timestamp": "2026-11-30T02:31:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional analysis of liver involvement in ADPKD patients, not a randomized controlled trial comparing first-line RAS inhibitors with other antihypertensive drug classes for hypertension outcomes.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional analysis of liver involvement in ADPKD patients, not a randomized controlled trial comparing first-line RAS inhibitors with other antihypertensive drug classes for hypertension outcomes."
+}

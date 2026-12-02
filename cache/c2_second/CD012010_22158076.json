@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012010",
+ "pmid": "22158076",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "949959c8c4d2ec09831f7cf11946c0bc361f47b843331e0ccd71efd559ab9afa",
+ "abstract_chars": 1488,
+ "latency_s": 4.74,
+ "timestamp": "2026-11-30T02:58:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal mechanistic study of cyclosporin effects on rat pancreatic zymogen granules, not a diagnostic test accuracy study of serum/urinary biomarkers in humans with suspected acute pancreatitis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 767,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is an animal mechanistic study of cyclosporin effects on rat pancreatic zymogen granules, not a diagnostic test accuracy study of serum/urinary biomarkers in humans with suspected acute pancreatitis."
+}

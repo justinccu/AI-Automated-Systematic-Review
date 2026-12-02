@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009263",
+ "pmid": "21932116",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fe4df65bf9e46bb9e5334a5e5b0e21c2d9386a94d8949df74c19ac27b72067cb",
+ "abstract_chars": 1879,
+ "latency_s": 4.55,
+ "timestamp": "2026-11-30T03:10:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates 123I-MIBG scintigraphy against a reference standard in children with neuroblastoma at diagnosis or relapse, which is one of the index tests in the selection criteria, so it plausibly meets the inclusion criteria even though the comparator is 18F-dopa rather than 18F-FDG-PET.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1193,
+  "completion": 87
+ },
+ "decision": "include",
+ "reason": "The study evaluates 123I-MIBG scintigraphy against a reference standard in children with neuroblastoma at diagnosis or relapse, which is one of the index tests in the selection criteria, so it plausibly meets the inclusion criteria even though the comparator is 18F-dopa rather than 18F-FDG-PET."
+}

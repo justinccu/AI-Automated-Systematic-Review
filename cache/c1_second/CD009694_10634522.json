@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009694",
+ "pmid": "10634522",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8e52d40b06ba4995d056af558dfcdca270b6a8222046802a875ef86a9a38ea96",
+ "abstract_chars": 2109,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:42:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates Tc-99m HMPAO scintigraphy, not CT angiography, as the index test for brain death confirmation.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 672,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates Tc-99m HMPAO scintigraphy, not CT angiography, as the index test for brain death confirmation."
+}

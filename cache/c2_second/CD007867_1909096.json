@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007867",
+ "pmid": "1909096",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "28010cfd562b474105a3900662c09c962872b0cbb51c55b788354ea299b9e240",
+ "abstract_chars": 1696,
+ "latency_s": 4.24,
+ "timestamp": "2026-11-30T02:28:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record reviews stress-bleeding prophylaxis and gastric pH effects on pulmonary infections, not a trial comparing hypocaloric versus standard nutrition support in critically ill adults.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This record reviews stress-bleeding prophylaxis and gastric pH effects on pulmonary infections, not a trial comparing hypocaloric versus standard nutrition support in critically ill adults."
+}

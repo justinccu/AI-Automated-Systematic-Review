@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "16995454",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0bb45307e9397ebde2475e929eca9d782b1bd2e735af3f5251bc50b12ca889f4",
+ "abstract_chars": 1327,
+ "latency_s": 4.5,
+ "timestamp": "2026-11-30T02:53:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is immunoscintigraphy (radiolabeled antibody imaging), not blood CEA levels, so it does not evaluate the diagnostic accuracy of CEA as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 649,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The index test is immunoscintigraphy (radiolabeled antibody imaging), not blood CEA levels, so it does not evaluate the diagnostic accuracy of CEA as required by the selection criteria."
+}

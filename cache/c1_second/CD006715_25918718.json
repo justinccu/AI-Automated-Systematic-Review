@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006715",
+ "pmid": "25918718",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e70506c0ec1a6a3e70db01a14d1149f25558d001fe43293e187c7d7dcbaa6867",
+ "abstract_chars": 1358,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:37:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial in adults undergoing cardiac surgery (CABG) comparing thoracic epidural analgesia with intravenous PCA, meeting the population, intervention, comparator, and design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 529,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial in adults undergoing cardiac surgery (CABG) comparing thoracic epidural analgesia with intravenous PCA, meeting the population, intervention, comparator, and design criteria."
+}

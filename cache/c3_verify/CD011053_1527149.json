@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "1527149",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4cb1e65b4b8baecfcf7d40b3186db131f4df1d846857ca794ac183339e44b32d",
+ "abstract_chars": 654,
+ "latency_s": 3.57,
+ "timestamp": "2026-11-13T23:01:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a single case report of thrombophlebitis management in pregnancy that does not involve a consecutive series of patients suspected of pulmonary embolism nor any index test (CTPA, lung scintigraphy, or MRA), so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The record is a single case report of thrombophlebitis management in pregnancy that does not involve a consecutive series of patients suspected of pulmonary embolism nor any index test (CTPA, lung scintigraphy, or MRA), so it clearly fails the selection criteria."
+}

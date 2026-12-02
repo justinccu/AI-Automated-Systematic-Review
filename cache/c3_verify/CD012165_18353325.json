@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012165",
+ "pmid": "18353325",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e54e8f95fe0841de3b647757e2f96f5cc1deb26df98e1990a17fe8c8ae11894b",
+ "abstract_chars": 1381,
+ "latency_s": 3.99,
+ "timestamp": "2026-11-30T03:10:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case-control pathogenesis study comparing biomarker expression between eutopic and ectopic endometria rather than a diagnostic accuracy study evaluating an endometrial biomarker against a surgical reference standard in women suspected of endometriosis, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 78
+ },
+ "decision": "exclude",
+ "reason": "This is a case-control pathogenesis study comparing biomarker expression between eutopic and ectopic endometria rather than a diagnostic accuracy study evaluating an endometrial biomarker against a surgical reference standard in women suspected of endometriosis, so it clearly does not meet the selection criteria."
+}

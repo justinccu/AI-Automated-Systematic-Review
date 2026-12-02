@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "17984104",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d9d673f6e1e44253177308656c0681d84457f569d36211e5bb3b141a6b08be01",
+ "abstract_chars": 2360,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:25:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population has autosomal dominant polycystic kidney disease, a form of secondary hypertension, which the review explicitly excludes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 875,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "The study population has autosomal dominant polycystic kidney disease, a form of secondary hypertension, which the review explicitly excludes."
+}

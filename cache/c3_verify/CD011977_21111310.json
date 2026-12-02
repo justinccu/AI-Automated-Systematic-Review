@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011977",
+ "pmid": "21111310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ab8a8af5ec5c0d33210fbf405579cfc110b147bc423031a2b070c5b4f3d400cf",
+ "abstract_chars": 1672,
+ "latency_s": 3.57,
+ "timestamp": "2026-11-30T03:10:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record explicitly describes a prospective comparative clinical study rather than a randomised controlled trial, so it fails the RCT design criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 723,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The record explicitly describes a prospective comparative clinical study rather than a randomised controlled trial, so it fails the RCT design criterion."
+}

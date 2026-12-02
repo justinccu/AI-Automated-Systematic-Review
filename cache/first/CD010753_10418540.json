@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "10418540",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "171486db7cfeb27e78a1ddacb1300e0d72e2aa2f0c27f3243b4bb626e838ba71",
+ "abstract_chars": 1822,
+ "latency_s": 0.76,
+ "timestamp": "2026-11-30T02:32:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT enrolled women with premenstrual dysphoric disorder, not adults with a primary diagnosis of insomnia, so it does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 659,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This RCT enrolled women with premenstrual dysphoric disorder, not adults with a primary diagnosis of insomnia, so it does not meet the population criterion."
+}

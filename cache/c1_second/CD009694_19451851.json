@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009694",
+ "pmid": "19451851",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e830971f8b2f0599b056eaf1c01464a35eece53de4e6c3a983421a62302e58b4",
+ "abstract_chars": 1985,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:42:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective cohort study of neurologic injury risk factors in pediatric E-CPR patients; it does not evaluate CT angiography as a confirmatory test for brain death against neurological criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 745,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective cohort study of neurologic injury risk factors in pediatric E-CPR patients; it does not evaluate CT angiography as a confirmatory test for brain death against neurological criteria."
+}

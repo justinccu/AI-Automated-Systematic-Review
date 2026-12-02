@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011515",
+ "pmid": "11727051",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "38b1bba0b658d06b80e354f948f1a13fbb2880b55622241df8e8e4c644a8e9dc",
+ "abstract_chars": 1204,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:30:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinicopathologic/incidence study of pediatric solid-cystic papillary pancreatic tumors with no evaluation of imaging modalities (MRI, PET, PET-CT, EUS) against CT for resectability, so it clearly does not meet the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a clinicopathologic/incidence study of pediatric solid-cystic papillary pancreatic tumors with no evaluation of imaging modalities (MRI, PET, PET-CT, EUS) against CT for resectability, so it clearly does not meet the review's diagnostic accuracy criteria."
+}

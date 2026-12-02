@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "8706953",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "654fbce2a1c9dcf5e518b29badf1024a46ca6c5e1ce566fe3fc8d055c1b66656",
+ "abstract_chars": 1345,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:43:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates second trimester (14-18 weeks) maternal serum markers (hCG, AFP) for trisomy 21 detection with karyotyping as reference, plausibly meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 537,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study evaluates second trimester (14-18 weeks) maternal serum markers (hCG, AFP) for trisomy 21 detection with karyotyping as reference, plausibly meeting the review's selection criteria."
+}

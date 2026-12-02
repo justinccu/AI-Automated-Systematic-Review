@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "16053489",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1b978d2937942464f3fe0cd9e48eeabccddedfab3181ee1fd2438c465a13c4ae",
+ "abstract_chars": 523,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:36:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns paraesophageal lymph node metastasis from prostatic adenocarcinoma in esophageal cancer, not sentinel node assessment for groin lymph node involvement in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 373,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns paraesophageal lymph node metastasis from prostatic adenocarcinoma in esophageal cancer, not sentinel node assessment for groin lymph node involvement in vulval cancer."
+}

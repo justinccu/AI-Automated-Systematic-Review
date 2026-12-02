@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009044",
+ "pmid": "24495708",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6c10893da4574ae751c8f4c5d3ee387333aae68667b1b03d4b51fa64e0dac2eb",
+ "abstract_chars": 1463,
+ "latency_s": 3.76,
+ "timestamp": "2026-11-30T02:37:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates neuropsychological tests for cognitive impairment in Parkinson disease patients, not diagnostic tools for autism spectrum disorder in preschool children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 894,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates neuropsychological tests for cognitive impairment in Parkinson disease patients, not diagnostic tools for autism spectrum disorder in preschool children."
+}

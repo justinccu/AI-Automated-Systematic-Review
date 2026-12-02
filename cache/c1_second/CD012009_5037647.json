@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "5037647",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "315d78e7b83ca5a079f366055f4e419f9d5ddb0e3a348fba512a67b2a87fe01b",
+ "abstract_chars": 0,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:42:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns pancreatic injuries from blunt trauma, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 282,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "The record concerns pancreatic injuries from blunt trauma, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

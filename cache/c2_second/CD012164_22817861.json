@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012164",
+ "pmid": "22817861",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e25cf7983ef72f2339f79ba08cc671077d3b3b3317b2cd68b9541f1802dd07dd",
+ "abstract_chars": 2060,
+ "latency_s": 3.21,
+ "timestamp": "2026-11-30T03:03:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns arterial revascularization (endovascular vs open bypass) for diabetic peripheral arterial disease/critical limb ischemia, not SEPS for venous leg ulcers.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 639,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record concerns arterial revascularization (endovascular vs open bypass) for diabetic peripheral arterial disease/critical limb ischemia, not SEPS for venous leg ulcers."
+}

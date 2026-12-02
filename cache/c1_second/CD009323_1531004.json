@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009323",
+ "pmid": "1531004",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fcfbdb13fece4b6fffe2114674c95f17eba532ec39798120c3ca600071a8797f",
+ "abstract_chars": 2537,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:41:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns Zollinger-Ellison syndrome gastrinoma resection and does not evaluate diagnostic laparoscopy as an add-on to CT for assessing resectability in pancreatic or periampullary cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 855,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study concerns Zollinger-Ellison syndrome gastrinoma resection and does not evaluate diagnostic laparoscopy as an add-on to CT for assessing resectability in pancreatic or periampullary cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "23835953",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "31931bc27d13a289bf4304731e1d47420f765f351c645786d9f736e4f44d9b8d",
+ "abstract_chars": 1704,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-30T02:50:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not a randomised placebo-controlled trial of a once-daily LABA/LAMA fixed-dose combination; it is an observational before-after study of add-on tiotropium with formoterol versus formoterol alone, with no placebo arm.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 686,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is not a randomised placebo-controlled trial of a once-daily LABA/LAMA fixed-dose combination; it is an observational before-after study of add-on tiotropium with formoterol versus formoterol alone, with no placebo arm."
+}

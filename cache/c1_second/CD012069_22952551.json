@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "22952551",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1082f8ec9c04eb32bbe8a358e7246a40582f3328df193e0a98da8b55d9a724d4",
+ "abstract_chars": 1212,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:48:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomised double-blind trial comparing melatonin versus placebo (both with methylphenidate) in children with ADHD, so it does not provide a non-randomised methylphenidate study or a methylphenidate group versus another intervention as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 620,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a randomised double-blind trial comparing melatonin versus placebo (both with methylphenidate) in children with ADHD, so it does not provide a non-randomised methylphenidate study or a methylphenidate group versus another intervention as required by the selection criteria."
+}

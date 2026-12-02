@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "17178187",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3559f0ee2b2b5c3886d08047c99d817612cac26a8d970e50df5a8be11a48398b",
+ "abstract_chars": 1295,
+ "latency_s": 2.36,
+ "timestamp": "2026-11-30T02:41:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is preoperative local lidocaine infiltration at the incision site, not a continuous intravenous perioperative lidocaine infusion as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The intervention is preoperative local lidocaine infiltration at the incision site, not a continuous intravenous perioperative lidocaine infusion as required by the selection criteria."
+}

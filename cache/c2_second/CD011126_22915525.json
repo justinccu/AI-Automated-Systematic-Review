@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "22915525",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "29aac622a087ffc96d804469890c1d54f5a671b9311ab4e65cbe3b66c154a7e7",
+ "abstract_chars": 1650,
+ "latency_s": 29.64,
+ "timestamp": "2026-11-13T23:02:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates 3D ultrasound mean gray value for tissue characterization of deep infiltrating endometriosis, not the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 985,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates 3D ultrasound mean gray value for tissue characterization of deep infiltrating endometriosis, not the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "18824817",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6cc179b90b17c820e504c4c0be29885cabfdc870727376ae6caa0fb190f583af",
+ "abstract_chars": 2643,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:37:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a general review of maternal obesity and pregnancy complications, not a diagnostic accuracy study of CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 706,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This record is a general review of maternal obesity and pregnancy complications, not a diagnostic accuracy study of CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy."
+}

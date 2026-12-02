@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "6099589",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "94e9b726ebc14cd4002503e76014df4a47c2839c8a469a1bd139cfe8d0bae1d8",
+ "abstract_chars": 678,
+ "latency_s": 4.13,
+ "timestamp": "2026-11-30T03:01:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT comparing methylphenidate versus placebo and another intervention in children with ADHD, and the selection criteria explicitly include methylphenidate groups from RCTs assessing methylphenidate versus other interventions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 571,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is an RCT comparing methylphenidate versus placebo and another intervention in children with ADHD, and the selection criteria explicitly include methylphenidate groups from RCTs assessing methylphenidate versus other interventions."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011134",
+ "pmid": "1339738",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df01a118d98f6c9f0474f30cdb80be534b079e48b27d86d6adf5e42b089b53e4",
+ "abstract_chars": 1126,
+ "latency_s": 1.69,
+ "timestamp": "2026-11-30T02:46:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract reports CEA sensitivity and specificity for detecting postoperative recurrence/metastases in colorectal cancer patients, suggesting a potentially eligible diagnostic accuracy study, and the title/abstract do not provide enough information to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The abstract reports CEA sensitivity and specificity for detecting postoperative recurrence/metastases in colorectal cancer patients, suggesting a potentially eligible diagnostic accuracy study, and the title/abstract do not provide enough information to rule it out."
+}

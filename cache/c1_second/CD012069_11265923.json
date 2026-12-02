@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "11265923",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e7b4b2136a2c0fb142c2c9aaa8c970ec5b516ea48bbc738befe4dc0ea444b51c",
+ "abstract_chars": 2052,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:48:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a report of an RCT with a methylphenidate treatment arm, and the review explicitly includes methylphenidate groups from RCTs, with no clear indication that the ADHD children were ineligible by age or intellectual capacity.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 745,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "This is a report of an RCT with a methylphenidate treatment arm, and the review explicitly includes methylphenidate groups from RCTs, with no clear indication that the ADHD children were ineligible by age or intellectual capacity."
+}

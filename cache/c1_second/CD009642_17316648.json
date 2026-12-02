@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "17316648",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5e2a43d0b7efbc4e2103a866da81ad4f7ad9c79106b69aea6928dde5ee7f89c0",
+ "abstract_chars": 1609,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:42:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial uses intrauterine topical lidocaine, not continuous perioperative intravenous lidocaine infusion started before incision and continued through surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 699,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This trial uses intrauterine topical lidocaine, not continuous perioperative intravenous lidocaine infusion started before incision and continued through surgery."
+}

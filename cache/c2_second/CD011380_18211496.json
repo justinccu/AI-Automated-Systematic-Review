@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011380",
+ "pmid": "18211496",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5187847b23fae2b53815ceff6c82fe0f6a28e2f27b7a3574bfd7eb2083ced0a2",
+ "abstract_chars": 1758,
+ "latency_s": 4.51,
+ "timestamp": "2026-11-30T02:54:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of atopic dermatitis patients, not infants clinically diagnosed with infantile seborrhoeic dermatitis or cradle cap, so it clearly fails the review's condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of atopic dermatitis patients, not infants clinically diagnosed with infantile seborrhoeic dermatitis or cradle cap, so it clearly fails the review's condition criterion."
+}

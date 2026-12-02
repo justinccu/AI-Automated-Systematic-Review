@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012669",
+ "pmid": "21217482",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "285a6f3a5e69eb194887d301292eec0a27ed6ed0471f9c1c7d5442f7182cf16c",
+ "abstract_chars": 1615,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:36:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates clinical utility of focused echocardiography for guiding fluid/ionotrope therapy in critically ill trauma patients, not the diagnostic accuracy of POCS for detecting thoracoabdominal injuries against a reference standard, and provides no 2x2 diagnostic accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 659,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates clinical utility of focused echocardiography for guiding fluid/ionotrope therapy in critically ill trauma patients, not the diagnostic accuracy of POCS for detecting thoracoabdominal injuries against a reference standard, and provides no 2x2 diagnostic accuracy data."
+}

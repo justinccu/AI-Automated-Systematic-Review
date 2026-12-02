@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23939565",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4dbe6c275b8f372814ef16f932be534dd45ebb1fdc392c341b03e5fbec541f34",
+ "abstract_chars": 1536,
+ "latency_s": 3.8,
+ "timestamp": "2026-11-13T23:06:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of gynecologic procedures that does not report primary diagnostic accuracy data for 2D SIS or 3D SIS against hysteroscopy, so it fails the eligible study design criterion (DTA study, RCT, or prospective cohort evaluating 2D/3D SIS).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 987,
+  "completion": 81
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of gynecologic procedures that does not report primary diagnostic accuracy data for 2D SIS or 3D SIS against hysteroscopy, so it fails the eligible study design criterion (DTA study, RCT, or prospective cohort evaluating 2D/3D SIS)."
+}

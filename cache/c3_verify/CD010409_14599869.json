@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "14599869",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0f579ad5e41b405b9050fffd53f0e4e18d7b1aa5c2a3bf44b8bf3bac459f679c",
+ "abstract_chars": 1823,
+ "latency_s": 29.02,
+ "timestamp": "2026-11-13T22:58:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares IHC staining versus H&E ultrastaging of sentinel lymph nodes without comparing sentinel node assessment against histological examination of complete inguinofemoral lymphadenectomy specimens, so it lacks the required reference standard and cannot provide data for two-by-two tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 838,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study compares IHC staining versus H&E ultrastaging of sentinel lymph nodes without comparing sentinel node assessment against histological examination of complete inguinofemoral lymphadenectomy specimens, so it lacks the required reference standard and cannot provide data for two-by-two tables."
+}

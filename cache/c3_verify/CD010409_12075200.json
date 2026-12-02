@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "12075200",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8f4adf5f78f7a1043ab2baa8d60825c7eb6112d1fc7ebeb2dd2e3c5d896a89f9",
+ "abstract_chars": 1081,
+ "latency_s": 2.38,
+ "timestamp": "2026-11-13T22:57:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates cutting needle biopsy of head and neck lesions, which does not meet the population criterion of women with vulval cancer nor the index test criterion of sentinel node assessment with traceable agents.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates cutting needle biopsy of head and neck lesions, which does not meet the population criterion of women with vulval cancer nor the index test criterion of sentinel node assessment with traceable agents."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "890114",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1b4dd22d2e65345d249ea86447c79259634aaa3c0eca15045b14ef15bcf6e1fc",
+ "abstract_chars": 0,
+ "latency_s": 6.21,
+ "timestamp": "2026-11-13T23:07:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not involve pediatric blunt trauma, cervical spine injury, or the NEXUS/Canadian C-spine Rule triage tools, so it clearly falls outside the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 281,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record does not involve pediatric blunt trauma, cervical spine injury, or the NEXUS/Canadian C-spine Rule triage tools, so it clearly falls outside the selection criteria."
+}

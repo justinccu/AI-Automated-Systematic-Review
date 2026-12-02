@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011140",
+ "pmid": "15183782",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d2b648753f675ffba98a03111c529cd23820859add538a23570385e1409097c7",
+ "abstract_chars": 1448,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T01:55:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-arm, open-label phase I trial without a no-IMT comparison group, so it does not meet the criterion for randomized or quasi-randomized controlled trials comparing IMT versus no IMT.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a single-arm, open-label phase I trial without a no-IMT comparison group, so it does not meet the criterion for randomized or quasi-randomized controlled trials comparing IMT versus no IMT."
+}

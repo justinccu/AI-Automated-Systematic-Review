@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009020",
+ "pmid": "1489465",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "016fab46df8eac2214fb7adca88831cc109d1103b24d91dc3a47e6e9fdd825ea",
+ "abstract_chars": 0,
+ "latency_s": 3.8,
+ "timestamp": "2026-11-30T02:36:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a study of MR arthrography of the shoulder, which could plausibly assess rotator cuff tears against a surgical reference standard, and with no abstract available there is insufficient information to rule it out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 350,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The title indicates a study of MR arthrography of the shoulder, which could plausibly assess rotator cuff tears against a surgical reference standard, and with no abstract available there is insufficient information to rule it out."
+}

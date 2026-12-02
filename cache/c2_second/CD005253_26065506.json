@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005253",
+ "pmid": "26065506",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "765aca9935e999c64a711aa9533458b4695dad48d0f4f437ad1d63030826ca23",
+ "abstract_chars": 1833,
+ "latency_s": 3.39,
+ "timestamp": "2026-11-30T02:26:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial evaluates topical povidone-iodine eye prophylaxis for ophthalmia neonatorum, not enteral or parenteral iodine supplementation in preterm infants as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 726,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The trial evaluates topical povidone-iodine eye prophylaxis for ophthalmia neonatorum, not enteral or parenteral iodine supplementation in preterm infants as required by the selection criteria."
+}

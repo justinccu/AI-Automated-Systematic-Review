@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "15926163",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f2a1bb548d2f4abf9dc9c7d3fa4a19ec279c1fbe25354f37c98f5f7a9cc4e182",
+ "abstract_chars": 588,
+ "latency_s": 24.15,
+ "timestamp": "2026-11-13T22:58:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report of a pediatric follicular dendritic cell tumour does not involve vulval cancer, sentinel node assessment with traceable agents, or comparison with inguinofemoral lymphadenectomy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 508,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This case report of a pediatric follicular dendritic cell tumour does not involve vulval cancer, sentinel node assessment with traceable agents, or comparison with inguinofemoral lymphadenectomy, so it clearly fails the selection criteria."
+}

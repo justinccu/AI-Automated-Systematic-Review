@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "24144458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fb02471bd402156c0e70276f90bcf846f3d07cfaf6ab8189525b90540538bafc",
+ "abstract_chars": 1193,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-13T22:46:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is abdominal ultrasound, which is not a commercially available rapid diagnostic test (RDT) or prototype for detecting Salmonella Typhi or Paratyphi A as specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The index test is abdominal ultrasound, which is not a commercially available rapid diagnostic test (RDT) or prototype for detecting Salmonella Typhi or Paratyphi A as specified in the selection criteria."
+}

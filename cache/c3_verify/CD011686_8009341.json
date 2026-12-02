@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "8009341",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1b73fac190c3dc1ee390f70bec0e578ce311041ed5a03a11990c2ca47364d238",
+ "abstract_chars": 0,
+ "latency_s": 18.85,
+ "timestamp": "2026-11-13T23:11:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a lumbar (not cervical) spine fracture, so it cannot evaluate the accuracy of NEXUS or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 346,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a lumbar (not cervical) spine fracture, so it cannot evaluate the accuracy of NEXUS or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients."
+}

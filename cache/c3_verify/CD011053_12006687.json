@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "12006687",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "380f0bd8604c1e18d85333067ec1283a1c1b77d8d6f977ee17b069c020db060f",
+ "abstract_chars": 1385,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T23:01:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a general review of MR imaging in obstetrics and does not address diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients suspected of PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 629,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record is a general review of MR imaging in obstetrics and does not address diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients suspected of PE."
+}

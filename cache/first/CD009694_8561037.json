@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009694",
+ "pmid": "8561037",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "55a4509dcba068e7b89caa163140c07358206c2262d487c69471460f83d55f23",
+ "abstract_chars": 1113,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:29:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prognostic study of head-injured patients with GCS 3 that does not evaluate CT angiography against neurological brain death criteria, so it does not meet the selection criteria comparing CT angiography with the diagnosis of brain death.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 496,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a prognostic study of head-injured patients with GCS 3 that does not evaluate CT angiography against neurological brain death criteria, so it does not meet the selection criteria comparing CT angiography with the diagnosis of brain death."
+}

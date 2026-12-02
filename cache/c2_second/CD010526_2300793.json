@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010526",
+ "pmid": "2300793",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "579c344bbf20cca53dccd80d42dc2d7c8bd8f153eb16fe87a89e99c72f84cdc6",
+ "abstract_chars": 977,
+ "latency_s": 5.28,
+ "timestamp": "2026-11-30T02:50:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates Class V restorations, which are not the target of the review that focuses on Class I and Class II restorations.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 495,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates Class V restorations, which are not the target of the review that focuses on Class I and Class II restorations."
+}

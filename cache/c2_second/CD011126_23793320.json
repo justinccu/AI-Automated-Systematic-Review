@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "23793320",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "853a20c26c1d9a199dd810552f5e92f7ee2ed9259d7bba17a332e0b12a87383f",
+ "abstract_chars": 0,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-13T23:02:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of a rare ovarian M\u00fcllerian adenosarcoma and does not concern the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 620,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of a rare ovarian M\u00fcllerian adenosarcoma and does not concern the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010023",
+ "pmid": "15923890",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "efe37bf753a0854c42703edfc0fc72be5c3bda9d108675c33b47c11574f6b6ca",
+ "abstract_chars": 0,
+ "latency_s": 0.77,
+ "timestamp": "2026-11-30T02:30:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns preoperative imaging in posttraumatic late carpal tunnel syndrome, not diagnostic accuracy of CT, MRI, or bone scintigraphy for suspected scaphoid fractures with negative radiographs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 307,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The title concerns preoperative imaging in posttraumatic late carpal tunnel syndrome, not diagnostic accuracy of CT, MRI, or bone scintigraphy for suspected scaphoid fractures with negative radiographs."
+}

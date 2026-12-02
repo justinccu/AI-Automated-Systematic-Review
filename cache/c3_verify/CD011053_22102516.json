@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "22102516",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a55f748ebfef8b15b6a40fac8d19d8a5b5a85faecc6526748db0392c8744551e",
+ "abstract_chars": 1916,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T23:02:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses uterine artery Doppler for predicting pre-eclampsia, which is neither an eligible index test (CTPA, lung scintigraphy, or MRA) nor the target condition (pulmonary embolism) required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 861,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study assesses uterine artery Doppler for predicting pre-eclampsia, which is neither an eligible index test (CTPA, lung scintigraphy, or MRA) nor the target condition (pulmonary embolism) required by the selection criteria."
+}

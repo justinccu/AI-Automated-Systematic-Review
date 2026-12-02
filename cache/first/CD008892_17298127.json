@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "17298127",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8adc4f5569c2ce946ee552fbfd8fa8336ca978ae7574e0cedb0f41d20722c1ca",
+ "abstract_chars": 1895,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:35:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the Widal agglutination test, which is not a rapid diagnostic test for enteric fever, so it clearly does not meet the review's intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 663,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the Widal agglutination test, which is not a rapid diagnostic test for enteric fever, so it clearly does not meet the review's intervention criterion."
+}

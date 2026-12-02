@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "3415169",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "58f4836a27c0d2c3ca724e42038b0b5b1f6ff261c5005c0c22975843a56df03b",
+ "abstract_chars": 1155,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T23:17:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates outcomes of pancreatic sphincteroplasty and does not assess the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 637,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates outcomes of pancreatic sphincteroplasty and does not assess the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

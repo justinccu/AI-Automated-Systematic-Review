@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "26303135",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "492f6284c418847c1aa319fed7936ee6e72d7830a9e1625b151ea3c26cd5c97a",
+ "abstract_chars": 1482,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-30T02:15:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT is a home-visiting parenting intervention for infant cognitive development, not a psychological therapy for adults with treatment-resistant unipolar depression, so it clearly does not meet the population or intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 662,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This RCT is a home-visiting parenting intervention for infant cognitive development, not a psychological therapy for adults with treatment-resistant unipolar depression, so it clearly does not meet the population or intervention criteria."
+}

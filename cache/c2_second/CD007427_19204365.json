@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007427",
+ "pmid": "19204365",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "feaefd1f93394fbeb562916bcc9037094d493d943cb1afa7ce9040128ec036ba",
+ "abstract_chars": 1650,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-30T02:28:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial comparing surgical repair techniques, not a diagnostic test accuracy study comparing physical index tests against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial comparing surgical repair techniques, not a diagnostic test accuracy study comparing physical index tests against a reference standard."
+}

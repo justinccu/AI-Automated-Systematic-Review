@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "24711932",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f872403cf00886d422e18112992ec7588a968364dc08f9a53841c68e5a7efac8",
+ "abstract_chars": 525,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:48:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report/series of a child under 20 with ADHD receiving methylphenidate, a non-randomised design explicitly included, and the abstract provides insufficient information to rule out other criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 490,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This is a patient report/series of a child under 20 with ADHD receiving methylphenidate, a non-randomised design explicitly included, and the abstract provides insufficient information to rule out other criteria."
+}

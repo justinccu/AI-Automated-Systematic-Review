@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "11222171",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3314e5e67a8b232288c78765156d130b0ffe2c74b72a8e1ef1c7b1838d642081",
+ "abstract_chars": 1422,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-13T22:39:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population appears to be adults/general outpatients rather than children and adolescents with community-acquired pneumonia, and the abstract does not report clinical symptoms/signs data sufficient for 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study population appears to be adults/general outpatients rather than children and adolescents with community-acquired pneumonia, and the abstract does not report clinical symptoms/signs data sufficient for 2x2 tables."
+}

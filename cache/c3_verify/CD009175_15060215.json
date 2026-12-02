@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "15060215",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1cdcd878d8d8c776880e0b90411383e0925dda6562b99d8b1399607ecb59c85a",
+ "abstract_chars": 2617,
+ "latency_s": 35.89,
+ "timestamp": "2026-11-13T22:50:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively and consecutively enrolled children with community-acquired pneumonia, confirmed M. pneumoniae using serology, and reported clinical characteristics, so it plausibly meets the criteria pending confirmation that 2x2 data can be constructed.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 950,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The study prospectively and consecutively enrolled children with community-acquired pneumonia, confirmed M. pneumoniae using serology, and reported clinical characteristics, so it plausibly meets the criteria pending confirmation that 2x2 data can be constructed."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "24127076",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f16461b24b59af40346502901fb9c132d84777fb68dd3f9dffef4d3495a76c89",
+ "abstract_chars": 1002,
+ "latency_s": 28.78,
+ "timestamp": "2026-11-13T23:10:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review describing injury types, clinical assessment, and management of pediatric cervical spine injuries, with no evaluation of the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review describing injury types, clinical assessment, and management of pediatric cervical spine injuries, with no evaluation of the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard as required by the selection criteria."
+}

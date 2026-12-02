@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "16228100",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bb0682bdc472fabca0e4de76d030e143c4ead2587a3d7d6a1432be21a7cf6688",
+ "abstract_chars": 669,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-13T23:04:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of an ectopic pregnancy diagnosed by transvaginal ultrasound, not a diagnostic accuracy study of 2D/3D saline infusion sonography versus hysteroscopy for intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 812,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of an ectopic pregnancy diagnosed by transvaginal ultrasound, not a diagnostic accuracy study of 2D/3D saline infusion sonography versus hysteroscopy for intracavitary lesions in women with AUB or subfertility."
+}

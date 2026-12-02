@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011912",
+ "pmid": "9576224",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "71b273a71337f6df9a84a5c5b10d245033916b7e3f51637ecefab3056fe983c2",
+ "abstract_chars": 2354,
+ "latency_s": 3.48,
+ "timestamp": "2026-11-30T02:57:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates dipyridamole for managing pulmonary hypertension after nitric oxide withdrawal in postoperative children with known congenital heart disease, not the diagnostic accuracy of pulse oximetry screening for CCHD in asymptomatic newborns.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 945,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates dipyridamole for managing pulmonary hypertension after nitric oxide withdrawal in postoperative children with known congenital heart disease, not the diagnostic accuracy of pulse oximetry screening for CCHD in asymptomatic newborns."
+}

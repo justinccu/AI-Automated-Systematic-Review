@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "19168828",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "09c50c95373da7bb673cfebb32e383a1589a5a50d3e873e0cdfa4e03dd86adee",
+ "abstract_chars": 574,
+ "latency_s": 0.8,
+ "timestamp": "2026-11-13T22:40:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns schizencephaly and thrombophilia in infants, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 342,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The record concerns schizencephaly and thrombophilia in infants, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients."
+}

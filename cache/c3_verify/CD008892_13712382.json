@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "13712382",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9d76c68eb076511c7d037b35e8a4097e965404087c891ee8cacd5f70099c1081",
+ "abstract_chars": 0,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-13T22:45:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available and a title indicating serological research during a typhoid epidemic, the record cannot be ruled out as a diagnostic accuracy study of an enteric fever RDT in symptomatic patients in an endemic area.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 385,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "With no abstract available and a title indicating serological research during a typhoid epidemic, the record cannot be ruled out as a diagnostic accuracy study of an enteric fever RDT in symptomatic patients in an endemic area."
+}

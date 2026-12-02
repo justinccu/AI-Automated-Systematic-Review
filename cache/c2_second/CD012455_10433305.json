@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012455",
+ "pmid": "10433305",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fa3e512f4335cf5ad96244f930290b7d3066809abb0e32455909bca614f77a38",
+ "abstract_chars": 2145,
+ "latency_s": 3.88,
+ "timestamp": "2026-11-30T03:05:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention studied is mild hypothermia therapy, not melatonin, so it does not meet the selection criteria for melatonin administration to promote sleep in ICU adults.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 819,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The intervention studied is mild hypothermia therapy, not melatonin, so it does not meet the selection criteria for melatonin administration to promote sleep in ICU adults."
+}

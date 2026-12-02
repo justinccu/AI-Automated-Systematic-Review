@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009044",
+ "pmid": "21503797",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "61bddb50f1dfb5d942bdb7dad56db95cee1992b92e19b930e32bd0fe442b23ae",
+ "abstract_chars": 1290,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:27:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an intervention study of a social competence program, not a diagnostic test accuracy study of any of the six included tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 836,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is an intervention study of a social competence program, not a diagnostic test accuracy study of any of the six included tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS)."
+}

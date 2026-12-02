@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "11891521",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "771e226d483f7ea0d8b3914205db935c5b3ded9080c2b69f2e599d6a297a4867",
+ "abstract_chars": 1063,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:39:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on chronic/recurrent pneumonia without prospectively and consecutively recruited children with CAP or reported symptom/sign diagnostic accuracy data for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 474,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on chronic/recurrent pneumonia without prospectively and consecutively recruited children with CAP or reported symptom/sign diagnostic accuracy data for M. pneumoniae."
+}

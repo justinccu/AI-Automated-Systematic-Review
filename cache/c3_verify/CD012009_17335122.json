@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "17335122",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4a7f05e8538c87ff087fdc9148b483efacdf09133b65f12cf21c2846ab1cc9e0",
+ "abstract_chars": 1356,
+ "latency_s": 6.57,
+ "timestamp": "2026-11-13T23:16:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an experimental animal study of surgical drainage timing for chronic obstructive pancreatitis, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is an experimental animal study of surgical drainage timing for chronic obstructive pancreatitis, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

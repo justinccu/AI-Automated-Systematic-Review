@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "28064343",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e5b6bf687dd83e339e76652d7a20b874a0b0e8211a94c981c84fbfd79f6324ce",
+ "abstract_chars": 2248,
+ "latency_s": 35.25,
+ "timestamp": "2026-11-13T23:15:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not involve a prospective MCI cohort with longitudinal follow-up for progression to dementia; it evaluates reader accuracy of florbetapir PET interpretation against autopsy or reader-consensus reference standards, not clinical progression from MCI to Alzheimer's or other dementias.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 864,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study does not involve a prospective MCI cohort with longitudinal follow-up for progression to dementia; it evaluates reader accuracy of florbetapir PET interpretation against autopsy or reader-consensus reference standards, not clinical progression from MCI to Alzheimer's or other dementias."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "16389216",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "277adbe5445bd62856b58ed479efaaf3f4f25b8193d78fc136f2af5c0ec0b365",
+ "abstract_chars": 1793,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:48:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a controlled trial of OROS methylphenidate in adolescents with DSM-IV ADHD, and the review includes methylphenidate groups from RCTs and reports adverse events/tolerability, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 741,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a controlled trial of OROS methylphenidate in adolescents with DSM-IV ADHD, and the review includes methylphenidate groups from RCTs and reports adverse events/tolerability, so it plausibly meets the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008760",
+ "pmid": "18277884",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "596aba28708a57494c72bb47151aed98d52d16b337a59bd588373ef39b639559",
+ "abstract_chars": 1523,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:26:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluated capsule endoscopy for small intestine lesions in cirrhotic patients, not for the diagnosis of oesophageal varices using oesophago-gastro-duodenoscopy as the reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluated capsule endoscopy for small intestine lesions in cirrhotic patients, not for the diagnosis of oesophageal varices using oesophago-gastro-duodenoscopy as the reference standard."
+}

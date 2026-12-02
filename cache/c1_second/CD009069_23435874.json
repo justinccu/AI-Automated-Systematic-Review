@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009069",
+ "pmid": "23435874",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f825cb643b16733d4b446d51a06bd1b17c1a6ab37f61cdcfdc388e64b5784812",
+ "abstract_chars": 1133,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:41:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of Toll-like receptor biology in HPV infection, not a randomised controlled trial of prophylactic HPV vaccination, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 413,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of Toll-like receptor biology in HPV infection, not a randomised controlled trial of prophylactic HPV vaccination, so it clearly does not meet the selection criteria."
+}

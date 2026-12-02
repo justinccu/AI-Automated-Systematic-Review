@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "15119362",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fe61c91a65f0a6d54a0d3bde173c6fd68dee1386c3fa97c71a91407de4a30255",
+ "abstract_chars": 1233,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:41:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ALT as a surrogate marker for HBV DNA in pregnant women, not a molecular assay for diagnosing culture-positive sepsis in neonates, so it clearly does not meet the review's participants and index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 537,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ALT as a surrogate marker for HBV DNA in pregnant women, not a molecular assay for diagnosing culture-positive sepsis in neonates, so it clearly does not meet the review's participants and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "16823702",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "510ad953fbb76f7225fe427cfcca1f44e190f0f3b365d01f7ff6a8b67696b451",
+ "abstract_chars": 826,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:39:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of disseminated Histoplasma capsulatum in an AIDS patient, not a diagnostic accuracy study of enteric fever RDTs, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 427,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of disseminated Histoplasma capsulatum in an AIDS patient, not a diagnostic accuracy study of enteric fever RDTs, so it clearly does not meet the review's selection criteria."
+}

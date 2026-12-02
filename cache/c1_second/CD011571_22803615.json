@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011571",
+ "pmid": "22803615",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0868fee173904246415abf8db1f8265efca3b77a9afe8ec135321ba96882dc7e",
+ "abstract_chars": 1827,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:46:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates isoniazid prophylaxis for latent tuberculosis during ustekinumab treatment, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics) for guttate or chronic plaque psoriasis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates isoniazid prophylaxis for latent tuberculosis during ustekinumab treatment, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics) for guttate or chronic plaque psoriasis."
+}

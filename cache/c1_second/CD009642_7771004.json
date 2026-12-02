@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "7771004",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9aacd87a41e088d76b17dd3e54116f795a2f19abb74b34d17df82470726b4ee",
+ "abstract_chars": 1513,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:42:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses intracorporeal lidocaine injection for erectile dysfunction, not continuous perioperative IV lidocaine infusion started before incision in surgical patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study uses intracorporeal lidocaine injection for erectile dysfunction, not continuous perioperative IV lidocaine infusion started before incision in surgical patients."
+}

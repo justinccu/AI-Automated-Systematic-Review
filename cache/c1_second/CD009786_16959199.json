@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009786",
+ "pmid": "16959199",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "52641c778777ca959f98aff004ff89aa817b868c0be87da17a9124b6f3ecd7ea",
+ "abstract_chars": 0,
+ "latency_s": 0.73,
+ "timestamp": "2026-11-30T02:42:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns recurrence after radical vaginal trachelectomy in early cervical cancer, not the diagnostic accuracy of laparoscopy for resectability in advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 249,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The record concerns recurrence after radical vaginal trachelectomy in early cervical cancer, not the diagnostic accuracy of laparoscopy for resectability in advanced ovarian cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "6608067",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e7b8b7f5d726af2e007ead63300d293a75844732796aa42d38f89b64c1169348",
+ "abstract_chars": 972,
+ "latency_s": 2.49,
+ "timestamp": "2026-11-13T23:17:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates diagnosis and treatment of traumatic pancreatic injuries rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates diagnosis and treatment of traumatic pancreatic injuries rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection."
+}

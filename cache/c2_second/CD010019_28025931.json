@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010019",
+ "pmid": "28025931",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "67cda3f84996bcc1f03cbdc9b7692c5f3bc05038b14bb69bcc17a2c42880bb12",
+ "abstract_chars": 3317,
+ "latency_s": 3.33,
+ "timestamp": "2026-11-30T02:45:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of trial endpoints in PAH and CTEPH, not an RCT of outpatient versus inpatient treatment for acute pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 946,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of trial endpoints in PAH and CTEPH, not an RCT of outpatient versus inpatient treatment for acute pulmonary embolism."
+}

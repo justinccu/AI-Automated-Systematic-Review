@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "25024627",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dddbac5678af81ac860032f78e883eb736bbd71a945aa420a9498b267f61ad60",
+ "abstract_chars": 2539,
+ "latency_s": 5.21,
+ "timestamp": "2026-11-13T23:17:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study evaluates drain fluid amylase measured on postoperative days 1-3 (including day 3, which is \u226548 hours) for diagnosing pancreatic fistula in patients who underwent cephalic duodenopancreatectomy (a pancreatic resection excluding total pancreatectomy), meeting the review's population, index test, and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1032,
+  "completion": 94
+ },
+ "decision": "include",
+ "reason": "This prospective study evaluates drain fluid amylase measured on postoperative days 1-3 (including day 3, which is \u226548 hours) for diagnosing pancreatic fistula in patients who underwent cephalic duodenopancreatectomy (a pancreatic resection excluding total pancreatectomy), meeting the review's population, index test, and target condition criteria."
+}

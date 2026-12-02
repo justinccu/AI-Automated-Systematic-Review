@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005139",
+ "pmid": "25542520",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3a9f2308719b05b128fcdf81cc4686b90b458d05d72fa72fb3a1d55c2fb0a32d",
+ "abstract_chars": 2383,
+ "latency_s": 4.0,
+ "timestamp": "2026-11-30T02:25:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a secondary analysis of the CATT randomized controlled trial comparing ranibizumab versus bevacizumab with 2-year follow-up in neovascular AMD patients, which meets the selection criteria for RCTs comparing these anti-VEGF agents with at least one year follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1220,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "This is a secondary analysis of the CATT randomized controlled trial comparing ranibizumab versus bevacizumab with 2-year follow-up in neovascular AMD patients, which meets the selection criteria for RCTs comparing these anti-VEGF agents with at least one year follow-up."
+}

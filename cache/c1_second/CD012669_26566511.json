@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012669",
+ "pmid": "26566511",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cae7264cfdd71c57a0ab22fec5720c2e4bd47395d21e5b244226f4456e057a88",
+ "abstract_chars": 2261,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-30T02:50:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic cohort study of blunt abdominal trauma patients reporting FAST (POCS) accuracy against CT for intra-abdominal injuries with sensitivity and specificity data, potentially allowing construction of a 2x2 table.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 795,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic cohort study of blunt abdominal trauma patients reporting FAST (POCS) accuracy against CT for intra-abdominal injuries with sensitivity and specificity data, potentially allowing construction of a 2x2 table."
+}

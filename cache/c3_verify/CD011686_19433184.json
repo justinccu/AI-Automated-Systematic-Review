@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "19433184",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d178d36154046d92c58815310fdabde23417ed1be437a145c32667b025ae4e2c",
+ "abstract_chars": 1666,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-13T23:09:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This retrospective study evaluates the diagnostic accuracy (sensitivity/specificity) of both the Canadian C-spine Rule and NEXUS criteria in children \u226410 years following trauma against C-spine imaging, meeting the population, index test, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 797,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "This retrospective study evaluates the diagnostic accuracy (sensitivity/specificity) of both the Canadian C-spine Rule and NEXUS criteria in children \u226410 years following trauma against C-spine imaging, meeting the population, index test, and reference standard criteria."
+}

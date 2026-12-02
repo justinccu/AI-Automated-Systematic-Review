@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "12038946",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c37cf4d0f75a31ac373a1cedfdb17c98846833c3553b0da55e9e334b1a7fca05",
+ "abstract_chars": 1810,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:35:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study addresses clinical stability at discharge and adverse outcomes, not the diagnostic accuracy of symptoms and signs for identifying M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 711,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study addresses clinical stability at discharge and adverse outcomes, not the diagnostic accuracy of symptoms and signs for identifying M. pneumoniae in children with community-acquired pneumonia."
+}

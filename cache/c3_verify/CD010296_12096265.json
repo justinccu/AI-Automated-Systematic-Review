@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "12096265",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ccad08a4a232e80b621a1e3fe6917f17db575530b13a880c56043bee04ff07ca",
+ "abstract_chars": 1589,
+ "latency_s": 9.31,
+ "timestamp": "2026-11-13T22:53:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study is a cross-sectional diagnostic accuracy study evaluating color-flow duplex ultrasound against CT scan for endoleak detection in patients after EVAR, directly matching the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 700,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The study is a cross-sectional diagnostic accuracy study evaluating color-flow duplex ultrasound against CT scan for endoleak detection in patients after EVAR, directly matching the review's selection criteria."
+}

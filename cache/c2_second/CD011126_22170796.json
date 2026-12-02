@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "22170796",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d471d29772a3c7df551ba751252e096a9836f28e727a771ff27fcaee3a25a44b",
+ "abstract_chars": 1532,
+ "latency_s": 5.99,
+ "timestamp": "2026-11-13T23:02:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Van Wyk-Grumbach syndrome (hypothyroidism with precocious puberty) in a pediatric patient, which does not involve the target population (premenopausal/postmenopausal women with AUB or subfertility) or the index tests (2D SIS, 3D SIS) or reference standard (hysteroscopy) specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 910,
+  "completion": 103
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Van Wyk-Grumbach syndrome (hypothyroidism with precocious puberty) in a pediatric patient, which does not involve the target population (premenopausal/postmenopausal women with AUB or subfertility) or the index tests (2D SIS, 3D SIS) or reference standard (hysteroscopy) specified in the selection criteria."
+}

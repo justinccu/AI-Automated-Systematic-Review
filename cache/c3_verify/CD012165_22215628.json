@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012165",
+ "pmid": "22215628",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c8ec301bf0d8ccf149d4697262a36ee032ec00734eaf88595e7f7b3b5cf55521",
+ "abstract_chars": 1378,
+ "latency_s": 3.45,
+ "timestamp": "2026-11-30T03:10:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares endometrial biomarker expression between groups defined by already-known endometriosis status and reports no diagnostic accuracy measures (sensitivity/specificity) against a surgical reference standard, so it clearly does not meet the diagnostic test accuracy selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 716,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study compares endometrial biomarker expression between groups defined by already-known endometriosis status and reports no diagnostic accuracy measures (sensitivity/specificity) against a surgical reference standard, so it clearly does not meet the diagnostic test accuracy selection criteria."
+}

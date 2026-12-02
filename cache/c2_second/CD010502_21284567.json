@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "21284567",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6693fadb7de4e2536cfaf62da36e119ee6b16887d6e9a5c2363c7c55d44bf7ee",
+ "abstract_chars": 1690,
+ "latency_s": 4.92,
+ "timestamp": "2026-11-30T02:49:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a test for Pseudomonas aeruginosa, not group A streptococcus, and uses PCR rather than throat culture as the reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 706,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a test for Pseudomonas aeruginosa, not group A streptococcus, and uses PCR rather than throat culture as the reference standard, so it clearly does not meet the selection criteria."
+}

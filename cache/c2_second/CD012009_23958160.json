@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "23958160",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "33c71caaa6f678f0b478d84892bc1165c59350d4f1e3a77039b4e86ce44cc477",
+ "abstract_chars": 1949,
+ "latency_s": 3.01,
+ "timestamp": "2026-11-13T23:11:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized trial comparing drainage methods for preventing pancreatic fistula, not a diagnostic test accuracy study evaluating amylase in drain fluid against a reference standard for diagnosing pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 796,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized trial comparing drainage methods for preventing pancreatic fistula, not a diagnostic test accuracy study evaluating amylase in drain fluid against a reference standard for diagnosing pancreatic leak."
+}

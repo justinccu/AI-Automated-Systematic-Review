@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "18212351",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6ea3011d974b196d9dd20519505372948b215f40b6c507560b44e6afbc70c65c",
+ "abstract_chars": 1273,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:40:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines mast cell degranulation effects on placental vascular resistance, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study examines mast cell degranulation effects on placental vascular resistance, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients."
+}

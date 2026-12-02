@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010019",
+ "pmid": "27527344",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4d85a46fd8de60e3f154fb00570b6ad3cab3e9bb7c34f6ac09c4de27374b9d0b",
+ "abstract_chars": 4492,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:30:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares restrictive versus liberal transfusion thresholds in cardiac surgery patients, not outpatient versus inpatient treatment of low-risk acute pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1174,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This trial compares restrictive versus liberal transfusion thresholds in cardiac surgery patients, not outpatient versus inpatient treatment of low-risk acute pulmonary embolism."
+}

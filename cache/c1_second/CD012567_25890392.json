@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012567",
+ "pmid": "25890392",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cbc1de391d4983d9fbd5e461b868525b9946963da6e247fbd2399c061aa4a8a3",
+ "abstract_chars": 0,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:50:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title on MRI features of fallopian tube carcinoma does not provide enough information to rule out relevance to MRI accuracy for assessing tumour resectability in advanced fallopian tube cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 310,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title on MRI features of fallopian tube carcinoma does not provide enough information to rule out relevance to MRI accuracy for assessing tumour resectability in advanced fallopian tube cancer."
+}

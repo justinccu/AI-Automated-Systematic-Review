@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "11176567",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5c72a164d45ce1ee7558f855953737867af463cdd6eb422e3cf95399e081e0fc",
+ "abstract_chars": 1298,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:35:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively and consecutively recruited children with acute lower respiratory infection, used serology to identify M. pneumoniae, and may report clinical symptoms/signs, so it could plausibly meet the selection criteria and cannot be ruled out from the title/abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 557,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study prospectively and consecutively recruited children with acute lower respiratory infection, used serology to identify M. pneumoniae, and may report clinical symptoms/signs, so it could plausibly meet the selection criteria and cannot be ruled out from the title/abstract alone."
+}

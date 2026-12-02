@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "19182742",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "feb10ef94e412623d3ffec02cdb85c8e824c30943f0b625d94c4f4051da2c1f0",
+ "abstract_chars": 1114,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:39:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a commercial enteric fever RDT (Typhidot IgM) in clinically suspected typhoid patients, and the abstract does not specify whether patients were in an endemic area or the exact reference standard, so it cannot be clearly ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 548,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a commercial enteric fever RDT (Typhidot IgM) in clinically suspected typhoid patients, and the abstract does not specify whether patients were in an endemic area or the exact reference standard, so it cannot be clearly ruled out."
+}

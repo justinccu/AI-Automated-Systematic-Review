@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010657",
+ "pmid": "22048628",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2057a02190f3b12a03632664c8099f7638b7b8e1c294f3018dbb5dc20595b7ca",
+ "abstract_chars": 1496,
+ "latency_s": 0.72,
+ "timestamp": "2026-11-30T02:28:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This cohort study of children with first febrile UTI performed both DMSA and VCUG, so it could plausibly provide DMSA-versus-VCUG accuracy data meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 653,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This cohort study of children with first febrile UTI performed both DMSA and VCUG, so it could plausibly provide DMSA-versus-VCUG accuracy data meeting the selection criteria."
+}

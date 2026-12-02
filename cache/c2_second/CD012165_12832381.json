@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012165",
+ "pmid": "12832381",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1441efc54cb1baf862e6c070c6a76d9ca1fd08940b8929af6fe619c80d68d12c",
+ "abstract_chars": 1490,
+ "latency_s": 3.95,
+ "timestamp": "2026-11-30T02:58:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines expression levels of biomarkers in tissue and fluid to understand disease pathophysiology rather than evaluating diagnostic accuracy of endometrial biomarkers against a surgical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 662,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study examines expression levels of biomarkers in tissue and fluid to understand disease pathophysiology rather than evaluating diagnostic accuracy of endometrial biomarkers against a surgical reference standard."
+}

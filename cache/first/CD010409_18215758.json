@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "18215758",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12b423c49655c3dd68425ecd8230b31b743259f981c63b2485a3156f1b00c45e",
+ "abstract_chars": 1510,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:36:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node identification techniques (planar scintigraphy vs 3D fusion imaging) in vulvar cancer, which could plausibly meet the review's criteria for traceable-agent sentinel node assessment, and the abstract does not provide enough information to rule out comparison with lymphadenectomy or lack of 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node identification techniques (planar scintigraphy vs 3D fusion imaging) in vulvar cancer, which could plausibly meet the review's criteria for traceable-agent sentinel node assessment, and the abstract does not provide enough information to rule out comparison with lymphadenectomy or lack of 2x2 data."
+}

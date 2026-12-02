@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "8428551",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d85f2e1d8b1ffcb654eab3b3fa97728d5b16699e1389ddaba0ff5d9a61d3509b",
+ "abstract_chars": 1299,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:37:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of spinal cord compression from extramedullary hematopoiesis in thalassemia, not a study evaluating NEXUS or Canadian C-spine Rule accuracy in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 538,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of spinal cord compression from extramedullary hematopoiesis in thalassemia, not a study evaluating NEXUS or Canadian C-spine Rule accuracy in pediatric blunt trauma."
+}

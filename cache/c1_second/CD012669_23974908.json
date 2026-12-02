@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012669",
+ "pmid": "23974908",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d8973aeb7ff94140cae22bb3730373c84e2b759bc7a699ed3ed36925b9152aa9",
+ "abstract_chars": 1746,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:50:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates pocket-size cardiac ultrasound for cardiac screening in internal medicine patients, not point-of-care ultrasonography for thoracoabdominal injuries in blunt trauma patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 680,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates pocket-size cardiac ultrasound for cardiac screening in internal medicine patients, not point-of-care ultrasonography for thoracoabdominal injuries in blunt trauma patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "17419956",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ce73e8988a9eb62fc11668b53564156c1533d4635c622d026acacbd26fbe670e",
+ "abstract_chars": 1481,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:24:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized trial of pegaptanib versus sham in patients with age-related macular degeneration with follow-up beyond one year, plausibly meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 800,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "This is a randomized trial of pegaptanib versus sham in patients with age-related macular degeneration with follow-up beyond one year, plausibly meeting the review's selection criteria."
+}

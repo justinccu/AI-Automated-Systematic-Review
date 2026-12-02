@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "22009561",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d89c6885d29e1f2b4838267a13999ca7482abe1d4ba3f3a42de7d51a11ec63c2",
+ "abstract_chars": 1499,
+ "latency_s": 2.34,
+ "timestamp": "2026-11-13T22:50:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on Enterobacter cloacae pneumonia in predominantly adult ICU patients, not Mycoplasma pneumoniae in children and adolescents with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 698,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on Enterobacter cloacae pneumonia in predominantly adult ICU patients, not Mycoplasma pneumoniae in children and adolescents with community-acquired pneumonia."
+}

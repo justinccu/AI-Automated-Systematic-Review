@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "16272463",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8709057b2554ff5db7f91557b940862da86e9d7946f9c0e6157e7559dfa63623",
+ "abstract_chars": 1919,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-13T22:35:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses biochemical kinetic biotyping to determine strain relatedness among Salmonella isolates, not a rapid diagnostic test for detecting enteric fever in symptomatic patients, so it does not meet the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 656,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study uses biochemical kinetic biotyping to determine strain relatedness among Salmonella isolates, not a rapid diagnostic test for detecting enteric fever in symptomatic patients, so it does not meet the review's diagnostic accuracy criteria."
+}

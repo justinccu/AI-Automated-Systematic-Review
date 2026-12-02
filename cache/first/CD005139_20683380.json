@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "20683380",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "60fdb6230065d185cb0f1c2fd2d54013a82bdf08ea4fc21ef99ea35028a37603",
+ "abstract_chars": 1579,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:24:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This record analyzes data from randomized controlled trials (MARINA, ANCHOR, PIER) comparing ranibizumab versus sham or photodynamic therapy in neovascular AMD with follow-up beyond one year, which could plausibly meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 974,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This record analyzes data from randomized controlled trials (MARINA, ANCHOR, PIER) comparing ranibizumab versus sham or photodynamic therapy in neovascular AMD with follow-up beyond one year, which could plausibly meet the review's selection criteria."
+}

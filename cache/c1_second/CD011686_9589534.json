@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "9589534",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8e231672c028a387cb33c0673b1fe0acff66e416178d08484e15af03eb929c9e",
+ "abstract_chars": 2242,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:41:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study surveys surgeons' management opinions and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric trauma patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 678,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study surveys surgeons' management opinions and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric trauma patients."
+}

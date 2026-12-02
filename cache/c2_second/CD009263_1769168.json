@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009263",
+ "pmid": "1769168",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "35bc85ef02858e63c65ca168a4dca319f23d3e18fbf3f693d3e941b083a6466c",
+ "abstract_chars": 1170,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-30T02:38:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates cerebral blood flow in epilepsy patients using Xe-133 SPECT, which does not involve neuroblastoma diagnosis, \u00b9\u00b2\u00b3I-MIBG scintigraphy, or \u00b9\u2078F-FDG-PET imaging as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 848,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates cerebral blood flow in epilepsy patients using Xe-133 SPECT, which does not involve neuroblastoma diagnosis, \u00b9\u00b2\u00b3I-MIBG scintigraphy, or \u00b9\u2078F-FDG-PET imaging as required by the selection criteria."
+}

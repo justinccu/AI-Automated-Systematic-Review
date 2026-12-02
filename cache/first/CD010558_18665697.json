@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010558",
+ "pmid": "18665697",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dd8cb9a48c1836059d0f12576e4c668b3b101dc0ae68e4b24a87f110ffa8d220",
+ "abstract_chars": 975,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:14:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial enrolled patients with PTSD rather than unipolar treatment-resistant depression, so it clearly does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 548,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "The trial enrolled patients with PTSD rather than unipolar treatment-resistant depression, so it clearly does not meet the population criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010023",
+ "pmid": "14686823",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e4dfcfef5f90dc308b995630ae6097e9056bcca35c896ba259eb48a497586c80",
+ "abstract_chars": 877,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-30T02:30:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a management/treatment review of scaphoid nonunions, not a diagnostic accuracy study of imaging for suspected scaphoid fractures with negative radiographs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 473,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a management/treatment review of scaphoid nonunions, not a diagnostic accuracy study of imaging for suspected scaphoid fractures with negative radiographs."
+}

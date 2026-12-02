@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "12561996",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12e81de00d26d983f047f31f1eaf9dbdf4a145b3a3c4f2a50fde268b42e4ae90",
+ "abstract_chars": 1167,
+ "latency_s": 3.38,
+ "timestamp": "2026-11-13T22:44:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a substrate modification for the antinuclear antibody (ANA) immunofluorescence test for autoimmune diseases, not a rapid diagnostic test for detecting Salmonella Typhi or Paratyphi A infection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 546,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a substrate modification for the antinuclear antibody (ANA) immunofluorescence test for autoimmune diseases, not a rapid diagnostic test for detecting Salmonella Typhi or Paratyphi A infection."
+}

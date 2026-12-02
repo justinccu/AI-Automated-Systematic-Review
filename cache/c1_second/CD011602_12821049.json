@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011602",
+ "pmid": "12821049",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bff3c79ea237ad0f06ca301087eadeba1943288a8ec8ea59a81414dcde3a302c",
+ "abstract_chars": 1327,
+ "latency_s": 0.8,
+ "timestamp": "2026-11-30T02:46:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates CT versus ultrasound for detecting hepatocellular carcinoma recurrence in cirrhotic patients, not the diagnostic accuracy of ultrasonography for cirrhosis using liver biopsy as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates CT versus ultrasound for detecting hepatocellular carcinoma recurrence in cirrhotic patients, not the diagnostic accuracy of ultrasonography for cirrhosis using liver biopsy as reference standard."
+}

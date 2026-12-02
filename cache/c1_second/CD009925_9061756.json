@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "9061756",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "051319e1b0c62545b38a6e9aaaecf60980bcec4d613ddb24a86e665b2339dc49",
+ "abstract_chars": 1149,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:43:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates maternal serum SP1 as a Down's syndrome marker in weeks 14-20, which falls within the review's 14-24 week second trimester window, using affected and control pregnancies.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study evaluates maternal serum SP1 as a Down's syndrome marker in weeks 14-20, which falls within the review's 14-24 week second trimester window, using affected and control pregnancies."
+}

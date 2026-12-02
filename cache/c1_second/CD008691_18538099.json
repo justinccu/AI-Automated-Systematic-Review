@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "18538099",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7f628eda740dfb7051257c9e2c06ed32950f285015f431f2a57d1af43ea79e93",
+ "abstract_chars": 3043,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:39:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective study examines lower-extremity vascular complications in diabetic peritoneal dialysis patients and does not evaluate cardiac test accuracy against coronary angiography in potential kidney transplant recipients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 881,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This retrospective study examines lower-extremity vascular complications in diabetic peritoneal dialysis patients and does not evaluate cardiac test accuracy against coronary angiography in potential kidney transplant recipients."
+}

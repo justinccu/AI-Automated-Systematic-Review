@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "24717623",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df0b1ae7fc84fe345e876af1e8867e4ebeac89ca52b2bb63119c8beb68e9cdaf",
+ "abstract_chars": 2600,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:36:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective observational cohort study of COPD diagnosis, not a randomised controlled trial of inhaled corticosteroids in bronchiectasis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 873,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective observational cohort study of COPD diagnosis, not a randomised controlled trial of inhaled corticosteroids in bronchiectasis."
+}

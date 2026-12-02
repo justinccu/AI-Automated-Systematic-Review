@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012069",
+ "pmid": "19554092",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "16d91dd1f2d5587d272706dfe1cda6bbefea2042d5ab5676a607ceaf7fd771bd",
+ "abstract_chars": 0,
+ "latency_s": 3.46,
+ "timestamp": "2026-11-30T03:10:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a commentary on a single case report rather than a non-randomised study of methylphenidate in children/adolescents with ADHD, and the 'young man' population likely falls outside the under-20 age criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 500,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record is a commentary on a single case report rather than a non-randomised study of methylphenidate in children/adolescents with ADHD, and the 'young man' population likely falls outside the under-20 age criterion."
+}

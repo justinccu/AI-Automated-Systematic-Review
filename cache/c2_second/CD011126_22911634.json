@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "22911634",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f7f5efb1b8cfb880417c95d075a288c32953fe798c2408337431025606e1f042",
+ "abstract_chars": 0,
+ "latency_s": 3.31,
+ "timestamp": "2026-11-13T23:02:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns ultrasound for ovarian cancer diagnosis and screening, not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record concerns ultrasound for ovarian cancer diagnosis and screening, not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility."
+}

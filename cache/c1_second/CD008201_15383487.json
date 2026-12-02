@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008201",
+ "pmid": "15383487",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0be7f9b55750e754e9e69e2c0d921c8bc1b17fa578727b7935c27c1001e7efff",
+ "abstract_chars": 2785,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:39:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical practice guideline chapter on antithrombotic therapy for peripheral arterial disease, not an RCT of a system-wide implementation intervention to increase thromboprophylaxis in hospitalized patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 926,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical practice guideline chapter on antithrombotic therapy for peripheral arterial disease, not an RCT of a system-wide implementation intervention to increase thromboprophylaxis in hospitalized patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "2499065",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5fe5fbfa8b4dc434cdd01f251a384e06b726be473d8790ae79c0935ad7b1023a",
+ "abstract_chars": 0,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:39:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Title mentions paratyphoid A and the Widal test (a diagnostic test for enteric fever) with no abstract available to rule out eligibility, so it cannot be clearly excluded.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 286,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "Title mentions paratyphoid A and the Widal test (a diagnostic test for enteric fever) with no abstract available to rule out eligibility, so it cannot be clearly excluded."
+}

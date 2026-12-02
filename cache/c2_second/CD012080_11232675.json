@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012080",
+ "pmid": "11232675",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8a82fa0472d9aa294d1765e7973c997332c6acb971d8244e7574d9ba2fb0da75",
+ "abstract_chars": 1682,
+ "latency_s": 3.76,
+ "timestamp": "2026-11-30T03:01:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This diagnostic accuracy study evaluates all three index tests (13C urea breath test, serology/ELISA, and stool antigen test) against a biopsy-based reference standard including histology in patients suspected of H pylori infection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 777,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This diagnostic accuracy study evaluates all three index tests (13C urea breath test, serology/ELISA, and stool antigen test) against a biopsy-based reference standard including histology in patients suspected of H pylori infection."
+}

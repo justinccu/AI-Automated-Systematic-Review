@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "16282935",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1867e769c00bd2ea2458a6f087bf2abe6e14ae13cb47fc5d37fc834ab5d0fece",
+ "abstract_chars": 1529,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-13T23:12:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates S. negevensis infection in pediatric and adult patients with respiratory conditions (bronchiolitis, pneumonia, asthma), not molecular assays for diagnosing culture-positive sepsis in neonates, so it clearly fails the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 769,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates S. negevensis infection in pediatric and adult patients with respiratory conditions (bronchiolitis, pneumonia, asthma), not molecular assays for diagnosing culture-positive sepsis in neonates, so it clearly fails the participants and target condition criteria."
+}

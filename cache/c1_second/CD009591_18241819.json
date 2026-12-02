@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "18241819",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "72eec9c8b8453221d9b9e3e87b6a8f98f2162d763d78ea0d0d916e9e8b1b90fa",
+ "abstract_chars": 1087,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:42:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cohort study of postoperative oral contraceptive exposure and endometrioma recurrence, not a cross-sectional or randomised diagnostic test accuracy study comparing imaging against surgical visualisation of endometriotic lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a cohort study of postoperative oral contraceptive exposure and endometrioma recurrence, not a cross-sectional or randomised diagnostic test accuracy study comparing imaging against surgical visualisation of endometriotic lesions."
+}

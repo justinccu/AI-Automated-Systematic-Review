@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "3122461",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9bba9beebc0e05f5422cb8b17ce4766e641dd80cbbb1f91e6d15aaca84a211a4",
+ "abstract_chars": 1513,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:45:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines erythrogenic toxin production by S. pyogenes strains and does not evaluate RADT diagnostic accuracy against throat culture in children with pharyngitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study examines erythrogenic toxin production by S. pyogenes strains and does not evaluate RADT diagnostic accuracy against throat culture in children with pharyngitis."
+}

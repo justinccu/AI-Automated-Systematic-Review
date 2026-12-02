@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "16885655",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "66ca976d8819d6147d2b17b8582bd43516754b8f561eef9d562026bb2e0b899a",
+ "abstract_chars": 700,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:37:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns management of ovarian endometrioma and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This record concerns management of ovarian endometrioma and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions."
+}

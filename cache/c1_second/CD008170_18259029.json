@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "18259029",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6365ed9e979df79cfdd6635c4c8d0469acade631c320aefb513f9b0b1e2012e8",
+ "abstract_chars": 1719,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:39:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a post-hoc analysis of the randomized double-blinded LIFE trial comparing losartan (a RAS inhibitor) with atenolol (another first-line class) in hypertensive patients with reported morbidity/mortality outcomes, so it could plausibly meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 760,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is a post-hoc analysis of the randomized double-blinded LIFE trial comparing losartan (a RAS inhibitor) with atenolol (another first-line class) in hypertensive patients with reported morbidity/mortality outcomes, so it could plausibly meet the selection criteria."
+}

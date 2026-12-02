@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21897484",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6b34b76484f460cec1e8595ac42092d6e0f3f1b9bfec67a5386098c36533299c",
+ "abstract_chars": 9902,
+ "latency_s": 4.64,
+ "timestamp": "2026-11-13T22:46:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of commercially available typhoid RDTs (TUBEX, Typhidot) in patients suspected of typhoid fever in endemic sub-Saharan African settings, using blood culture as the reference standard (Grade 2), which meets the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 4759,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of commercially available typhoid RDTs (TUBEX, Typhidot) in patients suspected of typhoid fever in endemic sub-Saharan African settings, using blood culture as the reference standard (Grade 2), which meets the review's selection criteria."
+}

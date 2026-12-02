@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "18235083",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "770da8ce6c13ae25883788c564285d3ecb3a3803c4c2c9878329fa3491f4c5b0",
+ "abstract_chars": 1318,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:25:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (double-transgenic rat) and in vitro study, not a randomized double-blinded active-controlled trial in people with hypertension.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 570,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (double-transgenic rat) and in vitro study, not a randomized double-blinded active-controlled trial in people with hypertension."
+}

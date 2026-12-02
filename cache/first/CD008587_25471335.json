@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008587",
+ "pmid": "25471335",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e3884e4f2d099de0c477b317a1074b9d4927a71095caef14108c8e2a2b7a01f2",
+ "abstract_chars": 1380,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-30T02:26:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates p16 immunoexpression in CIN1 biopsies for predicting progression, not HPV testing versus cytology accuracy in women undergoing primary cervical cancer screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates p16 immunoexpression in CIN1 biopsies for predicting progression, not HPV testing versus cytology accuracy in women undergoing primary cervical cancer screening."
+}

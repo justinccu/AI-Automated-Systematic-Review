@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010038",
+ "pmid": "8532276",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68c46d1b196864979583bf156ee883b74ac7de7ec8d971f334bbb435dc8841ef",
+ "abstract_chars": 1718,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:43:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT addresses placental delivery methods and post-cesarean endometritis, not face-to-face interventions informing or educating parents about early childhood vaccination.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 611,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This RCT addresses placental delivery methods and post-cesarean endometritis, not face-to-face interventions informing or educating parents about early childhood vaccination."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012567",
+ "pmid": "8848560",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a8c83d21deb1ccaf91a72cece8961cdd91b9fb53f24d94978d8c76e3daf7a617",
+ "abstract_chars": 368,
+ "latency_s": 10.03,
+ "timestamp": "2026-11-30T03:07:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a retroperitoneal pseudomyxoma from appendiceal mucinous cystadenoma, not a diagnostic accuracy study of PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 417,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a retroperitoneal pseudomyxoma from appendiceal mucinous cystadenoma, not a diagnostic accuracy study of PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer."
+}

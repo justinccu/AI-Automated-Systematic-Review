@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012347",
+ "pmid": "26836926",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e02b3eae6a9c4b52c3060953bef2cc27410edab608e2c041c29a2e4effa837c0",
+ "abstract_chars": 1897,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:49:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective cohort study of asthma readmissions, not a randomised controlled trial of psychological therapies for depression in COPD patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 676,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective cohort study of asthma readmissions, not a randomised controlled trial of psychological therapies for depression in COPD patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "19573313",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5088dc3556a084cd52fe63e97e2ec72d353d08a2ac6ee480383312ac754a2e34",
+ "abstract_chars": 1899,
+ "latency_s": 13.12,
+ "timestamp": "2026-11-13T22:59:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node biopsy using traceable agents (blue dye and/or radioactive tracer) against histological examination of resected groin nodes in vulvar cancer patients, reporting false negative rate and negative predictive value, which plausibly meets the index test and reference standard criteria with sufficient data for two-by-two tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 858,
+  "completion": 84
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node biopsy using traceable agents (blue dye and/or radioactive tracer) against histological examination of resected groin nodes in vulvar cancer patients, reporting false negative rate and negative predictive value, which plausibly meets the index test and reference standard criteria with sufficient data for two-by-two tables."
+}

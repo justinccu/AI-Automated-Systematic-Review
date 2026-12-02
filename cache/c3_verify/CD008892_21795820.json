@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21795820",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4e55b511eb6bd17f1b580a6980fbc72bf9d14bb2f845937d242846771c035cc1",
+ "abstract_chars": 1442,
+ "latency_s": 2.1,
+ "timestamp": "2026-11-13T22:46:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy evaluation of a rapid point-of-care test (Typhi Dri Dot) in febrile patients with suspected typhoid in an endemic area (Nigeria) using culture and PCR as reference standards, plausibly meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 697,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy evaluation of a rapid point-of-care test (Typhi Dri Dot) in febrile patients with suspected typhoid in an endemic area (Nigeria) using culture and PCR as reference standards, plausibly meeting the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "18251793",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b509917271b6e65a637955464e83f8b14456696b07d3df27ba695aeabd822408",
+ "abstract_chars": 1695,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:43:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract reports EUS accuracy for gastric cancer T and N staging compared with surgical/histopathologic findings, which plausibly meets the inclusion criteria for comparison of EUS with pathology in primary gastric carcinoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The abstract reports EUS accuracy for gastric cancer T and N staging compared with surgical/histopathologic findings, which plausibly meets the inclusion criteria for comparison of EUS with pathology in primary gastric carcinoma."
+}

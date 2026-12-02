@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008686",
+ "pmid": "17688066",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2a11e4fbe4854eed07a7b4207abc2062a6d115c6037d772f5768a9209cdb1664",
+ "abstract_chars": 372,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:26:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of rare intramedullary inclusion cysts describing clinical features and surgical treatment, not a diagnostic accuracy study comparing red flags/history and physical examination with imaging in patients with low-back pain.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 315,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of rare intramedullary inclusion cysts describing clinical features and surgical treatment, not a diagnostic accuracy study comparing red flags/history and physical examination with imaging in patients with low-back pain."
+}

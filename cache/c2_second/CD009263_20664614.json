@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009263",
+ "pmid": "20664614",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5e0778ba4611951f7024cdfd9f725199e8614e11d8ff6b45c60c769a6851c81d",
+ "abstract_chars": 1488,
+ "latency_s": 3.73,
+ "timestamp": "2026-11-30T02:38:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about a method for measuring cerebral blood flow in rats and does not involve neuroblastoma, \u00b9\u00b2\u00b3I-MIBG scintigraphy, or (18)F-FDG-PET imaging in children, thus clearly not meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1002,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This record is about a method for measuring cerebral blood flow in rats and does not involve neuroblastoma, \u00b9\u00b2\u00b3I-MIBG scintigraphy, or (18)F-FDG-PET imaging in children, thus clearly not meeting the selection criteria."
+}

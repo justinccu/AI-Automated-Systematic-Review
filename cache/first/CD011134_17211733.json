@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011134",
+ "pmid": "17211733",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9b4ca0bf1f46751bed03cf66c69452a304270d4218c2b3ec01b4108d0314c359",
+ "abstract_chars": 1732,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:32:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses preoperative serum CEA as a prognostic marker at the time of primary tumor removal rather than CEA for detecting recurrence during post-resection follow-up, so it does not address the review's diagnostic accuracy question.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 646,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study assesses preoperative serum CEA as a prognostic marker at the time of primary tumor removal rather than CEA for detecting recurrence during post-resection follow-up, so it does not address the review's diagnostic accuracy question."
+}

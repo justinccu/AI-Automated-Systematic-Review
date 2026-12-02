@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012347",
+ "pmid": "22958450",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "728cfaba3685c430f78cfd685f18e3b813d2777acba5164ee4ce4f8e256407a2",
+ "abstract_chars": 1652,
+ "latency_s": 0.72,
+ "timestamp": "2026-11-30T02:49:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational cross-sectional study of prevalence and correlations, not a randomised controlled trial comparing psychological therapies for depression in COPD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 570,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is an observational cross-sectional study of prevalence and correlations, not a randomised controlled trial comparing psychological therapies for depression in COPD."
+}

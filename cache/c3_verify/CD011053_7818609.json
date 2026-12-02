@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "7818609",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "01f611167ab000224db1a119e8f29fe72e3bac1978567aac2b51f8de6a930123",
+ "abstract_chars": 1016,
+ "latency_s": 2.18,
+ "timestamp": "2026-11-13T23:03:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a case report of postpartum renal vein thrombosis in antiphospholipid syndrome, not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an appropriate reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The record describes a case report of postpartum renal vein thrombosis in antiphospholipid syndrome, not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an appropriate reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD004414",
+ "pmid": "20696642",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2d615d5b1ccba2d67e9386286019246be5c7eedcdb361d2d98c2a0f84b8ba5ce",
+ "abstract_chars": 1403,
+ "latency_s": 4.32,
+ "timestamp": "2026-11-30T02:24:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a diagnostic test accuracy study for nickel allergic contact dermatitis, not an RCT of preventive interventions (barrier creams, moisturisers, gloves, or education) for primary prevention of occupational irritant hand dermatitis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a diagnostic test accuracy study for nickel allergic contact dermatitis, not an RCT of preventive interventions (barrier creams, moisturisers, gloves, or education) for primary prevention of occupational irritant hand dermatitis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "1988272",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9a20485be2842ab3ebe5b5f3bc6fff7ec4e2d64925196f7ba279638d1a7bc95",
+ "abstract_chars": 804,
+ "latency_s": 3.43,
+ "timestamp": "2026-11-13T23:11:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves a 4-month-old infant with pancreatitis and pancreatic ascites rather than patients who have undergone pancreatic resection, and it evaluates ascitic fluid amylase for diagnosing pancreatitis rather than drain fluid amylase for diagnosing post-operative pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 481,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "This study involves a 4-month-old infant with pancreatitis and pancreatic ascites rather than patients who have undergone pancreatic resection, and it evaluates ascitic fluid amylase for diagnosing pancreatitis rather than drain fluid amylase for diagnosing post-operative pancreatic leak."
+}

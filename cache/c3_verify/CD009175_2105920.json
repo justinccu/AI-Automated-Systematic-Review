@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "2105920",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "55fac6d3a11603dba7020d4b0668be582f2b2ffffac46ff4db9e639422e60c6b",
+ "abstract_chars": 2150,
+ "latency_s": 49.22,
+ "timestamp": "2026-11-13T22:52:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not involve children with community-acquired pneumonia or assess diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 878,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study does not involve children with community-acquired pneumonia or assess diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae, so it clearly fails the selection criteria."
+}

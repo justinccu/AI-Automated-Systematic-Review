@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010296",
+ "pmid": "18503118",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "712da7ead2f67038a759d1ee6f27e679c13e59a984029fa9758c40c4c4c856de",
+ "abstract_chars": 1781,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T22:36:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cross-sectional diagnostic study comparing CDU and CEUS against MS-CT for endoleak detection in EVAR patients imaged at regular intervals, directly matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a cross-sectional diagnostic study comparing CDU and CEUS against MS-CT for endoleak detection in EVAR patients imaged at regular intervals, directly matching the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011140",
+ "pmid": "20359511",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "00c0bbd4f1705d88692d0a522ddd25b2de1a8527a9cf51ed71922050a7e577d7",
+ "abstract_chars": 1393,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T01:55:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of silver nanoparticles for retinal angiogenesis, not an RCT or quasi-randomized trial comparing the implantable miniature telescope versus no IMT in AMD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 456,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of silver nanoparticles for retinal angiogenesis, not an RCT or quasi-randomized trial comparing the implantable miniature telescope versus no IMT in AMD."
+}

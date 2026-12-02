@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011912",
+ "pmid": "16483788",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "93cdb0f12d290e8c0c3d068321885844a4746a78e2d2b22d4264f7aefe00cf23",
+ "abstract_chars": 2353,
+ "latency_s": 4.43,
+ "timestamp": "2026-11-30T02:56:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines hemodynamic management after Norwood surgery in infants with known hypoplastic left heart syndrome, not the diagnostic accuracy of pulse oximetry screening for CCHD in asymptomatic newborns.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1097,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study examines hemodynamic management after Norwood surgery in infants with known hypoplastic left heart syndrome, not the diagnostic accuracy of pulse oximetry screening for CCHD in asymptomatic newborns."
+}

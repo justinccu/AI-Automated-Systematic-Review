@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011134",
+ "pmid": "7126423",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5aafbb3405da2571066f524a1c22abbe1b85fa9a44d0115b6efbb5bb41ee1d8b",
+ "abstract_chars": 1221,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:32:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective cohort study of post-surgical colorectal cancer follow-up evaluating plasma CEA for recurrence detection, and the abstract does not rule out the ability to extract 2 x 2 accuracy data against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 501,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This is a prospective cohort study of post-surgical colorectal cancer follow-up evaluating plasma CEA for recurrence detection, and the abstract does not rule out the ability to extract 2 x 2 accuracy data against a reference standard."
+}

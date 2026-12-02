@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD007394",
+ "pmid": "22385270",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7ccf4041e5371049b96fb6d44156a589d577fac11fe764dae074b14855c82e22",
+ "abstract_chars": 1638,
+ "latency_s": 3.42,
+ "timestamp": "2026-11-30T03:09:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study explicitly excluded patients with haematological diseases or HSCT and evaluated only non-haematological patients, so it does not assess galactomannan in neutropenic or functionally neutropenic patients as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 840,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study explicitly excluded patients with haematological diseases or HSCT and evaluated only non-haematological patients, so it does not assess galactomannan in neutropenic or functionally neutropenic patients as required by the selection criteria."
+}

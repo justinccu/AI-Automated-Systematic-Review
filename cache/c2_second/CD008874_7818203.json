@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "7818203",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a2e779f321ae24899d2a9f74144a3cdda261ef57cc2d8ae54f5676d8e305dfc7",
+ "abstract_chars": 1127,
+ "latency_s": 4.58,
+ "timestamp": "2026-11-30T02:36:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of ENT (ORL) and stomatognathic surgery patients, including those with pathology and malformations known to be associated with difficult intubation, which violates the selection criterion requiring adults without obvious airway abnormalities.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 678,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of ENT (ORL) and stomatognathic surgery patients, including those with pathology and malformations known to be associated with difficult intubation, which violates the selection criterion requiring adults without obvious airway abnormalities."
+}

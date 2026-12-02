@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "9593481",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4a78ea2837c12004afcbc672bb651c4aa3bf7bd6cb280b17864118d1283b33dc",
+ "abstract_chars": 1218,
+ "latency_s": 43.33,
+ "timestamp": "2026-11-13T22:49:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a risk-factor case-control study with no evaluation of a rapid diagnostic test's accuracy against a reference standard, so it clearly fails the selection criteria for diagnostic accuracy studies of enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 685,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a risk-factor case-control study with no evaluation of a rapid diagnostic test's accuracy against a reference standard, so it clearly fails the selection criteria for diagnostic accuracy studies of enteric fever RDTs."
+}

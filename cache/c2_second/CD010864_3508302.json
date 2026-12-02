@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010864",
+ "pmid": "3508302",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "17d32f3185e36030f409bdb25972b04b33566b3fb59baadc40ac08b818201894",
+ "abstract_chars": 361,
+ "latency_s": 2.84,
+ "timestamp": "2026-11-30T02:53:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a D-dimer assay's reliability in patients with various thrombotic diseases but does not use the required reference standards (V/Q scintigraphy, CTPA, selective pulmonary angiography, or MRPA) for diagnosing pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 436,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a D-dimer assay's reliability in patients with various thrombotic diseases but does not use the required reference standards (V/Q scintigraphy, CTPA, selective pulmonary angiography, or MRPA) for diagnosing pulmonary embolism."
+}

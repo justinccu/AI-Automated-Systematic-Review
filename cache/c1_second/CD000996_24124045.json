@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "24124045",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d132fb6edae42c41492df001ee847cdd5c2ce62f5dc5c7ae43ff1364d77d9b9",
+ "abstract_chars": 1836,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:36:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a qualitative systematic review of chronic rhinosinusitis treatment in children with primary ciliary dyskinesia, not an RCT of ICS in bronchiectasis, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a qualitative systematic review of chronic rhinosinusitis treatment in children with primary ciliary dyskinesia, not an RCT of ICS in bronchiectasis, so it clearly does not meet the selection criteria."
+}

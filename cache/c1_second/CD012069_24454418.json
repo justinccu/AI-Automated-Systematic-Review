@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "24454418",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "71907a7a212ce406a73c8aded76343fb73f1d44e7d175bc047cf0491fa1ddf79",
+ "abstract_chars": 1889,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:48:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Although this is an RCT of methylphenidate plus folic acid versus methylphenidate plus placebo, the review explicitly includes methylphenidate groups from RCTs and the co-intervention (folic acid) is not another ADHD drug, so the methylphenidate arm data on adverse events/tolerability could plausibly meet criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 750,
+  "completion": 81
+ },
+ "decision": "include",
+ "reason": "Although this is an RCT of methylphenidate plus folic acid versus methylphenidate plus placebo, the review explicitly includes methylphenidate groups from RCTs and the co-intervention (folic acid) is not another ADHD drug, so the methylphenidate arm data on adverse events/tolerability could plausibly meet criteria."
+}

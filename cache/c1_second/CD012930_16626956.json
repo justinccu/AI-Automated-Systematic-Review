@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "16626956",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "651ad30b3198d3bbcfe18ecff3541583a90a9c09e4fa01ee52f2cb4b79e73826",
+ "abstract_chars": 1673,
+ "latency_s": 0.78,
+ "timestamp": "2026-11-30T02:50:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study enrolled patients with acute exacerbation of COPD rather than stable COPD, and used a 1-day treatment duration, failing the criteria for stable COPD patients and minimum 3-week duration.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 733,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study enrolled patients with acute exacerbation of COPD rather than stable COPD, and used a 1-day treatment duration, failing the criteria for stable COPD patients and minimum 3-week duration."
+}

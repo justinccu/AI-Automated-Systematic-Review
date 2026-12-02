@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD005139",
+ "pmid": "18573218",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1c300eaa6528b7108582dfdef35228435255265b9914e14812c78a3c01d2dcb7",
+ "abstract_chars": 1645,
+ "latency_s": 23.25,
+ "timestamp": "2026-11-30T03:09:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a cost-effectiveness computer simulation model, not a randomized controlled trial of pegaptanib, ranibizumab, or bevacizumab versus control or each other, so it clearly fails the RCT design requirement in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1033,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record describes a cost-effectiveness computer simulation model, not a randomized controlled trial of pegaptanib, ranibizumab, or bevacizumab versus control or each other, so it clearly fails the RCT design requirement in the selection criteria."
+}

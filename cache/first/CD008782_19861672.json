@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008782",
+ "pmid": "19861672",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f69f54e4c60be9da317673725083571e2bee7d218f191e09761cb3ba5fe1c68",
+ "abstract_chars": 1624,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:27:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a mouse immunization study with no human MCI cohort, no plasma/CSF A\u03b2 diagnostic accuracy data, and no two-by-two tables, so it clearly fails the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a mouse immunization study with no human MCI cohort, no plasma/CSF A\u03b2 diagnostic accuracy data, and no two-by-two tables, so it clearly fails the selection criteria."
+}

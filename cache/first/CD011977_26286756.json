@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011977",
+ "pmid": "26286756",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a6bf3ba3128f1d3c40f4ae9c22b183ebb92672bd373e2333a2f7c8352cd33de7",
+ "abstract_chars": 1503,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:33:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective randomized study in adults undergoing cataract extraction comparing blue-light filtering (yellow/orange) IOLs with clear non-blue-filtering IOLs, meeting the RCT and comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "This is a prospective randomized study in adults undergoing cataract extraction comparing blue-light filtering (yellow/orange) IOLs with clear non-blue-filtering IOLs, meeting the RCT and comparison criteria."
+}

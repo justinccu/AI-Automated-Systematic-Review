@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "18599051",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "573f0cecd8a7421bcf8a8f64dca0d765e7301966d24ff7f633ed333bfb11c461",
+ "abstract_chars": 0,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:43:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns EUS-guided tattooing for localization of pancreatic adenocarcinoma, not the diagnostic accuracy of EUS for staging primary gastric cancer, so it clearly does not meet the target condition or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 319,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record concerns EUS-guided tattooing for localization of pancreatic adenocarcinoma, not the diagnostic accuracy of EUS for staging primary gastric cancer, so it clearly does not meet the target condition or index test criteria."
+}

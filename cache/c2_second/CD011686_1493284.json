@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "1493284",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e328d15b4cdca43d72598d8196b3c4c949394699f7783e94d31dd20446c48f18",
+ "abstract_chars": 531,
+ "latency_s": 2.34,
+ "timestamp": "2026-11-13T23:03:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record discusses general spinal injury management in polytrauma patients and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in a pediatric population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 373,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This record discusses general spinal injury management in polytrauma patients and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in a pediatric population."
+}

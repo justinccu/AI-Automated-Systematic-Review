@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008686",
+ "pmid": "14995949",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "51721948514abdac7b25119ae57b21f59ce45c1f98582198d58bc7fe967ef02e",
+ "abstract_chars": 1352,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:39:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on treatment of neuropathic cancer pain, not a study comparing red flags from history/physical examination with diagnostic imaging for spinal malignancy in LBP patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 505,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on treatment of neuropathic cancer pain, not a study comparing red flags from history/physical examination with diagnostic imaging for spinal malignancy in LBP patients."
+}

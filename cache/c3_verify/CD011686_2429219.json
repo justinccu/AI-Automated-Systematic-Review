@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "2429219",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6a6d5004b3f03699e7557183022b0063c07de17035cdc76c560b89f967aeed96",
+ "abstract_chars": 0,
+ "latency_s": 3.45,
+ "timestamp": "2026-11-13T23:10:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a focus on diagnosis and treatment of cervical articular process fractures rather than evaluation of the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma, and with no abstract there is no indication the index tests required by the selection criteria were assessed.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 360,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a focus on diagnosis and treatment of cervical articular process fractures rather than evaluation of the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma, and with no abstract there is no indication the index tests required by the selection criteria were assessed."
+}

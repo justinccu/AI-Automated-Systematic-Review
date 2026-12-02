@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "24417707",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cfcccc486b8272de12225e59128d853ef393dad55f2a5926aa97d526aa7ef659",
+ "abstract_chars": 1705,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-30T02:48:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a naturalistic non-randomised study of children with ADHD receiving methylphenidate, matching the review's design and population criteria, and the abstract does not indicate exclusion (e.g., co-intervention with another ADHD drug), so it should proceed to full-text assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 746,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "This is a naturalistic non-randomised study of children with ADHD receiving methylphenidate, matching the review's design and population criteria, and the abstract does not indicate exclusion (e.g., co-intervention with another ADHD drug), so it should proceed to full-text assessment."
+}

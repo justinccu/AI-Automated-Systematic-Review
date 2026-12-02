@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "9666004",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5c1db8c225ea1f89949f386958aa8cb4deededc7d6e453f211106eeba3c58142",
+ "abstract_chars": 3109,
+ "latency_s": 1.61,
+ "timestamp": "2026-11-13T22:35:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates a rapid one-step antibody detection test (TUBEX) for typhoid fever, which is a commercially relevant enteric fever RDT, and the abstract does not clearly rule out use in symptomatic patients in endemic areas, so it could plausibly meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 970,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This study evaluates a rapid one-step antibody detection test (TUBEX) for typhoid fever, which is a commercially relevant enteric fever RDT, and the abstract does not clearly rule out use in symptomatic patients in endemic areas, so it could plausibly meet the selection criteria."
+}

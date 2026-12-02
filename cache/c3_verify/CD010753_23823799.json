@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010753",
+ "pmid": "23823799",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4e18c48f683064131d081166f8ce73f2e720973217c7d4dce72551c4187d6412",
+ "abstract_chars": 2034,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-30T03:10:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial enrolled adults with major depressive disorder rather than a primary diagnosis of insomnia, so it fails the participant criterion requiring a primary insomnia diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 887,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The trial enrolled adults with major depressive disorder rather than a primary diagnosis of insomnia, so it fails the participant criterion requiring a primary insomnia diagnosis."
+}

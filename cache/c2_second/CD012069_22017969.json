@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "22017969",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dc6cf5c8997a21499c92e8783a89503d183b547ca57997c608f41bb206593e8c",
+ "abstract_chars": 1530,
+ "latency_s": 3.35,
+ "timestamp": "2026-11-30T03:00:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The review includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD, and this RCT's OROS-MPH arm in DSM-IV diagnosed children/adolescents fits that criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The review includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD, and this RCT's OROS-MPH arm in DSM-IV diagnosed children/adolescents fits that criterion."
+}

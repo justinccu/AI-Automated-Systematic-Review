@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "19730140",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ce4b43c9cc46a601d306914c49448bfd79d9f0ac311b364eb8ec23abf42b33d",
+ "abstract_chars": 1640,
+ "latency_s": 0.73,
+ "timestamp": "2026-11-13T22:37:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates CMV DNA PCR on Guthrie cards for childhood hearing loss, not molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 636,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates CMV DNA PCR on Guthrie cards for childhood hearing loss, not molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis."
+}

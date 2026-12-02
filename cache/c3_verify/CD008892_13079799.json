@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "13079799",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b84cb74527ec156763556a78b3a6097bbb4c08312e4f7241fb55c56ba69b740b",
+ "abstract_chars": 0,
+ "latency_s": 4.85,
+ "timestamp": "2026-11-13T22:45:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns chronic typhoid carriers rather than symptomatic febrile patients with suspected acute enteric fever, so it clearly falls outside the review's population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 384,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record concerns chronic typhoid carriers rather than symptomatic febrile patients with suspected acute enteric fever, so it clearly falls outside the review's population criterion."
+}

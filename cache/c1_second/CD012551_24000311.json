@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012551",
+ "pmid": "24000311",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "98c5cd7bd9555653d5c6e5436044496edbd7dd838482cb8a1bf889fde760bce4",
+ "abstract_chars": 1253,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:50:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised controlled trial of a non-pharmacological intervention (extracorporeal shock wave therapy) in men with chronic pelvic pain syndrome, meeting all inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "This is a randomised controlled trial of a non-pharmacological intervention (extracorporeal shock wave therapy) in men with chronic pelvic pain syndrome, meeting all inclusion criteria."
+}

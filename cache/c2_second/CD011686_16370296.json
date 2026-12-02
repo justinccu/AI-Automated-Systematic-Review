@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "16370296",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d21a2ffccbb884547c5090833e98a0615675b98ca5869cd8801f170289c89df7",
+ "abstract_chars": 2633,
+ "latency_s": 9.87,
+ "timestamp": "2026-11-13T23:04:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates surgical treatment (anterior decompression and fusion) for cervical flexion myelopathy, a non-traumatic condition, and does not assess the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 831,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates surgical treatment (anterior decompression and fusion) for cervical flexion myelopathy, a non-traumatic condition, and does not assess the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

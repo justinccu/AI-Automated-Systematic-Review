@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD006468",
+ "pmid": "22286958",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "31b8a7ada66b2b41d769be8aa9125de284ca8b22ce14c4679bddd082724c79a7",
+ "abstract_chars": 751,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-30T02:26:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective study of D-dimer as a prognostic marker, not an RCT assessing anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 437,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective study of D-dimer as a prognostic marker, not an RCT assessing anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter."
+}

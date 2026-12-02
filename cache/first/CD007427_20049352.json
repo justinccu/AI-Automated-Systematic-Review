@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007427",
+ "pmid": "20049352",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8bea7cce94affbecc5acf339e054a2f731f77aae69eb490c6ae6a331ca383329",
+ "abstract_chars": 1266,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:25:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective cohort study of surgical augmentation efficacy with no physical index test compared against a reference test for shoulder impingement or local lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective cohort study of surgical augmentation efficacy with no physical index test compared against a reference test for shoulder impingement or local lesions."
+}

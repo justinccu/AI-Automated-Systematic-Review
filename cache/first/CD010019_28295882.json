@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010019",
+ "pmid": "28295882",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2eb42fc10d4c12d5fd45dfe8278dbdb1e5e4c0ae4ec630e55346ea9d56fecf91",
+ "abstract_chars": 1897,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:30:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a database algorithm study identifying atrial fibrillation in outpatients on anticoagulants, not a randomised controlled trial comparing outpatient versus inpatient treatment of low-risk acute PE.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 652,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a database algorithm study identifying atrial fibrillation in outpatients on anticoagulants, not a randomised controlled trial comparing outpatient versus inpatient treatment of low-risk acute PE."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "11978922",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a4cf3d5dd0ece041caf5c0c34cae0e6d142b99b99192f0463f21a22aaba8b3f6",
+ "abstract_chars": 1576,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:35:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares bacterial versus viral pneumonia using radiographic and laboratory markers and does not report clinical symptoms/signs for diagnosing M. pneumoniae specifically, so it cannot address the review's diagnostic accuracy question.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study compares bacterial versus viral pneumonia using radiographic and laboratory markers and does not report clinical symptoms/signs for diagnosing M. pneumoniae specifically, so it cannot address the review's diagnostic accuracy question."
+}

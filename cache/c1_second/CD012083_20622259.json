@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "20622259",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "acb3be5e2a0ebcf38504c91cd5ff01fd5ddac0c45b386b8b12c925d83a456e3d",
+ "abstract_chars": 681,
+ "latency_s": 0.79,
+ "timestamp": "2026-11-30T02:49:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series reporting complications of feeding tube placement, not a diagnostic accuracy study of ultrasound with X-ray as reference standard, and case series are excluded.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 377,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a case series reporting complications of feeding tube placement, not a diagnostic accuracy study of ultrasound with X-ray as reference standard, and case series are excluded."
+}

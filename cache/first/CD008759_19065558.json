@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008759",
+ "pmid": "19065558",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d4662ca09138562b8746e7e21da7b56f0a2950b1ed92b6a2a8e5c3d1fbb0aacd",
+ "abstract_chars": 1837,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:26:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates the platelet count-to-spleen ratio for predicting oesophageal varices against endoscopy in adults with HCV cirrhosis, matching the review's population, index test, and reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 844,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The study evaluates the platelet count-to-spleen ratio for predicting oesophageal varices against endoscopy in adults with HCV cirrhosis, matching the review's population, index test, and reference standard."
+}

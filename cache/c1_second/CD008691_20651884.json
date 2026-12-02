@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "20651884",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "66656af6a864bbcd62095ae4c248269105a50ac85bebf2e0bf4ad458a745b582",
+ "abstract_chars": 2242,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-30T02:39:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study measures carotid intima-media thickness to predict cardiovascular events/mortality in hemodialysis patients, not a cardiac test compared with coronary angiography for CAD diagnosis in potential kidney transplant recipients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 832,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study measures carotid intima-media thickness to predict cardiovascular events/mortality in hemodialysis patients, not a cardiac test compared with coronary angiography for CAD diagnosis in potential kidney transplant recipients."
+}

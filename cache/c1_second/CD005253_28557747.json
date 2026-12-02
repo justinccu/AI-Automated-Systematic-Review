@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005253",
+ "pmid": "28557747",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d605d843df0d2de0aebb41c7a82ca4224697b770cef70a0a5251382000d67182",
+ "abstract_chars": 1876,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:37:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised controlled trial of iodide supplementation versus placebo in preterm infants (<31 weeks' gestation) assessing neurodevelopmental outcomes, directly meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 44
+ },
+ "decision": "include",
+ "reason": "This is a randomised controlled trial of iodide supplementation versus placebo in preterm infants (<31 weeks' gestation) assessing neurodevelopmental outcomes, directly meeting the review's selection criteria."
+}

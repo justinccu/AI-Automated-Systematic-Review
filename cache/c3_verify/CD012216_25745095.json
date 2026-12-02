@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25745095",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3e6074084ff1904569e2b61e427f5bd4adc673c1c16888117bb81d579e4c56aa",
+ "abstract_chars": 2490,
+ "latency_s": 6.79,
+ "timestamp": "2026-11-13T23:19:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates reference region selection for measuring longitudinal florbetapir change rather than the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 979,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates reference region selection for measuring longitudinal florbetapir change rather than the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard."
+}

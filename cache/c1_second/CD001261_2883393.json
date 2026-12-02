@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD001261",
+ "pmid": "2883393",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0c7d82f082028a214b87917370aef2852a5290d7649a246c23e6071ce25c0d5a",
+ "abstract_chars": 669,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:37:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Randomized, placebo-controlled field trial of a typhoid vaccine (Ty21a) in children, meeting the RCT and population/intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 351,
+  "completion": 40
+ },
+ "decision": "include",
+ "reason": "Randomized, placebo-controlled field trial of a typhoid vaccine (Ty21a) in children, meeting the RCT and population/intervention criteria."
+}

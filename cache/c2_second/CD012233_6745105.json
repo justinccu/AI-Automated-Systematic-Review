@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012233",
+ "pmid": "6745105",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bfd58fa08c14090c1da0244789533534b8229b0b6174a7d5121a9a7596309457",
+ "abstract_chars": 464,
+ "latency_s": 3.93,
+ "timestamp": "2026-11-30T02:16:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates ultrasound for differentiating cholesterol polyps (pseudo polyps) from malignant polypoid gallbladder lesions with histologic reference, plausibly meeting the criteria for differentiating true and pseudo polyps or dysplastic polyps/carcinomas from adenomas/pseudo polyps.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 480,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "This study evaluates ultrasound for differentiating cholesterol polyps (pseudo polyps) from malignant polypoid gallbladder lesions with histologic reference, plausibly meeting the criteria for differentiating true and pseudo polyps or dysplastic polyps/carcinomas from adenomas/pseudo polyps."
+}

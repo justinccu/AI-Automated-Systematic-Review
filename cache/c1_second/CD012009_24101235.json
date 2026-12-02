@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "24101235",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "caad36d06b124a03889b187334289c2be0234999f986e9ea4ba6b78d09c88377",
+ "abstract_chars": 1480,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:42:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a treatment technique for pancreatic fistula, not a diagnostic test accuracy study evaluating amylase in drain fluid for diagnosing pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a treatment technique for pancreatic fistula, not a diagnostic test accuracy study evaluating amylase in drain fluid for diagnosing pancreatic leak."
+}

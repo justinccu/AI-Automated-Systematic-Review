@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "22517705",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e1b953fae876abb97ac3994585f0aba2874f8f9b7792512180db3776e59955c8",
+ "abstract_chars": 1935,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:37:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not an RCT of anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter; it evaluates LMWH added to chemoradiotherapy in glioblastoma patients without CVCs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 756,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is not an RCT of anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter; it evaluates LMWH added to chemoradiotherapy in glioblastoma patients without CVCs."
+}

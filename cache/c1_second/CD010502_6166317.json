@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "6166317",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "005c7b39a922eb995fdfa1a189707521ee555bc1a9e3d2162c1ac86cff207b19",
+ "abstract_chars": 896,
+ "latency_s": 1.63,
+ "timestamp": "2026-11-30T02:45:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about immunological cross-reactivity between Klebsiella and vitreous humour in uveitis, not about RADT accuracy for GAS pharyngitis versus throat culture in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 450,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study is about immunological cross-reactivity between Klebsiella and vitreous humour in uveitis, not about RADT accuracy for GAS pharyngitis versus throat culture in children."
+}

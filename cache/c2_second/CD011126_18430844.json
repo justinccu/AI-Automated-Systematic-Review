@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "18430844",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "efec438c0a6b55b013731e2bf7a8305c8f72d7acfe3d919a141ddaced8b47f80",
+ "abstract_chars": 1682,
+ "latency_s": 10.89,
+ "timestamp": "2026-11-13T23:01:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates automated polyp size measurement on CT colonography, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 952,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates automated polyp size measurement on CT colonography, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "16149103",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "181790bff3d4b6d1ed05a78d616fdb627baee5a1b2c241476023ea78559ade4a",
+ "abstract_chars": 1597,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-13T22:45:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns neuraminidase inhibitor screening for antiviral drug discovery, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever (Salmonella Typhi/Paratyphi) in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study concerns neuraminidase inhibitor screening for antiviral drug discovery, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever (Salmonella Typhi/Paratyphi) in symptomatic patients."
+}

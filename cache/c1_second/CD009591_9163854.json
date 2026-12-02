@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "9163854",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "717423f1b8e274e6af9202705df6ecb5dfd78ed08a4a10831506f05531484140",
+ "abstract_chars": 818,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:42:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report, not a cross-sectional or randomised study comparing imaging test accuracy against surgical diagnosis in prospectively recruited women suspected of endometriosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 515,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report, not a cross-sectional or randomised study comparing imaging test accuracy against surgical diagnosis in prospectively recruited women suspected of endometriosis."
+}

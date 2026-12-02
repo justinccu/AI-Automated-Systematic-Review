@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "9730299",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5a114fc3e84ddec859177cacbc1f3098a2b7cc3d4d1196c1fc889bfb77e061c7",
+ "abstract_chars": 1433,
+ "latency_s": 2.3,
+ "timestamp": "2026-11-13T23:10:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an outbreak investigation using genotyping for epidemiological purposes, not a diagnostic accuracy study evaluating molecular assays against culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is an outbreak investigation using genotyping for epidemiological purposes, not a diagnostic accuracy study evaluating molecular assays against culture in neonates with suspected sepsis."
+}

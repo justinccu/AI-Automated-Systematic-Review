@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "19531825",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "04dae05052a8fec75e591839e8b822997bd18958b2b4c352cdfde97273dd8644",
+ "abstract_chars": 1652,
+ "latency_s": 19.59,
+ "timestamp": "2026-11-13T23:11:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes acute pancreatitis in children with leukemia, not the diagnostic accuracy of amylase in drain fluid for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This record describes acute pancreatitis in children with leukemia, not the diagnostic accuracy of amylase in drain fluid for pancreatic leak after pancreatic resection."
+}

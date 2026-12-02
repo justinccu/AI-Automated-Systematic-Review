@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007868",
+ "pmid": "29882357",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee3f7f3bf064aca8290b3dec17dbfcdd8d48c890189a001516cf0e9aa347a7b6",
+ "abstract_chars": 1300,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:25:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a chemistry paper on organofluorine synthesis, not a randomised controlled trial of fluoride toothpaste for caries prevention.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is a chemistry paper on organofluorine synthesis, not a randomised controlled trial of fluoride toothpaste for caries prevention."
+}

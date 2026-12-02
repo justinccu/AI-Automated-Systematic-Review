@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD012216",
+ "pmid": "26422359",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abb625b49c2cde526e4afc97e92eaeaf885902b7a0a5874dbe389d9764a2bde3",
+ "abstract_chars": 1282,
+ "latency_s": 3.72,
+ "timestamp": "2026-11-30T01:55:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses florbetapir only as a biomarker for group characterization rather than evaluating its diagnostic test accuracy for predicting progression from MCI to dementia, and amyloid status was defined by CSF amyloid-beta 42 levels rather than the florbetapir scan.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 693,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study uses florbetapir only as a biomarker for group characterization rather than evaluating its diagnostic test accuracy for predicting progression from MCI to dementia, and amyloid status was defined by CSF amyloid-beta 42 levels rather than the florbetapir scan."
+}

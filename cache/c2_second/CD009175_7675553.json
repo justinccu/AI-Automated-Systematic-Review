@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "7675553",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b0c13d3cb660478d9811da0b93c11314f38d253ee4e33eba7ee7e280c81b99fc",
+ "abstract_chars": 1684,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T22:51:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates chest physiotherapy regimens in cystic fibrosis patients, not the diagnostic accuracy of symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 757,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates chest physiotherapy regimens in cystic fibrosis patients, not the diagnostic accuracy of symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

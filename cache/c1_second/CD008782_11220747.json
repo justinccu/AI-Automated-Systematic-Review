@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "11220747",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ab766be953104068272dd3b9f7c7cb0a75fcda151c2e95aeb1170f166206278",
+ "abstract_chars": 579,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:40:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates CSF 14-3-3 protein for Creutzfeldt-Jakob disease diagnosis, not plasma or CSF amyloid beta in patients with MCI, so it clearly does not meet the biomarker or population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 489,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates CSF 14-3-3 protein for Creutzfeldt-Jakob disease diagnosis, not plasma or CSF amyloid beta in patients with MCI, so it clearly does not meet the biomarker or population criteria."
+}

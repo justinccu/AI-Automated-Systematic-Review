@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "23885532",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ac16102e49612b5065f4403c2795d84807fbd32c5f9091344d9f1cf94181166",
+ "abstract_chars": 1269,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T23:11:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report does not evaluate the diagnostic accuracy of amylase in drain fluid for pancreatic leak after pancreatic resection; it describes pancreas divisum management in a child with pseudocysts.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 555,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This case report does not evaluate the diagnostic accuracy of amylase in drain fluid for pancreatic leak after pancreatic resection; it describes pancreas divisum management in a child with pseudocysts."
+}

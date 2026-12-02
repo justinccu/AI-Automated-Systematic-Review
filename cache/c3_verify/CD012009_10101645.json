@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "10101645",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "04cd88f9537118762a24c38eafd83a8e6b76f91d1e4ffae086ca8695f9cde0dc",
+ "abstract_chars": 1614,
+ "latency_s": 9.07,
+ "timestamp": "2026-11-13T23:15:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates CT and serum amylase for traumatic pancreatic injury, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection, so it does not meet the index test or population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates CT and serum amylase for traumatic pancreatic injury, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection, so it does not meet the index test or population criteria."
+}

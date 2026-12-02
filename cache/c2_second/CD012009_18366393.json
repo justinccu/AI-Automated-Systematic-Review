@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "18366393",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bc369af977eb5a7c17946798c2b85ca559caaf0e0d600f1c16e622c4441b04e3",
+ "abstract_chars": 1850,
+ "latency_s": 2.35,
+ "timestamp": "2026-11-13T23:10:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates drain fluid amylase at day 3 or later for diagnosing pancreatic fistula after pancreatoduodenectomy, plausibly meeting the criteria for amylase in drain fluid at 48 hours or more post-pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "This study evaluates drain fluid amylase at day 3 or later for diagnosing pancreatic fistula after pancreatoduodenectomy, plausibly meeting the criteria for amylase in drain fluid at 48 hours or more post-pancreatic resection."
+}

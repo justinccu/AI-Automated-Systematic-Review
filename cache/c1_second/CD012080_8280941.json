@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "8280941",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fc931a1dceba77ec55bb984d6dc9504185226a3ac887e7bfccd1d75289fbca50",
+ "abstract_chars": 2106,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:49:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates immune responses and gastritis prevalence, not the diagnostic accuracy of urea breath test, serology, or stool antigen test against histopathology as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 671,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study investigates immune responses and gastritis prevalence, not the diagnostic accuracy of urea breath test, serology, or stool antigen test against histopathology as required by the selection criteria."
+}

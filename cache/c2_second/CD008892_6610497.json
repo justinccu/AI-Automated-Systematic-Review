@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "6610497",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "442a8b8c0741e1d5d491f97e83b1b8e979ac7eb0465396983d7692a9f016f4b8",
+ "abstract_chars": 705,
+ "latency_s": 3.78,
+ "timestamp": "2026-11-13T22:47:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a diagnostic kit for cerebrospinal meningitis, not an RDT for typhoid/paratyphoid (enteric) fever; typhoid is only mentioned as a potential future application.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 444,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a diagnostic kit for cerebrospinal meningitis, not an RDT for typhoid/paratyphoid (enteric) fever; typhoid is only mentioned as a potential future application."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009263",
+ "pmid": "22156011",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c0c65f44ade8fbe74c7295f2474aefb4811a8e07e02df1eccf9c81f08eb0848e",
+ "abstract_chars": 1742,
+ "latency_s": 3.7,
+ "timestamp": "2026-11-30T02:38:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a technical/engineering study about photomultiplier tube detector hardware with no human subjects, no neuroblastoma diagnosis, and no diagnostic accuracy assessment in children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 984,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a technical/engineering study about photomultiplier tube detector hardware with no human subjects, no neuroblastoma diagnosis, and no diagnostic accuracy assessment in children."
+}

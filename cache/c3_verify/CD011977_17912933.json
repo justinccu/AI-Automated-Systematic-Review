@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011977",
+ "pmid": "17912933",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cb1e9b6ff66d1b543376426a9a170c269177f04df664c78a98a99fc162763613",
+ "abstract_chars": 1781,
+ "latency_s": 2.87,
+ "timestamp": "2026-11-30T03:10:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial compares aspheric versus spherical IOLs rather than blue-light filtering versus non-blue-light filtering IOLs, so it does not meet the intervention comparison criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 797,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The trial compares aspheric versus spherical IOLs rather than blue-light filtering versus non-blue-light filtering IOLs, so it does not meet the intervention comparison criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010023",
+ "pmid": "19766410",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6f843b66c337c5e9176403a9c352ed396cb7246b6f1a5abf865d0050d954aff6",
+ "abstract_chars": 2481,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:43:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study addresses articular gap measurement in distal radius fractures using plain film ratios versus CT, not the diagnostic accuracy of CT, MRI, or bone scintigraphy for suspected scaphoid fractures in patients with negative radiographs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 884,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study addresses articular gap measurement in distal radius fractures using plain film ratios versus CT, not the diagnostic accuracy of CT, MRI, or bone scintigraphy for suspected scaphoid fractures in patients with negative radiographs."
+}

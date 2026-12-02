@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008686",
+ "pmid": "18719447",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "db0679c417d208f0747e812f69f10406fa2d895d3f43f664ed9fbb9841ecfdd1",
+ "abstract_chars": 1763,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:26:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates antiinflammatory effects of nerve blocks after knee surgery and does not address red flags for spinal malignancy in patients with low-back pain.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 696,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates antiinflammatory effects of nerve blocks after knee surgery and does not address red flags for spinal malignancy in patients with low-back pain."
+}

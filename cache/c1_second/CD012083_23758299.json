@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "23758299",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c5dd691e4c742ee96d40c4239001d6a589ddd56a169d8bc31ebdeccb7764190d",
+ "abstract_chars": 3589,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:49:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates imaging for diagnosing small bowel obstruction, not ultrasound confirmation of gastric tube placement, and does not use X-ray as the reference standard for tube placement.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1034,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates imaging for diagnosing small bowel obstruction, not ultrasound confirmation of gastric tube placement, and does not use X-ray as the reference standard for tube placement."
+}

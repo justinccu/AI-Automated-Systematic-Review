@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009020",
+ "pmid": "16303992",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "974798ff3a6efe382ad7f6cf94cff0e2c10f48c4774cb14246fab3ad87de89a1",
+ "abstract_chars": 1510,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:41:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates SLAP (labral) tears rather than rotator cuff tears, so it does not assess the target condition of the review.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 698,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates SLAP (labral) tears rather than rotator cuff tears, so it does not assess the target condition of the review."
+}

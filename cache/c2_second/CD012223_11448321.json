@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012223",
+ "pmid": "11448321",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c0654c99449c04dc0bab346462f69b954fd46da45afb9fc6d0945555aafb35f0",
+ "abstract_chars": 1654,
+ "latency_s": 7.06,
+ "timestamp": "2026-11-30T03:04:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares topical medications (AGN 192024 vs timolol) in patients with elevated IOP, not cyclodestructive procedures in refractory glaucoma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 725,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This trial compares topical medications (AGN 192024 vs timolol) in patients with elevated IOP, not cyclodestructive procedures in refractory glaucoma."
+}

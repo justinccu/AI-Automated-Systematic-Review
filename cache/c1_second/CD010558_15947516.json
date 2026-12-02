@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "15947516",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "837a922bbdec661c57d5e06ab9d7b92283e4380db895da49b4ce765ac917647a",
+ "abstract_chars": 1549,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:15:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a non-randomized descriptive study of relapsed/remitted patients, not an RCT of treatment-resistant depression that failed to respond to at least four weeks of antidepressant treatment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 621,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a non-randomized descriptive study of relapsed/remitted patients, not an RCT of treatment-resistant depression that failed to respond to at least four weeks of antidepressant treatment."
+}

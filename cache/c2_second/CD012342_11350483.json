@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012342",
+ "pmid": "11350483",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "41797c30f5c4a18bb8eeb76e66074bd44b81363aa8b5d8accd3459755105d3d5",
+ "abstract_chars": 1706,
+ "latency_s": 4.59,
+ "timestamp": "2026-11-30T01:56:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective, uncontrolled single-institution case series of pregnancies in essential thrombocythemia, not an RCT, non-RCT, or CBA comparing therapeutic-only versus prophylactic platelet transfusion policies, and ET is not a bone marrow failure disorder requiring platelet transfusions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 814,
+  "completion": 82
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective, uncontrolled single-institution case series of pregnancies in essential thrombocythemia, not an RCT, non-RCT, or CBA comparing therapeutic-only versus prophylactic platelet transfusion policies, and ET is not a bone marrow failure disorder requiring platelet transfusions."
+}

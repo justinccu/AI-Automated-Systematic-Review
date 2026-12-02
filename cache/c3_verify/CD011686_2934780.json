@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "2934780",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7943d7100526f30f89fe2c40ee8841cf9eb79a965d953b199e9d303484052f36",
+ "abstract_chars": 1410,
+ "latency_s": 14.98,
+ "timestamp": "2026-11-13T23:10:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates risk factors for future cervical and low-back pain in a non-trauma school population, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for cervical spine injury following blunt trauma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 635,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study investigates risk factors for future cervical and low-back pain in a non-trauma school population, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for cervical spine injury following blunt trauma."
+}

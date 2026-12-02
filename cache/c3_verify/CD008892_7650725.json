@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "7650725",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "adf7decb1096ffe1373ce3c00b85fd5cf79681cebb86d8848b1a06904d1c9fd2",
+ "abstract_chars": 1286,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T22:48:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates rapid antigen detection tests (Vi-LA, BP-LA, co-agglutination) for typhoid fever diagnosis in symptomatic patients with blood culture as reference standard, plausibly meeting the criteria for enteric fever RDT accuracy studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 711,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "The study evaluates rapid antigen detection tests (Vi-LA, BP-LA, co-agglutination) for typhoid fever diagnosis in symptomatic patients with blood culture as reference standard, plausibly meeting the criteria for enteric fever RDT accuracy studies."
+}

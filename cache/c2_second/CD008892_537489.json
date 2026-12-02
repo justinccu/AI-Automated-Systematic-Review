@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "537489",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f673996871e3c04902d04848cac2df8a6d4fedc8d1b1bacadf368d4b9d5906dc",
+ "abstract_chars": 0,
+ "latency_s": 40.91,
+ "timestamp": "2026-11-13T22:47:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical and therapeutic study of typhoid fever from 1961-1975, not a diagnostic accuracy study of rapid diagnostic tests.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 335,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical and therapeutic study of typhoid fever from 1961-1975, not a diagnostic accuracy study of rapid diagnostic tests."
+}

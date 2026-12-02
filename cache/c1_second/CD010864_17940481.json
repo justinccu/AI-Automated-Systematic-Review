@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010864",
+ "pmid": "17940481",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69e66b83c71aab33c1504f2e0fd6d9c0c6739768e83d8fce4c9718e0397d415a",
+ "abstract_chars": 1382,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:46:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of CT accuracy and diagnostic strategy, not a cross-sectional study of D-dimer accuracy against the specified reference standards.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of CT accuracy and diagnostic strategy, not a cross-sectional study of D-dimer accuracy against the specified reference standards."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012223",
+ "pmid": "19781475",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e4a92b25fdb25413a43acae39fbcf63afedf21c99fa680dd793e923a3e9c56aa",
+ "abstract_chars": 1797,
+ "latency_s": 4.2,
+ "timestamp": "2026-11-30T03:04:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares refractive corneal surgeries (LASIK vs LASEK) in myopic eyes, not cyclodestructive procedures for refractory glaucoma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 742,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study compares refractive corneal surgeries (LASIK vs LASEK) in myopic eyes, not cyclodestructive procedures for refractory glaucoma."
+}

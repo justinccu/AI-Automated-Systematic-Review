@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "5942314",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "83a4667da695cb20540caa1edc4e06316f3a58f1dde8f5af00d5f8c503dd12e1",
+ "abstract_chars": 0,
+ "latency_s": 2.6,
+ "timestamp": "2026-11-13T23:00:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns reticulomatosis localizations in a splenectomized patient, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 404,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record concerns reticulomatosis localizations in a splenectomized patient, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "8969997",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d29f4cc18b4af58b62140e707301451c2dc28760f1e93708463e60d7cf5cc1b9",
+ "abstract_chars": 975,
+ "latency_s": 2.13,
+ "timestamp": "2026-11-13T22:52:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns Aeromonas pneumonia associated with near-drowning, not Mycoplasma pneumoniae in children with community-acquired pneumonia, so it clearly fails the target condition and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record concerns Aeromonas pneumonia associated with near-drowning, not Mycoplasma pneumoniae in children with community-acquired pneumonia, so it clearly fails the target condition and population criteria."
+}

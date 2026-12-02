@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "12006687",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5b81e0e40b186b080f3e4bbc154c910f0c94f04d0b7454f9d848f09eaaa7c922",
+ "abstract_chars": 1385,
+ "latency_s": 10.44,
+ "timestamp": "2026-11-13T22:41:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of MR imaging applications in obstetrics (pelvic masses, ectopic pregnancy, hydronephrosis, etc.) that does not address pulmonary embolism diagnosis or the index tests (CTPA, lung scintigraphy, MRA) for PE in pregnant patients suspected of PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 552,
+  "completion": 81
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of MR imaging applications in obstetrics (pelvic masses, ectopic pregnancy, hydronephrosis, etc.) that does not address pulmonary embolism diagnosis or the index tests (CTPA, lung scintigraphy, MRA) for PE in pregnant patients suspected of PE."
+}

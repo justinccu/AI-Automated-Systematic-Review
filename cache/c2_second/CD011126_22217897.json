@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "22217897",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4cb3ed8be70721208a0295ba4b8ffb1a74fbc2646081dcff5a6984a45ce286d1",
+ "abstract_chars": 1188,
+ "latency_s": 20.09,
+ "timestamp": "2026-11-13T23:02:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns ultrasound diagnosis of deep venous thrombosis in pediatric emergency patients, which is entirely unrelated to the review's focus on 2D/3D saline infusion sonography for intracavitary uterine lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 811,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "This record concerns ultrasound diagnosis of deep venous thrombosis in pediatric emergency patients, which is entirely unrelated to the review's focus on 2D/3D saline infusion sonography for intracavitary uterine lesions in women with AUB or subfertility."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008018",
+ "pmid": "8300811",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dd387eeff3cb53391fffd5b206b7153a7f15e51dfa263f50bb60746bc62b5ad9",
+ "abstract_chars": 1567,
+ "latency_s": 2.6,
+ "timestamp": "2026-11-30T02:29:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates growth hormone as an adjuvant to IVF stimulation in infertile women, not GnRH analogues for prevention of chemotherapy-induced ovarian failure in women receiving chemotherapy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates growth hormone as an adjuvant to IVF stimulation in infertile women, not GnRH analogues for prevention of chemotherapy-induced ovarian failure in women receiving chemotherapy."
+}

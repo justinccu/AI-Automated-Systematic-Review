@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26288751",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "badcdce514cfd9a659d9ed030f5ac3251e9f7a6a2ec49ffed0f67a8c38f14c78",
+ "abstract_chars": 1764,
+ "latency_s": 14.42,
+ "timestamp": "2026-11-13T23:20:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is cognitively healthy elderly (preclinical AD) rather than people with MCI, and it evaluates DTI white matter network markers rather than the diagnostic accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 807,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study population is cognitively healthy elderly (preclinical AD) rather than people with MCI, and it evaluates DTI white matter network markers rather than the diagnostic accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia."
+}

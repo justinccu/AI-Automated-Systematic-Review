@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "22024362",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "123c06271ef08489bbc67042b9fbeaa20cc9877ecaf3c66a83affbe98b2769e2",
+ "abstract_chars": 1438,
+ "latency_s": 2.68,
+ "timestamp": "2026-11-13T22:59:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a preclinical imaging agent development study that does not evaluate diagnostic accuracy of sentinel node assessment against complete inguinofemoral lymphadenectomy in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a preclinical imaging agent development study that does not evaluate diagnostic accuracy of sentinel node assessment against complete inguinofemoral lymphadenectomy in women with vulval cancer."
+}

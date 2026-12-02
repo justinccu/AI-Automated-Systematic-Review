@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "21937818",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "62001034d9c3357dbb5e04647af9f1318c31f20f1949e69728008a6b3965ef07",
+ "abstract_chars": 1460,
+ "latency_s": 10.69,
+ "timestamp": "2026-11-13T23:13:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves influenza surveillance in medical personnel and respiratory patients, not molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it fails the participant and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study involves influenza surveillance in medical personnel and respiratory patients, not molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it fails the participant and index test criteria."
+}

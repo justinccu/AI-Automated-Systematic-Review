@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009323",
+ "pmid": "10204562",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "da629cbd05c1e6a5361de5ed89ada630af8204e5d0ce402e91512149c5ce9e46",
+ "abstract_chars": 1265,
+ "latency_s": 3.31,
+ "timestamp": "2026-11-30T02:39:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of laparoscopic pancreatic surgery applications (staging, palliation, resection, drainage) rather than a diagnostic accuracy study of laparoscopy as an add-on test to CT for assessing resectability.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of laparoscopic pancreatic surgery applications (staging, palliation, resection, drainage) rather than a diagnostic accuracy study of laparoscopy as an add-on test to CT for assessing resectability."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24382798",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1b21f07f5c02fe25ac5460cf81fe35198e84315fa0d2dc74342bb4f77f23f441",
+ "abstract_chars": 1734,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-13T23:19:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a cross-sectional correlation of imaging biomarkers with no longitudinal follow-up or reference standard assessment of progression from MCI to dementia, so it clearly does not evaluate the DTA of 18F-florbetapir PET for predicting progression to ADD or other dementias.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 895,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The study is a cross-sectional correlation of imaging biomarkers with no longitudinal follow-up or reference standard assessment of progression from MCI to dementia, so it clearly does not evaluate the DTA of 18F-florbetapir PET for predicting progression to ADD or other dementias."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "22132829",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8287c257cf4077810ef803ea2e7b52b38b4a92241104afc854226d79e4439a18",
+ "abstract_chars": 831,
+ "latency_s": 38.11,
+ "timestamp": "2026-11-13T23:06:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment case report of aromatase inhibitor therapy for endometrial hyperplasia, not a diagnostic test accuracy study evaluating 2D SIS and/or 3D SIS against hysteroscopy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 879,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment case report of aromatase inhibitor therapy for endometrial hyperplasia, not a diagnostic test accuracy study evaluating 2D SIS and/or 3D SIS against hysteroscopy, so it clearly fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "18924328",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bc9b4c417173ad9eb95e954118bd86b92973b17f34005c7e073a2f6159d36d56",
+ "abstract_chars": 913,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:49:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on treatment strategies after first-line failure, not a diagnostic accuracy study evaluating urea breath test, serology, or stool antigen test against histopathology.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 467,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on treatment strategies after first-line failure, not a diagnostic accuracy study evaluating urea breath test, serology, or stool antigen test against histopathology."
+}

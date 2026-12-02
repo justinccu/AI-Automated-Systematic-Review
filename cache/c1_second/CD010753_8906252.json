@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "8906252",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "71f0f2c2cbcd59544e925f85ba12d6533b99b25c2b0b7db1b77f86e4f1981d04",
+ "abstract_chars": 0,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:45:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests a study of melatonin in insomnia patients, but with no abstract available it cannot be ruled out as a relevant RCT of an antidepressant (melatonin) versus placebo or other insomnia medication in adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 253,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The title suggests a study of melatonin in insomnia patients, but with no abstract available it cannot be ruled out as a relevant RCT of an antidepressant (melatonin) versus placebo or other insomnia medication in adults."
+}

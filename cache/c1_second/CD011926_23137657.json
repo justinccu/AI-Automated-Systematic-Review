@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "23137657",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "896f60a221d34d14fa75a91814ca750ab59d8c44c53bc1448d549360dc3f967c",
+ "abstract_chars": 1562,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:41:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (LightCycler SeptiFast PCR) in neonates with suspected sepsis compared with blood culture, matching the review's participants, index test, and reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 588,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (LightCycler SeptiFast PCR) in neonates with suspected sepsis compared with blood culture, matching the review's participants, index test, and reference standard."
+}

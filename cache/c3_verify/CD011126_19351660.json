@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "19351660",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7a4d06f4be8a7abaa70f06ba07b07e63bde39aa10d9dbcdf3a0514c8ee7af470",
+ "abstract_chars": 1699,
+ "latency_s": 4.57,
+ "timestamp": "2026-11-13T23:05:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates vessel-contouring-based pelvic radiotherapy for cervical cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1040,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates vessel-contouring-based pelvic radiotherapy for cervical cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly fails the index test and population criteria."
+}

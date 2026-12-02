@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "18154184",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "675b0fa21245ee21ea6f3b8c467db5faf5fa665ce1b0cd7650a68fb95c4b7116",
+ "abstract_chars": 676,
+ "latency_s": 2.56,
+ "timestamp": "2026-11-13T22:49:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Study population is adults with chronic renal failure, not children and adolescents with community-acquired pneumonia, and does not address diagnostic accuracy of clinical symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "Study population is adults with chronic renal failure, not children and adolescents with community-acquired pneumonia, and does not address diagnostic accuracy of clinical symptoms/signs for M. pneumoniae."
+}

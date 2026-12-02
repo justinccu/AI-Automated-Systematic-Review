@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "23654319",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f798236a8fd5cc48f5408c766f60b4f00094663adb7ace0d03d3b687ca7103c1",
+ "abstract_chars": 668,
+ "latency_s": 6.31,
+ "timestamp": "2026-11-13T23:03:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes management of fetal umbilical vein varix, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an appropriate reference test.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 523,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record describes management of fetal umbilical vein varix, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an appropriate reference test."
+}

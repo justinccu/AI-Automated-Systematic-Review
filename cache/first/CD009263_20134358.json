@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009263",
+ "pmid": "20134358",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "103ebc0557073ede875270e3f4abf4522998e368cff0185c49ff79215b5b96ff",
+ "abstract_chars": 1295,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-30T02:28:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates 99mTc-WBC SPECT/CT for arterial graft infection, not 123I-MIBG or 18F-FDG-PET imaging for neuroblastoma in children, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 837,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates 99mTc-WBC SPECT/CT for arterial graft infection, not 123I-MIBG or 18F-FDG-PET imaging for neuroblastoma in children, so it clearly does not meet the review's selection criteria."
+}

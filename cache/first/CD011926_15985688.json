@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "15985688",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "28f3296279e65ba35393462980b81a9ba84681e8defd6465b5750b540dae863f",
+ "abstract_chars": 1513,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:37:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a PCR-microarray molecular assay against blood culture as reference standard in suspected septicemia cases including neonatal sepsis, matching the review's index test, reference standard, and participant criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 555,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "The study evaluates a PCR-microarray molecular assay against blood culture as reference standard in suspected septicemia cases including neonatal sepsis, matching the review's index test, reference standard, and participant criteria."
+}

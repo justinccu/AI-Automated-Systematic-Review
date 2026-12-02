@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012165",
+ "pmid": "17517439",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c9a9317bb7386f2def3f0cfd063d897670ac5d4a4189ec5eccdd629fe159355e",
+ "abstract_chars": 1575,
+ "latency_s": 4.46,
+ "timestamp": "2026-11-30T03:10:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a case-control gene expression comparison of eutopic/ectopic endometrial tissue from women with endometriosis versus normal controls, not a cross-sectional or RCT diagnostic accuracy study of an endometrial biomarker against a surgical reference standard in reproductive-aged women suspected of endometriosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 802,
+  "completion": 83
+ },
+ "decision": "exclude",
+ "reason": "The study is a case-control gene expression comparison of eutopic/ectopic endometrial tissue from women with endometriosis versus normal controls, not a cross-sectional or RCT diagnostic accuracy study of an endometrial biomarker against a surgical reference standard in reproductive-aged women suspected of endometriosis."
+}

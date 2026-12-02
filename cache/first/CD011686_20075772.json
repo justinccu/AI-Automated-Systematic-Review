@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "20075772",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "98651ac0bc78eeb724ef18765c85f815938f6d770fe2eaac8466ee4f19fbdf65",
+ "abstract_chars": 888,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:37:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a surgical complication after C1-C2 fusion, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 425,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a surgical complication after C1-C2 fusion, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma."
+}

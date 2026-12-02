@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008018",
+ "pmid": "15369444",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cae265492f31acca3d808dadc39919c516cfd2440798ec7f6b2c6ac8d83e3bcf",
+ "abstract_chars": 1333,
+ "latency_s": 3.16,
+ "timestamp": "2026-11-30T02:29:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of adjuvant hormonal therapy for breast cancer treatment, not an RCT examining GnRH analogues for prevention of chemotherapy-induced ovarian failure.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of adjuvant hormonal therapy for breast cancer treatment, not an RCT examining GnRH analogues for prevention of chemotherapy-induced ovarian failure."
+}

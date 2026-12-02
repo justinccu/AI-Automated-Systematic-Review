@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "23052571",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6c223b826c233f8fb464844da7e6586997806d795cceb31cb79381ee04f68bc5",
+ "abstract_chars": 1660,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:32:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a crossover trial in healthy male volunteers, not adults with a primary diagnosis of insomnia, so it does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a crossover trial in healthy male volunteers, not adults with a primary diagnosis of insomnia, so it does not meet the population criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "21503393",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ae3ecef1e4bec68556d66c24bcbcca36ef1c355102420a11e54d39568f849d8",
+ "abstract_chars": 1067,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-13T22:50:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses PCR alone (not serology) to confirm M. pneumoniae, which does not meet the selection criterion requiring serology with or without other laboratory methods.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 580,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study uses PCR alone (not serology) to confirm M. pneumoniae, which does not meet the selection criterion requiring serology with or without other laboratory methods."
+}

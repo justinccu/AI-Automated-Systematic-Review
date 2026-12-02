@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008686",
+ "pmid": "11955741",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "07324866c74e770f49fe7fa7c6665fa87fa1de7071f43bd35279120ef565f4fe",
+ "abstract_chars": 2216,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:39:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates palliative radiotherapy retreatment outcomes, not the diagnostic accuracy of clinical red flags compared with imaging for spinal malignancy in LBP patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates palliative radiotherapy retreatment outcomes, not the diagnostic accuracy of clinical red flags compared with imaging for spinal malignancy in LBP patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "23654331",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c231232cf38151ea2b9f4d2410f139ad4c72af0a72963dd7f056412c9d1161f3",
+ "abstract_chars": 0,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:37:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cerebral venous sinus thrombosis in a neonate using MR venography, not pulmonary embolism in pregnancy with CTPA, lung scintigraphy, or MRA as index tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 250,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cerebral venous sinus thrombosis in a neonate using MR venography, not pulmonary embolism in pregnancy with CTPA, lung scintigraphy, or MRA as index tests."
+}

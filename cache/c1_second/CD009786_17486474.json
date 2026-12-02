@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009786",
+ "pmid": "17486474",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "86102e57ae2f603d7dcecd246f8ee175a79e9e9267a4e8cf9b188d7935281113",
+ "abstract_chars": 1007,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:43:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates feasibility of laparoscopic para-aortic lymphadenectomy for lymph node recurrence in gynecological cancers, not the diagnostic accuracy of laparoscopy for predicting resectability in suspected advanced ovarian cancer planned for primary debulking surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 458,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates feasibility of laparoscopic para-aortic lymphadenectomy for lymph node recurrence in gynecological cancers, not the diagnostic accuracy of laparoscopy for predicting resectability in suspected advanced ovarian cancer planned for primary debulking surgery."
+}

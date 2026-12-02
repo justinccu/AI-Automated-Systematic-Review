@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "22768195",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "50115bfd43f84682f2236b189d7ae841202890a089344ade4571e82e86342535",
+ "abstract_chars": 1503,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-13T22:47:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates MALDI-TOF mass spectrometry performed on cultured bacterial isolates for species/serovar identification, which is not a rapid diagnostic test for detecting S. Typhi/Paratyphi infection directly in symptomatic patients as required by the review's intervention criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 701,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates MALDI-TOF mass spectrometry performed on cultured bacterial isolates for species/serovar identification, which is not a rapid diagnostic test for detecting S. Typhi/Paratyphi infection directly in symptomatic patients as required by the review's intervention criteria."
+}

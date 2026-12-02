@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009263",
+ "pmid": "17021810",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "630348e36cc563ce497879a25fc2f8c15b11ba401ddc50b3b090c7686c817efa",
+ "abstract_chars": 1739,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:28:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates FDG PET for predicting response to cardiac resynchronisation therapy in adults with ischaemic cardiomyopathy, not for diagnosing neuroblastoma in children aged 0-18 years, so it clearly fails the population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 935,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates FDG PET for predicting response to cardiac resynchronisation therapy in adults with ischaemic cardiomyopathy, not for diagnosing neuroblastoma in children aged 0-18 years, so it clearly fails the population and target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "20097145",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b7dcd1a0ff2dd740787c0519d3ddcb2aec152c68f4de26e149ba6c5d3ef7b9e5",
+ "abstract_chars": 0,
+ "latency_s": 3.66,
+ "timestamp": "2026-11-30T03:00:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a report of visual hallucinations (an adverse event) caused by methylphenidate, which plausibly fits the inclusion of patient reports/series on methylphenidate adverse events, and with no abstract available it cannot be ruled out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 414,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "The title indicates a report of visual hallucinations (an adverse event) caused by methylphenidate, which plausibly fits the inclusion of patient reports/series on methylphenidate adverse events, and with no abstract available it cannot be ruled out."
+}

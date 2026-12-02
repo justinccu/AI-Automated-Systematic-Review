@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "16145105",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "faba9b240dbf6ed9dd9b003c0b89495a461492051869f2c10dc78e4db5ebc2aa",
+ "abstract_chars": 1670,
+ "latency_s": 3.85,
+ "timestamp": "2026-11-13T22:45:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates a serologic diagnostic test (dot immunobinding with ST O-HSA conjugate) for typhoid fever in bacteriologically confirmed patients and febrile controls, which could plausibly meet the criteria as a prototype RDT for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 771,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "This study evaluates a serologic diagnostic test (dot immunobinding with ST O-HSA conjugate) for typhoid fever in bacteriologically confirmed patients and febrile controls, which could plausibly meet the criteria as a prototype RDT for enteric fever."
+}

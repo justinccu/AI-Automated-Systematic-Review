@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD001261",
+ "pmid": "4629848",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4376545f4c302eff6e22e7720b7e13ded46ccec443f425fc5aef1d0af58dc843",
+ "abstract_chars": 0,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-30T02:37:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title does not rule out an eligible randomized or quasi-randomized trial of typhoid vaccine, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 216,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title does not rule out an eligible randomized or quasi-randomized trial of typhoid vaccine, so it cannot be excluded at title/abstract screening."
+}

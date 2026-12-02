@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010778",
+ "pmid": "10199270",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0327d3982ee12854b34caf26835e37706225b1f5c0e78aa171b6e553dec5c5be",
+ "abstract_chars": 3312,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-30T02:45:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This retrospective institutional review of 227 chondrosarcoma patients includes low-grade tumors (grade-1 chondrosarcomas) treated with resection and compares outcomes by resection margin, plausibly addressing recurrence and survival relevant to the review's comparison.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1000,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This retrospective institutional review of 227 chondrosarcoma patients includes low-grade tumors (grade-1 chondrosarcomas) treated with resection and compares outcomes by resection margin, plausibly addressing recurrence and survival relevant to the review's comparison."
+}

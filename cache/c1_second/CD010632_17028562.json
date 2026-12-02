@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010632",
+ "pmid": "17028562",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0833be028b30c1baeabbe48e252286e9f5bd146a1c9d6beff5407cf2e6e0b84e",
+ "abstract_chars": 2316,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-30T02:45:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of hypometabolism profiles without reporting original diagnostic accuracy data (no 2x2 data on 18F-FDG PET conversion from MCI to dementia), so it does not meet the criterion of being a diagnostic accuracy study.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 723,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of hypometabolism profiles without reporting original diagnostic accuracy data (no 2x2 data on 18F-FDG PET conversion from MCI to dementia), so it does not meet the criterion of being a diagnostic accuracy study."
+}

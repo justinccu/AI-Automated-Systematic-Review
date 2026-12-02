@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011768",
+ "pmid": "25121816",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b2c339b053612212e90ce915abc5dcd9fea37829176f9faf00923fb51335c80",
+ "abstract_chars": 1389,
+ "latency_s": 3.79,
+ "timestamp": "2026-11-30T02:56:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention concerns radon program participation, not complementary feeding practices, and the study is quasi-experimental rather than an RCT, so it clearly does not meet the review's criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 702,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The intervention concerns radon program participation, not complementary feeding practices, and the study is quasi-experimental rather than an RCT, so it clearly does not meet the review's criteria."
+}

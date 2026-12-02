@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010023",
+ "pmid": "20135600",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5140bc7a7c77218aa61da0c586c9d83f2501c539ee95b346eb90faa3132f7d5e",
+ "abstract_chars": 1894,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:30:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns management/outcomes of distal radius fractures treated with dorsal locking plates, not diagnostic accuracy of CT, MRI, or bone scintigraphy for suspected scaphoid fractures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 743,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study concerns management/outcomes of distal radius fractures treated with dorsal locking plates, not diagnostic accuracy of CT, MRI, or bone scintigraphy for suspected scaphoid fractures."
+}

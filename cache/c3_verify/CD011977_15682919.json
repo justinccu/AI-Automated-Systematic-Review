@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011977",
+ "pmid": "15682919",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c4864501be1cdced7cf2c74072edecdeee59f3127f17d2b32b8a3329c2fee9c7",
+ "abstract_chars": 1403,
+ "latency_s": 6.6,
+ "timestamp": "2026-11-30T03:10:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT compares a prolate-surface IOL with spherical IOLs on contrast sensitivity, not a blue-light filtering IOL versus an equivalent non-blue-light filtering IOL for macular health protection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This RCT compares a prolate-surface IOL with spherical IOLs on contrast sensitivity, not a blue-light filtering IOL versus an equivalent non-blue-light filtering IOL for macular health protection."
+}

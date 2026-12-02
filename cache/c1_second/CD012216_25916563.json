@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "25916563",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "83800dc9e01c8bf759c45700d8d42261ed91cc04fe63b9e7a76154a571e3a859",
+ "abstract_chars": 1166,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:42:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This cross-sectional study evaluates the relationship between florbetapir PET and CSF biomarkers rather than assessing the diagnostic test accuracy of florbetapir PET for progression from MCI to dementia with a clinical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 616,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This cross-sectional study evaluates the relationship between florbetapir PET and CSF biomarkers rather than assessing the diagnostic test accuracy of florbetapir PET for progression from MCI to dementia with a clinical reference standard."
+}

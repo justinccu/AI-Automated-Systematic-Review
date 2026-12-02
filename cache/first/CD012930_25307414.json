@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012930",
+ "pmid": "25307414",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "706503175fe28626309dd493d41a361fc3c8f367e13bba6ad5e130b4e99a3bb7",
+ "abstract_chars": 2224,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:36:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a model-based cost-effectiveness analysis, not a randomised controlled trial comparing once-daily LABA/LAMA FDC versus placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 862,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a model-based cost-effectiveness analysis, not a randomised controlled trial comparing once-daily LABA/LAMA FDC versus placebo."
+}

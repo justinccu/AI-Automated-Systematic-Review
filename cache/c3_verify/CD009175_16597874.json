@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "16597874",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "36fc1b1987450e84b2242d679cdf43f786bc7b85c76899f1fec2698d0c8f471a",
+ "abstract_chars": 1818,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-13T22:50:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the accuracy of a real-time PCR assay (a laboratory index test) rather than clinical symptoms and signs, so it does not meet the criterion requiring data on symptoms and signs to construct 2x2 tables for diagnosing M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 842,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the accuracy of a real-time PCR assay (a laboratory index test) rather than clinical symptoms and signs, so it does not meet the criterion requiring data on symptoms and signs to construct 2x2 tables for diagnosing M. pneumoniae."
+}

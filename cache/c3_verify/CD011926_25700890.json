@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25700890",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "32c336946fa785e4883c8deb9ffe89587bb2cf509793bdaa683a077be74ba264",
+ "abstract_chars": 1985,
+ "latency_s": 2.58,
+ "timestamp": "2026-11-13T23:14:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates molecular detection of gastroenteritis pathogens in fecal samples from a general population, not molecular assays for diagnosing sepsis in neonates, failing the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 810,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates molecular detection of gastroenteritis pathogens in fecal samples from a general population, not molecular assays for diagnosing sepsis in neonates, failing the participants and target condition criteria."
+}

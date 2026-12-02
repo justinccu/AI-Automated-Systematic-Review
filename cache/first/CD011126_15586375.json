@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "15586375",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1266d63b5f9afc9da8fabe97f4753963b85753ff39d1a7cfa744b306284348c7",
+ "abstract_chars": 0,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:37:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a study of 3D power Doppler features of uterine vascular malformation, not diagnostic accuracy of 3D/2D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 560,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a study of 3D power Doppler features of uterine vascular malformation, not diagnostic accuracy of 3D/2D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference."
+}

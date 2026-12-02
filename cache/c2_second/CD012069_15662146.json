@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "15662146",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "402d144b7549a47bd13a23552af2e39766127e0f0023a035dd4d60b01042442e",
+ "abstract_chars": 2016,
+ "latency_s": 3.82,
+ "timestamp": "2026-11-30T02:59:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates dexmethylphenidate (d-MPH), not methylphenidate (dl-methylphenidate) as specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 981,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates dexmethylphenidate (d-MPH), not methylphenidate (dl-methylphenidate) as specified in the selection criteria."
+}

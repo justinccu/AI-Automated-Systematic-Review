@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "19966576",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e8e8ba90aad5add9e39c23b0aa82c173354a49773afb32a680b917b845241391",
+ "abstract_chars": 2021,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:40:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates platelet count, spleen length, and platelet/spleen-length ratio for diagnosing oesophageal varices against endoscopy in children with liver disease or portal hypertension, matching the review's population and index tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 813,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study evaluates platelet count, spleen length, and platelet/spleen-length ratio for diagnosing oesophageal varices against endoscopy in children with liver disease or portal hypertension, matching the review's population and index tests."
+}

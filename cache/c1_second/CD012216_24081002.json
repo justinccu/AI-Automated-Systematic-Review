@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "24081002",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "375bc1d2f8de1a2f16c08c8ae67638f4f207ef69d46f8b175a20a7632b3b813d",
+ "abstract_chars": 0,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:42:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract available, so the title alone does not provide enough information to rule out eligibility regarding florbetapir PET DTA in MCI progression.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 370,
+  "completion": 42
+ },
+ "decision": "include",
+ "reason": "No abstract available, so the title alone does not provide enough information to rule out eligibility regarding florbetapir PET DTA in MCI progression."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "15859311",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb1e3f672de32949a22543925b4130efdb56de4ff9f177dce82424b2d40a0907",
+ "abstract_chars": 1535,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:25:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates HC2 HPV testing in women with ASCUS/ASC cytology with biopsy-confirmed CIN2+ outcomes, potentially meeting the review's criteria for HPV testing accuracy in minor cytological lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 787,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study evaluates HC2 HPV testing in women with ASCUS/ASC cytology with biopsy-confirmed CIN2+ outcomes, potentially meeting the review's criteria for HPV testing accuracy in minor cytological lesions."
+}

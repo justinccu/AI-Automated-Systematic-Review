@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "1401030",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2f97646a685186982507a0eb54595823f63bb7bde4d002c83fb49fbe3d6f03b7",
+ "abstract_chars": 1108,
+ "latency_s": 1.5,
+ "timestamp": "2026-11-13T22:39:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a Salmonella Typhi antigen detection assay (ELISA/dot blot) in febrile patients in an endemic area (Jakarta, Indonesia), which could plausibly meet the RDT and reference standard criteria pending full-text assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a Salmonella Typhi antigen detection assay (ELISA/dot blot) in febrile patients in an endemic area (Jakarta, Indonesia), which could plausibly meet the RDT and reference standard criteria pending full-text assessment."
+}

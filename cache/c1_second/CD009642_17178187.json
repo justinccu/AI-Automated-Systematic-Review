@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "17178187",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3559f0ee2b2b5c3886d08047c99d817612cac26a8d970e50df5a8be11a48398b",
+ "abstract_chars": 1295,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:42:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study used local lidocaine infiltration at the incision site, not continuous perioperative intravenous lidocaine infusion, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study used local lidocaine infiltration at the incision site, not continuous perioperative intravenous lidocaine infusion, so it does not meet the intervention criterion."
+}

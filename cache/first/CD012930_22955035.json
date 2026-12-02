@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012930",
+ "pmid": "22955035",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79abd11e973591d9b67adbcf4cfe17404bca2c9a959d193e061b3a73200fa233",
+ "abstract_chars": 1739,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-30T02:36:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, placebo-controlled, parallel-group trial of a once-daily LABA/LAMA fixed-dose combination (UMEC/VI) in adults with stable COPD lasting 28 days, which meets the \u22653-week duration criterion and all other selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 775,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is a randomized, placebo-controlled, parallel-group trial of a once-daily LABA/LAMA fixed-dose combination (UMEC/VI) in adults with stable COPD lasting 28 days, which meets the \u22653-week duration criterion and all other selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "8888088",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fedf252eedee6f87bee2831bd1bbd252eb13b5726c9d9db116a650e512c10cdf",
+ "abstract_chars": 1722,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:40:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pharmacokinetic study of antibiotics in critically ill trauma patients and does not address diagnostic accuracy of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a pharmacokinetic study of antibiotics in critically ill trauma patients and does not address diagnostic accuracy of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia."
+}

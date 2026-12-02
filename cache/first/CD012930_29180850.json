@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012930",
+ "pmid": "29180850",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3b8d973244697cb71d21d78f1eaef917b2a0417a1638ae76166f000b9a2743ce",
+ "abstract_chars": 2013,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:36:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of nebulized glycopyrrolate monotherapy, not a randomised controlled trial comparing a once-daily LABA/LAMA fixed-dose combination inhaler versus placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of nebulized glycopyrrolate monotherapy, not a randomised controlled trial comparing a once-daily LABA/LAMA fixed-dose combination inhaler versus placebo."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "16394912",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9ac15741cd17d3217e519cc6f034eaa75886cd58ae19ee421355534a9cee9d1f",
+ "abstract_chars": 1770,
+ "latency_s": 16.68,
+ "timestamp": "2026-11-13T23:04:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is explicitly adult blunt-trauma patients, so it does not meet the review's requirement for children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 616,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The study population is explicitly adult blunt-trauma patients, so it does not meet the review's requirement for children."
+}

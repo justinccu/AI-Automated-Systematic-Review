@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009944",
+ "pmid": "21725509",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4f811dc1bfcc75f666a147c4afb19bf82224602b2c19d9fa99d19bf2a10ead0e",
+ "abstract_chars": 1138,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:30:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study has \u226510 patients with histologically-proven gastric cancer and compares EUS with postoperative pathology for locoregional staging (T and N), meeting the main inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "The study has \u226510 patients with histologically-proven gastric cancer and compares EUS with postoperative pathology for locoregional staging (T and N), meeting the main inclusion criteria."
+}

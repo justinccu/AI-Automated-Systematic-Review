@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "23867808",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e155ab01e5236bd581fcc7269bf3e9309c01856326391fdc7f804cdaece4551f",
+ "abstract_chars": 1925,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:50:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a 52-week double-blind, parallel-group, placebo-controlled RCT of a once-daily LABA/LAMA fixed-dose combination (indacaterol/glycopyrronium) in adults with stable COPD, meeting all selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 789,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "This is a 52-week double-blind, parallel-group, placebo-controlled RCT of a once-daily LABA/LAMA fixed-dose combination (indacaterol/glycopyrronium) in adults with stable COPD, meeting all selection criteria."
+}

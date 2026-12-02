@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "140317",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9eb5f80c8b57ac3428c6dfb66a42242b264cb91fa019e1badda4bb965829cc31",
+ "abstract_chars": 0,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:40:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates idiopathic cholestasis, which is unrelated to sentinel node assessment or vulval cancer, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 285,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The title indicates idiopathic cholestasis, which is unrelated to sentinel node assessment or vulval cancer, so it clearly does not meet the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20207094",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1d1bf8726e6126675750976264533467e87cb5aadc7285c745aa7c206830e1aa",
+ "abstract_chars": 1140,
+ "latency_s": 6.78,
+ "timestamp": "2026-11-13T23:13:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates Ureaplasma bacterial load in amniotic fluid as a prognostic/risk marker correlated with clinical outcomes rather than assessing the diagnostic accuracy of a molecular assay against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 639,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates Ureaplasma bacterial load in amniotic fluid as a prognostic/risk marker correlated with clinical outcomes rather than assessing the diagnostic accuracy of a molecular assay against microbial culture in neonates with suspected sepsis."
+}

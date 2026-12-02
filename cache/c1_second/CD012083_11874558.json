@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "11874558",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2f271b5e224fd96da77c892cb510080cfa2b147cf56200876173ab68bec70e75",
+ "abstract_chars": 1655,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:49:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines gastric emptying physiology using ultrasound, not diagnostic accuracy of ultrasound for gastric tube placement confirmation against X-ray.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 631,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "This study examines gastric emptying physiology using ultrasound, not diagnostic accuracy of ultrasound for gastric tube placement confirmation against X-ray."
+}

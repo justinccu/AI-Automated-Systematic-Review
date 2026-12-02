@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "19573821",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3bac83383c62b824abfde8ac5c67c3a4064e03bb30f9c9e4722d5b603e984a53",
+ "abstract_chars": 1897,
+ "latency_s": 7.85,
+ "timestamp": "2026-11-13T23:05:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates ultrasound detection of abdominal wall adhesions before laparoscopy, not 2D/3D saline infusion sonography for diagnosing intracavitary lesions with hysteroscopy as the reference standard, so it fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1124,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates ultrasound detection of abdominal wall adhesions before laparoscopy, not 2D/3D saline infusion sonography for diagnosing intracavitary lesions with hysteroscopy as the reference standard, so it fails the index test and target condition criteria."
+}

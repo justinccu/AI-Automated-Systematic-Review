@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009044",
+ "pmid": "21325371",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6831d10df281f92d54836ced64c9b9dc05f86535c4c81e8760bf95c756b11f45",
+ "abstract_chars": 1443,
+ "latency_s": 3.09,
+ "timestamp": "2026-11-30T02:37:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates autistic-like traits in typically developing university students using the AQ, which is not one of the six specified diagnostic tools, and does not involve preschool children suspected of ASD or diagnostic test accuracy against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 901,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study investigates autistic-like traits in typically developing university students using the AQ, which is not one of the six specified diagnostic tools, and does not involve preschool children suspected of ASD or diagnostic test accuracy against a clinical reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "26278037",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "04717df861872332167b1fec2a57f72def63ba7456ae45431353ef554ea48cfa",
+ "abstract_chars": 2062,
+ "latency_s": 13.17,
+ "timestamp": "2026-11-13T23:17:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses drain fluid amylase only on postoperative day 1, failing the criterion that amylase be measured at 48 hours or more after pancreatic resection for diagnosing pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 901,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study assesses drain fluid amylase only on postoperative day 1, failing the criterion that amylase be measured at 48 hours or more after pancreatic resection for diagnosing pancreatic leak."
+}

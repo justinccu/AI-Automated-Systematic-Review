@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "14695411",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f6249ce22461964870443ea8f09c76e083069fbac91dd3531f83b0b0c00f41dc",
+ "abstract_chars": 1859,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:41:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates the diagnostic accuracy of both the Canadian C-spine Rule and NEXUS criteria for cervical spine injury, potentially including pediatric patients, and cannot be excluded on title/abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 695,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates the diagnostic accuracy of both the Canadian C-spine Rule and NEXUS criteria for cervical spine injury, potentially including pediatric patients, and cannot be excluded on title/abstract alone."
+}

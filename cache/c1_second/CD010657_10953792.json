@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010657",
+ "pmid": "10953792",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "40984b6d2be230471911cf09d67c8e3c9713124e3cce438b0e9438b04edace68",
+ "abstract_chars": 1737,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:41:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive case series of VUR patients without comparing DMSA scan or RBUS results against VCUG for diagnostic accuracy in a cross-sectional or cohort design.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 702,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive case series of VUR patients without comparing DMSA scan or RBUS results against VCUG for diagnostic accuracy in a cross-sectional or cohort design."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "14558263",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a61a3af059d944aab756ca256b25f2082f594b538046d12280c2474e166caa2",
+ "abstract_chars": 1163,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:39:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review/general overview of community-acquired pneumonia in children that does not prospectively and consecutively recruit children with CAP or report symptom/sign data to construct 2x2 tables for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 519,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review/general overview of community-acquired pneumonia in children that does not prospectively and consecutively recruit children with CAP or report symptom/sign data to construct 2x2 tables for M. pneumoniae diagnosis."
+}

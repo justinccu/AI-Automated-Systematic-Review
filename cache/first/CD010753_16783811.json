@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "16783811",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4c76cd11ec68816385aa686b4f079869c97faccbdefba185d4b5ef163a3699da",
+ "abstract_chars": 1363,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:32:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT compares two antipsychotics for negative symptoms of schizophrenia, not antidepressants for adults with a primary diagnosis of insomnia, so it does not meet the population or intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 539,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This RCT compares two antipsychotics for negative symptoms of schizophrenia, not antidepressants for adults with a primary diagnosis of insomnia, so it does not meet the population or intervention criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "27703109",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "43c91410d2139dc4b66c1cd57a1cbd847801887509df7d4f62bcfd02a23008d2",
+ "abstract_chars": 704,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-13T22:38:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review discussing clinical usefulness and appropriate use of florbetapir PET, not a primary diagnostic test accuracy study with a prospectively defined MCI cohort and reference standard for dementia diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 528,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review discussing clinical usefulness and appropriate use of florbetapir PET, not a primary diagnostic test accuracy study with a prospectively defined MCI cohort and reference standard for dementia diagnosis."
+}

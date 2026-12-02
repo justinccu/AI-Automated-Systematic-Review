@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "17223831",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bfc5313e0b0bfb082c49c07472551678644c5d03bebc6530f9ac5e8ceaa9bf23",
+ "abstract_chars": 0,
+ "latency_s": 3.04,
+ "timestamp": "2026-11-30T02:35:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates this study evaluates the Airway Scope (a videolaryngoscopy device) rather than a physical examination test, which falls outside the specified index tests for this review.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 424,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The title indicates this study evaluates the Airway Scope (a videolaryngoscopy device) rather than a physical examination test, which falls outside the specified index tests for this review."
+}

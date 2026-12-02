@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "11028161",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2244329f81a31f0b07181d00113081b6866cdfdf3373b915c2c8444d055e708b",
+ "abstract_chars": 878,
+ "latency_s": 4.12,
+ "timestamp": "2026-11-13T22:40:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a neurological complication, not a prospective diagnostic accuracy study of symptoms and signs in children with community-acquired pneumonia, and it cannot yield 2 x 2 table data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 508,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a neurological complication, not a prospective diagnostic accuracy study of symptoms and signs in children with community-acquired pneumonia, and it cannot yield 2 x 2 table data."
+}

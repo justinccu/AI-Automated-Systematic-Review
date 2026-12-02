@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "9873232",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b266f4fc3dd0fde9cd8baa7a49487430ffaaec3fcd4bc3747ccc053a7c42d25",
+ "abstract_chars": 1880,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-13T22:41:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a laboratory study of prostaglandin E2 and nicotine effects on placental vasculature, with no pregnant patients suspected of pulmonary embolism and no evaluation of CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 679,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record is a laboratory study of prostaglandin E2 and nicotine effects on placental vasculature, with no pregnant patients suspected of pulmonary embolism and no evaluation of CTPA, lung scintigraphy, or MRA."
+}

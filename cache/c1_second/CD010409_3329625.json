@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "3329625",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7eacf6c59c66221600b9afb1e7b919cfcde0de05f8bd04dbcad234d800ddcb54",
+ "abstract_chars": 0,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:40:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns growth patterns of interstitial histiocytes and reticulum cells in lymphocytic lymphoma, which is unrelated to sentinel node assessment for groin lymph node involvement in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 293,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The title concerns growth patterns of interstitial histiocytes and reticulum cells in lymphocytic lymphoma, which is unrelated to sentinel node assessment for groin lymph node involvement in vulval cancer."
+}

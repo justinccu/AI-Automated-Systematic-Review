@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "21503393",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1135625fbcf4256de04e9efc5e3fbd74445d00e1e2f0ff764a4425062b8616ab",
+ "abstract_chars": 1067,
+ "latency_s": 2.98,
+ "timestamp": "2026-11-13T22:51:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study confirms M. pneumoniae by PCR on throat swabs only, whereas the selection criteria require serology-based confirmation (with or without other methods), so it clearly fails the reference standard criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 658,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study confirms M. pneumoniae by PCR on throat swabs only, whereas the selection criteria require serology-based confirmation (with or without other methods), so it clearly fails the reference standard criterion."
+}

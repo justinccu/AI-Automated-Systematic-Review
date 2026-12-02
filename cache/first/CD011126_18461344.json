@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "18461344",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bacc4dbe34067c5fa02a56f0014f99f9d2430bf5237abd78d89ff003e9888b78",
+ "abstract_chars": 0,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:37:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of uterine rhabdomyosarcoma and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for diagnosing intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of uterine rhabdomyosarcoma and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for diagnosing intracavitary lesions."
+}

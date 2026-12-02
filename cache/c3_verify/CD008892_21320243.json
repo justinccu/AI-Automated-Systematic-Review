@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21320243",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "13d6258cf8b9a9fd8e5ba8bde0432988df1257e61a4820f89179cd6886d9b906",
+ "abstract_chars": 1765,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T22:46:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a malaria RDT (Paracheck HRP2) against microscopy for malaria diagnosis, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it does not address the review's target condition of enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 835,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a malaria RDT (Paracheck HRP2) against microscopy for malaria diagnosis, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it does not address the review's target condition of enteric fever."
+}

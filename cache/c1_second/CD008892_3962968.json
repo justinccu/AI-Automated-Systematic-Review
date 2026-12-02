@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "3962968",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6aa808f89641c8c9a91f1d9e84bf49d84fef67b10a1cafe04ba4a7913d09e6b3",
+ "abstract_chars": 831,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:39:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This evaluates the Widal slide agglutination test, which is not a commercially available RDT or prototype for enteric fever antigen/antibody detection as targeted by the review, and it is an older serological assay outside the scope of included RDTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 474,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This evaluates the Widal slide agglutination test, which is not a commercially available RDT or prototype for enteric fever antigen/antibody detection as targeted by the review, and it is an older serological assay outside the scope of included RDTs."
+}

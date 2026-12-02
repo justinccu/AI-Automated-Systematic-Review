@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "16282935",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b566110a6bb1a128bf0cfcb94659ca0ecf2e38a4a86afb3225289a55a660aaad",
+ "abstract_chars": 1529,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T23:07:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates S. negevensis in respiratory diseases (bronchiolitis, pneumonia, asthma) in pediatric and adult patients, not molecular assays for diagnosing sepsis in neonates.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates S. negevensis in respiratory diseases (bronchiolitis, pneumonia, asthma) in pediatric and adult patients, not molecular assays for diagnosing sepsis in neonates."
+}

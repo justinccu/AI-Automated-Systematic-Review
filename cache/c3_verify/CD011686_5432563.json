@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "5432563",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a90631279ce40fa7b7295636a661621817c7985221e1751bfd8daed194e3c1ec",
+ "abstract_chars": 0,
+ "latency_s": 39.81,
+ "timestamp": "2026-11-13T23:11:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a non-traumatic atlanto-axial displacement after tonsillectomy, which clearly does not involve children following blunt trauma or evaluate the accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 369,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record describes a non-traumatic atlanto-axial displacement after tonsillectomy, which clearly does not involve children following blunt trauma or evaluate the accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

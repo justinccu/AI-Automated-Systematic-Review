@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "7649579",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7c2aa14e96cd00bf0323484753659b256f267bc68b5b96ab24f421eee5b0018a",
+ "abstract_chars": 1661,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:25:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is cyclosporine-treated renal allograft recipients (a secondary hypertension/transplant population), which is excluded per the criterion excluding proven secondary hypertension.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 658,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study population is cyclosporine-treated renal allograft recipients (a secondary hypertension/transplant population), which is excluded per the criterion excluding proven secondary hypertension."
+}

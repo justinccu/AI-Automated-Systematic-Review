@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "18762703",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b8d845630e91f484f5f3595b1308e56e8e74a4b030dc8dcaeabd94d0d076bc4e",
+ "abstract_chars": 1530,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:39:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns outcomes of STEMI patients with LMCA obstruction undergoing revascularization, not diagnostic test accuracy comparing cardiac tests with coronary angiography in potential kidney transplant candidates.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 571,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study concerns outcomes of STEMI patients with LMCA obstruction undergoing revascularization, not diagnostic test accuracy comparing cardiac tests with coronary angiography in potential kidney transplant candidates."
+}

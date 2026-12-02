@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009020",
+ "pmid": "8643842",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1dca6b8b8b18cfc280da72640410b7ca9c225bf76183ad4137eec2360c414a4f",
+ "abstract_chars": 2108,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-30T02:41:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study appears to compare MRI with surgical findings in patients with shoulder pain, but the abstract does not clarify whether it was prospective or whether the interval between MRI and surgery was under a year, so it cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 764,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The study appears to compare MRI with surgical findings in patients with shoulder pain, but the abstract does not clarify whether it was prospective or whether the interval between MRI and surgery was under a year, so it cannot be ruled out."
+}

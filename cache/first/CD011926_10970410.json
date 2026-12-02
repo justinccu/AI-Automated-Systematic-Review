@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "10970410",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "533aed23884a878ac143f963f47912450465501291f60e826c9295a5c1787c8c",
+ "abstract_chars": 411,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:37:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates astrovirus detection in children with gastroenteritis using stool samples, not molecular assays for bacterial/fungal sepsis in neonates against microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 341,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates astrovirus detection in children with gastroenteritis using stool samples, not molecular assays for bacterial/fungal sepsis in neonates against microbial cultures."
+}

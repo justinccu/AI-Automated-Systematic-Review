@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007427",
+ "pmid": "17387217",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c205258a2557ff9a8d6a8c06edb21d88c4a60969b4183ae48a0499844dcb4c2a",
+ "abstract_chars": 1644,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:38:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an outcome study of arthroscopic repair for combined rotator cuff and labral lesions and does not evaluate the diagnostic accuracy of any physical index test against a reference test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an outcome study of arthroscopic repair for combined rotator cuff and labral lesions and does not evaluate the diagnostic accuracy of any physical index test against a reference test."
+}

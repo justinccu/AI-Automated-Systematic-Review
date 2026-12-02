@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011380",
+ "pmid": "9865873",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0b9538e336abe31ae6a7668d225ec8d636e5e7e6d9fc67356c9bc858715cf5ef",
+ "abstract_chars": 1365,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:33:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective review of the evidence base for dermatologic outpatient treatments, not an RCT of an intervention for infantile seborrhoeic dermatitis in children under 24 months.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 495,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective review of the evidence base for dermatologic outpatient treatments, not an RCT of an intervention for infantile seborrhoeic dermatitis in children under 24 months."
+}

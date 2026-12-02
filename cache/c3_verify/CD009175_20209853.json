@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "20209853",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "29df5bc000b3c7e556555d83ce2a0b086edf73d25d067ecb7fd8ba5b5cd10a37",
+ "abstract_chars": 1613,
+ "latency_s": 3.44,
+ "timestamp": "2026-11-13T22:51:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Prospective study of children hospitalized with community-acquired pneumonia that identified M. pneumoniae by laboratory methods and reported associations with clinical symptoms (high fever, dry cough), plausibly meeting the criteria pending full-text verification of serology confirmation, consecutive recruitment, and 2x2 data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 761,
+  "completion": 77
+ },
+ "decision": "include",
+ "reason": "Prospective study of children hospitalized with community-acquired pneumonia that identified M. pneumoniae by laboratory methods and reported associations with clinical symptoms (high fever, dry cough), plausibly meeting the criteria pending full-text verification of serology confirmation, consecutive recruitment, and 2x2 data."
+}

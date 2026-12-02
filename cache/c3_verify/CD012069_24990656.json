@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012069",
+ "pmid": "24990656",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2fe3f6915204a7018a7e4e3e2c81a3c40658f3ee83ea1d22db713cf08030ddf5",
+ "abstract_chars": 1690,
+ "latency_s": 4.34,
+ "timestamp": "2026-11-30T03:10:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a FAERS pharmacovigilance analysis of all suspected drugs in children and adolescents without requiring an ADHD diagnosis, so it fails the criterion that participants must have a diagnosed ADHD population receiving methylphenidate.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 916,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study is a FAERS pharmacovigilance analysis of all suspected drugs in children and adolescents without requiring an ADHD diagnosis, so it fails the criterion that participants must have a diagnosed ADHD population receiving methylphenidate."
+}

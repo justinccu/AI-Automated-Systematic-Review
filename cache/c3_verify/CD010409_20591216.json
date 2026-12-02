@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "20591216",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0ea32efc0e35c72cd3b563fa7f70a52143ff73d248212343c0885e25f180f2e4",
+ "abstract_chars": 1544,
+ "latency_s": 2.95,
+ "timestamp": "2026-11-13T22:59:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PAK1 expression in gastric carcinoma for prognostic purposes, not the diagnostic accuracy of sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 767,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PAK1 expression in gastric carcinoma for prognostic purposes, not the diagnostic accuracy of sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

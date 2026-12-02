@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010239",
+ "pmid": "2404097",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c6fafaf9ed7ab2cd37d42cba1e3892cd28d8a9331129039db22c026d0db9c793",
+ "abstract_chars": 1853,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:31:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares surfactant versus sham therapy, not lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This trial compares surfactant versus sham therapy, not lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion."
+}

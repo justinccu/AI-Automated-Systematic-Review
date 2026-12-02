@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD009175",
+ "pmid": "11176567",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5c72a164d45ce1ee7558f855953737867af463cdd6eb422e3cf95399e081e0fc",
+ "abstract_chars": 1298,
+ "latency_s": 4.21,
+ "timestamp": "2026-11-30T01:55:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study prospectively and consecutively recruited children with acute lower respiratory infections (including community-acquired pneumonia) and confirmed M. pneumoniae using serology, meeting key selection criteria, and while the abstract doesn't explicitly state whether clinical symptoms and signs data are reported in sufficient detail for 2x2 tables, this cannot be ruled out from the title and abstract alone.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 92
+ },
+ "decision": "include",
+ "reason": "This study prospectively and consecutively recruited children with acute lower respiratory infections (including community-acquired pneumonia) and confirmed M. pneumoniae using serology, meeting key selection criteria, and while the abstract doesn't explicitly state whether clinical symptoms and signs data are reported in sufficient detail for 2x2 tables, this cannot be ruled out from the title and abstract alone."
+}

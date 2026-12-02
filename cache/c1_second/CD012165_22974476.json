@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "22974476",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "66bb0467c3bb5f122306aa7c120fd4f52f84e5cb515d043deb23a540e94698e2",
+ "abstract_chars": 1865,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:47:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns molecular events in endometrial carcinosarcoma/carcinogenesis, not the diagnosis of pelvic endometriosis using endometrial biomarkers in women suspected of endometriosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 639,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study concerns molecular events in endometrial carcinosarcoma/carcinogenesis, not the diagnosis of pelvic endometriosis using endometrial biomarkers in women suspected of endometriosis."
+}

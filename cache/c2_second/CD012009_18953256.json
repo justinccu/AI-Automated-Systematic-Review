@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "18953256",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "707e5d8c0e38a885a8769f678321cfec0d31dec574a1a989dcc4c93e15e6d6f2",
+ "abstract_chars": 1609,
+ "latency_s": 34.47,
+ "timestamp": "2026-11-13T23:11:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates amylase levels in post-pancreaticoduodenectomy collections for diagnosing pancreatic fistula, which plausibly meets the criteria for assessing diagnostic accuracy of drain fluid amylase in detecting pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 672,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "This study evaluates amylase levels in post-pancreaticoduodenectomy collections for diagnosing pancreatic fistula, which plausibly meets the criteria for assessing diagnostic accuracy of drain fluid amylase in detecting pancreatic leak after pancreatic resection."
+}

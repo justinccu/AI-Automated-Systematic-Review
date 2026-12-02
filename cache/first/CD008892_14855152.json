@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "14855152",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "814f45b0193ec11e5e4f68da5d73a64513e3b6abd49603707b7b54f16b53770d",
+ "abstract_chars": 0,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-13T22:35:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title (Vidal's reaction, a typhoid diagnostic test) does not provide enough information to rule out eligibility, so it must be included for full-text assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 277,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title (Vidal's reaction, a typhoid diagnostic test) does not provide enough information to rule out eligibility, so it must be included for full-text assessment."
+}

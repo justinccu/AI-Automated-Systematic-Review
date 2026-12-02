@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011977",
+ "pmid": "26478261",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "29e1721e71ceaa7828692cb6c07595fcb4c119e8cf697fa4604b75c797e66667",
+ "abstract_chars": 1264,
+ "latency_s": 2.58,
+ "timestamp": "2026-11-30T02:57:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves patients with optic nerve disease and glaucoma rather than adults undergoing cataract extraction with blue-light filtering versus non-blue-light filtering IOLs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study involves patients with optic nerve disease and glaucoma rather than adults undergoing cataract extraction with blue-light filtering versus non-blue-light filtering IOLs."
+}

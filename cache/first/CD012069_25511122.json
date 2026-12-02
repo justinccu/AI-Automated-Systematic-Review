@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "25511122",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6bfbdaa2994073bcaff2f300523a9cb1d73f9dfbaed57a9bdbb586ea31e57e20",
+ "abstract_chars": 1730,
+ "latency_s": 1.55,
+ "timestamp": "2026-11-30T02:34:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised self-controlled case series of children/adolescents with ADHD prescribed methylphenidate, matching the review's design and population criteria, and the abstract does not indicate exclusion (e.g., co-intervention with another ADHD drug or >25% intellectual disability).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 732,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised self-controlled case series of children/adolescents with ADHD prescribed methylphenidate, matching the review's design and population criteria, and the abstract does not indicate exclusion (e.g., co-intervention with another ADHD drug or >25% intellectual disability)."
+}

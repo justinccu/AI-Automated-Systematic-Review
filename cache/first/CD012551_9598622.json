@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012551",
+ "pmid": "9598622",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b441a6265e1f53e3e44ae69c9c90599917577cd079f9e5443e55d326082dced",
+ "abstract_chars": 1636,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:36:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pharmacological antibiotic prophylaxis trial in men undergoing prostatic biopsy, not a non-pharmacological intervention for men with CP/CPPS.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 587,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a pharmacological antibiotic prophylaxis trial in men undergoing prostatic biopsy, not a non-pharmacological intervention for men with CP/CPPS."
+}

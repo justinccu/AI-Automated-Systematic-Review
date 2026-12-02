@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012669",
+ "pmid": "24140017",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3922db42a4aab90efb86791842b585c071780567f9a63423dfb42571b0f9e177",
+ "abstract_chars": 881,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:36:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of splenic artery aneurysm rupture, not a diagnostic cohort study of point-of-care ultrasonography in blunt trauma patients, so it clearly does not meet the study design or population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 488,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of splenic artery aneurysm rupture, not a diagnostic cohort study of point-of-care ultrasonography in blunt trauma patients, so it clearly does not meet the study design or population criteria."
+}

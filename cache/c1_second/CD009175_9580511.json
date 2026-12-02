@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "9580511",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d19fe48961380d24062c5aebeb533b11905bb6ed26b6c1558963063239a55b94",
+ "abstract_chars": 1631,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:40:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological/incidence study of M. pneumoniae that does not report clinical symptoms and signs data in sufficient detail to construct 2x2 tables for diagnostic accuracy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 623,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological/incidence study of M. pneumoniae that does not report clinical symptoms and signs data in sufficient detail to construct 2x2 tables for diagnostic accuracy."
+}

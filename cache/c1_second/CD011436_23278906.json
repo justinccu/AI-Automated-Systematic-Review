@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011436",
+ "pmid": "23278906",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d7b37fa4c1c0e92689881d725677d4fdb05d9e5de03c3a1d5e3435c8f016035",
+ "abstract_chars": 1497,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:46:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a parallel randomized controlled trial in children comparing ultrasound-guided caudal block with a traditional technique and reports success rate and complications, meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 616,
+  "completion": 41
+ },
+ "decision": "include",
+ "reason": "This is a parallel randomized controlled trial in children comparing ultrasound-guided caudal block with a traditional technique and reports success rate and complications, meeting the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012010",
+ "pmid": "23765438",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ea09b4242a794e595a83cecb3b071c10bc19fd0fca8cd8f24a6ad9a5d26ffd66",
+ "abstract_chars": 1852,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:34:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro mechanistic study of resistin signaling in rat acinar cells, not a diagnostic test accuracy study evaluating serum/urinary amylase, lipase, or trypsinogen against a reference standard for acute pancreatitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 724,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro mechanistic study of resistin signaling in rat acinar cells, not a diagnostic test accuracy study evaluating serum/urinary amylase, lipase, or trypsinogen against a reference standard for acute pancreatitis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012768",
+ "pmid": "26922570",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "77af072a1e9dcf01011cd08d92630b759876215c157cda2d6e04cd0502da9264",
+ "abstract_chars": 962,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-30T03:08:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report, not a diagnostic accuracy study of Xpert in a cohort of people presumed to have extrapulmonary TB.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 567,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report, not a diagnostic accuracy study of Xpert in a cohort of people presumed to have extrapulmonary TB."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "9715426",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ff60da8b8107c121b204b011487c1fce4e25acf40dffe728fd839407dc7df612",
+ "abstract_chars": 1785,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:49:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates the 13C-urea breath test against histological examination (and culture) of gastric biopsies, meeting the index test and reference standard criteria for this review.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 681,
+  "completion": 45
+ },
+ "decision": "include",
+ "reason": "The study evaluates the 13C-urea breath test against histological examination (and culture) of gastric biopsies, meeting the index test and reference standard criteria for this review."
+}

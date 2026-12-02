@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "4989245",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ce5835d0aa95bbbe0f422684d4b110567fa356f4e27006b1c2d9d4b7902377f5",
+ "abstract_chars": 0,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T23:00:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns drug therapy response in malignant lymphoreticulopathy and does not involve sentinel node assessment with traceable agents or vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 396,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record concerns drug therapy response in malignant lymphoreticulopathy and does not involve sentinel node assessment with traceable agents or vulval cancer, so it clearly fails the selection criteria."
+}

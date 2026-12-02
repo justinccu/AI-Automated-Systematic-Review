@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012521",
+ "pmid": "12294636",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ab606c49867a28a04c4df77ef078daea69f93bf8a62b884a81532159be82fa4e",
+ "abstract_chars": 1611,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-30T03:05:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not an intervention study using social networking sites; it describes advocacy networks and policy projects, and there is no indication of an RCT or NRS design with individual-level contraception outcomes.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is not an intervention study using social networking sites; it describes advocacy networks and policy projects, and there is no indication of an RCT or NRS design with individual-level contraception outcomes."
+}

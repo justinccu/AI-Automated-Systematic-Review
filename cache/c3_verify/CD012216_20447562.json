@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "20447562",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e34dcf43d47fe5573f7246b62f81b7a3c37ae38275e53c8c8c0c5e64204b2355",
+ "abstract_chars": 1834,
+ "latency_s": 4.72,
+ "timestamp": "2026-11-13T21:55:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a safety/biodistribution/dosimetry pilot in healthy controls and AD patients, not a prospective MCI cohort evaluated with 18F-florbetapir for progression to dementia against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 974,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study is a safety/biodistribution/dosimetry pilot in healthy controls and AD patients, not a prospective MCI cohort evaluated with 18F-florbetapir for progression to dementia against a clinical reference standard."
+}

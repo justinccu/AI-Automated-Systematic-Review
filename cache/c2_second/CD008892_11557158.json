@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "11557158",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "92bd72e0dbf9e15d20eeac331b8ac923afc668c1703205f676e0251b77c90cfc",
+ "abstract_chars": 1061,
+ "latency_s": 11.49,
+ "timestamp": "2026-11-13T22:39:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a vaccine development study in pigs using recombinant Salmonella Choleraesuis, not a diagnostic accuracy study of RDTs for detecting Salmonella Typhi or Paratyphi A in symptomatic humans in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a vaccine development study in pigs using recombinant Salmonella Choleraesuis, not a diagnostic accuracy study of RDTs for detecting Salmonella Typhi or Paratyphi A in symptomatic humans in endemic areas."
+}

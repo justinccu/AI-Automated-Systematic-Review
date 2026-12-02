@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23284838",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f328cb1055c7081b88efac3b44be0d9b37d7003c221a7e7f47f92754d2b62566",
+ "abstract_chars": 2143,
+ "latency_s": 8.59,
+ "timestamp": "2026-11-13T23:14:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates fecal ESBL carriage prevalence and molecular characterization of resistance genes in children under 5, not the diagnostic accuracy of a molecular assay for suspected neonatal sepsis against microbial culture, so it fails the index test/participants criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 840,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates fecal ESBL carriage prevalence and molecular characterization of resistance genes in children under 5, not the diagnostic accuracy of a molecular assay for suspected neonatal sepsis against microbial culture, so it fails the index test/participants criteria."
+}

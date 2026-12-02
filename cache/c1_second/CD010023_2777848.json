@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010023",
+ "pmid": "2777848",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "351b33b3ff10d2182391bfb421ca24f21911172812b295bf716991ba5cc6af6a",
+ "abstract_chars": 907,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:43:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns fractures of the hook of the hamate, not clinically suspected scaphoid fractures, so it clearly does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 477,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study concerns fractures of the hook of the hamate, not clinically suspected scaphoid fractures, so it clearly does not meet the population criterion."
+}

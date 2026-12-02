@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012347",
+ "pmid": "27115313",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1149f502362729813477a83da8c6bd5635f5824b162c8d6e89f7274067206a59",
+ "abstract_chars": 1752,
+ "latency_s": 3.97,
+ "timestamp": "2026-11-30T03:05:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional epidemiological study of comorbidity prevalence, not a randomized controlled trial of a psychological therapy for depression in COPD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional epidemiological study of comorbidity prevalence, not a randomized controlled trial of a psychological therapy for depression in COPD."
+}

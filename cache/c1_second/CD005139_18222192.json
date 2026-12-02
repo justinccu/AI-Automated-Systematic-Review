@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "18222192",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b59f154fead4171bdac28c9b0d4ab318bac8bf84de9969bbffd0cd419bab4535",
+ "abstract_chars": 1611,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:37:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, sham-controlled trial of ranibizumab in neovascular AMD with 12-month follow-up, meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 899,
+  "completion": 41
+ },
+ "decision": "include",
+ "reason": "This is a randomized, sham-controlled trial of ranibizumab in neovascular AMD with 12-month follow-up, meeting the review's selection criteria."
+}

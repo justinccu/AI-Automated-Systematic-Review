@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "10337876",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2d555e829998ac5beb2387aff8ff795778e3a4c841482c8072a387f85cc3eae2",
+ "abstract_chars": 1554,
+ "latency_s": 14.88,
+ "timestamp": "2026-11-13T23:07:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates radiographic views and general clinical factors associated with CSI but does not assess the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which are the required index tests.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 653,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates radiographic views and general clinical factors associated with CSI but does not assess the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which are the required index tests."
+}

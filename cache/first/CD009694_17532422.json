@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009694",
+ "pmid": "17532422",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b658470219b1205ee09c66710ed5ba83e6431ff6f41cbc29901129b2c3f3304d",
+ "abstract_chars": 1287,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:29:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on ex vivo lung reconditioning and transplantation, not a study comparing CT angiography with neurological criteria for brain death.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on ex vivo lung reconditioning and transplantation, not a study comparing CT angiography with neurological criteria for brain death."
+}

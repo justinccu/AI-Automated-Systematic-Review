@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012521",
+ "pmid": "18351487",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "31af59887c6e7046c8fe448109f6b6462f289499bea02123fd6e2fb4d25898b1",
+ "abstract_chars": 1265,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:49:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a repeated cross-sectional observational study of AIDS information exposure and knowledge, not an RCT or non-randomised intervention using social networking sites to promote contraception.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a repeated cross-sectional observational study of AIDS information exposure and knowledge, not an RCT or non-randomised intervention using social networking sites to promote contraception."
+}

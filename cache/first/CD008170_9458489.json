@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "9458489",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a9ed4f0d0d36fb8ef104c6357dae3f0d9531ba09b4f6ae322db3fdc00920cc46",
+ "abstract_chars": 1519,
+ "latency_s": 1.65,
+ "timestamp": "2026-11-30T02:25:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a placebo-controlled trial in patients with chronic glomerulonephritis (a form of secondary/renal hypertension), not an active-controlled comparison of first-line RAS inhibitors versus other first-line antihypertensive drug classes in people with primary hypertension.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a placebo-controlled trial in patients with chronic glomerulonephritis (a form of secondary/renal hypertension), not an active-controlled comparison of first-line RAS inhibitors versus other first-line antihypertensive drug classes in people with primary hypertension."
+}

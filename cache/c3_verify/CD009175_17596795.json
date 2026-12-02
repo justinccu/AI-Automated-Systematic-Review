@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "17596795",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4e9c7678c0917064ef5d4f6e9200d0bee16d5b42255a301732fba9af6739951e",
+ "abstract_chars": 1671,
+ "latency_s": 4.89,
+ "timestamp": "2026-11-13T22:50:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case-control vaccine effectiveness study of Hib conjugate vaccine, not a diagnostic accuracy study of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 797,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a case-control vaccine effectiveness study of Hib conjugate vaccine, not a diagnostic accuracy study of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly fails the selection criteria."
+}

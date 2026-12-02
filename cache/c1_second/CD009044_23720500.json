@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009044",
+ "pmid": "23720500",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "668224ee4b10c91c56c87b3b31e3bffbf32227fd16bf340b840f933b671ce98d",
+ "abstract_chars": 1178,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:41:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns migraine after atrial septal defect (ASD) closure, not diagnostic test accuracy for autism spectrum disorder, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 844,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The record concerns migraine after atrial septal defect (ASD) closure, not diagnostic test accuracy for autism spectrum disorder, so it clearly does not meet the selection criteria."
+}

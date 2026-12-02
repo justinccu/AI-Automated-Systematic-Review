@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "19191293",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "efa7117a380bb29a8e968cf3283e904b14ca0aaa1149d1a67b9098d77499e960",
+ "abstract_chars": 871,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:42:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns fine-needle cytology of metastatic endometrioid neoplasms, not imaging modalities for diagnosing endometriosis against surgical reference standard in women suspected of endometriosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study concerns fine-needle cytology of metastatic endometrioid neoplasms, not imaging modalities for diagnosing endometriosis against surgical reference standard in women suspected of endometriosis."
+}

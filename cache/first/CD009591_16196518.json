@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009591",
+ "pmid": "16196518",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95ef8d2a1d26ea634b5ee06e87f34b216361ef4f3fab3bdc6dff831257c18f6d",
+ "abstract_chars": 1861,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:28:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a histopathologic/immunohistochemical case study of an ovarian tumor variant, not a cross-sectional or RCT study of imaging test accuracy versus surgical diagnosis in women suspected of endometriosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a histopathologic/immunohistochemical case study of an ovarian tumor variant, not a cross-sectional or RCT study of imaging test accuracy versus surgical diagnosis in women suspected of endometriosis."
+}

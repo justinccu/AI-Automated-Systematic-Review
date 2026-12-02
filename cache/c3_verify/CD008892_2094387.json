@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "2094387",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0fb2625c6c4cb06b56616c9da270c9ee08c66b536f28c0ce0d9f5a9f86c7dfc6",
+ "abstract_chars": 652,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-13T22:46:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a descriptive epidemiological and microbiological surveillance study of Salmonella infections that does not evaluate the diagnostic accuracy of any rapid diagnostic test against a blood/bone marrow culture or PCR reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record is a descriptive epidemiological and microbiological surveillance study of Salmonella infections that does not evaluate the diagnostic accuracy of any rapid diagnostic test against a blood/bone marrow culture or PCR reference standard."
+}

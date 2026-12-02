@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011912",
+ "pmid": "25033075",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c8e6f733c232cd7e563c97c8fdc25a24ae223e76503a569bc2aa36ccc1c42654",
+ "abstract_chars": 1831,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:47:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines the effect of targeted neonatal echocardiography on hemodynamics/oxygenation in extremely preterm infants, not the diagnostic accuracy of pulse oximetry screening for CCHD in term/late preterm asymptomatic newborns.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 902,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study examines the effect of targeted neonatal echocardiography on hemodynamics/oxygenation in extremely preterm infants, not the diagnostic accuracy of pulse oximetry screening for CCHD in term/late preterm asymptomatic newborns."
+}

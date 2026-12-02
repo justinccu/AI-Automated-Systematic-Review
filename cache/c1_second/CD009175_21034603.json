@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "21034603",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "178bb2504d237248fb6f167a8f0491d583995a9192e9813d669e755c06150b75",
+ "abstract_chars": 1139,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:40:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal toxicology study on particulate matter in neonate rats and does not address diagnostic accuracy of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is an animal toxicology study on particulate matter in neonate rats and does not address diagnostic accuracy of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia."
+}

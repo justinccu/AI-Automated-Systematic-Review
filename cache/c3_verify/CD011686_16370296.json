@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "16370296",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8ef56ed97d623342cab186fc9bad7ada1f479c5a3bd6d8bcbffffe0573801ec1",
+ "abstract_chars": 2633,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T23:08:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This surgical treatment study of cervical flexion myelopathy does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 897,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This surgical treatment study of cervical flexion myelopathy does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

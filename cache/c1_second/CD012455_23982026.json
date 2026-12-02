@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012455",
+ "pmid": "23982026",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0a7273e76d4fa11e7bfffd1f289f281e54d7d7256e3dc0a416c969fe9f57be53",
+ "abstract_chars": 2403,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-30T02:49:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates propofol sedation effects on patient-ventilator synchrony, not melatonin versus a comparator for promoting sleep in ICU adults, so it clearly does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 782,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates propofol sedation effects on patient-ventilator synchrony, not melatonin versus a comparator for promoting sleep in ICU adults, so it clearly does not meet the intervention criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010502",
+ "pmid": "1746493",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f50fc810a13cd83230afa3472787da50b15579e523f9f29b87a8052104273b87",
+ "abstract_chars": 945,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:31:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares a RADT (TestPack Strep A) with throat culture and includes pediatric patients (9,161 of 11,088 swabs), though the laboratory setting rather than ambulatory care is a concern that cannot be fully ruled out from the abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 468,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study compares a RADT (TestPack Strep A) with throat culture and includes pediatric patients (9,161 of 11,088 swabs), though the laboratory setting rather than ambulatory care is a concern that cannot be fully ruled out from the abstract."
+}

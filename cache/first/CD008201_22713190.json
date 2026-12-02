@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008201",
+ "pmid": "22713190",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d024fc6707cda24d5179b6ce9c825929aeacdbb7c6bac971d2febcda82e88de9",
+ "abstract_chars": 1806,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:26:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational cross-sectional epidemiologic survey (ENDORSE) without randomization or an intervention to increase prophylaxis, so it is not an RCT and clearly fails the design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 742,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is an observational cross-sectional epidemiologic survey (ENDORSE) without randomization or an intervention to increase prophylaxis, so it is not an RCT and clearly fails the design criterion."
+}

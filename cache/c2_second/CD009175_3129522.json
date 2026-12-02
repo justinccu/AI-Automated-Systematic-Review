@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "3129522",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "77e876f49dd3f0b54d5962448518ee15254b2ad6a43d51780cb1167e9990a0e2",
+ "abstract_chars": 759,
+ "latency_s": 5.68,
+ "timestamp": "2026-11-13T22:50:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study prospectively recruited children with lower respiratory tract infections, confirmed M. pneumoniae using culture and serology, and reported clinical features (fever, wheeze) by age group, which could plausibly provide data for 2x2 tables of symptoms/signs versus M. pneumoniae status in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 511,
+  "completion": 87
+ },
+ "decision": "include",
+ "reason": "This study prospectively recruited children with lower respiratory tract infections, confirmed M. pneumoniae using culture and serology, and reported clinical features (fever, wheeze) by age group, which could plausibly provide data for 2x2 tables of symptoms/signs versus M. pneumoniae status in children with community-acquired pneumonia."
+}

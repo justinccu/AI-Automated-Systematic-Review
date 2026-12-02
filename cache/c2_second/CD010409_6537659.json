@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "6537659",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb8a451021dcb71e0c097ef6590144fd21ead9eca6948ad8b620ee84cc81366d",
+ "abstract_chars": 0,
+ "latency_s": 3.03,
+ "timestamp": "2026-11-13T22:57:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on differential diagnosis of enlarged lymph glands in children, which does not involve vulval cancer, sentinel node assessment, or the specified reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 312,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on differential diagnosis of enlarged lymph glands in children, which does not involve vulval cancer, sentinel node assessment, or the specified reference standard."
+}

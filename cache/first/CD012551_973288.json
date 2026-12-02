@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012551",
+ "pmid": "973288",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "302ce079bc41f4619ad53022aa3652fe0fb60224f358f5f7a6326f1e14aeb03d",
+ "abstract_chars": 758,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:36:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not a randomised controlled trial of a non-pharmacological intervention in men with CP/CPPS; it examines preoperative antibiotic therapy in patients undergoing transurethral prostatectomy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 345,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is not a randomised controlled trial of a non-pharmacological intervention in men with CP/CPPS; it examines preoperative antibiotic therapy in patients undergoing transurethral prostatectomy."
+}

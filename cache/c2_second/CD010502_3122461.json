@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "3122461",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9bba9beebc0e05f5422cb8b17ce4766e641dd80cbbb1f91e6d15aaca84a211a4",
+ "abstract_chars": 1513,
+ "latency_s": 4.66,
+ "timestamp": "2026-11-30T02:50:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines erythrogenic toxin production in Streptococcus pyogenes strains using ELISA and immunodiffusion, not the diagnostic accuracy of rapid antigen detection tests for GAS pharyngitis in children compared with throat culture.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 663,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This study examines erythrogenic toxin production in Streptococcus pyogenes strains using ELISA and immunodiffusion, not the diagnostic accuracy of rapid antigen detection tests for GAS pharyngitis in children compared with throat culture."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "7915304",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d9302babd9cc63d3c5ba37de4f6132d1dd0d28812039b5217f56663d7c196a48",
+ "abstract_chars": 1564,
+ "latency_s": 6.02,
+ "timestamp": "2026-11-13T23:15:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates HIV DNA PCR for detecting HIV infection in children born to HIV-infected mothers, not molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 690,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates HIV DNA PCR for detecting HIV infection in children born to HIV-infected mothers, not molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates with suspected sepsis."
+}

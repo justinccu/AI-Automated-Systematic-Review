@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012233",
+ "pmid": "26260756",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "280e32cb95c57a1cf4d003f09e1ed06a7c11e17f4efcb9063331d87ff02738d0",
+ "abstract_chars": 1249,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-30T02:15:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a risk factor study investigating the association between visceral obesity and gallbladder polyps, not a diagnostic accuracy study of TAUS or EUS.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 769,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a risk factor study investigating the association between visceral obesity and gallbladder polyps, not a diagnostic accuracy study of TAUS or EUS."
+}

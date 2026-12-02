@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD000996",
+ "pmid": "11535971",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "403281af32480f388e99b5933651cba59b4336bba521cdf174aa5066af08c579",
+ "abstract_chars": 1922,
+ "latency_s": 3.76,
+ "timestamp": "2026-11-30T02:23:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates neltenexine (a mucolytic), not inhaled corticosteroids, and explicitly excludes patients with bronchiectasis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates neltenexine (a mucolytic), not inhaled corticosteroids, and explicitly excludes patients with bronchiectasis."
+}

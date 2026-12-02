@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010019",
+ "pmid": "27965076",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "931c405b263ff8e0e8422dcc8af8c8fbae3e52359471ca38aa1ab235c8df58fc",
+ "abstract_chars": 1813,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:43:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (rabbit) MRI imaging study unrelated to outpatient versus inpatient treatment of adults with acute pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 636,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (rabbit) MRI imaging study unrelated to outpatient versus inpatient treatment of adults with acute pulmonary embolism."
+}

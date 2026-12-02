@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "18657480",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c0bad25b31d74a78ac5fc03dcf048a96fd764442a411c6de9c26270744c9748f",
+ "abstract_chars": 1639,
+ "latency_s": 2.6,
+ "timestamp": "2026-11-13T23:01:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MR-guided focused ultrasound treatment for adenomyosis, not the diagnostic accuracy of 2D or 3D saline infusion sonography for focal intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 975,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MR-guided focused ultrasound treatment for adenomyosis, not the diagnostic accuracy of 2D or 3D saline infusion sonography for focal intracavitary lesions."
+}

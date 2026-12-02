@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "15597241",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a42f47486d66dc8410740cb95928054747081722186cfb5a369f2a42f1e0bdd7",
+ "abstract_chars": 647,
+ "latency_s": 2.68,
+ "timestamp": "2026-11-13T23:04:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of jejunal intussusception in a 55-year-old patient, which does not involve the population of women with AUB or subfertility nor the index tests of 2D/3D saline infusion sonography for diagnosing intracavitary uterine lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 818,
+  "completion": 79
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of jejunal intussusception in a 55-year-old patient, which does not involve the population of women with AUB or subfertility nor the index tests of 2D/3D saline infusion sonography for diagnosing intracavitary uterine lesions."
+}

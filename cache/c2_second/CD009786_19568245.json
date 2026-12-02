@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009786",
+ "pmid": "19568245",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "18b218f011b00907a5dca3e6c89d17ba2fd1971bb512580fb516e5d7cb603bbf",
+ "abstract_chars": 1645,
+ "latency_s": 3.67,
+ "timestamp": "2026-11-30T02:43:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates neoadjuvant chemotherapy and interval debulking surgery in endometrial cancer, not the diagnostic accuracy of laparoscopy for predicting resectability in advanced ovarian cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates neoadjuvant chemotherapy and interval debulking surgery in endometrial cancer, not the diagnostic accuracy of laparoscopy for predicting resectability in advanced ovarian cancer."
+}

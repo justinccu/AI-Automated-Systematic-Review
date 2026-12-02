@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "4421211",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0dcb1245155ba246356d92d3bbccfe94ef246c14b91fd0b393c63a883bd7d88d",
+ "abstract_chars": 0,
+ "latency_s": 4.05,
+ "timestamp": "2026-11-13T23:00:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of benign lymphoreticulosis (cat-scratch disease) following inoculation, which does not evaluate sentinel node assessment or diagnostic accuracy in women with vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 394,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of benign lymphoreticulosis (cat-scratch disease) following inoculation, which does not evaluate sentinel node assessment or diagnostic accuracy in women with vulval cancer as required by the selection criteria."
+}

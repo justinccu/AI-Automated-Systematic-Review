@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "20439549",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "943f8ad616bfa3c87fc184a1a9967544052a16a50abbf0b1ce50577fe8e18bff",
+ "abstract_chars": 3439,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T02:15:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a meta-analysis of omega-3 fatty acid supplementation, not a randomized controlled trial of psychological therapies for treatment-resistant depression.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1116,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a meta-analysis of omega-3 fatty acid supplementation, not a randomized controlled trial of psychological therapies for treatment-resistant depression."
+}

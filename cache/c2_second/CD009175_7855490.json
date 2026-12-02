@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "7855490",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "55bce05c74ddf00703c002d2ff5df9376ea32183aa97b69a2eee5b01ae210b54",
+ "abstract_chars": 1323,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-13T22:51:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The abstract does not mention Mycoplasma pneumoniae as an identified etiology or report clinical symptoms/signs data sufficient to construct 2x2 tables for M. pneumoniae diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 615,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The abstract does not mention Mycoplasma pneumoniae as an identified etiology or report clinical symptoms/signs data sufficient to construct 2x2 tables for M. pneumoniae diagnosis."
+}

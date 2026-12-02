@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "24997884",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "10af90d246c82c8f4ef735efe790e02349e892f1facfe72be3ed7ac6d2b45bba",
+ "abstract_chars": 1865,
+ "latency_s": 28.99,
+ "timestamp": "2026-11-13T23:13:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a commentary on newly approved drugs and does not report a diagnostic test accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with follow-up for dementia progression.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 797,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a commentary on newly approved drugs and does not report a diagnostic test accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with follow-up for dementia progression."
+}

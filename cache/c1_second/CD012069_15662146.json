@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "15662146",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "402d144b7549a47bd13a23552af2e39766127e0f0023a035dd4d60b01042442e",
+ "abstract_chars": 2016,
+ "latency_s": 1.62,
+ "timestamp": "2026-11-30T02:48:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind, placebo-controlled withdrawal trial of dexmethylphenidate (a methylphenidate formulation) in children with ADHD that reports adverse events/discontinuations, and its non-randomised open-label titration phase plus follow-up data could plausibly meet the non-randomised design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 917,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "This is a double-blind, placebo-controlled withdrawal trial of dexmethylphenidate (a methylphenidate formulation) in children with ADHD that reports adverse events/discontinuations, and its non-randomised open-label titration phase plus follow-up data could plausibly meet the non-randomised design criterion."
+}

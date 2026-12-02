@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "11560751",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "877b5707a1086ca4e662e0c6342335d0e66bb0e711aabad1f06411f80e452358",
+ "abstract_chars": 2913,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:49:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective review of interventional radiology procedures in liver transplantation, not a diagnostic accuracy study of ultrasound for gastric tube placement confirmation with X-ray as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 798,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective review of interventional radiology procedures in liver transplantation, not a diagnostic accuracy study of ultrasound for gastric tube placement confirmation with X-ray as reference standard."
+}

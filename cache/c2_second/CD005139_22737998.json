@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005139",
+ "pmid": "22737998",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "15a2fe32d2844b6ce2b943f2985d6a3df7eab86d034d19e855cbd8929c1bf030",
+ "abstract_chars": 1785,
+ "latency_s": 2.84,
+ "timestamp": "2026-11-30T02:25:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not a randomized controlled trial and follow-up was only 1 day, failing both the RCT design requirement and the minimum one-year follow-up criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1012,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is not a randomized controlled trial and follow-up was only 1 day, failing both the RCT design requirement and the minimum one-year follow-up criterion."
+}

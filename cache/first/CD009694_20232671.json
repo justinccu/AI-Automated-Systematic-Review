@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009694",
+ "pmid": "20232671",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c0018c70b0089b090ba0149102a3adf1ca041f870105beb0b2db537095e969b",
+ "abstract_chars": 1506,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:29:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports CT angiography (MSCTA) results compared with the clinical diagnosis of brain death in a case series, which could plausibly meet the review's selection criteria for CT angiography versus neurological criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The study reports CT angiography (MSCTA) results compared with the clinical diagnosis of brain death in a case series, which could plausibly meet the review's selection criteria for CT angiography versus neurological criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010386",
+ "pmid": "21478204",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aab8d84a9b2d78ffb729cb4eb0a0fbae61bc90628488d81feafb6a95be24594b",
+ "abstract_chars": 0,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-30T02:44:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns prion disease and PrP-amyloid, not MCI cohorts progressing to Alzheimer's dementia, so it clearly does not meet the review's population or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 317,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record concerns prion disease and PrP-amyloid, not MCI cohorts progressing to Alzheimer's dementia, so it clearly does not meet the review's population or target condition criteria."
+}

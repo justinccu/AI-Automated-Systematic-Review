@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "2646629",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6a92bcee71f4e6c78aca28589bbd023c8fcc6a259422a671d78fd2ceeae104eb",
+ "abstract_chars": 0,
+ "latency_s": 3.05,
+ "timestamp": "2026-11-13T22:59:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses breast cancer and axillary lymph node metastases, which clearly does not meet the review's population criterion of women with vulval cancer undergoing groin lymph node assessment.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 392,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record addresses breast cancer and axillary lymph node metastases, which clearly does not meet the review's population criterion of women with vulval cancer undergoing groin lymph node assessment."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26613793",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68a6c95fab38f3da1de4a3c52b26209f3b10cc7f8e7a284a7b6e7084ca4d8f93",
+ "abstract_chars": 1797,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:42:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses florbetapir only to classify amyloid burden and correlates memory with brain metabolism; it does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 750,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study uses florbetapir only to classify amyloid burden and correlates memory with brain metabolism; it does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia against a reference standard."
+}

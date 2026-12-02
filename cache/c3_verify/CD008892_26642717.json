@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "26642717",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "052ac6f5ddf8e3a603a7595233fec7ca2c9b9fd270f5462b5db612f3d93ed0be",
+ "abstract_chars": 1510,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T22:47:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is a multiplex PCR assay, not a commercially available rapid diagnostic test or RDT prototype as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 725,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The index test is a multiplex PCR assay, not a commercially available rapid diagnostic test or RDT prototype as required by the selection criteria."
+}

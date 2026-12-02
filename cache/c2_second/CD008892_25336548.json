@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "25336548",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d6f814491fe78b52c41330da4203442bab246d2732e9d686e9e30254331e53aa",
+ "abstract_chars": 706,
+ "latency_s": 2.19,
+ "timestamp": "2026-11-13T22:46:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report describing clinical complications of typhoid fever, not a diagnostic accuracy study evaluating an RDT against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 449,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report describing clinical complications of typhoid fever, not a diagnostic accuracy study evaluating an RDT against a reference standard."
+}

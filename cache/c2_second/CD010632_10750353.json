@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010632",
+ "pmid": "10750353",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "681400d4f031dd5aa951010f761ae03806e05ee1203b366b20a239750f0f8cda",
+ "abstract_chars": 1507,
+ "latency_s": 3.49,
+ "timestamp": "2026-11-30T02:51:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates FDG-PET for distinguishing Alzheimer's disease patients from healthy controls rather than predicting conversion from MCI to dementia, and it does not include people with MCI at baseline.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 668,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates FDG-PET for distinguishing Alzheimer's disease patients from healthy controls rather than predicting conversion from MCI to dementia, and it does not include people with MCI at baseline."
+}

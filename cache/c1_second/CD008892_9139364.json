@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "9139364",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bbd8feb04fbee0760b5dd57799099b6f39c791481a6b651e6ed07d50b1b29e02",
+ "abstract_chars": 1522,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:39:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a dot EIA (RDT prototype) for typhoid in febrile outpatients in an endemic area, and although the reference standard combines blood culture with Widal (not clearly Grade 1 or 2), the abstract does not allow ruling it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 601,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a dot EIA (RDT prototype) for typhoid in febrile outpatients in an endemic area, and although the reference standard combines blood culture with Widal (not clearly Grade 1 or 2), the abstract does not allow ruling it out."
+}

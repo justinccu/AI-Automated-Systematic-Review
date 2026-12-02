@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "23247979",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8405929ed97eaad1e0b752a32adb503f2fd63a153452e1e5bc5bb6484fe66d34",
+ "abstract_chars": 1119,
+ "latency_s": 2.38,
+ "timestamp": "2026-11-13T23:05:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves forensic examination of ancient Egyptian mummies rather than children with blunt trauma evaluated for cervical spine injury using NEXUS or Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 535,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study involves forensic examination of ancient Egyptian mummies rather than children with blunt trauma evaluated for cervical spine injury using NEXUS or Canadian C-spine Rule."
+}

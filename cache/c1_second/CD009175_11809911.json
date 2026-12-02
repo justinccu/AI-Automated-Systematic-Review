@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "11809911",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8ece1f46687a9d317af9914d2e17b10d38cce9537a68116c643a16328059e5d9",
+ "abstract_chars": 1731,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:39:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (piglet) study of perfluorocarbon ventilation and pulmonary inflammation, not a study of children with community-acquired pneumonia evaluating symptoms/signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 789,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (piglet) study of perfluorocarbon ventilation and pulmonary inflammation, not a study of children with community-acquired pneumonia evaluating symptoms/signs for M. pneumoniae diagnosis."
+}

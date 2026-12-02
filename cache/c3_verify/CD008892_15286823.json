@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "15286823",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "737c2e3c3c8c6c1b501f7b0499dea1ebe0b4ca5eebbad046e6560be5b5688062",
+ "abstract_chars": 728,
+ "latency_s": 8.99,
+ "timestamp": "2026-11-13T22:45:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of Salmonella houtenae bacteremia with no evaluation of a rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it clearly fails the selection criteria for diagnostic accuracy studies of enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of Salmonella houtenae bacteremia with no evaluation of a rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it clearly fails the selection criteria for diagnostic accuracy studies of enteric fever RDTs."
+}

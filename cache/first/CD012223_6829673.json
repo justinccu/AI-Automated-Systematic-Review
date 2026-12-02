@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012223",
+ "pmid": "6829673",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6a9c39fc4d0ba7a88edc522389541d7ddefbc069d7dbaa57cbdd7e8a76f62185",
+ "abstract_chars": 690,
+ "latency_s": 0.73,
+ "timestamp": "2026-11-30T02:35:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares argon laser trabeculoplasty settings for open-angle glaucoma, not a cyclodestructive procedure versus another glaucoma treatment in refractory glaucoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 400,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This trial compares argon laser trabeculoplasty settings for open-angle glaucoma, not a cyclodestructive procedure versus another glaucoma treatment in refractory glaucoma."
+}

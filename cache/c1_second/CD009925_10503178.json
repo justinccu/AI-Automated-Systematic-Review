@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "10503178",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7aeb4eaf28462c2e9aa52849e2564149faf1fbb48f3b37d791bf51e78ef5865a",
+ "abstract_chars": 970,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:43:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates second trimester maternal serum AFP and hCG with maternal age for Down's syndrome detection against karyotyping as reference standard in women at 14-24 weeks, meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 454,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The study evaluates second trimester maternal serum AFP and hCG with maternal age for Down's syndrome detection against karyotyping as reference standard in women at 14-24 weeks, meeting the selection criteria."
+}

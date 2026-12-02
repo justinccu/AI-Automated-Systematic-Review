@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "26117433",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dc6ddb3e2bd20f3b1f1848a6e76718466f32fe5c3007bc29085a8b72626211ba",
+ "abstract_chars": 1690,
+ "latency_s": 3.87,
+ "timestamp": "2026-11-13T23:12:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain fluid amylase for diagnosing pancreatic fistula after distal pancreatectomy, and although the abstract emphasizes day 1, it does not clearly exclude measurements at 48 hours or more, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain fluid amylase for diagnosing pancreatic fistula after distal pancreatectomy, and although the abstract emphasizes day 1, it does not clearly exclude measurements at 48 hours or more, so it cannot be ruled out at title/abstract screening."
+}

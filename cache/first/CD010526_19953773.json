@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "19953773",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "75620507641f047f8d646901e49df245bfeb02d8f63ab606559f0779d05d5183",
+ "abstract_chars": 1730,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:31:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized clinical trial assessing a glass-ionomer liner under resin composite in occlusal (Class I) cavities in permanent molars, directly matching the review's population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 628,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a randomized clinical trial assessing a glass-ionomer liner under resin composite in occlusal (Class I) cavities in permanent molars, directly matching the review's population and intervention criteria."
+}

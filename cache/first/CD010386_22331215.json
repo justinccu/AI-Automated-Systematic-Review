@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010386",
+ "pmid": "22331215",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c9ae87fe81fbd768e156b06911d6b99d701ecad21107ee65aa40ef090bc14f21",
+ "abstract_chars": 2115,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:31:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses florbetapir F 18 PET (not 11C-PIB-PET) and compares AD patients with healthy controls rather than following MCI cohorts for conversion to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 836,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study uses florbetapir F 18 PET (not 11C-PIB-PET) and compares AD patients with healthy controls rather than following MCI cohorts for conversion to dementia."
+}

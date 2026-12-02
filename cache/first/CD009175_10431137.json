@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "10431137",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0c68715336a40d8a42e117d95b7d720fcfe9e1b687b08f8825db09d136620487",
+ "abstract_chars": 1551,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:35:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines the effect of childhood pneumonia on adult lung function and does not assess diagnostic accuracy of symptoms/signs for M. pneumoniae, nor does it recruit children with CAP and report 2x2 table data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 588,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study examines the effect of childhood pneumonia on adult lung function and does not assess diagnostic accuracy of symptoms/signs for M. pneumoniae, nor does it recruit children with CAP and report 2x2 table data."
+}

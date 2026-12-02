@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008018",
+ "pmid": "19646673",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b78df2dd585031fc4c999df3abbb6544aa43d1bf951a52b941eb42fab4b664a",
+ "abstract_chars": 1628,
+ "latency_s": 4.26,
+ "timestamp": "2026-11-30T02:29:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective chart review (not an RCT) of surgical-medical treatment for endometriosis progression, with no chemotherapy exposure and no assessment of GnRH analogues for preventing chemotherapy-induced ovarian failure.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective chart review (not an RCT) of surgical-medical treatment for endometriosis progression, with no chemotherapy exposure and no assessment of GnRH analogues for preventing chemotherapy-induced ovarian failure."
+}

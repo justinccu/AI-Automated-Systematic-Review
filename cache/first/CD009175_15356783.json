@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "15356783",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "89ce1eb3542fc48a842ec13bc507fbfa93720f1630085a220c08f7810a191577",
+ "abstract_chars": 1342,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:35:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited hospitalized school-age children with CAP, used serology and PCR to identify M. pneumoniae, and may report clinical symptoms/signs, so it could plausibly meet the selection criteria and cannot be ruled out from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited hospitalized school-age children with CAP, used serology and PCR to identify M. pneumoniae, and may report clinical symptoms/signs, so it could plausibly meet the selection criteria and cannot be ruled out from the title/abstract."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26613792",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c09fe4ce4a7717c57d76691a225d7a0dd6656d4b2b70f865ab58dbf51327f34f",
+ "abstract_chars": 2007,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:42:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This systematic review/meta-analysis of 18F-amyloid PET tracers including florbetapir for AD diagnosis may contain relevant data on MCI progression and cannot be ruled out from the title/abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 733,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This systematic review/meta-analysis of 18F-amyloid PET tracers including florbetapir for AD diagnosis may contain relevant data on MCI progression and cannot be ruled out from the title/abstract alone."
+}

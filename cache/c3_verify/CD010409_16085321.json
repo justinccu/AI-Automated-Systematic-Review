@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "16085321",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d9a68b90c07252c25c56bf61797079dfd4144f21562b5441b09cf24bb62b0bee",
+ "abstract_chars": 245,
+ "latency_s": 3.87,
+ "timestamp": "2026-11-13T22:58:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns primary lacrimal sac lymphoma in a child and does not involve sentinel node assessment with traceable agents compared to inguinofemoral lymphadenectomy in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 432,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record concerns primary lacrimal sac lymphoma in a child and does not involve sentinel node assessment with traceable agents compared to inguinofemoral lymphadenectomy in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

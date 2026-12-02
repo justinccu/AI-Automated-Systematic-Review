@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010355",
+ "pmid": "367546",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df9e15fa009859c8ffad6b140ed8c76b9e2e020992a3e8f60bf0fb5f514476a9",
+ "abstract_chars": 421,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-30T02:48:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns management of lung contusion after chest trauma, not NIPPV for prevention of complications after pulmonary resection in lung cancer patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 320,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The record concerns management of lung contusion after chest trauma, not NIPPV for prevention of complications after pulmonary resection in lung cancer patients."
+}

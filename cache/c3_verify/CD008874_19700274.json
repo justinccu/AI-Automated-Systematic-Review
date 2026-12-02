@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "19700274",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "00414a9036c247a25957b997a28ea37786376f4dd590467aa0ac6125c448f1a5",
+ "abstract_chars": 1800,
+ "latency_s": 5.84,
+ "timestamp": "2026-11-30T03:10:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective study comparing patient characteristics between two intubation techniques (awake fiberoptic vs direct laryngoscopy), not a diagnostic test accuracy study evaluating an index airway examination test against a reference standard of difficult airway management.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 934,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective study comparing patient characteristics between two intubation techniques (awake fiberoptic vs direct laryngoscopy), not a diagnostic test accuracy study evaluating an index airway examination test against a reference standard of difficult airway management."
+}

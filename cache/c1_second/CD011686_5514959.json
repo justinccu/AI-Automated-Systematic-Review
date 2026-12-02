@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "5514959",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "243fceab2a59d5ccd978210de47afd65bf93feec376a03a7bc7170cd50a8600c",
+ "abstract_chars": 0,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:41:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns combined injuries in childhood and gives no indication that NEXUS or the Canadian C-spine Rule is evaluated in pediatric blunt trauma, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 254,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The title concerns combined injuries in childhood and gives no indication that NEXUS or the Canadian C-spine Rule is evaluated in pediatric blunt trauma, so it clearly does not meet the review's selection criteria."
+}

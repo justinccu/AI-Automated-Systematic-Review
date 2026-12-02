@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "3644223",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5e494a940f596e0facdd843b6b47af3080a0b20093696e149b70e24b1544e63a",
+ "abstract_chars": 0,
+ "latency_s": 23.11,
+ "timestamp": "2026-11-13T23:00:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns HTLV III/LAV virus infection pathology and does not involve sentinel node assessment or vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 379,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record concerns HTLV III/LAV virus infection pathology and does not involve sentinel node assessment or vulval cancer, so it clearly fails the selection criteria."
+}

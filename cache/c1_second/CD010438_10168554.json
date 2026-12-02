@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010438",
+ "pmid": "10168554",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "efed52f6fb016efe65b0ea993c3c057eb621b4907f629e41badf443e86b1110c",
+ "abstract_chars": 1576,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-30T02:44:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns storage quality of apheresis platelet concentrates and does not involve TEG/ROTEM, trauma patients, or diagnosis of trauma-induced coagulopathy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 621,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study concerns storage quality of apheresis platelet concentrates and does not involve TEG/ROTEM, trauma patients, or diagnosis of trauma-induced coagulopathy."
+}

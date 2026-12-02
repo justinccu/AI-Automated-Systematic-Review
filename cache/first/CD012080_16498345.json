@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "16498345",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f989bebe4d36c1fb39ac3d50a4b77bc6e08b23eb50bf2a5aa05097ad41874341",
+ "abstract_chars": 1224,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:35:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a stool antigen test against histology (reference standard) in patients suspected of H pylori infection, meeting the index test and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 529,
+  "completion": 42
+ },
+ "decision": "include",
+ "reason": "The study evaluates a stool antigen test against histology (reference standard) in patients suspected of H pylori infection, meeting the index test and reference standard criteria."
+}

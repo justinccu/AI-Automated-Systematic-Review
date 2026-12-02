@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010542",
+ "pmid": "19124915",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "20ef99d01eb8aeb536e40d7ecc857a4fcc98683329588fa721410fe050836794",
+ "abstract_chars": 1791,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:45:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of patients with chronic HBV and HCV infection, which the selection criteria explicitly exclude (participants with viral hepatitis).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 724,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of patients with chronic HBV and HCV infection, which the selection criteria explicitly exclude (participants with viral hepatitis)."
+}

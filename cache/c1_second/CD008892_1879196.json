@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "1879196",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c7622a3b562db9eac397a444fefd0859decfe2f3c59ba13b95d7443a7ea7dc78",
+ "abstract_chars": 633,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:39:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (mouse) model study of antigen detection, not a diagnostic accuracy study in symptomatic persons living in endemic areas as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 416,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (mouse) model study of antigen detection, not a diagnostic accuracy study in symptomatic persons living in endemic areas as required by the selection criteria."
+}

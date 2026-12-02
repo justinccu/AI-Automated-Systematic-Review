@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009323",
+ "pmid": "9448614",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "24867424a80ae9268c9c53bb7ce88826d1ffaaae1d0a0c7c759accb3b2b0b688",
+ "abstract_chars": 1449,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:41:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns outcomes of a no-conversion policy in laparoscopic cholecystectomy and does not evaluate diagnostic laparoscopy for assessing resectability in pancreatic or periampullary cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study concerns outcomes of a no-conversion policy in laparoscopic cholecystectomy and does not evaluate diagnostic laparoscopy for assessing resectability in pancreatic or periampullary cancer."
+}

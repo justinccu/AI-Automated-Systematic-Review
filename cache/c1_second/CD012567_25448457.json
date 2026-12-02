@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012567",
+ "pmid": "25448457",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "388072d800999c679b00381d38a87e658bd1c20f21ff261f46e3cda2db6b4aca",
+ "abstract_chars": 2092,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:50:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates PET/CT accuracy for predicting incomplete cytoreduction (resectability) in advanced ovarian cancer patients undergoing primary cytoreduction, which plausibly meets the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 705,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "This study evaluates PET/CT accuracy for predicting incomplete cytoreduction (resectability) in advanced ovarian cancer patients undergoing primary cytoreduction, which plausibly meets the review's diagnostic accuracy criteria."
+}

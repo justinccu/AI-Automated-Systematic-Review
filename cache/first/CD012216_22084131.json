@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "22084131",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ff4529f8b321b9a0097ccba88872681f6f8c06646922a32f5efc45ea0ef93fb",
+ "abstract_chars": 2388,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-13T22:38:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report of a Down syndrome patient with Alzheimer disease, not a prospectively defined cohort with MCI at time of testing, so it clearly fails the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 841,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report of a Down syndrome patient with Alzheimer disease, not a prospectively defined cohort with MCI at time of testing, so it clearly fails the selection criteria."
+}

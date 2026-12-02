@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008054",
+ "pmid": "14572367",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0b04a667ea32b2805789a47db2e573322307219f52dd1b2bfffad07f5e5ec0af",
+ "abstract_chars": 1583,
+ "latency_s": 3.31,
+ "timestamp": "2026-11-30T02:29:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes women with ASCUS who underwent HC2 testing with colposcopy/histology reference standard verification, plausibly meeting the secondary objective criteria for HC2 accuracy in ASCUS/LSIL triage.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 890,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The study includes women with ASCUS who underwent HC2 testing with colposcopy/histology reference standard verification, plausibly meeting the secondary objective criteria for HC2 accuracy in ASCUS/LSIL triage."
+}

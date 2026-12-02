@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "808796",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "73c5e2b7c09ed0bb22047d8319e76f3935f047ae3b6dbc0c7b24e4ffe9ba8240",
+ "abstract_chars": 369,
+ "latency_s": 2.71,
+ "timestamp": "2026-11-13T22:47:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes four cases of primary aortic aneurysm caused by Salmonella and does not evaluate the diagnostic accuracy of any rapid diagnostic test for enteric fever in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 385,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study describes four cases of primary aortic aneurysm caused by Salmonella and does not evaluate the diagnostic accuracy of any rapid diagnostic test for enteric fever in symptomatic patients."
+}

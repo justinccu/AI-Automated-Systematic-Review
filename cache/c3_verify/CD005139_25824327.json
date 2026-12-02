@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD005139",
+ "pmid": "25824327",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2dd97ea6906429d1c699d3aba428999cdf90ec58b1c0fe4581fdc01ada19f067",
+ "abstract_chars": 2268,
+ "latency_s": 8.94,
+ "timestamp": "2026-11-30T03:09:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective cohort analysis within the CATT trial examining vitreomacular interface associations with outcomes, not an RCT evaluating anti-VEGF agents versus each other or control, so it fails the RCT design criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1280,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective cohort analysis within the CATT trial examining vitreomacular interface associations with outcomes, not an RCT evaluating anti-VEGF agents versus each other or control, so it fails the RCT design criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "19625917",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fe74a09c08f36a3696b660d190b32184e9706f3983f420af805a8915b0b71eb2",
+ "abstract_chars": 1090,
+ "latency_s": 4.24,
+ "timestamp": "2026-11-13T23:09:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report of spinal hydatid cysts does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 587,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This case report of spinal hydatid cysts does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

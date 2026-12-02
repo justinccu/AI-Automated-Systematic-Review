@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "15098273",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c954854cf06024b13c5a581c7526984c5328856b682fa17429c4d79d0881ab3",
+ "abstract_chars": 0,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:39:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title 'Mycoplasma pneumatoceles' indicates a case report or imaging finding rather than a prospective consecutive diagnostic accuracy study of symptoms and signs in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 295,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The title 'Mycoplasma pneumatoceles' indicates a case report or imaging finding rather than a prospective consecutive diagnostic accuracy study of symptoms and signs in children with community-acquired pneumonia."
+}

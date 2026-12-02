@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010038",
+ "pmid": "9848431",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d3a1d5b0977710a6e71e858a72c93a78c46b81c20319404d02023f09ea3fbfb",
+ "abstract_chars": 1977,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:30:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a school-based immunization coverage survey, not an RCT or cluster-RCT evaluating a face-to-face parent education intervention.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a school-based immunization coverage survey, not an RCT or cluster-RCT evaluating a face-to-face parent education intervention."
+}

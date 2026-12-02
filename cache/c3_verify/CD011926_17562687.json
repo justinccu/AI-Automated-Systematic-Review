@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "17562687",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5089cd45e382c44d7aa45489dad0d6420861c745d2459ed5d37b3178584fe6db",
+ "abstract_chars": 744,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-13T23:12:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates a reverse transcriptase assay for diagnosing HIV infection in infants, which does not match the review's target condition of culture-positive bacterial or fungal sepsis in neonates.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 513,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates a reverse transcriptase assay for diagnosing HIV infection in infants, which does not match the review's target condition of culture-positive bacterial or fungal sepsis in neonates."
+}

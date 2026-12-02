@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "23347125",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4c7e3787f5d06419462d1b21df8a64a6d12a0b5e8f1520b06ae7a6ea60c3789d",
+ "abstract_chars": 2302,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:34:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an open-label non-randomised study of methylphenidate in adolescents with ADHD assessing adverse events, which plausibly meets the non-randomised design and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 854,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "This is an open-label non-randomised study of methylphenidate in adolescents with ADHD assessing adverse events, which plausibly meets the non-randomised design and population criteria."
+}

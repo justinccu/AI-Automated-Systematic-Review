@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "21634249",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3fc43a75cb7e00f369444674b71fd5abc8ab26876058ccb28525801cd9690838",
+ "abstract_chars": 1035,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:46:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns head lice infestation prevalence in school-aged children (6-13 years), not RCTs of interventions for infantile seborrhoeic dermatitis in children up to 24 months.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 497,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This record concerns head lice infestation prevalence in school-aged children (6-13 years), not RCTs of interventions for infantile seborrhoeic dermatitis in children up to 24 months."
+}

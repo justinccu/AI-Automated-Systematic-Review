@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010038",
+ "pmid": "22871657",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9267ff9f8c46da260fd34e7fddfa05190b656a1ff3a912061cee3d5a03971259",
+ "abstract_chars": 136,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:30:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a news/commentary piece about ACIP deliberations on meningococcal vaccination policy, not an RCT or cluster-RCT of a face-to-face parent education intervention.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 298,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a news/commentary piece about ACIP deliberations on meningococcal vaccination policy, not an RCT or cluster-RCT of a face-to-face parent education intervention."
+}

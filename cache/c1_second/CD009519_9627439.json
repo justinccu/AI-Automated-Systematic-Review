@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "9627439",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3354ff6e9045de690d33dff7db97dc7542d1e8ce99dc4ddd7d2e93552000e3c4",
+ "abstract_chars": 567,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:42:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of 18FDG-PET in oncology without reporting diagnostic accuracy of integrated PET-CT for N2 staging against pathology, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 359,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of 18FDG-PET in oncology without reporting diagnostic accuracy of integrated PET-CT for N2 staging against pathology, so it clearly does not meet the selection criteria."
+}

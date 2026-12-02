@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "20460853",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b52769d1db80606b66a22968c238d0b3b4345b1e98abec2254c22c1a7dcdd51f",
+ "abstract_chars": 929,
+ "latency_s": 16.68,
+ "timestamp": "2026-11-13T23:16:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report measuring amylase in pleural fluid (not drain fluid at \u226548 hours) and does not evaluate diagnostic accuracy for pancreatic leak after pancreatic resection, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 585,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report measuring amylase in pleural fluid (not drain fluid at \u226548 hours) and does not evaluate diagnostic accuracy for pancreatic leak after pancreatic resection, so it clearly fails the selection criteria."
+}

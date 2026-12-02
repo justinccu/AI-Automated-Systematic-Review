@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "20547033",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1e177f199f02509aa2155d1227c4f3d8b8b3d42968636a217108562d4ee0d5f7",
+ "abstract_chars": 1564,
+ "latency_s": 3.93,
+ "timestamp": "2026-11-30T03:10:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of patients with large goitre, which is an apparent anatomical airway abnormality, whereas the selection criteria require adults without obvious airway abnormalities.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 899,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of patients with large goitre, which is an apparent anatomical airway abnormality, whereas the selection criteria require adults without obvious airway abnormalities."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011602",
+ "pmid": "10415297",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb1e7422da9c8085332612e3c12514bbd061e879f7046823e31cf3c1e094b204",
+ "abstract_chars": 612,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:33:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single infant case report of biliary cirrhosis with portal vein thrombosis, not a study evaluating ultrasonography against liver biopsy for diagnosing alcoholic cirrhosis in people with alcoholic liver disease.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a single infant case report of biliary cirrhosis with portal vein thrombosis, not a study evaluating ultrasonography against liver biopsy for diagnosing alcoholic cirrhosis in people with alcoholic liver disease."
+}

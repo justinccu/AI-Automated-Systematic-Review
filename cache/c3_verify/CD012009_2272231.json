@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "2272231",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1751027f3fe43cdba6948ec6eb124b6c41d972a2ba130e2cc2beae45e23ad6bb",
+ "abstract_chars": 627,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T23:16:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes pancreatico-pleural fistula in chronic pancreatitis patients, not a diagnostic accuracy study of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 511,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This case report describes pancreatico-pleural fistula in chronic pancreatitis patients, not a diagnostic accuracy study of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "7555365",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c242792763e3ec1a2744ef664fd493096d105f06fa260c3791ed257f90e47f06",
+ "abstract_chars": 1034,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T23:03:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates color Doppler flow imaging for uteroplacental blood flow in pregnancy-induced hypertension, not CTPA, lung scintigraphy, or MRA in pregnant patients suspected of pulmonary embolism, so it clearly fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 625,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates color Doppler flow imaging for uteroplacental blood flow in pregnancy-induced hypertension, not CTPA, lung scintigraphy, or MRA in pregnant patients suspected of pulmonary embolism, so it clearly fails the index test and population criteria."
+}

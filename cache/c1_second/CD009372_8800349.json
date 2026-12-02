@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009372",
+ "pmid": "8800349",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c32bdb3c0f4a63b81528f20b1ff959d5ffdb02e363c46846175546e0ef6df9c1",
+ "abstract_chars": 1567,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:41:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns repeat conventional cerebral angiography in unexplained SAH and does not evaluate CTA or MRA against IADSA in patients with ICH.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The study concerns repeat conventional cerebral angiography in unexplained SAH and does not evaluate CTA or MRA against IADSA in patients with ICH."
+}

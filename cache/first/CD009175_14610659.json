@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "14610659",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "64551f4e824f61b38dff65e57e588e89717ac6f11c4a821e23b0e2ff4e5b7050",
+ "abstract_chars": 838,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:35:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled children with community-acquired pneumonia and confirmed M. pneumoniae by serology/PCR, so it could plausibly meet the selection criteria, though the abstract does not detail clinical symptoms/signs data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 490,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled children with community-acquired pneumonia and confirmed M. pneumoniae by serology/PCR, so it could plausibly meet the selection criteria, though the abstract does not detail clinical symptoms/signs data."
+}

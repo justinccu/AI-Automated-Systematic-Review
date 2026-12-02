@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "23284886",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fb867d97728eef2c04ea8d1623cb186183b84ecc7f414c54b574e6bcfae3e5e7",
+ "abstract_chars": 1890,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:38:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates the molecular epidemiology of resistance genes in clinical Enterobacteriaceae isolates, not the diagnostic accuracy of molecular assays for neonatal sepsis against culture, so it clearly does not meet the participants or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 796,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study investigates the molecular epidemiology of resistance genes in clinical Enterobacteriaceae isolates, not the diagnostic accuracy of molecular assays for neonatal sepsis against culture, so it clearly does not meet the participants or index test criteria."
+}

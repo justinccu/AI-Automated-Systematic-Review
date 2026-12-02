@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "3615085",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d0ccf1104b0aa696a2f5e48be7379ee7cad2b1d24826992ee152ca95fe95b2bf",
+ "abstract_chars": 0,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:45:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract available, so the record cannot be ruled out against the criteria comparing RADT (enzyme immunoassay) with throat culture in children with pharyngitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 260,
+  "completion": 43
+ },
+ "decision": "include",
+ "reason": "No abstract available, so the record cannot be ruled out against the criteria comparing RADT (enzyme immunoassay) with throat culture in children with pharyngitis."
+}

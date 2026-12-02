@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009263",
+ "pmid": "22156011",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c0c65f44ade8fbe74c7295f2474aefb4811a8e07e02df1eccf9c81f08eb0848e",
+ "abstract_chars": 1742,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:41:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns a technical gain compensation method for multi-anode photomultiplier tubes and does not evaluate 123I-MIBG scintigraphy or 18F-FDG-PET for diagnosing neuroblastoma in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 927,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This record concerns a technical gain compensation method for multi-anode photomultiplier tubes and does not evaluate 123I-MIBG scintigraphy or 18F-FDG-PET for diagnosing neuroblastoma in children."
+}

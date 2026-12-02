@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010239",
+ "pmid": "2112188",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dba280ea76451575650f4bed3cf9009a6d107a461b1fbdc5a1f4d5d16740c72b",
+ "abstract_chars": 1692,
+ "latency_s": 0.75,
+ "timestamp": "2026-11-30T02:44:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares high-frequency oscillatory versus conventional mechanical ventilation, not lower versus higher initial oxygen concentrations titrated to saturation targets during resuscitation at birth.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This trial compares high-frequency oscillatory versus conventional mechanical ventilation, not lower versus higher initial oxygen concentrations titrated to saturation targets during resuscitation at birth."
+}

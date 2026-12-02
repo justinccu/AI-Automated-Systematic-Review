@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012521",
+ "pmid": "12285446",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "574089c813f8e795e675c6c5f8f6851a4e8a042d26a6e67bf8984e9172e242a6",
+ "abstract_chars": 2051,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:49:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a conceptual/opinion piece on health communication models with no report of an intervention study, RCT, or NRS evaluating SNS-based contraception promotion with a three-month follow-up.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a conceptual/opinion piece on health communication models with no report of an intervention study, RCT, or NRS evaluating SNS-based contraception promotion with a three-month follow-up."
+}

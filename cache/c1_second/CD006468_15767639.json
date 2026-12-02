@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "15767639",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eb886c1551101ae3c5fd706ecac2918c37d7752f509a73f6e97934583f93ecd1",
+ "abstract_chars": 1626,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:37:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized placebo-controlled trial of warfarin (a VKA) for thromboprophylaxis in patients with cancer and a CVC, directly meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 653,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This is a randomized placebo-controlled trial of warfarin (a VKA) for thromboprophylaxis in patients with cancer and a CVC, directly meeting the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "17984819",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "623e3ef13b1431c04606e33884bba2434c2811d6f042eb1c2fbff253c3ee993c",
+ "abstract_chars": 431,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-13T23:07:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates a molecular assay (16S rRNA gene PCR) as an index test against blood culture in neonates with suspected sepsis risk, meeting the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 413,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This study evaluates a molecular assay (16S rRNA gene PCR) as an index test against blood culture in neonates with suspected sepsis risk, meeting the review's selection criteria."
+}

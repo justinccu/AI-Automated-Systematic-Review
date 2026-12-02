@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "17205427",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec12a8b501fcd7a2a5b64992a9aded3eb244cc39b47d29d6c3793883e4b88ed7",
+ "abstract_chars": 712,
+ "latency_s": 1.53,
+ "timestamp": "2026-11-30T02:34:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative discussion of indications for a double-blind trial without reporting any non-randomised study data on adverse events, so it does not meet the requirement for a non-randomised study design assessing methylphenidate adverse events.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 509,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative discussion of indications for a double-blind trial without reporting any non-randomised study data on adverse events, so it does not meet the requirement for a non-randomised study design assessing methylphenidate adverse events."
+}

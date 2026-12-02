@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "24175641",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d3d9c5962a25c9b77e59681db9939a6297ab2e28f7e8f2a858567789271ac6e",
+ "abstract_chars": 1353,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:24:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective case series (not a randomized controlled trial) of CNV secondary to toxoplasmic retinochoroiditis (not neovascular AMD), so it clearly fails the design and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 843,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective case series (not a randomized controlled trial) of CNV secondary to toxoplasmic retinochoroiditis (not neovascular AMD), so it clearly fails the design and population criteria."
+}

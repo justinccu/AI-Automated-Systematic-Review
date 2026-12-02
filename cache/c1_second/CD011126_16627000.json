@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "16627000",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ce9bb33418806c1aaaaf3b5f5818b12397f160947b4d19f6c19add575f8353df",
+ "abstract_chars": 655,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:41:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns primary ovarian abscess diagnosis and treatment, not the diagnostic accuracy of 3D versus 2D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This record concerns primary ovarian abscess diagnosis and treatment, not the diagnostic accuracy of 3D versus 2D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference."
+}

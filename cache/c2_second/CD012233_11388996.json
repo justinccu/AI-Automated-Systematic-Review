@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012233",
+ "pmid": "11388996",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "452c209557367dded8bb46690025fe80cbde247c50a24907fb82461a1be74bb5",
+ "abstract_chars": 709,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-30T02:15:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Single case report with no diagnostic accuracy data (true positives, false positives, false negatives, true negatives) for TAUS or EUS in detecting or differentiating gallbladder polyps.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 554,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "Single case report with no diagnostic accuracy data (true positives, false positives, false negatives, true negatives) for TAUS or EUS in detecting or differentiating gallbladder polyps."
+}

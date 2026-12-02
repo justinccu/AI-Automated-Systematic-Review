@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD006468",
+ "pmid": "9698028",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "65c21765171047651bcbc1e283157cf52623f578f8bbadf327b2b0788235d888",
+ "abstract_chars": 1141,
+ "latency_s": 4.45,
+ "timestamp": "2026-11-30T02:26:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a follow-up study of oral anticoagulation treatment for established deep calf-vein thrombosis, not an RCT of thromboprophylaxis in people with cancer and a central venous catheter.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a follow-up study of oral anticoagulation treatment for established deep calf-vein thrombosis, not an RCT of thromboprophylaxis in people with cancer and a central venous catheter."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "15841938",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c83dd25950ae00d22de05072e0c568b1d2862264950beb373c66fd62cc308e14",
+ "abstract_chars": 1044,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T23:01:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns ultrasound diagnosis of subchorionic hematoma, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record concerns ultrasound diagnosis of subchorionic hematoma, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly fails the index test and target condition criteria."
+}

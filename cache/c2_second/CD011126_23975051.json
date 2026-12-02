@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "23975051",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f2e2201a0dc3e03b579d718c19f494918fc60ca5a3aa9014f584bd600e64cf60",
+ "abstract_chars": 0,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-13T23:02:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes an incidental ovarian mass found with acute appendicitis, which does not involve 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility against a hysteroscopy reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record describes an incidental ovarian mass found with acute appendicitis, which does not involve 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility against a hysteroscopy reference standard."
+}

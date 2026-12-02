@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "23531677",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "87033de36311f12cfe124696956f61644d5fd454a891d51a3886709e952d64e7",
+ "abstract_chars": 2015,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-13T22:53:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on surgical treatment of arterial embolism, not on diagnostic accuracy of ultrasound for endoleak detection after EVAR.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on surgical treatment of arterial embolism, not on diagnostic accuracy of ultrasound for endoleak detection after EVAR."
+}

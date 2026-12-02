@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "14558263",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a61a3af059d944aab756ca256b25f2082f594b538046d12280c2474e166caa2",
+ "abstract_chars": 1163,
+ "latency_s": 9.98,
+ "timestamp": "2026-11-13T22:48:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general narrative review of community-acquired pneumonia management in children, not a prospective study reporting diagnostic accuracy data on clinical symptoms and signs for M. pneumoniae sufficient to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 569,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a general narrative review of community-acquired pneumonia management in children, not a prospective study reporting diagnostic accuracy data on clinical symptoms and signs for M. pneumoniae sufficient to construct 2x2 tables."
+}

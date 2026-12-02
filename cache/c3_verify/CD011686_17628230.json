@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "17628230",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "22a8e69e75954bf20c00aef3d3e033b599805d1a4500647029ec83fd341ba528",
+ "abstract_chars": 0,
+ "latency_s": 2.17,
+ "timestamp": "2026-11-13T23:08:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns hypoxic spinal cord injury in utero, not pediatric blunt trauma evaluated with NEXUS or Canadian C-spine Rule, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 363,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record concerns hypoxic spinal cord injury in utero, not pediatric blunt trauma evaluated with NEXUS or Canadian C-spine Rule, so it clearly fails the population and index test criteria."
+}

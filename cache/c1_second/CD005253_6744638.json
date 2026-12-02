@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005253",
+ "pmid": "6744638",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5cfd3f7f5459e5ff0019af6550a52221349a0ee99cacf886cf383664c5502f4",
+ "abstract_chars": 1272,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:37:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns maternal antithyroid drug treatment during lactation, not iodine supplementation of preterm infants, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study concerns maternal antithyroid drug treatment during lactation, not iodine supplementation of preterm infants, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010019",
+ "pmid": "29362794",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3e0cc9646d638f5c9278d8f6e245c6b52e4e1664b5725512c161d8867d2d1473",
+ "abstract_chars": 3040,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:43:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective cohort study of surgical left atrial appendage occlusion in atrial fibrillation patients, not a randomised controlled trial comparing outpatient versus inpatient treatment of low-risk acute pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1097,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective cohort study of surgical left atrial appendage occlusion in atrial fibrillation patients, not a randomised controlled trial comparing outpatient versus inpatient treatment of low-risk acute pulmonary embolism."
+}

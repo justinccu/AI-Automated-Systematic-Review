@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007427",
+ "pmid": "18157491",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "287511c261a52e3b916b09f90964b8403033bab595240140a02fc182854820fb",
+ "abstract_chars": 1021,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:38:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index tests evaluated are ultrasound measurements (rotator cuff thickness and acromio-humeral distance), not physical tests as required by the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 508,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The index tests evaluated are ultrasound measurements (rotator cuff thickness and acromio-humeral distance), not physical tests as required by the review's selection criteria."
+}

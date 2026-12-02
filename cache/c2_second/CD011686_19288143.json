@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "19288143",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c52532f8ec08e506eaa44368d2e51b85d97f88929b005d84b620ee2556ad076",
+ "abstract_chars": 1409,
+ "latency_s": 2.31,
+ "timestamp": "2026-11-13T23:04:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines anatomical variations of the vertebral artery and craniocervical junction in subjects without pathology, and does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 663,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This study examines anatomical variations of the vertebral artery and craniocervical junction in subjects without pathology, and does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

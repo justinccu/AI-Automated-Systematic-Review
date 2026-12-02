@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010276",
+ "pmid": "2746863",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "037595d78b0b523919286b1987533604719d1fb092bdde55872de241eff08373",
+ "abstract_chars": 665,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:30:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates immunohistochemical localization of laminin in biopsy specimens for histological grading, not the accuracy of vital staining, oral cytology, light-based detection, spectroscopy, or blood/saliva biomarker tests as adjuncts to conventional oral examination.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 422,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates immunohistochemical localization of laminin in biopsy specimens for histological grading, not the accuracy of vital staining, oral cytology, light-based detection, spectroscopy, or blood/saliva biomarker tests as adjuncts to conventional oral examination."
+}

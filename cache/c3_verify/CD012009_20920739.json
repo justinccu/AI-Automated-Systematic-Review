@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "20920739",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "db9e3c8a1c21fd551ab82c4dd4aa57b2f8f8007cc173a9cbe57ec9dea18eef03",
+ "abstract_chars": 1615,
+ "latency_s": 13.27,
+ "timestamp": "2026-11-13T23:16:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates laparoscopic treatment of choledochal cysts in children and does not assess the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates laparoscopic treatment of choledochal cysts in children and does not assess the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

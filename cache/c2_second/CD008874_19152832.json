@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "19152832",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0ff0f78d32291f4405d990fa724e639d67a9c04418709ba600a181595007d2e4",
+ "abstract_chars": 1575,
+ "latency_s": 2.92,
+ "timestamp": "2026-11-30T02:35:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in rats examining dermal inflammatory biomarkers after chemical exposure, with no relation to airway examination tests, adult human patients, or difficult airway outcomes.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 805,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in rats examining dermal inflammatory biomarkers after chemical exposure, with no relation to airway examination tests, adult human patients, or difficult airway outcomes."
+}

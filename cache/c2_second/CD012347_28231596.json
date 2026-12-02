@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012347",
+ "pmid": "28231596",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a07cc760f0778eeea915c59f4d9640559e960a6611fadcb7e4272a62946246e2",
+ "abstract_chars": 3549,
+ "latency_s": 3.22,
+ "timestamp": "2026-11-30T03:05:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is a physical sensory-motoric exercise training, not a psychological therapy, so it does not meet the criterion for psychological therapies for depression in COPD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1239,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The intervention is a physical sensory-motoric exercise training, not a psychological therapy, so it does not meet the criterion for psychological therapies for depression in COPD."
+}

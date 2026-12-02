@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "16096560",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "85864058e8a2fef66435b8da45be7c552c8af08ebc4d29ccd0e14aa9cc5bb050",
+ "abstract_chars": 2498,
+ "latency_s": 2.44,
+ "timestamp": "2026-11-13T23:04:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a local CT-based clearance protocol rather than the NEXUS criteria or Canadian C-spine Rule, and it is an adult/general trauma population rather than pediatric.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 759,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a local CT-based clearance protocol rather than the NEXUS criteria or Canadian C-spine Rule, and it is an adult/general trauma population rather than pediatric."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011602",
+ "pmid": "9644112",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b77ffbe6873d17760e6cef5b70afe3b5965185f3683f355f6bccaba1facf2ee",
+ "abstract_chars": 1026,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:33:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates haemodynamic effects of prostaglandin E1 using echo-Doppler, not the diagnostic accuracy of ultrasonography for cirrhosis against liver biopsy as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 569,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates haemodynamic effects of prostaglandin E1 using echo-Doppler, not the diagnostic accuracy of ultrasonography for cirrhosis against liver biopsy as reference standard."
+}

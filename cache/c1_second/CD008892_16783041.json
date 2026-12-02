@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "16783041",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95bc8de66a105282b1a419e94cb6b8f46acc74e42d28335492bc307f07ce3d02",
+ "abstract_chars": 1080,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:39:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a commercial enteric fever RDT (Typhidot) in patients with suspected typhoid fever using blood culture as reference standard, plausibly meeting the review's criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a commercial enteric fever RDT (Typhidot) in patients with suspected typhoid fever using blood culture as reference standard, plausibly meeting the review's criteria."
+}

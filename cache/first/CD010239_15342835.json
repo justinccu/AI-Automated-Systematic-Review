@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010239",
+ "pmid": "15342835",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a1be6ec00980fe9b6644866eaf26fdbf2b2c003aa04a986bbf67f8b90cb2a903",
+ "abstract_chars": 3829,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:30:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares delivery room CPAP/PEEP versus no CPAP/PEEP, not lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1091,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This trial compares delivery room CPAP/PEEP versus no CPAP/PEEP, not lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "21861138",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b72e5fa1a8c61d2c79e7ba857a03ccadb929dff8181722d7b967c0d6644bca21",
+ "abstract_chars": 1726,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:37:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes head and neck manifestations of 22q11.2 deletion syndrome and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 642,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This record describes head and neck manifestations of 22q11.2 deletion syndrome and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma."
+}

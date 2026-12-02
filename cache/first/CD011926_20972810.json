@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "20972810",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "70ac9308d66a39e8933a9abbaea93852842a710fd3b525eec21eee2372ee3efb",
+ "abstract_chars": 1516,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:37:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates pneumococcal pneumonia/empyema in children and adolescents, not sepsis in neonates, so it clearly fails the participants criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates pneumococcal pneumonia/empyema in children and adolescents, not sepsis in neonates, so it clearly fails the participants criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "25335963",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6c4284fe59d9c93140ce7b8a0d90c8618d28fb491affdc0caa619cdcec43a436",
+ "abstract_chars": 2163,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:15:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT of CBT augmentation versus treatment as usual in adults with DSM-IV major depression who failed at least one antidepressant trial, matching the review's population and comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "This is an RCT of CBT augmentation versus treatment as usual in adults with DSM-IV major depression who failed at least one antidepressant trial, matching the review's population and comparison criteria."
+}

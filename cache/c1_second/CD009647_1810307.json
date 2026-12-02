@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009647",
+ "pmid": "1810307",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8e2fdaa9b0c6874eb2670b2df52027a7526550976d565e7bfe7b74f1a46b0d22",
+ "abstract_chars": 1483,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:42:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study develops a bioelectrical impedance equation for total body water in healthy Japanese adults aged 18-74, not a diagnostic accuracy study of clinical symptoms/signs/tests against a dehydration reference standard in people aged \u226565 years.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 808,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study develops a bioelectrical impedance equation for total body water in healthy Japanese adults aged 18-74, not a diagnostic accuracy study of clinical symptoms/signs/tests against a dehydration reference standard in people aged \u226565 years."
+}

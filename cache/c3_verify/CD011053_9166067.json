@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "9166067",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fa88b4f311d1f4895dbb611bdd85208d81df002dd106a54529a88b6660aaeb0f",
+ "abstract_chars": 1289,
+ "latency_s": 3.31,
+ "timestamp": "2026-11-13T23:04:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a consecutive series of pregnant patients with suspected PE who underwent lung scintigraphy (V/Q imaging) with clinical follow-up as the reference standard, meeting the index test and reference test selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a consecutive series of pregnant patients with suspected PE who underwent lung scintigraphy (V/Q imaging) with clinical follow-up as the reference standard, meeting the index test and reference test selection criteria."
+}

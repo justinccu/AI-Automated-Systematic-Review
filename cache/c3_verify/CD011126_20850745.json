@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "20850745",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "be333a7a95e38ace643b151cc688692712756c5153a42cc9854ebee83f77a318",
+ "abstract_chars": 1652,
+ "latency_s": 27.49,
+ "timestamp": "2026-11-13T23:05:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates pain outcomes of HyCoSy versus HSG for tubal patency assessment and does not assess the diagnostic accuracy of 2D or 3D SIS against hysteroscopy for focal intracavitary lesions, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1058,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates pain outcomes of HyCoSy versus HSG for tubal patency assessment and does not assess the diagnostic accuracy of 2D or 3D SIS against hysteroscopy for focal intracavitary lesions, so it clearly fails the selection criteria."
+}

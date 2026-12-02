@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD004414",
+ "pmid": "27513344",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95ffc204b8caed212404164426944b9881e6d341c52d467e0d5a57d6b1379d84",
+ "abstract_chars": 779,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:23:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates treatment of solar lentigines and posttreatment hyperpigmentation, not primary prevention of occupational irritant hand dermatitis in at-risk workers.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 440,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates treatment of solar lentigines and posttreatment hyperpigmentation, not primary prevention of occupational irritant hand dermatitis in at-risk workers."
+}

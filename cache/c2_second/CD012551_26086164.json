@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012551",
+ "pmid": "26086164",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "34fa2dd9522b533fe5686622d79a15a89d882103d45b5af981926a9c80d8d9cf",
+ "abstract_chars": 967,
+ "latency_s": 4.21,
+ "timestamp": "2026-11-30T03:06:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses bacterial prostatitis (acute and chronic) rather than chronic prostatitis/chronic pelvic pain syndrome, and focuses on diagnosis and antimicrobial treatment rather than non-pharmacological interventions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 429,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record addresses bacterial prostatitis (acute and chronic) rather than chronic prostatitis/chronic pelvic pain syndrome, and focuses on diagnosis and antimicrobial treatment rather than non-pharmacological interventions."
+}

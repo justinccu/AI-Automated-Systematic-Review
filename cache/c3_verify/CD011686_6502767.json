@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "6502767",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "af1caa91ded1cc45ae78b31080403873e9bf7d787245e0f32bc7593e5a06eaf3",
+ "abstract_chars": 759,
+ "latency_s": 2.53,
+ "timestamp": "2026-11-13T23:10:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves penetrating gunshot trauma rather than blunt trauma and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule for cervical spine injury.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 484,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study involves penetrating gunshot trauma rather than blunt trauma and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule for cervical spine injury."
+}

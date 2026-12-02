@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "2424936",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cb11e047a5695dc3931bb3e4be46c69a242761f009fd3ddccc1b1ff586ee32d4",
+ "abstract_chars": 1185,
+ "latency_s": 3.09,
+ "timestamp": "2026-11-13T22:47:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a rapid serological test (passive haemagglutination) for typhoid fever diagnosis in an endemic area with bacteriologically confirmed cases as reference standard, plausibly meeting the criteria for enteric fever RDT accuracy studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "The study evaluates a rapid serological test (passive haemagglutination) for typhoid fever diagnosis in an endemic area with bacteriologically confirmed cases as reference standard, plausibly meeting the criteria for enteric fever RDT accuracy studies."
+}

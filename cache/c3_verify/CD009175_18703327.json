@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "18703327",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1de255235fb9fcce46a1a0e032874e116ef738318ab0a7e7d28aa62b6605fe65",
+ "abstract_chars": 1368,
+ "latency_s": 2.88,
+ "timestamp": "2026-11-13T22:50:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study confirms M. pneumoniae using PCR on throat swabs only, not serology as required by the selection criteria, and it describes clinical features only of MP-positive cases rather than comparing symptoms/signs between MP-positive and MP-negative children with CAP, so 2x2 tables cannot be constructed.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 740,
+  "completion": 79
+ },
+ "decision": "exclude",
+ "reason": "The study confirms M. pneumoniae using PCR on throat swabs only, not serology as required by the selection criteria, and it describes clinical features only of MP-positive cases rather than comparing symptoms/signs between MP-positive and MP-negative children with CAP, so 2x2 tables cannot be constructed."
+}

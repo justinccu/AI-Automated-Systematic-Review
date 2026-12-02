@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008782",
+ "pmid": "8260446",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12b0e1d0a1d8da685a5b56da7015173e1264c6976c199d0a17c4e6e84eeb0b32",
+ "abstract_chars": 0,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:27:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of chronic schizophrenia with a mutation in the APP gene, not a cohort of people with MCI with plasma/CSF A\u03b2 levels and dementia reference standard outcomes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 370,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of chronic schizophrenia with a mutation in the APP gene, not a cohort of people with MCI with plasma/CSF A\u03b2 levels and dementia reference standard outcomes."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "16196518",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95ef8d2a1d26ea634b5ee06e87f34b216361ef4f3fab3bdc6dff831257c18f6d",
+ "abstract_chars": 1861,
+ "latency_s": 2.64,
+ "timestamp": "2026-11-30T02:40:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines histopathologic and immunohistochemical differentiation of ovarian tumors, not the diagnostic accuracy of imaging modalities for endometriosis versus surgical diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 798,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study examines histopathologic and immunohistochemical differentiation of ovarian tumors, not the diagnostic accuracy of imaging modalities for endometriosis versus surgical diagnosis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011571",
+ "pmid": "4555647",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8b271ec452095ec7f34e1a5f518369ba4a3cb0cfb11ed687d29c1caaedf402b1",
+ "abstract_chars": 0,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:33:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates topical steroids, which are not antistreptococcal interventions (tonsillectomy or systemic antibiotics) as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 243,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates topical steroids, which are not antistreptococcal interventions (tonsillectomy or systemic antibiotics) as required by the selection criteria."
+}

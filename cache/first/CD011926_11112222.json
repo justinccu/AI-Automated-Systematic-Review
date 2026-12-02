@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "11112222",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "016c9f5e3fe992900df3d83ce69cfc2bb49e70d0cc568b477637a830cee63902",
+ "abstract_chars": 900,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-13T22:37:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of postmortem adenoviral myocarditis diagnosis, not a study of neonates with suspected sepsis comparing a molecular assay against microbial cultures as the reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 450,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of postmortem adenoviral myocarditis diagnosis, not a study of neonates with suspected sepsis comparing a molecular assay against microbial cultures as the reference standard."
+}

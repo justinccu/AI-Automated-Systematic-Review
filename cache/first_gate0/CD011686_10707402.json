@@ -1,0 +1,24 @@
+{
+ "agent": "first_gate0",
+ "topic": "CD011686",
+ "pmid": "10707402",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "187085b6c6340b92d1fdee2f35eef05a7e6464691ece28fdebd25c5081798137",
+ "abstract_chars": 2439,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T01:55:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series on atlantoaxial rotatory subluxation in Marfan syndrome that does not evaluate the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 747,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a case series on atlantoaxial rotatory subluxation in Marfan syndrome that does not evaluate the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the review's diagnostic accuracy criteria."
+}

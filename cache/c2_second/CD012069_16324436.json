@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "16324436",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d8315d04cc3448da80bc354703824d119d90e066f5dfc8d6d6ad10dcf7cce19d",
+ "abstract_chars": 872,
+ "latency_s": 3.53,
+ "timestamp": "2026-11-30T02:59:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a critical commentary/survey of the MTA trial's design and limitations, not a non-randomised study or follow-up data reporting adverse events of methylphenidate.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 584,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a critical commentary/survey of the MTA trial's design and limitations, not a non-randomised study or follow-up data reporting adverse events of methylphenidate."
+}

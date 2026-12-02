@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "25245767",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79b9a5738a56da84710db02f828e3cc43168207e28278b53970616cba5f152b2",
+ "abstract_chars": 1420,
+ "latency_s": 1.72,
+ "timestamp": "2026-11-30T02:42:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind randomized controlled trial of continuous perioperative IV lidocaine infusion started intraoperatively and continued through surgery, compared with control/placebo and with epidural lidocaine, so it plausibly meets the selection criteria (though the epidural is lumbar rather than thoracic).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "This is a double-blind randomized controlled trial of continuous perioperative IV lidocaine infusion started intraoperatively and continued through surgery, compared with control/placebo and with epidural lidocaine, so it plausibly meets the selection criteria (though the epidural is lumbar rather than thoracic)."
+}

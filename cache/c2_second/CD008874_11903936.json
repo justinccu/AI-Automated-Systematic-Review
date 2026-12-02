@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "11903936",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "677d498d8b0097f7d58c42922e1e1b25bc70837212a902e7da26e1f28a4b110b",
+ "abstract_chars": 1453,
+ "latency_s": 2.5,
+ "timestamp": "2026-11-30T02:35:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Participants are children with craniosynostosis syndromes and obvious anatomical airway abnormalities, not adults without apparent airway abnormalities.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 741,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "Participants are children with craniosynostosis syndromes and obvious anatomical airway abnormalities, not adults without apparent airway abnormalities."
+}

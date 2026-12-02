@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009925",
+ "pmid": "8790485",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8a92e65fb24abed9f754019f790f8b135faa9b2488a0f1f64d7f2d541842e71f",
+ "abstract_chars": 1653,
+ "latency_s": 4.88,
+ "timestamp": "2026-11-30T02:44:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a second trimester (15-22 weeks) maternal serum triple test (AFP, uE3, hCG) for Down's syndrome screening with pregnancy outcomes recorded, meeting the selection criteria for index test and gestational age.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 629,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The study evaluates a second trimester (15-22 weeks) maternal serum triple test (AFP, uE3, hCG) for Down's syndrome screening with pregnancy outcomes recorded, meeting the selection criteria for index test and gestational age."
+}

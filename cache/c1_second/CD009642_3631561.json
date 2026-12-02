@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "3631561",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d4db09827d1612ec8906efe0894ceb83e221851f0b25fa363065be2ac07571af",
+ "abstract_chars": 1815,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:42:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized double-blind trial of continuous IV lidocaine started before incision and continued postoperatively versus saline placebo in adults undergoing elective surgery, matching the review's comparison and timing criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 607,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This is a randomized double-blind trial of continuous IV lidocaine started before incision and continued postoperatively versus saline placebo in adults undergoing elective surgery, matching the review's comparison and timing criteria."
+}

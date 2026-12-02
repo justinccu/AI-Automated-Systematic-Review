@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "12673411",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b30f14fd9e71e30d3e9e941d489669cd561056db150c2424906e5f2a02becc0",
+ "abstract_chars": 1771,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:36:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective clinical case series of pulmonary Mycobacterium avium complex disease associated with systemic corticosteroids, not an RCT comparing inhaled corticosteroids with placebo in bronchiectasis patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective clinical case series of pulmonary Mycobacterium avium complex disease associated with systemic corticosteroids, not an RCT comparing inhaled corticosteroids with placebo in bronchiectasis patients."
+}

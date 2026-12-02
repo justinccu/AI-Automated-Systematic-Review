@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008686",
+ "pmid": "17873181",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d93dcec72ebe4ff42b11a35ce2a12e16c3f687733971d4afcf2a1f6439300b53",
+ "abstract_chars": 1729,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:39:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a guideline review of palliative care in lung cancer, not a diagnostic accuracy study comparing red flags/history and physical exam with imaging in patients with low-back pain.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a guideline review of palliative care in lung cancer, not a diagnostic accuracy study comparing red flags/history and physical exam with imaging in patients with low-back pain."
+}

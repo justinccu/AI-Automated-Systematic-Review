@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012521",
+ "pmid": "26600816",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2e0dd73d1d4b68df02ef282a81dd4bbb411cb36d147497be430df6260d4e07cd",
+ "abstract_chars": 3759,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:50:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological investigation of a syphilis outbreak, not an intervention study promoting contraception, and it lacks a contraception outcome with at least three months' follow-up.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1159,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological investigation of a syphilis outbreak, not an intervention study promoting contraception, and it lacks a contraception outcome with at least three months' follow-up."
+}

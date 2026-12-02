@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "1889180",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "32fa033e9e25db6571f0800f19ac716cd85491d542814141514fe276321b52ab",
+ "abstract_chars": 1149,
+ "latency_s": 4.22,
+ "timestamp": "2026-11-30T02:49:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares an RADT (enzyme immunoassay) for GAS with throat culture, but the abstract does not specify whether participants were children in ambulatory care, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "The study compares an RADT (enzyme immunoassay) for GAS with throat culture, but the abstract does not specify whether participants were children in ambulatory care, so it cannot be ruled out at title/abstract screening."
+}

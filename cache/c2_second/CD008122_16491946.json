@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008122",
+ "pmid": "16491946",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "47a015de88ce8685963effc0771072d21531ef4d51040455762fa901aaf206bb",
+ "abstract_chars": 968,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-30T02:14:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of zinc supplementation in soldiers, not a diagnostic accuracy study comparing malaria RDTs with microscopy or PCR in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 446,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of zinc supplementation in soldiers, not a diagnostic accuracy study comparing malaria RDTs with microscopy or PCR in symptomatic patients."
+}

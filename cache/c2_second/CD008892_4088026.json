@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "4088026",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1deba65292a97a3e9c2b188053db0180483122b4e87c700692277d64f9eaf924",
+ "abstract_chars": 1050,
+ "latency_s": 2.28,
+ "timestamp": "2026-11-13T22:46:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical case series describing typhoid fever presentation and treatment in children, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 529,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical case series describing typhoid fever presentation and treatment in children, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard."
+}

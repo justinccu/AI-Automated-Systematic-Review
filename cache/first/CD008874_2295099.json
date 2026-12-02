@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "2295099",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d89fef8d01a51d415c9bc2d117136787aafa2032e0618e76a6b63f5375711af",
+ "abstract_chars": 0,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-30T02:27:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title does not provide enough information to rule out a diagnostic accuracy study of an airway examination test for difficult intubation, so it must be included at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 387,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title does not provide enough information to rule out a diagnostic accuracy study of an airway examination test for difficult intubation, so it must be included at title/abstract screening."
+}

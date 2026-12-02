@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009323",
+ "pmid": "22868357",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "affd1229e3d43665cb9e2b2f7c9decc6cf4c7604a3eb59ffbfc75260bfc0747c",
+ "abstract_chars": 1964,
+ "latency_s": 2.95,
+ "timestamp": "2026-11-30T02:39:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares surgical treatment outcomes of robot-assisted versus laparoscopic distal pancreatectomy and does not assess the diagnostic accuracy of diagnostic laparoscopy as an add-on to CT for determining resectability.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 753,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study compares surgical treatment outcomes of robot-assisted versus laparoscopic distal pancreatectomy and does not assess the diagnostic accuracy of diagnostic laparoscopy as an add-on to CT for determining resectability."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "2191373",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "05ea0e5205565f8e5126c19f70027144ac13454eec9403e1a16c763b787865cb",
+ "abstract_chars": 1259,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T23:02:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses ultrasound for placental infarction rather than CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy, failing the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 672,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study assesses ultrasound for placental infarction rather than CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy, failing the index test and target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD005139",
+ "pmid": "21400056",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a1d0a0ba18eda33b882a949b1acc03d9d6689a94ad22d957467693b44b5af233",
+ "abstract_chars": 1258,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-30T03:09:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a retrospective chart review with no randomization or control group, so it clearly fails the criterion requiring randomized controlled trials.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 916,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The record describes a retrospective chart review with no randomization or control group, so it clearly fails the criterion requiring randomized controlled trials."
+}

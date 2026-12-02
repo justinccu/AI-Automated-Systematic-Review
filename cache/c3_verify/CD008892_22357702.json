@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "22357702",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c24d5d26535986d535c6c52ccf6173f434870f460d8f4cc5e2117ad55588ea02",
+ "abstract_chars": 1832,
+ "latency_s": 36.58,
+ "timestamp": "2026-11-13T22:47:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an outbreak investigation describing surveillance and case classification using TUBEX TF and culture, not a diagnostic accuracy study comparing an RDT against a Grade 1 or Grade 2 reference standard, so it does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 780,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is an outbreak investigation describing surveillance and case classification using TUBEX TF and culture, not a diagnostic accuracy study comparing an RDT against a Grade 1 or Grade 2 reference standard, so it does not meet the selection criteria."
+}

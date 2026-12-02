@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "10650855",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e6ae83f70405a8850ce411c701cc7f8944b983f3351716d24ac65cc0289a9268",
+ "abstract_chars": 1872,
+ "latency_s": 1.68,
+ "timestamp": "2026-11-30T02:37:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational prospective study of genetic risk factors for thrombosis in which no patient received anticoagulation, so it is not an RCT of anticoagulation and clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 676,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is an observational prospective study of genetic risk factors for thrombosis in which no patient received anticoagulation, so it is not an RCT of anticoagulation and clearly does not meet the selection criteria."
+}

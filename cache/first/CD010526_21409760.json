@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "21409760",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3be7de79236af78126c21cab6a88bdce92ae078e83075f009929739897001bf9",
+ "abstract_chars": 1374,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:31:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro root canal obturation leakage study, not a randomized controlled trial of cavity liners under Class I/Class II resin-based composite restorations in permanent teeth.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro root canal obturation leakage study, not a randomized controlled trial of cavity liners under Class I/Class II resin-based composite restorations in permanent teeth."
+}

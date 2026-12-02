@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "19473717",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "49159da239ce493bd4a17d269e576494f677a4a716f4f452f01eaedee303ff75",
+ "abstract_chars": 1389,
+ "latency_s": 29.68,
+ "timestamp": "2026-11-13T23:05:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a general image segmentation methodology with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy in women with AUB or subfertility, failing the index test, population, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 909,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record describes a general image segmentation methodology with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy in women with AUB or subfertility, failing the index test, population, and reference standard criteria."
+}

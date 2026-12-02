@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011602",
+ "pmid": "2152667",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c367a16103a0ce14acb4ef6af0df0bf7762c621a2c34e8b35a892fde0f5a99df",
+ "abstract_chars": 1037,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:46:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns primary biliary cirrhosis, not alcoholic liver disease, and does not evaluate ultrasonography against liver biopsy for diagnosing cirrhosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "The study concerns primary biliary cirrhosis, not alcoholic liver disease, and does not evaluate ultrasonography against liver biopsy for diagnosing cirrhosis."
+}

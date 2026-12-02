@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26093156",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5be70882d542c387c0a4b7368da84d1af094e89fdc16b7c1ee2ffe7cafa636c3",
+ "abstract_chars": 1206,
+ "latency_s": 7.94,
+ "timestamp": "2026-11-13T23:20:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively uses 18F-florbetapir PET in a defined MCI cohort (ADNI2) to predict progression to dementia, and the abstract does not provide enough information to rule out a DTA analysis with an accepted reference standard, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 82
+ },
+ "decision": "include",
+ "reason": "The study prospectively uses 18F-florbetapir PET in a defined MCI cohort (ADNI2) to predict progression to dementia, and the abstract does not provide enough information to rule out a DTA analysis with an accepted reference standard, so it cannot be excluded at title/abstract screening."
+}

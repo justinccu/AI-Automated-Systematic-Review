@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012165",
+ "pmid": "18353325",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e4edec1e82e78d89803df48cafa17682c3e8a98708a59d068b8ae7cb4b13ffc8",
+ "abstract_chars": 1381,
+ "latency_s": 4.58,
+ "timestamp": "2026-11-30T02:58:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case-control study investigating the pathogenesis of endometriosis rather than a diagnostic accuracy study evaluating endometrial biomarkers against surgical diagnosis in women suspected of endometriosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a case-control study investigating the pathogenesis of endometriosis rather than a diagnostic accuracy study evaluating endometrial biomarkers against surgical diagnosis in women suspected of endometriosis."
+}

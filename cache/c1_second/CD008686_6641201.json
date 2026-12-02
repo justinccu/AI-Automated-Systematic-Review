@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008686",
+ "pmid": "6641201",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b41798cd4c3c562e7d7bbebb26042f7b3267786ab9314c48200170550b86421",
+ "abstract_chars": 539,
+ "latency_s": 1.65,
+ "timestamp": "2026-11-30T02:39:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of peroneal nerve compression by a ganglion cyst, not a study assessing red flags/history and physical exam for spinal malignancy in patients with low-back pain.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 348,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of peroneal nerve compression by a ganglion cyst, not a study assessing red flags/history and physical exam for spinal malignancy in patients with low-back pain."
+}

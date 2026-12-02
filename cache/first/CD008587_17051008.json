@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008587",
+ "pmid": "17051008",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9301b43258990e546fb826554592a0a10aff852d53549572670bc4bb9f5218d0",
+ "abstract_chars": 3002,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:26:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares HPV testing with cytology in women receiving both tests with colposcopy/biopsy verification of positives, and although it includes gynecological/STD patients, it also includes screening patients and the title/abstract do not clearly rule out eligibility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1082,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study compares HPV testing with cytology in women receiving both tests with colposcopy/biopsy verification of positives, and although it includes gynecological/STD patients, it also includes screening patients and the title/abstract do not clearly rule out eligibility."
+}

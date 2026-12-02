@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008018",
+ "pmid": "29714879",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "838a91b113cfbe0efa3b167c549b167441c53c877460f3397023b6c0036d92ad",
+ "abstract_chars": 1368,
+ "latency_s": 2.83,
+ "timestamp": "2026-11-30T02:29:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares GnRH agonist vs antagonist protocols for controlled ovarian hyperstimulation in IVF (not for preventing chemotherapy-induced ovarian failure), and is retrospective rather than an RCT.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study compares GnRH agonist vs antagonist protocols for controlled ovarian hyperstimulation in IVF (not for preventing chemotherapy-induced ovarian failure), and is retrospective rather than an RCT."
+}

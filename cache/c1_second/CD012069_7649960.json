@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "7649960",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5f3d00d6b8813509977973c3870b2b8e78e5ae6c04717ec40fb35f44c2ff41c2",
+ "abstract_chars": 871,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:48:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study is a double-blind crossover trial of methylphenidate in 16 boys aged 8\u201313 with ADHD, which could provide a methylphenidate group/follow-up data on adverse events under the review's non-randomised/within-RCT inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study is a double-blind crossover trial of methylphenidate in 16 boys aged 8\u201313 with ADHD, which could provide a methylphenidate group/follow-up data on adverse events under the review's non-randomised/within-RCT inclusion criteria."
+}

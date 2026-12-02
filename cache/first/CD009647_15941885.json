@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009647",
+ "pmid": "15941885",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "61f30f8cacaa3315cc4473c876ff694a884d8ab281ade2e3d5cb916a4048c459",
+ "abstract_chars": 1678,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:29:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study measured hydration status markers (plasma osmolality and urine specific gravity) in adults aged 63-81, so it may contain data on an index test and reference standard in people aged \u226565 and cannot be ruled out at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 733,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The study measured hydration status markers (plasma osmolality and urine specific gravity) in adults aged 63-81, so it may contain data on an index test and reference standard in people aged \u226565 and cannot be ruled out at title/abstract stage."
+}

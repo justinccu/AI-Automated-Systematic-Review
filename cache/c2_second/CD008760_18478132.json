@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008760",
+ "pmid": "18478132",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "338de166329d566ae6f989d324dbd77712d89ca88047df132b56e0480190a0e7",
+ "abstract_chars": 3741,
+ "latency_s": 4.34,
+ "timestamp": "2026-11-30T02:34:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates capsule endoscopy for small bowel pathology (portal hypertensive enteropathy) in patients with portal hypertension and anemia, not the diagnostic accuracy of capsule endoscopy for oesophageal varices against oesophago-gastro-duodenoscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1326,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates capsule endoscopy for small bowel pathology (portal hypertensive enteropathy) in patients with portal hypertension and anemia, not the diagnostic accuracy of capsule endoscopy for oesophageal varices against oesophago-gastro-duodenoscopy."
+}

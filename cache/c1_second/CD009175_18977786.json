@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "18977786",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fcfdefeb102508391ea8d8275741437327023e278706c9cc20e142e69d7be440",
+ "abstract_chars": 1489,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:39:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns low-risk criteria for serious bacterial infection in febrile neonates, not the diagnostic accuracy of symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 712,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study concerns low-risk criteria for serious bacterial infection in febrile neonates, not the diagnostic accuracy of symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

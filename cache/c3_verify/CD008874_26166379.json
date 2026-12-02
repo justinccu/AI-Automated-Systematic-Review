@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "26166379",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "39d9aadc5480b1db50b5f536af9056f8f75768fcec7228ee612d1c9bbd9ef6da",
+ "abstract_chars": 1840,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-30T03:10:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test (modified LEMON criteria) is not among the review's specified index tests (Mallampati, Wilson risk score, thyromental/sternomental distance, mouth opening, upper lip bite test, or combinations thereof), and the study population includes ED patients rather than adults without obvious airway abnormalities undergoing standard laryngoscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 994,
+  "completion": 88
+ },
+ "decision": "exclude",
+ "reason": "The index test (modified LEMON criteria) is not among the review's specified index tests (Mallampati, Wilson risk score, thyromental/sternomental distance, mouth opening, upper lip bite test, or combinations thereof), and the study population includes ED patients rather than adults without obvious airway abnormalities undergoing standard laryngoscopy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "23838932",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c5f9920e9d9f5c01fb4ffa93f49afe86b3ff4706fd76ec4133761eeb8c2f51ba",
+ "abstract_chars": 1642,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:42:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase (on postoperative day 3, i.e., \u226548 hours) for predicting clinical postoperative pancreatic fistula after pancreaticoduodenectomy, which plausibly meets the review's DTA criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 679,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase (on postoperative day 3, i.e., \u226548 hours) for predicting clinical postoperative pancreatic fistula after pancreaticoduodenectomy, which plausibly meets the review's DTA criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "23292622",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "48d450d91fe09be7a7968c68ed1d9d9f6bda7f8709ce98fcc60ca396d3d3a05c",
+ "abstract_chars": 2105,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:34:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT comparing methylphenidate versus buspirone in children with ADHD, and the review explicitly includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions, with adverse event (side effect) data reported.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 866,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "This is an RCT comparing methylphenidate versus buspirone in children with ADHD, and the review explicitly includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions, with adverse event (side effect) data reported."
+}

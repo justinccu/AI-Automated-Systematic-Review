@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "18456671",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "33b4c2a83b3a4967b4f889c3f845403653a24b91af9e5c18dbaa63d095acd949",
+ "abstract_chars": 1573,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T23:04:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses 3D ultrasound predictors of ovarian response in assisted reproduction, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference standard, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1032,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study assesses 3D ultrasound predictors of ovarian response in assisted reproduction, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference standard, so it clearly fails the index test and target condition criteria."
+}

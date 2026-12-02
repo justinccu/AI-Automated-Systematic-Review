@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "18778334",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "99f4ede832d6e4f4da0f977994885f2f7b37a9c2c6a9553d75af9dd67c5dec36",
+ "abstract_chars": 1529,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:24:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an interventional case report of two patients with tuberous sclerosis-associated macular oedema, not a randomized controlled trial in patients with neovascular age-related macular degeneration.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 839,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an interventional case report of two patients with tuberous sclerosis-associated macular oedema, not a randomized controlled trial in patients with neovascular age-related macular degeneration."
+}

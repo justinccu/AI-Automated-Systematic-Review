@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "24916497",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2d0418c0798a206d8189f336eefa8a3cf42ddc8ba39e55e1260c79c1fb9c759c",
+ "abstract_chars": 2070,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:48:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised clinical cohort study of MPH-naive children and adolescents with ADHD assessing short-term side effects of methylphenidate, meeting the design, population, and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 846,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised clinical cohort study of MPH-naive children and adolescents with ADHD assessing short-term side effects of methylphenidate, meeting the design, population, and intervention criteria."
+}

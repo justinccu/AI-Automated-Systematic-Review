@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010542",
+ "pmid": "20104185",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fb72c0563781d30b5ea91e8bbf0d4928189577eda895e4e9ab0188f754df9938",
+ "abstract_chars": 1882,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:45:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic cohort study evaluating transient elastography against liver biopsy in alcoholic patients, directly matching the review's population and index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 39
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic cohort study evaluating transient elastography against liver biopsy in alcoholic patients, directly matching the review's population and index test criteria."
+}

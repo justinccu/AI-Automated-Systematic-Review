@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "10148233",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "885f1d534894a8d9672eb3a0b70061086b6fae0f948bd7d3ef31b403c901001e",
+ "abstract_chars": 0,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-13T23:11:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates an EIA (enzyme immunoassay) test for chlamydia, which is not a molecular assay for diagnosing bacterial or fungal sepsis in neonates as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 361,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates an EIA (enzyme immunoassay) test for chlamydia, which is not a molecular assay for diagnosing bacterial or fungal sepsis in neonates as required by the selection criteria."
+}

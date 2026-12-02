@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "22925720",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d7bd75ad7d6789bf1c14548e3f4450addc37418811536e24086a7e2be52456b0",
+ "abstract_chars": 1581,
+ "latency_s": 185.17,
+ "timestamp": "2026-11-13T23:16:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates rapid HIV antibody tests for diagnosing HIV infection rather than molecular assays for culture-positive bacterial or fungal sepsis in neonates, failing the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates rapid HIV antibody tests for diagnosing HIV infection rather than molecular assays for culture-positive bacterial or fungal sepsis in neonates, failing the index test and target condition criteria."
+}

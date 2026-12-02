@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008587",
+ "pmid": "16038965",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e3b298db1d9c7bee464bbf5cbf4ae16c0e40d229cd301867f9c90cc9f1d85fa6",
+ "abstract_chars": 2003,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:26:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic proteomics laboratory study in HaCaT keratinocytes with no diagnostic test accuracy data comparing HPV testing and cytology in a screening population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 768,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a basic proteomics laboratory study in HaCaT keratinocytes with no diagnostic test accuracy data comparing HPV testing and cytology in a screening population."
+}

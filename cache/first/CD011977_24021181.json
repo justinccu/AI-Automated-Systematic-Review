@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011977",
+ "pmid": "24021181",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8d0e050de2d887562ea68cfcac54472dafcf64998abb3ebff1a2252ae371b008",
+ "abstract_chars": 2641,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:33:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro cell culture experiment, not a randomised controlled trial involving adult participants undergoing cataract extraction.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1041,
+  "completion": 33
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro cell culture experiment, not a randomised controlled trial involving adult participants undergoing cataract extraction."
+}

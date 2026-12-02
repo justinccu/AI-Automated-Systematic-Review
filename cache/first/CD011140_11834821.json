@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011140",
+ "pmid": "11834821",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "37c291685d22a84edc5411ffd841894bf653d160166927d7af770d5dbea7b353",
+ "abstract_chars": 347,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T01:55:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general commentary on electrical retinal implants, not a randomized or quasi-randomized trial of the implantable miniature telescope versus no IMT.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 272,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a general commentary on electrical retinal implants, not a randomized or quasi-randomized trial of the implantable miniature telescope versus no IMT."
+}

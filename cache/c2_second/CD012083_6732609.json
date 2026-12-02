@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012083",
+ "pmid": "6732609",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "02363d47def17eea705d500043fa092a63421b0de3132de95cf9f8158987b471",
+ "abstract_chars": 405,
+ "latency_s": 3.56,
+ "timestamp": "2026-11-30T03:03:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves a surgically created gastric tube for vocal rehabilitation after pharyngolaryngoesophagectomy, not diagnostic accuracy assessment of naso/orogastric tube placement confirmation using ultrasound versus X-ray.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 371,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study involves a surgically created gastric tube for vocal rehabilitation after pharyngolaryngoesophagectomy, not diagnostic accuracy assessment of naso/orogastric tube placement confirmation using ultrasound versus X-ray."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011515",
+ "pmid": "23692995",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "56acc901b00de20428d72e2ba16ec20fd412a88de271ba660fce56d865e3db4c",
+ "abstract_chars": 1547,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:44:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study addresses differentiating autoimmune pancreatitis from pancreatic malignancy using serology and clinical strategies, not the diagnostic accuracy of MRI, PET, PET-CT, or EUS as add-on/replacement tests to CT for assessing resectability in pancreatic/periampullary cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 589,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study addresses differentiating autoimmune pancreatitis from pancreatic malignancy using serology and clinical strategies, not the diagnostic accuracy of MRI, PET, PET-CT, or EUS as add-on/replacement tests to CT for assessing resectability in pancreatic/periampullary cancer."
+}

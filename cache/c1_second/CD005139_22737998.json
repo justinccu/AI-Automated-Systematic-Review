@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "22737998",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "15a2fe32d2844b6ce2b943f2985d6a3df7eab86d034d19e855cbd8929c1bf030",
+ "abstract_chars": 1785,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:37:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a short-term observational study of 31 patients with no randomization, no control anti-VEGF comparison group, and no one-year follow-up, so it clearly does not meet the RCT and \u22651-year follow-up selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 950,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a short-term observational study of 31 patients with no randomization, no control anti-VEGF comparison group, and no one-year follow-up, so it clearly does not meet the RCT and \u22651-year follow-up selection criteria."
+}

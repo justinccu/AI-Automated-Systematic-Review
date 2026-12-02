@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "2094387",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "54afa5a70375f76b3724fc60d12819b9590080f01c4f04d8afd19f7d609b9313",
+ "abstract_chars": 652,
+ "latency_s": 2.37,
+ "timestamp": "2026-11-13T22:45:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological study of Salmonella infections in Spain (a non-endemic area) that does not evaluate the diagnostic accuracy of any rapid diagnostic test for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological study of Salmonella infections in Spain (a non-endemic area) that does not evaluate the diagnostic accuracy of any rapid diagnostic test for enteric fever."
+}

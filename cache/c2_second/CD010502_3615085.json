@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "3615085",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d0ccf1104b0aa696a2f5e48be7379ee7cad2b1d24826992ee152ca95fe95b2bf",
+ "abstract_chars": 0,
+ "latency_s": 5.24,
+ "timestamp": "2026-11-30T02:50:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates an enzyme immunoassay (an RADT type) for streptococcal pharyngitis, and with no abstract available the study cannot be ruled out as comparing RADT with throat culture in children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 300,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The title indicates an enzyme immunoassay (an RADT type) for streptococcal pharyngitis, and with no abstract available the study cannot be ruled out as comparing RADT with throat culture in children."
+}

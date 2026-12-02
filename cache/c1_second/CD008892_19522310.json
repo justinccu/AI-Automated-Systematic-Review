@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "19522310",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "55a4b39afab20c2bdfcd4111937b3935e9ec818ccab78b57591c5a6be60cd29c",
+ "abstract_chars": 1505,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:39:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of imported scrub typhus, not a diagnostic accuracy study of an enteric fever RDT in patients with fever in an endemic area.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of imported scrub typhus, not a diagnostic accuracy study of an enteric fever RDT in patients with fever in an endemic area."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009694",
+ "pmid": "10229164",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "92671f7d8f28f4cf52d78d911aa7ae1e46bf1cbf2f12849314805fac2fe08551",
+ "abstract_chars": 2539,
+ "latency_s": 4.91,
+ "timestamp": "2026-11-30T02:42:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study does not assess CT angiography as a confirmatory test for brain death diagnosis, but rather investigates prognostic markers in children with haemorrhagic shock and encephalopathy syndrome.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 849,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study does not assess CT angiography as a confirmatory test for brain death diagnosis, but rather investigates prognostic markers in children with haemorrhagic shock and encephalopathy syndrome."
+}

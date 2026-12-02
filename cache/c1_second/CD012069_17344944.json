@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "17344944",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "37fd9c81b0b9a9f6f86e6e211767d25292c2fef686dba8fd40701480dbbb9359",
+ "abstract_chars": 851,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-30T02:48:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an open-label non-randomised trial of methylphenidate in children with ADHD assessing adverse events (appetite suppression, metabolic features), which plausibly meets the non-randomised design and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is an open-label non-randomised trial of methylphenidate in children with ADHD assessing adverse events (appetite suppression, metabolic features), which plausibly meets the non-randomised design and population criteria."
+}

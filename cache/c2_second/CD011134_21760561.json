@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "21760561",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5948f2a9123adb615055dfd0b65abf4ce5102b52bcf824c58d08d8c77da764e1",
+ "abstract_chars": 2472,
+ "latency_s": 4.61,
+ "timestamp": "2026-11-30T02:53:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the diagnostic accuracy of PET/CT rather than blood CEA levels, and it lacks a reference standard to extract 2x2 accuracy data for CEA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 919,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the diagnostic accuracy of PET/CT rather than blood CEA levels, and it lacks a reference standard to extract 2x2 accuracy data for CEA."
+}

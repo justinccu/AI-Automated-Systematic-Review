@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "16277722",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "38193ebddd6e3f38559a6332b3f3894491c4e79099031b42f49785812b585f8f",
+ "abstract_chars": 1869,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:49:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about sinusitis as a cause of fever and does not evaluate the diagnostic accuracy of ultrasound for gastric tube placement confirmation, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 635,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study is about sinusitis as a cause of fever and does not evaluate the diagnostic accuracy of ultrasound for gastric tube placement confirmation, so it clearly does not meet the review's selection criteria."
+}

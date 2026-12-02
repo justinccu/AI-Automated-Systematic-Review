@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012069",
+ "pmid": "19011458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "51d486d70d54182530d398f32b4e76891af3a8f9637d21de800e41f7f7f0ee90",
+ "abstract_chars": 0,
+ "latency_s": 4.42,
+ "timestamp": "2026-11-30T03:10:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record title indicates the study concerns clonidine-related adverse events, not methylphenidate treatment, so it clearly fails the criterion requiring assessment of methylphenidate in children/adolescents with ADHD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 487,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record title indicates the study concerns clonidine-related adverse events, not methylphenidate treatment, so it clearly fails the criterion requiring assessment of methylphenidate in children/adolescents with ADHD."
+}

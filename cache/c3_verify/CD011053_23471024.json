@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "23471024",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cd6eb3ac694d1b69b88b61effcc11ce1a7647c2686ebe98125f15c45df5ecb81",
+ "abstract_chars": 1507,
+ "latency_s": 81.52,
+ "timestamp": "2026-11-13T23:04:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses unenhanced brain CT for cerebral venous sinus thrombosis, which does not match the required index tests (CTPA, lung scintigraphy, or MRA), target condition (pulmonary embolism), or population (pregnant patients).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study assesses unenhanced brain CT for cerebral venous sinus thrombosis, which does not match the required index tests (CTPA, lung scintigraphy, or MRA), target condition (pulmonary embolism), or population (pregnant patients)."
+}

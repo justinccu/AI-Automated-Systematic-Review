@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "22433978",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "46f7c51ef83d712ba64ff453a30e6514a663a3e0f1c5b017aef563bc1e34d4e0",
+ "abstract_chars": 1813,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:32:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT of escitalopram versus placebo in adults reporting insomnia outcomes, and the abstract does not establish that insomnia was absent as a diagnosis or that participants fail the review's participant criteria, so it cannot be clearly ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 777,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is an RCT of escitalopram versus placebo in adults reporting insomnia outcomes, and the abstract does not establish that insomnia was absent as a diagnosis or that participants fail the review's participant criteria, so it cannot be clearly ruled out."
+}

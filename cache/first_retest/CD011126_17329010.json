@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011126",
+ "pmid": "17329010",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "814287935ffa6f21cc8982d73e00751a155597a5325f89353b5d9542c34b61a8",
+ "abstract_chars": 1350,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:38:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates both 2D and 3D hysterosalpingo-contrast-sonography (a saline/contrast infusion sonography technique) against hysteroscopy for uterine cavity abnormalities in infertile women, which could plausibly meet the population, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 929,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "The study evaluates both 2D and 3D hysterosalpingo-contrast-sonography (a saline/contrast infusion sonography technique) against hysteroscopy for uterine cavity abnormalities in infertile women, which could plausibly meet the population, index test, and reference standard criteria."
+}

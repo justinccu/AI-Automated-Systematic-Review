@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "6207078",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4d6c45105c30efb9d7466bd18528a2ce2e2a34fb325dcbfd7226b3d429e4d133",
+ "abstract_chars": 1016,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T23:17:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study of aging-related pancreatic exocrine function, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study of aging-related pancreatic exocrine function, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

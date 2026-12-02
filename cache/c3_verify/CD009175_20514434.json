@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "20514434",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "805b4a119442d2e61b7cb374788ae7b05c92ff48966753b0a9f45fd76d896e26",
+ "abstract_chars": 1945,
+ "latency_s": 3.36,
+ "timestamp": "2026-11-13T22:51:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates Cyp2E1 mRNA expression in patients with fibrotic and inflammatory lung diseases, not children with community-acquired pneumonia or diagnostic accuracy of symptoms and signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 983,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study investigates Cyp2E1 mRNA expression in patients with fibrotic and inflammatory lung diseases, not children with community-acquired pneumonia or diagnostic accuracy of symptoms and signs for M. pneumoniae."
+}

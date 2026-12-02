@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011548",
+ "pmid": "6007363",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7cc17114dc737673229f7dbe6e8b2d4444d35dcbac9249d81caa465980b20738",
+ "abstract_chars": 0,
+ "latency_s": 3.02,
+ "timestamp": "2026-11-30T02:48:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests ultrasound diagnosis of gallstones, which could plausibly include common bile duct stones, and the lack of an abstract means there is insufficient information to rule it out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 403,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "The title suggests ultrasound diagnosis of gallstones, which could plausibly include common bile duct stones, and the lack of an abstract means there is insufficient information to rule it out."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "19124586",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ba0363f993717dcddc5407df8ea15872c20df7f656f561f369f9726396d4f5a",
+ "abstract_chars": 2208,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:39:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes a monoclonal antibody against Salmonella Typhimurium flagellar antigens and does not evaluate a rapid diagnostic test for Salmonella Typhi or Paratyphi A in febrile patients, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 873,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes a monoclonal antibody against Salmonella Typhimurium flagellar antigens and does not evaluate a rapid diagnostic test for Salmonella Typhi or Paratyphi A in febrile patients, so it clearly does not meet the review's selection criteria."
+}

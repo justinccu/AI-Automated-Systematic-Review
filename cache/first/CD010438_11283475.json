@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010438",
+ "pmid": "11283475",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a95f34bd821518d07ef3a2ebddb0c217fb077d97293268eb9e37105b9fc2b4a6",
+ "abstract_chars": 2035,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:31:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns extended total gastrectomy (TEG) for gastric cancer, not thromboelastography in adult trauma patients with bleeding, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 777,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This record concerns extended total gastrectomy (TEG) for gastric cancer, not thromboelastography in adult trauma patients with bleeding, so it clearly does not meet the review's population or index test criteria."
+}

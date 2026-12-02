@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012768",
+ "pmid": "25051491",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6060cbe816609dfcbc6ebc6d04fa7b2058bd9ba8af83aaf6cad7653181a4758b",
+ "abstract_chars": 1863,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:50:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of Xpert on pleural fluid in patients with suspected pleural TB, using culture and/or histopathology as reference standard, matching the review's pleural TB inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 725,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of Xpert on pleural fluid in patients with suspected pleural TB, using culture and/or histopathology as reference standard, matching the review's pleural TB inclusion criteria."
+}

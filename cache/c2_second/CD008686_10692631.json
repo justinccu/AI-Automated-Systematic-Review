@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008686",
+ "pmid": "10692631",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "306e230f6b8c16b9e8f62c706f628e463226c35b9d1c3563c61fbbc2acc1c3b0",
+ "abstract_chars": 584,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-30T02:32:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines adverse effects of intrathecal ziconotide treatment rather than assessing diagnostic accuracy of red flags for spinal malignancy in low-back pain patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 373,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study examines adverse effects of intrathecal ziconotide treatment rather than assessing diagnostic accuracy of red flags for spinal malignancy in low-back pain patients."
+}

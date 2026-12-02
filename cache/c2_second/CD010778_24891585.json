@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010778",
+ "pmid": "24891585",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ab6e1c96cc35c07c3a6ff2d576c2ad369de8116ad3cc529dc03caf809fabeb6",
+ "abstract_chars": 1243,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-30T02:52:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on periosteal chondrosarcoma rather than central low-grade chondrosarcoma of the long bones, and does not compare intralesional treatment with wide resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on periosteal chondrosarcoma rather than central low-grade chondrosarcoma of the long bones, and does not compare intralesional treatment with wide resection."
+}

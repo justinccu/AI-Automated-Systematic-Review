@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010632",
+ "pmid": "11371277",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6eb5fe1ee4d88796f378c7569bec6522993aa7c54628e5d13bdd165713e83365",
+ "abstract_chars": 1507,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:45:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns cardiopulmonary bypass and postoperative neuropsychological dysfunction, not the diagnostic accuracy of 18F-FDG PET for conversion from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study concerns cardiopulmonary bypass and postoperative neuropsychological dysfunction, not the diagnostic accuracy of 18F-FDG PET for conversion from MCI to dementia."
+}

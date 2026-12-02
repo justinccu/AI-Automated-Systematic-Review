@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26105119",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4cdb1bca89d82282c5c237e5a50887da64032f60fcbcc057a140ae3477ed3e93",
+ "abstract_chars": 1729,
+ "latency_s": 10.61,
+ "timestamp": "2026-11-13T23:14:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a technical imaging methodology study about attenuation correction for PET/MR scanners, not a diagnostic test accuracy study evaluating 18F-florbetapir PET for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 741,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a technical imaging methodology study about attenuation correction for PET/MR scanners, not a diagnostic test accuracy study evaluating 18F-florbetapir PET for predicting progression from MCI to dementia."
+}

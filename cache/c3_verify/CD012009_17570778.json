@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "17570778",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d5caa7e6b49036f1fabe0b905946127009c0eab3724906a201ecb3a126ddc5b7",
+ "abstract_chars": 1606,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-13T23:16:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes cystgastrostomy for a pancreatic cyst in pancreas divisum, with no pancreatic resection performed and no evaluation of drain fluid amylase for diagnosing pancreatic leak, clearly failing the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 757,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This case report describes cystgastrostomy for a pancreatic cyst in pancreas divisum, with no pancreatic resection performed and no evaluation of drain fluid amylase for diagnosing pancreatic leak, clearly failing the selection criteria."
+}

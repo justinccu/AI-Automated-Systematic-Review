@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009694",
+ "pmid": "15525292",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "99826a059ffc9cc6a0239baec04e71b66098e53368069262bd6204b88d5df20f",
+ "abstract_chars": 1836,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-30T02:42:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study does not compare CT angiography with the clinical diagnosis of brain death; it investigates spontaneous reflex movements in brain-dead patients using CT head, EEG, and evoked potentials, not CT cerebral angiography as a confirmatory test.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This study does not compare CT angiography with the clinical diagnosis of brain death; it investigates spontaneous reflex movements in brain-dead patients using CT head, EEG, and evoked potentials, not CT cerebral angiography as a confirmatory test."
+}

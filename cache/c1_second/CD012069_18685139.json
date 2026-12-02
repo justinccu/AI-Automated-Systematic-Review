@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "18685139",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8bdbd20bc1a8603bc905ce6812b1c550a5b93c502d2b44de5b0458e4aa0f3345",
+ "abstract_chars": 996,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:48:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This cross-sectional questionnaire study of children with ADHD on stimulant medication reports perceived positive and negative effects, which could plausibly meet the criteria for non-randomised studies assessing adverse events of methylphenidate, and the abstract does not provide enough information to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 552,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This cross-sectional questionnaire study of children with ADHD on stimulant medication reports perceived positive and negative effects, which could plausibly meet the criteria for non-randomised studies assessing adverse events of methylphenidate, and the abstract does not provide enough information to rule it out."
+}

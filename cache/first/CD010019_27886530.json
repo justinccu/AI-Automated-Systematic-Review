@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010019",
+ "pmid": "27886530",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be2b7ecea7ba2e193da20651335314b477a23c7c1d5ff58888a55a5083fcb218",
+ "abstract_chars": 1500,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:30:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a post-hoc comparison of two anticoagulant drug trials (rivaroxaban vs apixaban/conventional therapy), not a randomised controlled trial of outpatient versus inpatient treatment for acute PE.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a post-hoc comparison of two anticoagulant drug trials (rivaroxaban vs apixaban/conventional therapy), not a randomised controlled trial of outpatient versus inpatient treatment for acute PE."
+}

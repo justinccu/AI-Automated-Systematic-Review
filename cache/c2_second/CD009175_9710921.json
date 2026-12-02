@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "9710921",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cda8df6fd077b44962d421e994a72775ba31a51af98109067aea76560e0d5ae0",
+ "abstract_chars": 1267,
+ "latency_s": 8.52,
+ "timestamp": "2026-11-13T22:51:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves newborn calves (animal subjects) and does not involve children or adolescents with community-acquired pneumonia, nor does it assess diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study involves newborn calves (animal subjects) and does not involve children or adolescents with community-acquired pneumonia, nor does it assess diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae."
+}

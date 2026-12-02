@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "24335535",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12a282348591d0b09e8353c1bbe6a595e7b6ba4f7f6abe146c16fd7aa2094a4f",
+ "abstract_chars": 1571,
+ "latency_s": 3.05,
+ "timestamp": "2026-11-13T23:13:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of clinically and pathologically defined AD and nondemented patients, not a prospective cohort of people with MCI, and the reference standard is postmortem neuropathology rather than clinical progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 750,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of clinically and pathologically defined AD and nondemented patients, not a prospective cohort of people with MCI, and the reference standard is postmortem neuropathology rather than clinical progression to dementia."
+}

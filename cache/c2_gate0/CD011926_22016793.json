@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011926",
+ "pmid": "22016793",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "59d61c2f6028af63da9e88f4af35bf48d3fc84476abed6447e701edbb204ca97",
+ "abstract_chars": 2044,
+ "latency_s": 4.84,
+ "timestamp": "2026-11-30T01:55:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates molecular assays for bacterial colonization in tracheal aspirates of ventilated preterm infants at risk for BPD, not for diagnosing suspected sepsis against a microbial culture reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates molecular assays for bacterial colonization in tracheal aspirates of ventilated preterm infants at risk for BPD, not for diagnosing suspected sepsis against a microbial culture reference standard."
+}

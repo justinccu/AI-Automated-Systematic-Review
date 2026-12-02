@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010558",
+ "pmid": "22640924",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b3ca7762efccfb2a0f97c4d2fd604704339844fa9926dee3b26c2212ea96f0f4",
+ "abstract_chars": 1393,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:14:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a design/baseline report of a stepped-care trial in post-ACS patients with persistent depressive symptoms, not an RCT of psychotherapy for treatment-resistant unipolar depression meeting the review's population and comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 601,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a design/baseline report of a stepped-care trial in post-ACS patients with persistent depressive symptoms, not an RCT of psychotherapy for treatment-resistant unipolar depression meeting the review's population and comparison criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "8737699",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1554861b07ffb9d3c47de88457b88673476fa135aa008585e2fea68860664f35",
+ "abstract_chars": 767,
+ "latency_s": 21.67,
+ "timestamp": "2026-11-13T23:01:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes surgery for lung cancer invading the aortic arch, which clearly does not involve sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 555,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record describes surgery for lung cancer invading the aortic arch, which clearly does not involve sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer."
+}

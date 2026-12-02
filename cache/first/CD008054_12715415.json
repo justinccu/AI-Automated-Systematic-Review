@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "12715415",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "16eb7581dc3ffb92314738536c3a9335483fb09c2682aae9a411fe4ce4533cb3",
+ "abstract_chars": 657,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:25:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines HPV 16 DNA in lymph nodes of cervical carcinoma patients, not HC2 testing or repeat cytology for triage of women with ASCUS/LSIL cytology, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study examines HPV 16 DNA in lymph nodes of cervical carcinoma patients, not HC2 testing or repeat cytology for triage of women with ASCUS/LSIL cytology, so it clearly does not meet the selection criteria."
+}

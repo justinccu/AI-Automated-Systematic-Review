@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "17101936",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3ab0c28a941380b6edf0040c2e6915c5b87a3f968c8b1b2396e36e0962c65813",
+ "abstract_chars": 2181,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:39:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a post hoc report of a randomized double-blind active-controlled trial comparing lisinopril (a RAS inhibitor) with amlodipine and chlorthalidone in hypertensive patients with ~4.9 years follow-up, so it could plausibly meet the review's criteria for first-line RAS inhibitor comparisons.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 825,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "This is a post hoc report of a randomized double-blind active-controlled trial comparing lisinopril (a RAS inhibitor) with amlodipine and chlorthalidone in hypertensive patients with ~4.9 years follow-up, so it could plausibly meet the review's criteria for first-line RAS inhibitor comparisons."
+}

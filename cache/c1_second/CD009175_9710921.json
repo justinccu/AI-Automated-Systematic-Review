@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "9710921",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cda8df6fd077b44962d421e994a72775ba31a51af98109067aea76560e0d5ae0",
+ "abstract_chars": 1267,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:40:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about selenium/vitamin E supplementation in calves, not about diagnostic accuracy of symptoms and signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 570,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study is about selenium/vitamin E supplementation in calves, not about diagnostic accuracy of symptoms and signs for M. pneumoniae in children with community-acquired pneumonia."
+}

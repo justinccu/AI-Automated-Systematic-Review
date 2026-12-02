@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "5527610",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "864b4dcedf0df0533e540b81945b690255d324b9cc87a0a598a1f068cda30ee5",
+ "abstract_chars": 0,
+ "latency_s": 2.35,
+ "timestamp": "2026-11-13T22:57:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns mesenteric lymphadenitis caused by pasteurella pseudotuberculosis, which is unrelated to sentinel node assessment or vulval cancer, clearly failing the review's population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 317,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record concerns mesenteric lymphadenitis caused by pasteurella pseudotuberculosis, which is unrelated to sentinel node assessment or vulval cancer, clearly failing the review's population and index test criteria."
+}

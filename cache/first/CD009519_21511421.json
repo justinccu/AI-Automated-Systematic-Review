@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009519",
+ "pmid": "21511421",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "48a52ad76e4e826ff7fb0dafae7d2733d84a2fce90857f668948fe08acaeffe7",
+ "abstract_chars": 2047,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:28:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study reports diagnostic accuracy on a per-nodal-group basis rather than using participants as the unit of analysis, which fails the review's requirement that participants be the unit of analysis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 704,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study reports diagnostic accuracy on a per-nodal-group basis rather than using participants as the unit of analysis, which fails the review's requirement that participants be the unit of analysis."
+}

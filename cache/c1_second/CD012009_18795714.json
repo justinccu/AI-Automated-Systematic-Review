@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "18795714",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8ef6f49562ffc1ebb689aa2188ae853998632e42b1ba678bd5a31bde0a8bfa74",
+ "abstract_chars": 1451,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:42:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns pancreatic pseudocyst treatment and serial serum amylase, not drain fluid amylase for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This study concerns pancreatic pseudocyst treatment and serial serum amylase, not drain fluid amylase for diagnosing pancreatic leak after pancreatic resection."
+}

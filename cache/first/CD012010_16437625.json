@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012010",
+ "pmid": "16437625",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2797b30f07144a7249f0d6397e02b65ab0660f88984960a8228622886d800dbc",
+ "abstract_chars": 1719,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:34:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluated the diagnostic accuracy of urinary trypsinogen-2 (a test under review) in patients with acute abdominal pain, which is a relevant cohort design rather than a case-control study.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 741,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluated the diagnostic accuracy of urinary trypsinogen-2 (a test under review) in patients with acute abdominal pain, which is a relevant cohort design rather than a case-control study."
+}

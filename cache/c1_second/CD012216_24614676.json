@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "24614676",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b56eb96ffd7a38c13e6fcf610131bf185b73bda6d0d0c75232f7ab8c857c2d1",
+ "abstract_chars": 1194,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:42:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses CSF biomarkers and diffusion tensor imaging, not 18F-florbetapir PET, so it does not meet the criterion requiring use of 18F-florbetapir scan to evaluate progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study uses CSF biomarkers and diffusion tensor imaging, not 18F-florbetapir PET, so it does not meet the criterion requiring use of 18F-florbetapir scan to evaluate progression from MCI to dementia."
+}

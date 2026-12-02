@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "22393642",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "560d2cdea046618525b965fb51dab83cc5f1ae22c680bfd26fc9edec9880452f",
+ "abstract_chars": 1403,
+ "latency_s": 18.7,
+ "timestamp": "2026-11-13T22:47:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive epidemiological study of salmonellosis diagnosed by clinical and serological criteria, not a diagnostic accuracy study evaluating an RDT against a Grade 1 or Grade 2 reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive epidemiological study of salmonellosis diagnosed by clinical and serological criteria, not a diagnostic accuracy study evaluating an RDT against a Grade 1 or Grade 2 reference standard."
+}

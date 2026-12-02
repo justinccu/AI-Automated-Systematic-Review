@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009372",
+ "pmid": "23055088",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8e28b85a42064383f2b1558136d586385b26ce9acfd2a3026ea0e638ac75a093",
+ "abstract_chars": 984,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:41:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of ICA dissection without comparing CTA or MRA to IADSA for detecting vascular malformations after ICH, so it cannot provide contingency table data meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 451,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of ICA dissection without comparing CTA or MRA to IADSA for detecting vascular malformations after ICH, so it cannot provide contingency table data meeting the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD004414",
+ "pmid": "20696642",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2d615d5b1ccba2d67e9386286019246be5c7eedcdb361d2d98c2a0f84b8ba5ce",
+ "abstract_chars": 1403,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:37:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a diagnostic accuracy study of an in vitro assay for nickel sensitization, not an RCT of a primary preventive intervention (barrier creams, moisturisers, gloves, or education) for OIHD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 637,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a diagnostic accuracy study of an in vitro assay for nickel sensitization, not an RCT of a primary preventive intervention (barrier creams, moisturisers, gloves, or education) for OIHD."
+}

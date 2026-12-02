@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009925",
+ "pmid": "16953847",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "afe7205a408d42903ec9810b36f692daef853c223780f43bcd8f871bab26b6e1",
+ "abstract_chars": 0,
+ "latency_s": 3.71,
+ "timestamp": "2026-11-30T02:43:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates the record is about Down syndrome screening in Australia, and without an abstract, there is insufficient information to rule out that it evaluates second trimester serum tests against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 246,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The title indicates the record is about Down syndrome screening in Australia, and without an abstract, there is insufficient information to rule out that it evaluates second trimester serum tests against a reference standard."
+}

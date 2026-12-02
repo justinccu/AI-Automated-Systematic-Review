@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD001261",
+ "pmid": "1681365",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5a67e2675fc31dd1807ff3e73ee3b8c326c0aea90e5cac2beb5ad51ff4e0dbd1",
+ "abstract_chars": 2809,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:37:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blind controlled trial of a typhoid fever vaccine (Ty21a) versus placebo in humans, directly meeting the review's eligibility criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 804,
+  "completion": 44
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blind controlled trial of a typhoid fever vaccine (Ty21a) versus placebo in humans, directly meeting the review's eligibility criteria."
+}

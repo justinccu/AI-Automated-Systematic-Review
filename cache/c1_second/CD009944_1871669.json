@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "1871669",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e26c4404cd606a80240d3757ac5cd75be0ed7a074af951ce29f16946f557bfd3",
+ "abstract_chars": 980,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:43:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study performs EUS in 110 patients with gastric cancer and compares EUS-determined depth of invasion with pathology, meeting the sample size and index/reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "The study performs EUS in 110 patients with gastric cancer and compares EUS-determined depth of invasion with pathology, meeting the sample size and index/reference standard criteria."
+}

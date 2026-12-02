@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "12533803",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5debacaa27dcec7eabd7a20303d8972df9cd8d5423f425c3dbacf7c0278432fc",
+ "abstract_chars": 1819,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:43:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a second-trimester maternal serum marker (hCG glycoforms) in Down syndrome pregnancies at 14-21 weeks, matching the review's population, timing, and test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The study evaluates a second-trimester maternal serum marker (hCG glycoforms) in Down syndrome pregnancies at 14-21 weeks, matching the review's population, timing, and test criteria."
+}

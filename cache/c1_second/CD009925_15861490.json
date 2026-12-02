@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "15861490",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5c4d138c2bcd4800a5ddf18b4ed54ad26fbd7f35135482ab8ad0ef32ac88b117",
+ "abstract_chars": 1776,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:43:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates real-time quantitative PCR of fetal DNA from amniotic fluid for trisomy 21 diagnosis, not maternal serum markers in the second trimester as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 624,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates real-time quantitative PCR of fetal DNA from amniotic fluid for trisomy 21 diagnosis, not maternal serum markers in the second trimester as required by the selection criteria."
+}

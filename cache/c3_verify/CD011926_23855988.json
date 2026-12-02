@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23855988",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "25c4c55558146b665991562758128069009e1fb8d052a0e7be9a64810449a5d1",
+ "abstract_chars": 1449,
+ "latency_s": 26.59,
+ "timestamp": "2026-11-13T23:14:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is coronial autopsy cases (children and adults) tested for respiratory viruses, not neonates with suspected sepsis evaluated against microbial culture as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 676,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study population is coronial autopsy cases (children and adults) tested for respiratory viruses, not neonates with suspected sepsis evaluated against microbial culture as the reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "16728304",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8dd9d9c202429524ff44ee50c60d5f0a1a5c4d2145ee4183af662c9813fe19e9",
+ "abstract_chars": 470,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:49:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns esophageal Doppler hemodynamic monitoring, not ultrasonography for gastric tube placement confirmation, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 325,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This record concerns esophageal Doppler hemodynamic monitoring, not ultrasonography for gastric tube placement confirmation, so it clearly does not meet the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "2484020",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2e44f8c70c9ea7a9adb2cedbbfc67ffaa05bbb5b2bce2ec028804184c8709ed7",
+ "abstract_chars": 786,
+ "latency_s": 18.21,
+ "timestamp": "2026-11-13T23:12:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates amylase in pleural/ascitic fluid for complications of chronic pancreatitis, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 479,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates amylase in pleural/ascitic fluid for complications of chronic pancreatitis, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

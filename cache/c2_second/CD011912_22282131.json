@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011912",
+ "pmid": "22282131",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e6c6069eb8480cf9d34f6aff617fdbbc759990cbd1ca4b0b38581765a50c836d",
+ "abstract_chars": 1041,
+ "latency_s": 4.79,
+ "timestamp": "2026-11-30T02:56:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates pulse oximetry screening for CCHD in asymptomatic newborns using a protocol (right hand and foot after 24h) that matches the review's inclusion criteria, and reports diagnostic outcomes including true positives, false positives, and CCHD detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 701,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "This study evaluates pulse oximetry screening for CCHD in asymptomatic newborns using a protocol (right hand and foot after 24h) that matches the review's inclusion criteria, and reports diagnostic outcomes including true positives, false positives, and CCHD detection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "5818629",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c0374dfbccabdf63b2cc290135424daaef3410d67af28c3f8d6e370448056359",
+ "abstract_chars": 0,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:41:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns a birth-related spinal cord injury from breech delivery, not evaluation of NEXUS criteria or the Canadian C-spine Rule in children following blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 259,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This record concerns a birth-related spinal cord injury from breech delivery, not evaluation of NEXUS criteria or the Canadian C-spine Rule in children following blunt trauma."
+}

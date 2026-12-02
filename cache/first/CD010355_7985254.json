@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010355",
+ "pmid": "7985254",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "beae972dce52dba4926e9771bcab7b098f1233145c16271f1fddba41e12fa6ca",
+ "abstract_chars": 1632,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:31:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This randomized trial compares mask-based positive pressure therapies (including CPAP) after pulmonary resection, which could plausibly meet the NIPPV vs conventional therapy criteria, and the abstract does not provide enough detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 533,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This randomized trial compares mask-based positive pressure therapies (including CPAP) after pulmonary resection, which could plausibly meet the NIPPV vs conventional therapy criteria, and the abstract does not provide enough detail to rule it out."
+}

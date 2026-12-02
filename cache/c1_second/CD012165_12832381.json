@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "12832381",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1441efc54cb1baf862e6c070c6a76d9ca1fd08940b8929af6fe619c80d68d12c",
+ "abstract_chars": 1490,
+ "latency_s": 1.55,
+ "timestamp": "2026-11-30T02:47:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares antigenic levels of endometrial biomarkers (uPA, MMP-3) between women with and without endometriosis, which could plausibly provide diagnostic accuracy data for endometrial biomarkers, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study compares antigenic levels of endometrial biomarkers (uPA, MMP-3) between women with and without endometriosis, which could plausibly provide diagnostic accuracy data for endometrial biomarkers, so it cannot be ruled out at title/abstract screening."
+}

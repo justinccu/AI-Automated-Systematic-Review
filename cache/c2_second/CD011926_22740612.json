@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "22740612",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1ddc3b38e7032b8ba4898a621ddc33625b4f858d55843ca62391d38b6fe00883",
+ "abstract_chars": 777,
+ "latency_s": 18.28,
+ "timestamp": "2026-11-13T23:09:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates a molecular assay (real-time PCR) in neonates with suspected sepsis, comparing it to the reference standard of microbial culture, which aligns with the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 516,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This study evaluates a molecular assay (real-time PCR) in neonates with suspected sepsis, comparing it to the reference standard of microbial culture, which aligns with the review's selection criteria."
+}

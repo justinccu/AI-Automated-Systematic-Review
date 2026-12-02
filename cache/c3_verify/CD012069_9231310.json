@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012069",
+ "pmid": "9231310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cee6ed6bfdf155a53ce0987f5c7af287c32613049a4e633ebe2bee228e98a180",
+ "abstract_chars": 1759,
+ "latency_s": 4.61,
+ "timestamp": "2026-11-30T03:10:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study co-administers serotonin reuptake inhibitors (fluoxetine or sertraline) with psychostimulants, and the review excludes studies using another ADHD drug as a co-intervention.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 870,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study co-administers serotonin reuptake inhibitors (fluoxetine or sertraline) with psychostimulants, and the review excludes studies using another ADHD drug as a co-intervention."
+}

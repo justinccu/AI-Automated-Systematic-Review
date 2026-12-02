@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "15758866",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "47b46853bc0814700e8da39d1d949f59816a8caec1f7c69beaa34560daeb2d69",
+ "abstract_chars": 1262,
+ "latency_s": 2.99,
+ "timestamp": "2026-11-30T02:40:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review article about endometriosis diagnosis and treatment, not a cross-sectional study or RCT reporting diagnostic test accuracy of imaging versus surgical findings.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 611,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review article about endometriosis diagnosis and treatment, not a cross-sectional study or RCT reporting diagnostic test accuracy of imaging versus surgical findings."
+}

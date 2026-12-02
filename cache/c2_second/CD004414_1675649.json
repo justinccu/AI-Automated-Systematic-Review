@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD004414",
+ "pmid": "1675649",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c2d31bb4bf931cd1d12990c2a4f79e95f0057374dbdc096c92a7de6bf03958b9",
+ "abstract_chars": 1523,
+ "latency_s": 4.28,
+ "timestamp": "2026-11-30T02:24:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population had a history of hand skin dryness or eczema, so it is not primary prevention in healthy people without hand dermatitis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 650,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study population had a history of hand skin dryness or eczema, so it is not primary prevention in healthy people without hand dermatitis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "22623626",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d372829521643a12caad79a6a12cb324279a0dcdc165587dc203349cdd6218df",
+ "abstract_chars": 1358,
+ "latency_s": 0.76,
+ "timestamp": "2026-11-30T02:43:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates EUS for mediastinal staging of lung cancer, not for locoregional staging of primary gastric carcinoma, so it fails the target condition criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 699,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates EUS for mediastinal staging of lung cancer, not for locoregional staging of primary gastric carcinoma, so it fails the target condition criterion."
+}

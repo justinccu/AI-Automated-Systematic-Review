@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008686",
+ "pmid": "21358472",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "02211647a1165640a39dcc144381507aa2d848a6ea7470c1673b23bccefac5ef",
+ "abstract_chars": 1952,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:26:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment outcome study of surgery and radiotherapy for known metastatic spinal cord compression, not a diagnostic accuracy study comparing red flags/history and physical examination against imaging for screening spinal malignancy in LBP patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 610,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment outcome study of surgery and radiotherapy for known metastatic spinal cord compression, not a diagnostic accuracy study comparing red flags/history and physical examination against imaging for screening spinal malignancy in LBP patients."
+}

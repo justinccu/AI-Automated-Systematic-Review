@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "13576623",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c2fd229f64bee19388abebfd2bdb09e814e109789ad8953ed3315474acf38669",
+ "abstract_chars": 0,
+ "latency_s": 5.36,
+ "timestamp": "2026-11-13T22:55:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about tuberculosis of mesenteric lymph nodes, which is unrelated to sentinel node assessment for groin lymph node involvement in vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 312,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record is about tuberculosis of mesenteric lymph nodes, which is unrelated to sentinel node assessment for groin lymph node involvement in vulval cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "21594559",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7529d93d43201777a2c8b02011204a1dc3618321f4c63726284ca5155a22fce7",
+ "abstract_chars": 1630,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:42:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase levels (including on POD3, i.e., \u226548 hours) as a predictor of pancreatic fistula after pancreatic resection, which could plausibly meet the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase levels (including on POD3, i.e., \u226548 hours) as a predictor of pancreatic fistula after pancreatic resection, which could plausibly meet the review's diagnostic accuracy criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "9689568",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b7b4f8f450b442f1724c859ed1ee1fc88fa77f6dc384ff932bbbca6ddd0567b9",
+ "abstract_chars": 1936,
+ "latency_s": 2.84,
+ "timestamp": "2026-11-13T22:52:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is about hospital performance data and quality improvement, not the diagnostic accuracy of symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 725,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record is about hospital performance data and quality improvement, not the diagnostic accuracy of symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

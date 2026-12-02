@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "22487410",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0cd9af0fdbe2656b81a65db62f67447ce9787d686c12adf0bb8694864c2ca55c",
+ "abstract_chars": 521,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T22:46:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes necrotizing fasciitis caused by Salmonella Enteritidis (a non-typhoidal serovar), not a diagnostic accuracy study of rapid diagnostic tests for Salmonella Typhi or Paratyphi A in febrile patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 420,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This case report describes necrotizing fasciitis caused by Salmonella Enteritidis (a non-typhoidal serovar), not a diagnostic accuracy study of rapid diagnostic tests for Salmonella Typhi or Paratyphi A in febrile patients in endemic areas."
+}

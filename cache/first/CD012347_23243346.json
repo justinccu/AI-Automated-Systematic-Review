@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012347",
+ "pmid": "23243346",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "033a4e2a1d252c5d37aeae841e6de51e7bdcfbbe0c5f59cb8efdc4bdf1e68db7",
+ "abstract_chars": 1339,
+ "latency_s": 0.68,
+ "timestamp": "2026-11-30T02:35:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational cross-sectional study of sleep quality and depression in COPD, not a randomised controlled trial of psychological therapy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is an observational cross-sectional study of sleep quality and depression in COPD, not a randomised controlled trial of psychological therapy."
+}

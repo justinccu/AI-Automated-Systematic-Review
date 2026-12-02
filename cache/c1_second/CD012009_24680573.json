@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "24680573",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bba5e37a87653ca1586201a667754a82e492a9fadc689e52c26cacc8a36afd4b",
+ "abstract_chars": 1805,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:42:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates drain fluid amylase on postoperative day 1, not at 48 hours or more as required by the review's inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 708,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates drain fluid amylase on postoperative day 1, not at 48 hours or more as required by the review's inclusion criteria."
+}

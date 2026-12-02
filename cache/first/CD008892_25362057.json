@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "25362057",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "373b7a7244cf8672a169944a53d5ff2745972058786809a1b32e672c1f9584b7",
+ "abstract_chars": 1744,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-13T22:35:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses pathogenicity of nontyphoidal Salmonella isolates from egg farms in mice and cell models, not diagnostic accuracy of RDTs for enteric fever in symptomatic patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 615,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study assesses pathogenicity of nontyphoidal Salmonella isolates from egg farms in mice and cell models, not diagnostic accuracy of RDTs for enteric fever in symptomatic patients."
+}

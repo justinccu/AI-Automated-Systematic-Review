@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009020",
+ "pmid": "2045394",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c5411cfcb62eb7adc4538f04987e15fb6ad0a888e2e2c93706ce1be3c4f338b",
+ "abstract_chars": 707,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-30T02:41:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index tests evaluated are arthrography and ultrasonography, and arthrography (not MRI, MRA, or US alone as the review's index tests) is compared, but more decisively the study does not assess MRI or MRA and evaluates arthrography rather than the specified index tests; however since US is included, the deciding exclusion is that this compares arthrography vs US without the review's required index test set\u2014yet the clearest criterion is that it does not evaluate MRI/MRA and the abstract lacks sufficient clarity on prospective consecutive selection, so it is excluded because the index test arthrography is not among the review's included tests and the study design details do not confirm prospective diagnostic accuracy against surgery for the specified tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 470,
+  "completion": 167
+ },
+ "decision": "exclude",
+ "reason": "The index tests evaluated are arthrography and ultrasonography, and arthrography (not MRI, MRA, or US alone as the review's index tests) is compared, but more decisively the study does not assess MRI or MRA and evaluates arthrography rather than the specified index tests; however since US is included, the deciding exclusion is that this compares arthrography vs US without the review's required index test set\u2014yet the clearest criterion is that it does not evaluate MRI/MRA and the abstract lacks sufficient clarity on prospective consecutive selection, so it is excluded because the index test arthrography is not among the review's included tests and the study design details do not confirm prospective diagnostic accuracy against surgery for the specified tests."
+}

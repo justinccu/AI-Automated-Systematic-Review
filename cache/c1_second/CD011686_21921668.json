@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "21921668",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f543a2ad862936a3ac4505ac9761c230cab9b4e802100768af47d474b542ad29",
+ "abstract_chars": 878,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:41:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical case series of craniovertebral junction abnormalities with no evaluation of NEXUS criteria or Canadian C-spine Rule diagnostic accuracy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 489,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical case series of craniovertebral junction abnormalities with no evaluation of NEXUS criteria or Canadian C-spine Rule diagnostic accuracy."
+}

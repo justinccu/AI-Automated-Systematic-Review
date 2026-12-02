@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "10473232",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b16016fd3e207209e0a0a8fafdc573e777c868da0886c6fb64d7d8e3492e9b84",
+ "abstract_chars": 1577,
+ "latency_s": 10.04,
+ "timestamp": "2026-11-13T22:39:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial comparing antibiotics for typhoid fever, not a diagnostic accuracy study of rapid diagnostic tests.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial comparing antibiotics for typhoid fever, not a diagnostic accuracy study of rapid diagnostic tests."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009020",
+ "pmid": "15855096",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef3d4537483fc83118c4d1dc431166304f61d256ce647fbdb4be3e37e1654068",
+ "abstract_chars": 1923,
+ "latency_s": 4.23,
+ "timestamp": "2026-11-30T02:36:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective study evaluating postoperative MRI findings and clinical outcomes after rotator cuff repair, not a prospective diagnostic accuracy study of MRI/MRA/US against arthroscopy or open surgery in people with suspected rotator cuff tears.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 771,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective study evaluating postoperative MRI findings and clinical outcomes after rotator cuff repair, not a prospective diagnostic accuracy study of MRI/MRA/US against arthroscopy or open surgery in people with suspected rotator cuff tears."
+}

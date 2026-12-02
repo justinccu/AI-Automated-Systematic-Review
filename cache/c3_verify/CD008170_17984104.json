@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008170",
+ "pmid": "17984104",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4838acb5e1fdca55fadc114a07f7eea009e6c63e02d31f82e6968802f0f4ca12",
+ "abstract_chars": 2360,
+ "latency_s": 3.55,
+ "timestamp": "2026-11-30T03:09:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of ADPKD patients, whose hypertension is secondary to polycystic kidney disease, and the review explicitly excludes people with proven secondary hypertension.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1008,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of ADPKD patients, whose hypertension is secondary to polycystic kidney disease, and the review explicitly excludes people with proven secondary hypertension."
+}

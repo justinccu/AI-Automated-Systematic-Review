@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "8533452",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "52143cae429e3ed5642815401ea46bd5c61df526d17d2267c5d4ac61ea43dd54",
+ "abstract_chars": 774,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:41:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of recurrent thrombosis in a pregnant patient with a vena cava filter, not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 412,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of recurrent thrombosis in a pregnant patient with a vena cava filter, not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard."
+}

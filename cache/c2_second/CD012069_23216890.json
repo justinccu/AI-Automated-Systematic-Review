@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "23216890",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c77a33bfdda3c749ade4c684c902daeadd6184c185a85cbd131305896591908d",
+ "abstract_chars": 1967,
+ "latency_s": 5.12,
+ "timestamp": "2026-11-30T03:01:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective longitudinal (non-randomised cohort) study of children with ADHD treated with stimulants including methylphenidate, assessing adverse effects on body composition and bone metabolism, and the title/abstract does not provide enough information to rule out methylphenidate-specific eligibility (e.g., proportion on methylphenidate or co-interventions).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 895,
+  "completion": 94
+ },
+ "decision": "include",
+ "reason": "This is a prospective longitudinal (non-randomised cohort) study of children with ADHD treated with stimulants including methylphenidate, assessing adverse effects on body composition and bone metabolism, and the title/abstract does not provide enough information to rule out methylphenidate-specific eligibility (e.g., proportion on methylphenidate or co-interventions)."
+}

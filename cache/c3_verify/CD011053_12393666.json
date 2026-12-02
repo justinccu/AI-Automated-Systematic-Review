@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "12393666",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b5a252af28ce370559ea526f29ebc800b415875809ca7fa2bb32d885744202c3",
+ "abstract_chars": 1388,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-13T23:01:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of VTE management in pregnancy, not a consecutive series of pregnant patients with suspected PE undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of VTE management in pregnancy, not a consecutive series of pregnant patients with suspected PE undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria."
+}

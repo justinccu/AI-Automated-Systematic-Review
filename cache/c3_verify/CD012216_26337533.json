@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26337533",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "120ec9b566834bde54d4836ccd8eb60ff39a0dac741b24a9f7aff8403956dfec",
+ "abstract_chars": 2341,
+ "latency_s": 10.47,
+ "timestamp": "2026-11-13T23:20:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a phantom-based technical optimization of PET image reconstruction and does not involve a prospectively defined MCI cohort with clinical follow-up to dementia, so it clearly fails the population and design selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1026,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study is a phantom-based technical optimization of PET image reconstruction and does not involve a prospectively defined MCI cohort with clinical follow-up to dementia, so it clearly fails the population and design selection criteria."
+}

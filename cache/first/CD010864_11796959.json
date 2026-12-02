@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010864",
+ "pmid": "11796959",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f4368dbe8c9a44ab27f9d09198cb7101d1a9c90b07d0587b207791dfed53c1b0",
+ "abstract_chars": 1830,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:32:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This prospective observational study of D-dimer levels in trauma patients does not use a clinical prediction rule for pre-test probability nor a reference standard (V/Q, CTPA, angiography) to assess diagnostic accuracy for PE, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This prospective observational study of D-dimer levels in trauma patients does not use a clinical prediction rule for pre-test probability nor a reference standard (V/Q, CTPA, angiography) to assess diagnostic accuracy for PE, so it clearly does not meet the review's selection criteria."
+}

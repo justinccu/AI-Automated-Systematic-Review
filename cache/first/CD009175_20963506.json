@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "20963506",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "794d5edef4f82dc21efbd177f76fd805f2f227827b8139c6076aca0ef9b3edc1",
+ "abstract_chars": 1034,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:36:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited hospitalized children with community-acquired pneumonia and documented clinical parameters alongside Mycoplasma pneumoniae testing, so it could plausibly meet the selection criteria and cannot be ruled out from the title/abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited hospitalized children with community-acquired pneumonia and documented clinical parameters alongside Mycoplasma pneumoniae testing, so it could plausibly meet the selection criteria and cannot be ruled out from the title/abstract alone."
+}

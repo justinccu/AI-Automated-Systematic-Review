@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17046211",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c27f6b259f1b545591f485f8615053f93ad470cef452d9682dd5d098c39eec2e",
+ "abstract_chars": 867,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:39:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study appears to prospectively and consecutively recruit CAP patients and reports Mycoplasma pneumoniae detection via paired serology, but the abstract does not specify the population age (children/adolescents) or whether clinical symptom/sign data sufficient for 2x2 tables were reported, so it cannot be clearly excluded.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 465,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "The study appears to prospectively and consecutively recruit CAP patients and reports Mycoplasma pneumoniae detection via paired serology, but the abstract does not specify the population age (children/adolescents) or whether clinical symptom/sign data sufficient for 2x2 tables were reported, so it cannot be clearly excluded."
+}

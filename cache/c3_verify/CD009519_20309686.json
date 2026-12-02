@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009519",
+ "pmid": "20309686",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9c0cd71f7ae3cb1a68126b4f1b6490138c0e9749cd73ba5d78c099f651c89a72",
+ "abstract_chars": 1591,
+ "latency_s": 3.45,
+ "timestamp": "2026-11-30T03:10:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes FDG PET/CT with pathology as reference standard and reports accuracy data for N staging/lymph nodes in NSCLC patients undergoing surgery, so it cannot be ruled out at title/abstract screening as it may report participant-level N2 mediastinal staging accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study includes FDG PET/CT with pathology as reference standard and reports accuracy data for N staging/lymph nodes in NSCLC patients undergoing surgery, so it cannot be ruled out at title/abstract screening as it may report participant-level N2 mediastinal staging accuracy."
+}

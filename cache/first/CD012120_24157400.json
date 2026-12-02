@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012120",
+ "pmid": "24157400",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd05fac2d0aae5b2de2f64bc8a3aa286e129d91c70190197c60188fd682cfb54",
+ "abstract_chars": 1530,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T01:55:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an uncontrolled 8-week whole-body vibration study (not an RCT/quasi-RCT of at least 12 weeks comparing exercise training to a control), and it mixes DMD with SMA without confirming SMA type 3.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is an uncontrolled 8-week whole-body vibration study (not an RCT/quasi-RCT of at least 12 weeks comparing exercise training to a control), and it mixes DMD with SMA without confirming SMA type 3."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "7968338",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "046f322f2525f80b12c256918f411113bbf3d896a96c90642945e42db0b4cd9d",
+ "abstract_chars": 2796,
+ "latency_s": 0.79,
+ "timestamp": "2026-11-30T02:40:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of airway assessment approaches, not a primary diagnostic test accuracy study reporting accuracy of the index tests against the reference standards.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 862,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of airway assessment approaches, not a primary diagnostic test accuracy study reporting accuracy of the index tests against the reference standards."
+}

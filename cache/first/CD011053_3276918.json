@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "3276918",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "09634ba713597c91d52385fa65398e6de5877b0278c34770ece3c57537414645",
+ "abstract_chars": 0,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:37:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns sonographic demonstration of iliac venous thrombosis, not an eligible index test (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 246,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The record concerns sonographic demonstration of iliac venous thrombosis, not an eligible index test (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism."
+}

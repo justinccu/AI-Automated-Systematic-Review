@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005139",
+ "pmid": "16828500",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "73e7af99d52de9cf4e46cad04693c2fd06e2952fc2e5fa6da1b490664fd3f31b",
+ "abstract_chars": 2288,
+ "latency_s": 3.85,
+ "timestamp": "2026-11-30T02:25:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT of pegaptanib versus sham/usual care in neovascular AMD with two-year follow-up, meeting the selection criteria of anti-VEGF agent versus control with at least one year of follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1132,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is an RCT of pegaptanib versus sham/usual care in neovascular AMD with two-year follow-up, meeting the selection criteria of anti-VEGF agent versus control with at least one year of follow-up."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "16260553",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4b82d5e9ed78375280910103fa89b63fa4a1037b347e4bdcf209ac9c509c558e",
+ "abstract_chars": 1433,
+ "latency_s": 4.5,
+ "timestamp": "2026-11-13T23:01:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a pregnant patient with confirmed PE treated with thrombolysis, not a consecutive series of pregnant patients suspected of PE undergoing an index test with reference standard verification, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a pregnant patient with confirmed PE treated with thrombolysis, not a consecutive series of pregnant patients suspected of PE undergoing an index test with reference standard verification, so it clearly fails the selection criteria."
+}

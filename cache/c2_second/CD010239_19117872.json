@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010239",
+ "pmid": "19117872",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a2279db0f324fe9d8dc89eaf1288f95577337aef6ef5f0748088b06b3d6a620",
+ "abstract_chars": 2909,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-30T02:47:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial compares early surfactant administration versus CPAP alone, not lower versus higher initial oxygen concentrations titrated to oxygen saturation targets.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 853,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The trial compares early surfactant administration versus CPAP alone, not lower versus higher initial oxygen concentrations titrated to oxygen saturation targets."
+}

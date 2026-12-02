@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "9228482",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cdb340d717c56a2ae28f1755aa23701886b92d4203bfc50597f07df31f17472e",
+ "abstract_chars": 908,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:40:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The abstract reports etiology and antibiotic response but does not report clinical symptoms and signs in sufficient detail to construct 2x2 tables, so it clearly fails the criterion requiring symptom/sign data for diagnostic accuracy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 484,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The abstract reports etiology and antibiotic response but does not report clinical symptoms and signs in sufficient detail to construct 2x2 tables, so it clearly fails the criterion requiring symptom/sign data for diagnostic accuracy."
+}

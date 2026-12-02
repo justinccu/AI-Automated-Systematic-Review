@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "11414416",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6324c287f5dc4c2ad446f8927e1e5d86d459f364f61e4ae6d09a8994111a8897",
+ "abstract_chars": 1918,
+ "latency_s": 1.75,
+ "timestamp": "2026-11-13T22:39:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a typhoid test (ELISA-Ty) in febrile children using blood culture as reference standard, which plausibly meets the criteria for enteric fever diagnostic studies in endemic settings.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 719,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a typhoid test (ELISA-Ty) in febrile children using blood culture as reference standard, which plausibly meets the criteria for enteric fever diagnostic studies in endemic settings."
+}

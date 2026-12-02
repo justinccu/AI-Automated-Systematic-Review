@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "24268732",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "57b39f3a7dae03520c2ffbee7bfaf4eeed9937b16bef257d8549c01b6403e5f9",
+ "abstract_chars": 1255,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-30T02:41:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-of-illness study evaluating healthcare resource use and quality of life, not a diagnostic accuracy study comparing imaging modalities versus surgical findings.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 633,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-of-illness study evaluating healthcare resource use and quality of life, not a diagnostic accuracy study comparing imaging modalities versus surgical findings."
+}

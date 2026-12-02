@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009925",
+ "pmid": "10955559",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "41af83ffe95b6fb4775e9181857c27f4c8259e86b3d607e5a0378ca75af60d79",
+ "abstract_chars": 1598,
+ "latency_s": 3.36,
+ "timestamp": "2026-11-30T02:43:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates antenatal ultrasound (double bubble sign) for diagnosing congenital duodenal obstruction, not maternal serum markers for Down's syndrome screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates antenatal ultrasound (double bubble sign) for diagnosing congenital duodenal obstruction, not maternal serum markers for Down's syndrome screening."
+}

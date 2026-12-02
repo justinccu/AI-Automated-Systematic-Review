@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "3899046",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0b91132248b04e00cff147341ef00677ec63f3283f884a6a626670dc7ec3581a",
+ "abstract_chars": 867,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-30T02:34:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports methylphenidate dose-response data in children with attention deficit disorder, and although it is a randomized cross-over trial, the review includes methylphenidate groups from RCTs and the abstract does not indicate exclusion criteria such as intellectual capacity or co-intervention are violated.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 543,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The study reports methylphenidate dose-response data in children with attention deficit disorder, and although it is a randomized cross-over trial, the review includes methylphenidate groups from RCTs and the abstract does not indicate exclusion criteria such as intellectual capacity or co-intervention are violated."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "19621667",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d8f53d0670d62247673e7423a64d59fe444ebc86c6f51ea46d86a8a884174ab",
+ "abstract_chars": 999,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:42:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports drain fluid amylase levels in patients after pancreatoduodenectomy (a pancreatic resection other than total pancreatectomy), so it could plausibly evaluate the diagnostic accuracy of drain amylase for pancreatic leak and cannot be ruled out from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study reports drain fluid amylase levels in patients after pancreatoduodenectomy (a pancreatic resection other than total pancreatectomy), so it could plausibly evaluate the diagnostic accuracy of drain amylase for pancreatic leak and cannot be ruled out from the title/abstract."
+}

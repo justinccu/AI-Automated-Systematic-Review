@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "22569063",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "da2b6f72418268ec5d603a054d91fd9a9c7a0946233affb0cea387d1e7b00ca4",
+ "abstract_chars": 1684,
+ "latency_s": 26.92,
+ "timestamp": "2026-11-13T23:18:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines healthy adults across the lifespan rather than a prospectively defined MCI cohort, and does not assess progression to Alzheimer's dementia or other dementias as an outcome, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 792,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study examines healthy adults across the lifespan rather than a prospectively defined MCI cohort, and does not assess progression to Alzheimer's dementia or other dementias as an outcome, so it clearly fails the selection criteria."
+}

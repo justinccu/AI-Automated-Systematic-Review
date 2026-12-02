@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "3550025",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cc471ccba82b0c5e34ecacb095dd0a041d33c527628593af56c1a4ce8f4cc6d3",
+ "abstract_chars": 0,
+ "latency_s": 4.24,
+ "timestamp": "2026-11-30T02:50:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates evaluation of an ELISA (enzyme immunoassay RADT) for group A streptococcal antigen in pharyngitis diagnosis, which plausibly meets the criteria, and with no abstract available it cannot be ruled out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 303,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "The title indicates evaluation of an ELISA (enzyme immunoassay RADT) for group A streptococcal antigen in pharyngitis diagnosis, which plausibly meets the criteria, and with no abstract available it cannot be ruled out."
+}

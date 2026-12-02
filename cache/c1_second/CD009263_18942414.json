@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009263",
+ "pmid": "18942414",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f14fcd497d7d5e60920ac1eef1cddc3b930f483db797da7a12089b4a91423426",
+ "abstract_chars": 407,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:41:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title/abstract discusses 123I-MIBG imaging for diagnosis of neuroblastoma but does not provide enough information on study design, age range, or comparison with a reference standard to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The title/abstract discusses 123I-MIBG imaging for diagnosis of neuroblastoma but does not provide enough information on study design, age range, or comparison with a reference standard to rule it out."
+}

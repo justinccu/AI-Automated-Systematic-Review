@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008201",
+ "pmid": "21750020",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0ba4dbff5826c28f60f7cd5c2123c85ff3c406076fe6244e3036e28b0ec0f027",
+ "abstract_chars": 1058,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:39:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of anticoagulation for stroke prevention in atrial fibrillation, not an RCT of a system-wide intervention to increase thromboprophylaxis implementation in hospitalized patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 516,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of anticoagulation for stroke prevention in atrial fibrillation, not an RCT of a system-wide intervention to increase thromboprophylaxis implementation in hospitalized patients."
+}

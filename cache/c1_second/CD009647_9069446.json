@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009647",
+ "pmid": "9069446",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "447196a12cf45e9dad6c25dc3baa3c6a89b81c136f422dafdfbc20a15507ac5b",
+ "abstract_chars": 2036,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:42:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates haemodialysis profiles and fluid shifts in dialysis patients, not the diagnostic accuracy of clinical symptoms, signs or tests for water-loss dehydration in older people, and does not report a reference standard against an index test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 792,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study investigates haemodialysis profiles and fluid shifts in dialysis patients, not the diagnostic accuracy of clinical symptoms, signs or tests for water-loss dehydration in older people, and does not report a reference standard against an index test."
+}

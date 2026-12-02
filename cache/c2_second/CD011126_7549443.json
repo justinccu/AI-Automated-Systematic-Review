@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "7549443",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ddda18eb686ea1534c68610c774e7f43266939a3427c4b8e73866adbbeed412",
+ "abstract_chars": 665,
+ "latency_s": 29.31,
+ "timestamp": "2026-11-13T23:03:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes drug-induced myopia in gynecological patients and does not evaluate 2D SIS or 3D SIS for diagnosing intracavitary lesions against hysteroscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record describes drug-induced myopia in gynecological patients and does not evaluate 2D SIS or 3D SIS for diagnosing intracavitary lesions against hysteroscopy."
+}

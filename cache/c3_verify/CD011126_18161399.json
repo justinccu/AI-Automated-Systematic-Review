@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "18161399",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e9db428622c4775b2146c35cc71635d35f0e1eac55c6853559af68ea1cb1b7b0",
+ "abstract_chars": 1326,
+ "latency_s": 2.6,
+ "timestamp": "2026-11-13T23:04:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is 3D ultrasound without saline infusion (not 3D SIS) and the target condition is intrauterine adhesions/Asherman's syndrome rather than focal intracavitary lesions such as polyps or submucous fibroids, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 981,
+  "completion": 85
+ },
+ "decision": "exclude",
+ "reason": "The index test is 3D ultrasound without saline infusion (not 3D SIS) and the target condition is intrauterine adhesions/Asherman's syndrome rather than focal intracavitary lesions such as polyps or submucous fibroids, so it clearly fails the index test and target condition criteria."
+}

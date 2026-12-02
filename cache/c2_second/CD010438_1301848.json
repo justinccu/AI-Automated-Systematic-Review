@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010438",
+ "pmid": "1301848",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bbc0a63e94d6c4b84b5ef6d6f37f780e14a910b40de1f865dc6e95f20763e7b9",
+ "abstract_chars": 932,
+ "latency_s": 5.02,
+ "timestamp": "2026-11-30T02:49:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is coronary heart disease patients receiving TCM therapy, not adult trauma patients with bleeding and suspected trauma-induced coagulopathy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 552,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The study population is coronary heart disease patients receiving TCM therapy, not adult trauma patients with bleeding and suspected trauma-induced coagulopathy."
+}

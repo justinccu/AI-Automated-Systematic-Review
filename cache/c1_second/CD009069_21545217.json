@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009069",
+ "pmid": "21545217",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0789712659f6adb8e7d62964fe15fc7308279ced279a69feade706fcec1fc681",
+ "abstract_chars": 1163,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:41:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive survey of midwives' and nurses' knowledge and practices, not a randomised controlled trial comparing HPV vaccines with placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 470,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive survey of midwives' and nurses' knowledge and practices, not a randomised controlled trial comparing HPV vaccines with placebo."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011053",
+ "pmid": "24752745",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12d1e3e6486e27211190c41bbaa5faf3395f0b031108ab2f0de601dcc7a90cdc",
+ "abstract_chars": 1188,
+ "latency_s": 7.59,
+ "timestamp": "2026-11-30T01:55:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates low molecular weight heparin for prevention of adverse obstetric outcomes, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 548,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates low molecular weight heparin for prevention of adverse obstetric outcomes, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy."
+}

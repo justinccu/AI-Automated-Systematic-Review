@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012551",
+ "pmid": "9563146",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1a291f59d90155d831f445eac4724f43d84ca43c7bd05bf55321470f2810900e",
+ "abstract_chars": 1319,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:36:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory study of cytokine levels in prostatic fluid, not a randomised controlled trial of a non-pharmacological intervention.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 538,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory study of cytokine levels in prostatic fluid, not a randomised controlled trial of a non-pharmacological intervention."
+}

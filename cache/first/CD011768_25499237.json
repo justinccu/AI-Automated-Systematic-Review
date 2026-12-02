@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011768",
+ "pmid": "25499237",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4a237c8ed12e8edd3639c03bcabcba000e02ff67748420e5535cce3e94ffab62",
+ "abstract_chars": 1669,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:33:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in Brandt's voles examining maternal dietary protein supplementation, not an RCT of an educational intervention for caregivers' complementary feeding practices in humans.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 607,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in Brandt's voles examining maternal dietary protein supplementation, not an RCT of an educational intervention for caregivers' complementary feeding practices in humans."
+}

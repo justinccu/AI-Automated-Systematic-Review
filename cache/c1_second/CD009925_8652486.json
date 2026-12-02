@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "8652486",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a7644695dcf7f0d2fc9f90b333c23806aaa0fba7f5fc81dfb8b584e625efe37c",
+ "abstract_chars": 1402,
+ "latency_s": 0.78,
+ "timestamp": "2026-11-30T02:43:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates first-trimester (10-14 weeks) nuchal translucency and maternal age, not second-trimester maternal serum markers at 14-24 weeks.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates first-trimester (10-14 weeks) nuchal translucency and maternal age, not second-trimester maternal serum markers at 14-24 weeks."
+}

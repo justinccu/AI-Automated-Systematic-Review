@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "17344944",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "37fd9c81b0b9a9f6f86e6e211767d25292c2fef686dba8fd40701480dbbb9359",
+ "abstract_chars": 851,
+ "latency_s": 3.79,
+ "timestamp": "2026-11-30T02:59:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This open-label trial of methylphenidate in children with ADHD reports adverse events (appetite suppression, metabolic effects), fitting the included non-randomised study designs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This open-label trial of methylphenidate in children with ADHD reports adverse events (appetite suppression, metabolic effects), fitting the included non-randomised study designs."
+}

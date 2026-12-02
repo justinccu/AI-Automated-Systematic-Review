@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012521",
+ "pmid": "12317628",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a66d64593a5af41bf58084491a8f31b2d0bf8ab3b6b5348d6ba08adcbe416b0c",
+ "abstract_chars": 1911,
+ "latency_s": 4.41,
+ "timestamp": "2026-11-30T03:05:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive review about teenage fathers' parenting roles, not an interventional study (RCT or NRS) using social networking sites to promote contraception in women of reproductive age.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 649,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive review about teenage fathers' parenting roles, not an interventional study (RCT or NRS) using social networking sites to promote contraception in women of reproductive age."
+}

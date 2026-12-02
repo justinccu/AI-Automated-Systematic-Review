@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "12583366",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c469ca9e4e247bd734d7ce37c34c26ebfb9c9909ccbfb8ccd3e4e646db8dea21",
+ "abstract_chars": 0,
+ "latency_s": 2.79,
+ "timestamp": "2026-11-13T22:57:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates sentinel lymph node detection in vulvar malignancy, which plausibly matches the review's index test and population, and with no abstract available the record cannot be ruled out against the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 370,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The title indicates sentinel lymph node detection in vulvar malignancy, which plausibly matches the review's index test and population, and with no abstract available the record cannot be ruled out against the selection criteria."
+}

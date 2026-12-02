@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "14616571",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3de31382bcd67c43d81c8c9baa1b58574df064d407c7d24509abdc48c7c355da",
+ "abstract_chars": 1186,
+ "latency_s": 0.79,
+ "timestamp": "2026-11-13T22:42:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares closure techniques and reports serum/urinary amylase, not the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 530,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study compares closure techniques and reports serum/urinary amylase, not the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak."
+}

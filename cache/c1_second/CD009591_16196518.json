@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "16196518",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95ef8d2a1d26ea634b5ee06e87f34b216361ef4f3fab3bdc6dff831257c18f6d",
+ "abstract_chars": 1861,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:42:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a histopathological case series of an ovarian tumor variant, not a diagnostic accuracy study of imaging modalities versus surgical visualization in women suspected of endometriosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a histopathological case series of an ovarian tumor variant, not a diagnostic accuracy study of imaging modalities versus surgical visualization in women suspected of endometriosis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26419799",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "db7575d83b2139f13a350a4f35563393aaba53634d88e62b6dba50640030d4b0",
+ "abstract_chars": 3005,
+ "latency_s": 8.66,
+ "timestamp": "2026-11-13T23:20:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines regional associations between amyloid burden and hypometabolism using florbetapir PET but does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1034,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study examines regional associations between amyloid burden and hypometabolism using florbetapir PET but does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia against a clinical reference standard."
+}

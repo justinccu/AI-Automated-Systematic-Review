@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "4991901",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4cb22de2cba12db9392082d4a60058c7329c861b9e2dea2f482fc7c09d369c4f",
+ "abstract_chars": 0,
+ "latency_s": 8.15,
+ "timestamp": "2026-11-13T22:48:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract and a title indicating a diagnostic study of typhoid fever (Widal test), eligibility cannot be ruled out, so it proceeds to full-text assessment per the inclusion criteria for diagnostic accuracy studies of enteric fever tests in endemic-area patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 370,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "With no abstract and a title indicating a diagnostic study of typhoid fever (Widal test), eligibility cannot be ruled out, so it proceeds to full-text assessment per the inclusion criteria for diagnostic accuracy studies of enteric fever tests in endemic-area patients."
+}

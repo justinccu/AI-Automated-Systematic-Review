@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "7555365",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1c17fd23266ebadca2348d3c77b053abbdfaa889251ded89af8089031a2ed9e9",
+ "abstract_chars": 1034,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:37:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study monitors uteroplacental blood flow in pregnancy-induced hypertension and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients with suspected PE.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 496,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study monitors uteroplacental blood flow in pregnancy-induced hypertension and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients with suspected PE."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009069",
+ "pmid": "12807955",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6e0787821df8e5c3c4691d0e310b70c85a26b9c1aa4ef572f7c957566db9de66",
+ "abstract_chars": 2155,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-30T02:41:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative chapter on treatments for HPV-associated disease, not a randomised controlled trial of prophylactic HPV vaccination.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative chapter on treatments for HPV-associated disease, not a randomised controlled trial of prophylactic HPV vaccination."
+}

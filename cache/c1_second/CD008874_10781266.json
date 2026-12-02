@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "10781266",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f0a96ae3ef35947c14d9c3954684deb8d908d3c31698a12cd304c1105747644",
+ "abstract_chars": 1709,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:40:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective diagnostic accuracy study in 1,502 adults evaluating airway examination tests (Mallampati grade, thyromental distance, and a risk score) against difficult mask ventilation as the reference standard, which matches the review's index tests and target condition.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 750,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a prospective diagnostic accuracy study in 1,502 adults evaluating airway examination tests (Mallampati grade, thyromental distance, and a risk score) against difficult mask ventilation as the reference standard, which matches the review's index tests and target condition."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "16484956",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1bca6bb0db721f7f0ef4f35fee5b706ae8200dd543650e32a0843205e95fee3d",
+ "abstract_chars": 1475,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-30T02:35:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates 13C-urea breath test against histology in patients suspected of H pylori infection, matching the index test and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 632,
+  "completion": 41
+ },
+ "decision": "include",
+ "reason": "The study evaluates 13C-urea breath test against histology in patients suspected of H pylori infection, matching the index test and reference standard criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012164",
+ "pmid": "17545185",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14625a3f22b6152f240777ae6fa3557036f2ead3477e6a588267b509c0197611",
+ "abstract_chars": 1915,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:49:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates saphenous (superficial venous) surgery plus compression, not subfascial endoscopic perforator surgery (SEPS), so it does not examine the intervention under review.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 643,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates saphenous (superficial venous) surgery plus compression, not subfascial endoscopic perforator surgery (SEPS), so it does not examine the intervention under review."
+}

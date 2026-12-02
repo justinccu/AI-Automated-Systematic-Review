@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "12719285",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a557760a7b5d303bcf8aea46ce7fe8bfdb7d8b26665a6331528323c5c198f8c5",
+ "abstract_chars": 1489,
+ "latency_s": 3.45,
+ "timestamp": "2026-11-13T22:51:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a therapeutic animal study of sirolimus in nonhuman primate aortic allografts, not a diagnostic accuracy study of ultrasound versus CT for endoleak detection after EVAR in humans.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 706,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a therapeutic animal study of sirolimus in nonhuman primate aortic allografts, not a diagnostic accuracy study of ultrasound versus CT for endoleak detection after EVAR in humans."
+}

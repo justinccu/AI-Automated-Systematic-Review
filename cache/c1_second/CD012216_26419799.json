@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26419799",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c08acdd9d3cab3c34a7e952bd65869858413c9829aa4767096afefa5f75e7997",
+ "abstract_chars": 3005,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:42:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines regional associations between amyloid deposition and hypometabolism using neuroimaging data, not the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia with a clinical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 885,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study examines regional associations between amyloid deposition and hypometabolism using neuroimaging data, not the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia with a clinical reference standard."
+}

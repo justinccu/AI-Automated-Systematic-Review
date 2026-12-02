@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012165",
+ "pmid": "14669840",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5e70bc066d4e5bfa0f1cad0ca61b0a07458503c81f979df5710ab505d9e958a",
+ "abstract_chars": 1926,
+ "latency_s": 4.11,
+ "timestamp": "2026-11-30T02:58:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pharmacology study of hormone replacement therapy (estradiol valerate/dienogest) that does not evaluate endometrial biomarkers for diagnosing endometriosis or use surgical diagnosis as a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 741,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a pharmacology study of hormone replacement therapy (estradiol valerate/dienogest) that does not evaluate endometrial biomarkers for diagnosing endometriosis or use surgical diagnosis as a reference standard."
+}

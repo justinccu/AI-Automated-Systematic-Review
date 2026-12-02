@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "21295511",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5abdf52543915321bf5995f5b4f0fcaf6321daae67f8cc06d0d11cef023eee59",
+ "abstract_chars": 1218,
+ "latency_s": 0.78,
+ "timestamp": "2026-11-13T22:41:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines cervical kyphosis and whiplash symptoms and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 496,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study examines cervical kyphosis and whiplash symptoms and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

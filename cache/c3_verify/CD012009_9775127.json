@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "9775127",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fe8c45603dca48012740c4e6d00923221eef07241abae75f76fadaa8e83fe33b",
+ "abstract_chars": 1080,
+ "latency_s": 4.89,
+ "timestamp": "2026-11-13T23:18:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of endoscopic treatment of a pancreato-vascular fistula in a non-surgical patient, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of endoscopic treatment of a pancreato-vascular fistula in a non-surgical patient, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "22041518",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9baf17e499dee92154ae113fede6d5143d67b27a4796d9bbea519d2aa5a19624",
+ "abstract_chars": 989,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:41:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a spinal cord ganglioglioma in a child with NF1 and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for cervical spine injury.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 491,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a spinal cord ganglioglioma in a child with NF1 and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for cervical spine injury."
+}

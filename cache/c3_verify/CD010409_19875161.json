@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "19875161",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4a1f750e433e5fc5a9ec07e684b767cf25bf6db7d66e13d8f3fd6e9fe9908e07",
+ "abstract_chars": 1563,
+ "latency_s": 4.66,
+ "timestamp": "2026-11-13T22:59:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is women with early-stage cervical cancer undergoing pelvic lymphadenectomy, not women with vulval cancer undergoing groin (inguinofemoral) lymph node assessment, so it clearly fails the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 745,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study population is women with early-stage cervical cancer undergoing pelvic lymphadenectomy, not women with vulval cancer undergoing groin (inguinofemoral) lymph node assessment, so it clearly fails the population and target condition criteria."
+}

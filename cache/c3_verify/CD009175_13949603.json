@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "13949603",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f0ac10de15356eb9ab673536a4f5b562ed8cd995618fb17c843ffbaba66cec84",
+ "abstract_chars": 1038,
+ "latency_s": 3.21,
+ "timestamp": "2026-11-13T22:49:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on staphylococcal pneumonia and empyema without confirming Mycoplasma pneumoniae via serology or reporting clinical symptoms and signs for M. pneumoniae diagnosis, failing the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on staphylococcal pneumonia and empyema without confirming Mycoplasma pneumoniae via serology or reporting clinical symptoms and signs for M. pneumoniae diagnosis, failing the selection criteria."
+}

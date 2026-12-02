@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "15272550",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b20a59310b45b55b441de5a7be07a150de38f0d9b34417f0e68af837a88c6213",
+ "abstract_chars": 399,
+ "latency_s": 36.73,
+ "timestamp": "2026-11-13T22:52:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive review of postoperative imaging appearances after EVAR, not a cross-sectional diagnostic accuracy study comparing ultrasound against CT for endoleak detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 350,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive review of postoperative imaging appearances after EVAR, not a cross-sectional diagnostic accuracy study comparing ultrasound against CT for endoleak detection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008054",
+ "pmid": "9622172",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fe5c02b8e6773fd5cc6f14149c84d869197b1dfff84142bf4fa37aaad87afc8c",
+ "abstract_chars": 1072,
+ "latency_s": 4.08,
+ "timestamp": "2026-11-30T02:30:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record describes HPV DNA testing and repeat cytology with histologic verification in women with abnormal Pap smears, which plausibly includes women with ASCUS or LSIL, and the abstract does not provide enough detail to rule out eligibility (e.g., specific cytology categories or HC2 assay use).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 81
+ },
+ "decision": "include",
+ "reason": "The record describes HPV DNA testing and repeat cytology with histologic verification in women with abnormal Pap smears, which plausibly includes women with ASCUS or LSIL, and the abstract does not provide enough detail to rule out eligibility (e.g., specific cytology categories or HC2 assay use)."
+}

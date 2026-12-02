@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "22504279",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "af8746641347b4c23afa369bc9029ebca521015696e0af31214909a29b76d747",
+ "abstract_chars": 1704,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-13T23:16:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates prognostic risk factors and the ISGPF classification's clinical utility rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak, and it explicitly states drainage amylase level is of no use for their prognostic aim.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 763,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates prognostic risk factors and the ISGPF classification's clinical utility rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak, and it explicitly states drainage amylase level is of no use for their prognostic aim."
+}

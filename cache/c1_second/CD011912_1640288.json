@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011912",
+ "pmid": "1640288",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0189ec65cdc3860197db62bf1ebe01b813ffe152833f6f55483754720a445771",
+ "abstract_chars": 1864,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:47:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pathophysiological study of sleep-related oxygen desaturation in already-diagnosed infants with congenital heart disease, not an evaluation of pulse oximetry as a screening test for detecting critical congenital heart defects in asymptomatic newborns.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 899,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a pathophysiological study of sleep-related oxygen desaturation in already-diagnosed infants with congenital heart disease, not an evaluation of pulse oximetry as a screening test for detecting critical congenital heart defects in asymptomatic newborns."
+}

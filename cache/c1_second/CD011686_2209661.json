@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "2209661",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "edd10f72c4bda6141a0560c145f035604b5fa7c064ac56f1b20c7279f25b92e0",
+ "abstract_chars": 411,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:41:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case series on calcifying discopathy herniation does not evaluate the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury after blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 335,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This case series on calcifying discopathy herniation does not evaluate the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury after blunt trauma."
+}

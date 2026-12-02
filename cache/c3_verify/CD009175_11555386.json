@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11555386",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5601f3050e3dc702edc72e0ea225dc155b10cbc84239fcacad390e509d541b53",
+ "abstract_chars": 1369,
+ "latency_s": 2.59,
+ "timestamp": "2026-11-13T22:49:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients aged 12 years and above requiring hospitalization, not specifically children and adolescents with community-acquired pneumonia, and it does not report clinical symptoms/signs data to construct 2x2 tables for M. pneumoniae diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 732,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients aged 12 years and above requiring hospitalization, not specifically children and adolescents with community-acquired pneumonia, and it does not report clinical symptoms/signs data to construct 2x2 tables for M. pneumoniae diagnosis."
+}

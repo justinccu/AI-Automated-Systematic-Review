@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010023",
+ "pmid": "6747427",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "261d469e0b5ea7e0db2c80f67b1b09b75edb5e752c0f0634ed1de7745e74e0db",
+ "abstract_chars": 503,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:30:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates bone scintigraphy for suspected scaphoid fractures with negative initial radiographs, matching the review's index test and population, though the abstract does not specify whether patients were a consecutive series or the reference standard used.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 401,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The study evaluates bone scintigraphy for suspected scaphoid fractures with negative initial radiographs, matching the review's index test and population, though the abstract does not specify whether patients were a consecutive series or the reference standard used."
+}

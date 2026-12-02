@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD010296",
+ "pmid": "12453685",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "17e5d9e7cdb3fa4bfe4b558b1b8276bfb5757d7859d0023e4f34ca4712140426",
+ "abstract_chars": 1294,
+ "latency_s": 1.5,
+ "timestamp": "2026-11-13T22:38:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of primary aortoenteric fistulas, not a diagnostic accuracy study of ultrasound for endoleak detection after EVAR.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 493,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of primary aortoenteric fistulas, not a diagnostic accuracy study of ultrasound for endoleak detection after EVAR."
+}

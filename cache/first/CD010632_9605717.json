@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010632",
+ "pmid": "9605717",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3df91cae8e37bd058624ad5e25d4789295e2712e647e89d9fba21752a11c4e96",
+ "abstract_chars": 1794,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:32:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates FDG PET in patients with clinically diagnosed corticobasal degeneration, not the conversion from MCI to dementia, so it does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 662,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates FDG PET in patients with clinically diagnosed corticobasal degeneration, not the conversion from MCI to dementia, so it does not meet the review's selection criteria."
+}

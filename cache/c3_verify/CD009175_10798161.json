@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "10798161",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4f68863fe9e3c3038cbede18c95785d7355e229801ade83ac3109145cf9b41c5",
+ "abstract_chars": 1376,
+ "latency_s": 3.7,
+ "timestamp": "2026-11-13T22:49:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of unusual pneumonia pathogens that does not report a primary study prospectively and consecutively recruiting children with CAP nor provide clinical symptom/sign data sufficient to construct 2x2 tables, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 691,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of unusual pneumonia pathogens that does not report a primary study prospectively and consecutively recruiting children with CAP nor provide clinical symptom/sign data sufficient to construct 2x2 tables, so it clearly fails the selection criteria."
+}

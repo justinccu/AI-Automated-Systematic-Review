@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012083",
+ "pmid": "6508257",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8f0362b8bf93bcb71d990996466382f94fb7c43131f0ca743a7761d3d11210d8",
+ "abstract_chars": 189,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-30T02:35:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns isoniazid pharmacokinetics and ultrasonic aerosol administration, not diagnostic accuracy of ultrasound for gastric tube placement, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 304,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study concerns isoniazid pharmacokinetics and ultrasonic aerosol administration, not diagnostic accuracy of ultrasound for gastric tube placement, so it clearly does not meet the review's selection criteria."
+}

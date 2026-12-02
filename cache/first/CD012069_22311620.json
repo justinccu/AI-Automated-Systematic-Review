@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "22311620",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ac197172aaf003bdb53fdd3ec64006d857c510d411ab19b16b86c1ad113503a5",
+ "abstract_chars": 291,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:34:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report/series of methylphenidate in a pediatric ADHD patient, a non-randomised design meeting the review's inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 429,
+  "completion": 41
+ },
+ "decision": "include",
+ "reason": "This is a patient report/series of methylphenidate in a pediatric ADHD patient, a non-randomised design meeting the review's inclusion criteria."
+}

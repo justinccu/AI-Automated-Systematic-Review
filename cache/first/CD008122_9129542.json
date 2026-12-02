@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008122",
+ "pmid": "9129542",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "44b2fc24137918b666f3a233f27baf5bd0e35887762f56638cba33322ecda2e2",
+ "abstract_chars": 1723,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:14:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular biology study of lymphokine gene amplification in owl monkeys, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients attending ambulatory facilities.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 628,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular biology study of lymphokine gene amplification in owl monkeys, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients attending ambulatory facilities."
+}

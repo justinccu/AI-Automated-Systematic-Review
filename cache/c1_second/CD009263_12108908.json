@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009263",
+ "pmid": "12108908",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e529add07434cc371590247e30882c166fa178e326962bee96750f206b343ab1",
+ "abstract_chars": 2615,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:41:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates Tl-201 imaging for prognosis in adult patients with left ventricular dysfunction and coronary artery bypass surgery, not 123I-MIBG or 18F-FDG-PET for diagnosing neuroblastoma in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1117,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates Tl-201 imaging for prognosis in adult patients with left ventricular dysfunction and coronary artery bypass surgery, not 123I-MIBG or 18F-FDG-PET for diagnosing neuroblastoma in children."
+}

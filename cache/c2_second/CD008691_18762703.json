@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008691",
+ "pmid": "18762703",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b8d845630e91f484f5f3595b1308e56e8e74a4b030dc8dcaeabd94d0d076bc4e",
+ "abstract_chars": 1530,
+ "latency_s": 4.63,
+ "timestamp": "2026-11-30T02:33:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on STEMI patients with LMCA obstruction undergoing revascularization and does not evaluate non-invasive cardiac screening tests against coronary angiography in potential kidney transplant recipients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 624,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on STEMI patients with LMCA obstruction undergoing revascularization and does not evaluate non-invasive cardiac screening tests against coronary angiography in potential kidney transplant recipients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "17984819",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "623e3ef13b1431c04606e33884bba2434c2811d6f042eb1c2fbff253c3ee993c",
+ "abstract_chars": 431,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:41:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (16S rRNA gene PCR) in neonates with suspected sepsis against microbial cultures, matching the review's index test, participants, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 353,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (16S rRNA gene PCR) in neonates with suspected sepsis against microbial cultures, matching the review's index test, participants, and reference standard criteria."
+}

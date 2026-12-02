@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011134",
+ "pmid": "22166547",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f2407628f6d9c10bd85473036d0fd4767fbefd47399e6e5eeb441352f9199c39",
+ "abstract_chars": 1670,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:46:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This retrospective follow-up study of post-resection colorectal cancer patients evaluating CEA for recurrence detection could plausibly provide 2x2 accuracy data, and the abstract does not clearly indicate a case-control design or absence of extractable accuracy data to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This retrospective follow-up study of post-resection colorectal cancer patients evaluating CEA for recurrence detection could plausibly provide 2x2 accuracy data, and the abstract does not clearly indicate a case-control design or absence of extractable accuracy data to rule it out."
+}

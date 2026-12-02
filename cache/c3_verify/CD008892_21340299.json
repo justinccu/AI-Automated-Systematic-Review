@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21340299",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ee5662d0c9b8c0e57bfd17b6472da7564c57ac01593f2fbf5a4c462cf4a68522",
+ "abstract_chars": 1818,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-13T22:46:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a commercial enteric fever RDT (Typhidot M) evaluated in febrile children with suspected typhoid in an endemic setting against blood culture, meeting the review's index test, population, and Grade 2 reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1005,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a commercial enteric fever RDT (Typhidot M) evaluated in febrile children with suspected typhoid in an endemic setting against blood culture, meeting the review's index test, population, and Grade 2 reference standard criteria."
+}

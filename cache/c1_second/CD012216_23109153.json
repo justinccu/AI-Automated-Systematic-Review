@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "23109153",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "216f2799ce6916c5cad37425f9816fe5ea7bab0c662a9f9c2506f341f5aeb89f",
+ "abstract_chars": 2020,
+ "latency_s": 1.69,
+ "timestamp": "2026-11-13T22:42:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines associations between florbetapir uptake and cognitive decline but does not evaluate diagnostic test accuracy for progression from MCI to dementia using a reference standard such as NINCDS-ADRDA or DSM-IV criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 801,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study examines associations between florbetapir uptake and cognitive decline but does not evaluate diagnostic test accuracy for progression from MCI to dementia using a reference standard such as NINCDS-ADRDA or DSM-IV criteria."
+}

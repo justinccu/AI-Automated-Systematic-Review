@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012768",
+ "pmid": "26167828",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ac6a0aaebd3e6773b637576f69b89921f2807c42f1623f748db8dbd7247de922",
+ "abstract_chars": 2391,
+ "latency_s": 3.99,
+ "timestamp": "2026-11-30T03:08:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of BCG infection (M. bovis BCG, not M. tuberculosis) in an immunodeficient infant, not a diagnostic accuracy study of Xpert in people presumed to have extrapulmonary TB.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 959,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of BCG infection (M. bovis BCG, not M. tuberculosis) in an immunodeficient infant, not a diagnostic accuracy study of Xpert in people presumed to have extrapulmonary TB."
+}

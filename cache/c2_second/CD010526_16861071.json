@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010526",
+ "pmid": "16861071",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8ac0cbff4f45c22d88379c6d351c0ebbfe41c87d3b41f556adb066047b5544e7",
+ "abstract_chars": 1422,
+ "latency_s": 3.98,
+ "timestamp": "2026-11-30T02:50:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective clinical study (not a randomized controlled trial) evaluating MTA for partial pulpotomy in cariously exposed teeth, not the use of cavity liners under Class I and Class II resin-based composite restorations.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective clinical study (not a randomized controlled trial) evaluating MTA for partial pulpotomy in cariously exposed teeth, not the use of cavity liners under Class I and Class II resin-based composite restorations."
+}

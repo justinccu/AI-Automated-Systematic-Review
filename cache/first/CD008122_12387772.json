@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008122",
+ "pmid": "12387772",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3c8179baaa334a13ea16e50b008a0a84e9dfbb75bbd1926e161427982bfad83d",
+ "abstract_chars": 1208,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:14:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluated the RDT in asymptomatic children in remote villages, not in a random or consecutive series of patients attending ambulatory health facilities with symptoms suggestive of malaria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study evaluated the RDT in asymptomatic children in remote villages, not in a random or consecutive series of patients attending ambulatory health facilities with symptoms suggestive of malaria."
+}

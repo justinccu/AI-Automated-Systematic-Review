@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012010",
+ "pmid": "15850341",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9b79c815007ddd83c4760a178b100592ed6fce39ec2cba99a67b6bde930964d6",
+ "abstract_chars": 1848,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:33:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract discusses serum amylase, lipase, and trypsinogen-2 for laboratory diagnosis of acute pancreatitis, and provides insufficient detail to rule out eligibility (e.g., study design and reference standard unclear).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The abstract discusses serum amylase, lipase, and trypsinogen-2 for laboratory diagnosis of acute pancreatitis, and provides insufficient detail to rule out eligibility (e.g., study design and reference standard unclear)."
+}

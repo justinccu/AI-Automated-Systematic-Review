@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "27074283",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "36fe5800159ea8657e010ab5494e005a04fa6131ace618df5d2964b0936e5059",
+ "abstract_chars": 4864,
+ "latency_s": 4.9,
+ "timestamp": "2026-11-30T02:42:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates infraorbital nerve block in children, whereas the review requires continuous intravenous lidocaine infusion in adults.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1358,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates infraorbital nerve block in children, whereas the review requires continuous intravenous lidocaine infusion in adults."
+}

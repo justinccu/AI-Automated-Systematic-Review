@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "7667050",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b4de3d144870804cb153ec732f3f47bf9fd95fb9bacc49d801f64885751cd57c",
+ "abstract_chars": 1612,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-13T22:36:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized treatment trial comparing clarithromycin vs erythromycin; it does not report diagnostic accuracy data (sensitivity/specificity or 2x2 tables) for clinical symptoms and signs in identifying M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 707,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized treatment trial comparing clarithromycin vs erythromycin; it does not report diagnostic accuracy data (sensitivity/specificity or 2x2 tables) for clinical symptoms and signs in identifying M. pneumoniae."
+}

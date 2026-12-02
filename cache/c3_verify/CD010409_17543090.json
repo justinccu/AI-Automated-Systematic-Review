@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "17543090",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3698781b7aa7164f6c269a7a18fd789f638225ccfcead0f5ff5409cf4cc8e5f1",
+ "abstract_chars": 0,
+ "latency_s": 2.79,
+ "timestamp": "2026-11-13T22:58:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is about HHV-8+ multicentric Castleman's disease and Kaposi's sarcoma in a lymph node of a liver transplant patient, which clearly does not involve sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 410,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The record is about HHV-8+ multicentric Castleman's disease and Kaposi's sarcoma in a lymph node of a liver transplant patient, which clearly does not involve sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer."
+}

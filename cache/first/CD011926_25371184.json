@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "25371184",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be64ad823197438ff9785fbf5be1e60f2bfd4694ad835c476e9fcf2f0ff0d6c6",
+ "abstract_chars": 754,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:38:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of Bartonella bacilliformis infection, not a cohort or cross-sectional study evaluating molecular assay accuracy against culture for neonatal sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 401,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of Bartonella bacilliformis infection, not a cohort or cross-sectional study evaluating molecular assay accuracy against culture for neonatal sepsis."
+}

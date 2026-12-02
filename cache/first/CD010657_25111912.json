@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010657",
+ "pmid": "25111912",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4f49c03ea9292026c15bb334a19012417e02e154d5af2e83899aead7e00abc16",
+ "abstract_chars": 1933,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:28:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective outcome/risk-factor study of antibiotic prophylaxis discontinuation, not a cross-sectional or cohort study comparing DMSA scan or RBUS accuracy against VCUG for diagnosing VUR.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective outcome/risk-factor study of antibiotic prophylaxis discontinuation, not a cross-sectional or cohort study comparing DMSA scan or RBUS accuracy against VCUG for diagnosing VUR."
+}

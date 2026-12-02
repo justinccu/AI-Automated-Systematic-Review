@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012768",
+ "pmid": "21958145",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "180370da9e2a3241a8bc9bfb4c8e0e921559246e93c0de81c88c8e6aba174e57",
+ "abstract_chars": 1082,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:36:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of the development, evaluation, and implementation of the Xpert MTB/RIF assay, not a diagnostic accuracy study reporting test performance against a reference standard in people presumed to have extrapulmonary TB.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 537,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of the development, evaluation, and implementation of the Xpert MTB/RIF assay, not a diagnostic accuracy study reporting test performance against a reference standard in people presumed to have extrapulmonary TB."
+}

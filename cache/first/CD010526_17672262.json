@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "17672262",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a0746c8a75c2e1d91814b6aa1d68045d262351a78fcb95cd91d1ed5f37c57d59",
+ "abstract_chars": 728,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:31:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study was conducted in primary molars, whereas the review's selection criteria require Class I and Class II restorations in permanent teeth.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 427,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "The study was conducted in primary molars, whereas the review's selection criteria require Class I and Class II restorations in permanent teeth."
+}

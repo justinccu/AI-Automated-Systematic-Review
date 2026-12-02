@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "6448976",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "090c5f6cd67e387d71a14a6929ace6201c2c0c54f3817640cee64c1374cb3fab",
+ "abstract_chars": 0,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:40:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns whooping cough (Bordetella pertussis), not Mycoplasma pneumoniae, and thus clearly does not meet the review's target condition.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 299,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The record concerns whooping cough (Bordetella pertussis), not Mycoplasma pneumoniae, and thus clearly does not meet the review's target condition."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010386",
+ "pmid": "22669011",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8893acc50c0476ae4a540df7c638fae904453245d222cb14b14851b0c512dd90",
+ "abstract_chars": 1662,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:44:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This cross-sectional study examines family history associations with PiB biomarkers and does not assess the diagnostic accuracy of baseline 11C-PIB-PET for predicting clinical conversion to dementia in MCI cohorts.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 611,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This cross-sectional study examines family history associations with PiB biomarkers and does not assess the diagnostic accuracy of baseline 11C-PIB-PET for predicting clinical conversion to dementia in MCI cohorts."
+}

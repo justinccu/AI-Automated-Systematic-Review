@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008760",
+ "pmid": "18058656",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "55ef120e0b1f946dd6cdd9d76e319978e9ad4ea1d7a08029abbda1ba6ee829b7",
+ "abstract_chars": 1961,
+ "latency_s": 4.35,
+ "timestamp": "2026-11-30T02:34:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares capsule endoscopy with EGD as reference standard and includes patients with oesophageal varices, so it could plausibly provide diagnostic accuracy data for varices even though the broader population with mixed oesophageal diseases is not clearly restricted to chronic liver disease or portal vein thrombosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 788,
+  "completion": 83
+ },
+ "decision": "include",
+ "reason": "The study compares capsule endoscopy with EGD as reference standard and includes patients with oesophageal varices, so it could plausibly provide diagnostic accuracy data for varices even though the broader population with mixed oesophageal diseases is not clearly restricted to chronic liver disease or portal vein thrombosis."
+}

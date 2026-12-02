@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008759",
+ "pmid": "26158259",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9e7432fc9cea599945e92ec2b0ad43262ea5839b90c22314b42efd52e2686694",
+ "abstract_chars": 705,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-30T02:26:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a surgical treatment for variceal bleeding, not a diagnostic accuracy study evaluating platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 542,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a surgical treatment for variceal bleeding, not a diagnostic accuracy study evaluating platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy."
+}

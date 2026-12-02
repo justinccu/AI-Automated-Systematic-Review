@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "23052730",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68d6e9b6e9b1f7670e0ed04046a1a14c7a5842beda4355dfa89a67836c473188",
+ "abstract_chars": 304,
+ "latency_s": 3.27,
+ "timestamp": "2026-11-13T23:02:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns gallbladder polyposis in a pediatric patient with metachromatic leukodystrophy, which is entirely unrelated to the review's population (women with abnormal uterine bleeding or subfertility) and index tests (2D/3D saline infusion sonography for intracavitary uterine lesions).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 83
+ },
+ "decision": "exclude",
+ "reason": "This record concerns gallbladder polyposis in a pediatric patient with metachromatic leukodystrophy, which is entirely unrelated to the review's population (women with abnormal uterine bleeding or subfertility) and index tests (2D/3D saline infusion sonography for intracavitary uterine lesions)."
+}

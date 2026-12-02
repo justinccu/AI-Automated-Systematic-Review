@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "2041666",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6dafaa451d6037338211aa5d2d40b8823d7057de1c48b19aec1f2055da3620cd",
+ "abstract_chars": 806,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T22:46:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates clinical diagnosis of scrub and murine typhus, not the diagnostic accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi A infection as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 560,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates clinical diagnosis of scrub and murine typhus, not the diagnostic accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi A infection as required by the selection criteria."
+}

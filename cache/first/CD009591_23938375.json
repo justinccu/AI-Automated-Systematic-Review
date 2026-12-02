@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009591",
+ "pmid": "23938375",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "16b99d5ca8cab48afd4e95be91ecb488c9448c6556fbd688647ca758f617af4d",
+ "abstract_chars": 1521,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:28:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MMR protein expression in endometrial carcinomas and patient outcomes, not imaging modalities for diagnosing endometriosis versus surgical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 709,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MMR protein expression in endometrial carcinomas and patient outcomes, not imaging modalities for diagnosing endometriosis versus surgical reference standard."
+}

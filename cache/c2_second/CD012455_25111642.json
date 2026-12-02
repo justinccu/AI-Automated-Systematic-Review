@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012455",
+ "pmid": "25111642",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9f51dd25180b78877f5567da1d7f4327917b316def095ab11a0d682bc4d48e57",
+ "abstract_chars": 1353,
+ "latency_s": 16.79,
+ "timestamp": "2026-11-30T03:05:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a review of sedation strategies in mechanical ventilation and does not involve melatonin administration for sleep promotion in ICU patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 567,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The record is a review of sedation strategies in mechanical ventilation and does not involve melatonin administration for sleep promotion in ICU patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "24421214",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef2019bcc096f10347a8a9ece4d0a4aabcb8c6108511e0e03c0caef0bee8380d",
+ "abstract_chars": 1437,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:41:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This randomized trial of a nitric oxide donor for preventing IUGR/preeclampsia does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This randomized trial of a nitric oxide donor for preventing IUGR/preeclampsia does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients."
+}

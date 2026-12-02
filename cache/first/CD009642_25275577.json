@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009642",
+ "pmid": "25275577",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "da67e37f129c651edeff2ac06945328f1bfe4e856cbfb60b8e2cb553826afcef",
+ "abstract_chars": 1679,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:29:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind, placebo-controlled randomized trial of continuous perioperative IV lidocaine infusion started at induction and continued until 2 hours after surgery in adults undergoing mastectomy, meeting all selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "This is a double-blind, placebo-controlled randomized trial of continuous perioperative IV lidocaine infusion started at induction and continued until 2 hours after surgery in adults undergoing mastectomy, meeting all selection criteria."
+}

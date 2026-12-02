@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "25650853",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "065fcf583c53fca966950d15e236e11717468a92e4f406d78dbfbe4de4222cbc",
+ "abstract_chars": 1699,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T23:03:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates ophthalmic artery Doppler flowmetry for predicting pre-eclampsia, which does not match the required index tests (CTPA, lung scintigraphy, or MRA) or the target condition (pulmonary embolism) specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 740,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates ophthalmic artery Doppler flowmetry for predicting pre-eclampsia, which does not match the required index tests (CTPA, lung scintigraphy, or MRA) or the target condition (pulmonary embolism) specified in the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "19344044",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95d1c057748bd20c67758df0d3058233ddb298ac3a690ab8849b9c9672e16073",
+ "abstract_chars": 1885,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:45:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional survey, not a randomised controlled trial, and does not evaluate antidepressants for insomnia in adults with a primary diagnosis of insomnia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 623,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional survey, not a randomised controlled trial, and does not evaluate antidepressants for insomnia in adults with a primary diagnosis of insomnia."
+}

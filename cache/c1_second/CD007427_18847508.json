@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007427",
+ "pmid": "18847508",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5df540c0a1a07e18e4ec2a2229fa1e649d548ceb55956c19eaac0e555b6c05bf",
+ "abstract_chars": 2053,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:38:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an outcome study of hardware removal after proximal humerus fracture, not a diagnostic test accuracy study comparing physical tests for shoulder impingement against a reference test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is an outcome study of hardware removal after proximal humerus fracture, not a diagnostic test accuracy study comparing physical tests for shoulder impingement against a reference test."
+}

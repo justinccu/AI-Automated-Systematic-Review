@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "23025959",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f48a38bc649cc7b151f7a00220c5c1c91f411844e56cdf77fc2a4e8dca3d7976",
+ "abstract_chars": 1223,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:38:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase levels (including POD 1 and later) for diagnosing pancreatic fistula after pancreaticoduodenectomy, which could plausibly meet the review's criteria for amylase in drain fluid at 48 hours or more.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase levels (including POD 1 and later) for diagnosing pancreatic fistula after pancreaticoduodenectomy, which could plausibly meet the review's criteria for amylase in drain fluid at 48 hours or more."
+}

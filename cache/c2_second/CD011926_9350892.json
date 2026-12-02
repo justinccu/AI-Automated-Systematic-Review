@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "9350892",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b605e2665b22f0df31a8bc8ee1dc9ad0b8e45e059f9e1866878d447eae8deec",
+ "abstract_chars": 1010,
+ "latency_s": 5.62,
+ "timestamp": "2026-11-13T23:10:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (PCR amplifying 16S rRNA) in neonates with suspected sepsis, using blood culture as the reference standard, meeting all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 493,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (PCR amplifying 16S rRNA) in neonates with suspected sepsis, using blood culture as the reference standard, meeting all selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011768",
+ "pmid": "3873184",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fed65dfb8886f365fdda2296c0ffe0aca397bba52f2dad1020f07a1e20963500",
+ "abstract_chars": 1366,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:33:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a hemodynamic drug study in cardiac surgery patients, not an RCT of an educational intervention for caregivers of infants aged 4-24 months undergoing complementary feeding.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a hemodynamic drug study in cardiac surgery patients, not an RCT of an educational intervention for caregivers of infants aged 4-24 months undergoing complementary feeding."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010558",
+ "pmid": "9565733",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "148627a712e05d1303caf514156a0ac82377fdb78b24104c0fa5568d9df5ca76",
+ "abstract_chars": 1564,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:14:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness analysis of pharmacological augmentation (SSRI plus augmenting agent vs placebo), not a study of any psychological therapy, so it clearly does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness analysis of pharmacological augmentation (SSRI plus augmenting agent vs placebo), not a study of any psychological therapy, so it clearly does not meet the intervention criterion."
+}

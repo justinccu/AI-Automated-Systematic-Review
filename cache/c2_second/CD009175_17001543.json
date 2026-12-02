@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "17001543",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b951fc8c92fa0ab1f5442d734cb2ee1fe29966b7a3d07cb80a8f4b518cc58b81",
+ "abstract_chars": 1592,
+ "latency_s": 5.25,
+ "timestamp": "2026-11-13T22:48:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population includes children with any respiratory tract infection symptoms rather than specifically community-acquired pneumonia, and it does not report clinical symptoms/signs data in a way that would allow construction of 2x2 tables against M. pneumoniae serology results.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study population includes children with any respiratory tract infection symptoms rather than specifically community-acquired pneumonia, and it does not report clinical symptoms/signs data in a way that would allow construction of 2x2 tables against M. pneumoniae serology results."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "14695411",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "632bc3763f0fe559cb7984a7244a57cf5e5cf0551a4352425148e4bb8ced48cd",
+ "abstract_chars": 1859,
+ "latency_s": 43.32,
+ "timestamp": "2026-11-13T23:08:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates the diagnostic accuracy of both the Canadian C-spine Rule and NEXUS criteria in trauma patients, and since the abstract does not specify an adult-only population, a pediatric subgroup cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 808,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates the diagnostic accuracy of both the Canadian C-spine Rule and NEXUS criteria in trauma patients, and since the abstract does not specify an adult-only population, a pediatric subgroup cannot be ruled out at title/abstract screening."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006715",
+ "pmid": "28342655",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b2624265e34a33ccfdd2f635781e8956218ee91c7a1bb5a71e7f1a2a080664ba",
+ "abstract_chars": 1133,
+ "latency_s": 0.75,
+ "timestamp": "2026-11-30T02:37:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of tacrolimus-induced RCVS, not a randomized controlled trial comparing epidural analgesia in adults undergoing cardiac surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 455,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of tacrolimus-induced RCVS, not a randomized controlled trial comparing epidural analgesia in adults undergoing cardiac surgery."
+}

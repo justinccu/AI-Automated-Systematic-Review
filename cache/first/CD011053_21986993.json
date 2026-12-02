@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "21986993",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a180175ddd458f276e741618916ef48cdcd4bf1b0f23851624f32108615ba1c5",
+ "abstract_chars": 2044,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:37:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns placental proteomics and preeclampsia, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 633,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record concerns placental proteomics and preeclampsia, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy."
+}

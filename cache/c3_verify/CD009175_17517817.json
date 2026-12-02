@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "17517817",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6ea9ae357f1eab89fb318a14ff216e4483aaf99d576a75df82fe50fc11198ff5",
+ "abstract_chars": 1897,
+ "latency_s": 6.37,
+ "timestamp": "2026-11-13T22:50:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled children with general respiratory tract infections (not specifically community-acquired pneumonia), failing to meet the criterion requiring recruitment of children with CAP.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 893,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled children with general respiratory tract infections (not specifically community-acquired pneumonia), failing to meet the criterion requiring recruitment of children with CAP."
+}

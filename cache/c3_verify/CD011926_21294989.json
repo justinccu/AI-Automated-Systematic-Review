@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "21294989",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "527f8649b1bc0ee93bfbea3ce28b0640d130a21b8bda4e1a75f5cc904471ece3",
+ "abstract_chars": 3787,
+ "latency_s": 8.95,
+ "timestamp": "2026-11-13T23:13:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children with cancer aged 0-18 years with CVC-associated bloodstream infection, not neonates with suspected sepsis, so it clearly fails the participants criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1125,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study population is children with cancer aged 0-18 years with CVC-associated bloodstream infection, not neonates with suspected sepsis, so it clearly fails the participants criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "17926004",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ec428e17c71aef41e954f66d9c95a3caa094b1349ce4008edc30b3ff384b410b",
+ "abstract_chars": 438,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T22:50:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a child with meningoencephalitis, not a prospective consecutive study of children with community-acquired pneumonia reporting symptoms/signs data sufficient for 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a child with meningoencephalitis, not a prospective consecutive study of children with community-acquired pneumonia reporting symptoms/signs data sufficient for 2x2 tables."
+}

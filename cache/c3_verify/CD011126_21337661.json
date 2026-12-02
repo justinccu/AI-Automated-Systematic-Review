@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "21337661",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a70cbdf4f411e8bc84f4b0bbaeebd2edd60c70aab2e523e8cfcf3584798716a1",
+ "abstract_chars": 0,
+ "latency_s": 3.35,
+ "timestamp": "2026-11-13T23:05:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes transabdominal color Doppler imaging of a uterine arteriovenous malformation, not a diagnostic accuracy study of 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record describes transabdominal color Doppler imaging of a uterine arteriovenous malformation, not a diagnostic accuracy study of 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility."
+}

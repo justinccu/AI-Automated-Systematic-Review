@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "16953847",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "afe7205a408d42903ec9810b36f692daef853c223780f43bcd8f871bab26b6e1",
+ "abstract_chars": 0,
+ "latency_s": 0.79,
+ "timestamp": "2026-11-30T02:43:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the record's relevance to second trimester serum screening for Down's syndrome cannot be ruled out from the title alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 216,
+  "completion": 39
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the record's relevance to second trimester serum screening for Down's syndrome cannot be ruled out from the title alone."
+}

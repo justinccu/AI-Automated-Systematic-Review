@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD001261",
+ "pmid": "6808441",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "da9fe5d02362de1a2ac09ce68979a9a5f78921546baea4bb01db79a60adb4644",
+ "abstract_chars": 954,
+ "latency_s": 5.62,
+ "timestamp": "2026-11-30T02:24:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory study of non-specific antibody responses in bacteraemic patients, not a randomized or quasi-randomized controlled trial comparing typhoid fever vaccines.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory study of non-specific antibody responses in bacteraemic patients, not a randomized or quasi-randomized controlled trial comparing typhoid fever vaccines."
+}

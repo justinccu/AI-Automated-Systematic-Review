@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "16399537",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5eff96d56146c19bbfc80afe764dc5abeaccbed4312115175e597f14acfcf070",
+ "abstract_chars": 1727,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:39:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns donor lung organisms and post-lung transplant pneumonia in transplant recipients, not children with community-acquired pneumonia evaluated for M. pneumoniae by symptoms and signs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 659,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study concerns donor lung organisms and post-lung transplant pneumonia in transplant recipients, not children with community-acquired pneumonia evaluated for M. pneumoniae by symptoms and signs."
+}

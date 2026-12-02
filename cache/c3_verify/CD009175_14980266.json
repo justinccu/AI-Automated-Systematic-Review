@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "14980266",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "632ad345fd55ea04c660504f142d7ab3e54b788608b541b485eada30d35fe6c2",
+ "abstract_chars": 0,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T22:49:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates the study addresses Legionella and Q fever pneumonia rather than Mycoplasma pneumoniae, and with no abstract available there is no indication it reports data enabling 2x2 tables for M. pneumoniae diagnosis, so it does not meet the target condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 399,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The title indicates the study addresses Legionella and Q fever pneumonia rather than Mycoplasma pneumoniae, and with no abstract available there is no indication it reports data enabling 2x2 tables for M. pneumoniae diagnosis, so it does not meet the target condition criterion."
+}

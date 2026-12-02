@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "7818609",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "019b395cf38171455fe56eb381aa2a918fbb9c9349a33e3435fec63a344cc6c5",
+ "abstract_chars": 1016,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-13T22:37:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of postpartum renal vein thrombosis, not a study of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 452,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of postpartum renal vein thrombosis, not a study of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

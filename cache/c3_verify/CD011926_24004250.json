@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "24004250",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5a95814d2dc66cb5c46e97baa83d45232b4aead59a2db375d3ad5b2d57e2f3ad",
+ "abstract_chars": 1642,
+ "latency_s": 3.48,
+ "timestamp": "2026-11-13T23:14:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological and case-control study of fungaemia risk factors and molecular typing of isolates, not a diagnostic accuracy study evaluating a molecular assay against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 770,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological and case-control study of fungaemia risk factors and molecular typing of isolates, not a diagnostic accuracy study evaluating a molecular assay against microbial culture in neonates with suspected sepsis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008686",
+ "pmid": "8876714",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e7b3406373c91293e924924171912ad3c94977c2e09c392da3bba9929a13d864",
+ "abstract_chars": 1269,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:26:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prognostic/treatment study of primary spinal epidural lymphoma without comparing clinical history/physical examination red flags against imaging for diagnosing spinal malignancy in LBP patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 505,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a prognostic/treatment study of primary spinal epidural lymphoma without comparing clinical history/physical examination red flags against imaging for diagnosing spinal malignancy in LBP patients."
+}

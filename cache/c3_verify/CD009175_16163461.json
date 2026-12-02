@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "16163461",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3abd376ac09138762c0874f4748fcef4a730f4c88a3b33a3d940dbc8d898130a",
+ "abstract_chars": 1273,
+ "latency_s": 4.64,
+ "timestamp": "2026-11-13T22:50:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited children with community-acquired pneumonia and used serology (with PCR and culture) to confirm M. pneumoniae, so it plausibly meets the population and reference standard criteria and cannot be excluded at title/abstract stage despite uncertainty about reporting of clinical symptoms and signs for 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 717,
+  "completion": 83
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited children with community-acquired pneumonia and used serology (with PCR and culture) to confirm M. pneumoniae, so it plausibly meets the population and reference standard criteria and cannot be excluded at title/abstract stage despite uncertainty about reporting of clinical symptoms and signs for 2x2 tables."
+}

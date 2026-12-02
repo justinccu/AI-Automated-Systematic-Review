@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008054",
+ "pmid": "8695293",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d0616701e0f46e1efc69f12ec265a6c4908e0406dc04fe4e234c3d87ce7d71ae",
+ "abstract_chars": 0,
+ "latency_s": 2.68,
+ "timestamp": "2026-11-30T02:30:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a general update on human papillomavirus with no abstract, providing no indication of a diagnostic accuracy study comparing HC2 testing to repeat cytology in women with ASCUS or LSIL.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 482,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record is a general update on human papillomavirus with no abstract, providing no indication of a diagnostic accuracy study comparing HC2 testing to repeat cytology in women with ASCUS or LSIL."
+}

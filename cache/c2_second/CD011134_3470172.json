@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "3470172",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6566c3e8ddd1153502f7acb8d670dd50a10d636414c5fa9b04fd74f9f29a8c85",
+ "abstract_chars": 1945,
+ "latency_s": 4.74,
+ "timestamp": "2026-11-30T02:53:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective cohort study of post-resection colorectal cancer follow-up comparing CEA to a reference standard with reported sensitivity and specificity, suggesting 2x2 accuracy data could be extracted.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This is a prospective cohort study of post-resection colorectal cancer follow-up comparing CEA to a reference standard with reported sensitivity and specificity, suggesting 2x2 accuracy data could be extracted."
+}

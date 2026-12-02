@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010296",
+ "pmid": "15074013",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e92765b7c52a8f4e911a2850dcf224ebc31a76cde7a48a45faf9d82a9a54ddfe",
+ "abstract_chars": 1538,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:40:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates immunosuppression in treatment of prosthetic graft infection with arterial homograft transplantation, not the diagnostic accuracy of ultrasound for endoleak detection after EVAR.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 542,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates immunosuppression in treatment of prosthetic graft infection with arterial homograft transplantation, not the diagnostic accuracy of ultrasound for endoleak detection after EVAR."
+}

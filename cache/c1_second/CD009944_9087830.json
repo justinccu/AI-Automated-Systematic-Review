@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "9087830",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fbb2a6574179d7a223f73b4d8ff581f153b2dd841e459f115b8f96c33b3c723f",
+ "abstract_chars": 1942,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:43:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the diagnostic accuracy of EUS-guided FNA for tissue diagnosis of various gastrointestinal/mediastinal masses, not the locoregional T- and N-staging of primary gastric cancer against pathology as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 746,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the diagnostic accuracy of EUS-guided FNA for tissue diagnosis of various gastrointestinal/mediastinal masses, not the locoregional T- and N-staging of primary gastric cancer against pathology as required by the selection criteria."
+}

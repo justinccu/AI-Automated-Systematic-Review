@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007867",
+ "pmid": "15784476",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1e671af37aa439fd2aa019d5d7a86cbd602e600ef9211cb2539069556e5946c6",
+ "abstract_chars": 1334,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-30T02:25:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a literature review of antioxidant supplementation, not a randomized or quasi-randomized trial comparing hypocaloric to normo-/hypercaloric or no nutrition support in ICU adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a literature review of antioxidant supplementation, not a randomized or quasi-randomized trial comparing hypocaloric to normo-/hypercaloric or no nutrition support in ICU adults."
+}

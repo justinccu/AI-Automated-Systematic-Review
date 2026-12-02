@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "17526476",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7f9f9cd800431bba5b9a6f24f56e2d0394fa9c3e15f032d6d1a20cd8580a6b99",
+ "abstract_chars": 1491,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-30T02:34:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised patient series of children with ADHD receiving methylphenidate that reports an adverse cardiac outcome (QT interval effects), plausibly meeting the design, population, and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 737,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised patient series of children with ADHD receiving methylphenidate that reports an adverse cardiac outcome (QT interval effects), plausibly meeting the design, population, and intervention criteria."
+}

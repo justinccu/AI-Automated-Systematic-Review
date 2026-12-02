@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010526",
+ "pmid": "19619424",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "62494e3fe299e1c7e6ffdd29515b84816c9d723f6f874625bff18b5b361b8ba9",
+ "abstract_chars": 1127,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:45:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial was conducted in primary teeth, whereas the review's selection criteria require Class I and Class II resin-based composite restorations in permanent teeth.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This trial was conducted in primary teeth, whereas the review's selection criteria require Class I and Class II resin-based composite restorations in permanent teeth."
+}

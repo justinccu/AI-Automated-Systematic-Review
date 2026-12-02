@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "21901417",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6514f4f0408bdfa971983233f262e61cd03c24e8429200a80caeb2ed229b8dc5",
+ "abstract_chars": 1776,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:48:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an open-label observational post-marketing surveillance study of methylphenidate in children aged 6-17 with ADHD, which plausibly meets the non-randomised design and participant criteria and reports safety/adverse events.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This is an open-label observational post-marketing surveillance study of methylphenidate in children aged 6-17 with ADHD, which plausibly meets the non-randomised design and participant criteria and reports safety/adverse events."
+}

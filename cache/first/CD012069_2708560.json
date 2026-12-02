@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "2708560",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b52e519e95fdb72d69dc1b02efaac2489daf17efbfbe3f152c228f761a8c0575",
+ "abstract_chars": 0,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:34:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title does not provide enough information to rule out the study, so it could plausibly meet the criteria for non-randomised data on methylphenidate adverse events (tics).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 379,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title does not provide enough information to rule out the study, so it could plausibly meet the criteria for non-randomised data on methylphenidate adverse events (tics)."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "10946775",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b802b662437918a8ffe54270eefe0a87ed42a1adec15681c38d9085e8ecdd334",
+ "abstract_chars": 2394,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T23:15:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves pancreatic transplantation rather than pancreatic resection, so it does not meet the population criterion of people who had undergone pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 965,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study involves pancreatic transplantation rather than pancreatic resection, so it does not meet the population criterion of people who had undergone pancreatic resection."
+}

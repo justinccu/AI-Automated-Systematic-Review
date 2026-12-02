@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "24990656",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "167343eec86796915b7bdbd6169361a006c910b32d685ba415c0213ea47b2235",
+ "abstract_chars": 1690,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:48:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pharmacovigilance analysis of FAERS case reports across many drugs, not a study of methylphenidate in children/adolescents with an ADHD diagnosis, so it does not meet the criterion requiring participants with ADHD receiving methylphenidate.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 782,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a pharmacovigilance analysis of FAERS case reports across many drugs, not a study of methylphenidate in children/adolescents with an ADHD diagnosis, so it does not meet the criterion requiring participants with ADHD receiving methylphenidate."
+}

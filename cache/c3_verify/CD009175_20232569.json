@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "20232569",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9d71cbbb7cba4390d601b395082c6a4c62d8fadcbca93a551f153e95e969d65c",
+ "abstract_chars": 1653,
+ "latency_s": 3.41,
+ "timestamp": "2026-11-13T22:51:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on the epidemiology of Acinetobacter baumannii infections in a hospital setting, not on the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children and adolescents with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 811,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on the epidemiology of Acinetobacter baumannii infections in a hospital setting, not on the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children and adolescents with community-acquired pneumonia."
+}

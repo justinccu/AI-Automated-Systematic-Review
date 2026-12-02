@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010632",
+ "pmid": "17962045",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f6aec0c9784d6ac443eb3d5bf77e371e98991a66d890da5f0e58a91647d55cce",
+ "abstract_chars": 2286,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:32:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares FDG-PET and amyloid imaging in patients with established semantic dementia versus Alzheimer's disease, not in people with MCI, and does not assess conversion from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study compares FDG-PET and amyloid imaging in patients with established semantic dementia versus Alzheimer's disease, not in people with MCI, and does not assess conversion from MCI to dementia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "24658958",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "faecbede888d3909a849a0a8aa8c1cbb8b56bccb72778a7f034c3b093efa88b7",
+ "abstract_chars": 0,
+ "latency_s": 40.42,
+ "timestamp": "2026-11-13T22:56:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates contrast-enhanced sonography detected an endoleak after aortic stenting (EVAR), and with no abstract available it cannot be ruled out as a cross-sectional diagnostic accuracy study comparing ultrasound against CT.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 354,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The title indicates contrast-enhanced sonography detected an endoleak after aortic stenting (EVAR), and with no abstract available it cannot be ruled out as a cross-sectional diagnostic accuracy study comparing ultrasound against CT."
+}

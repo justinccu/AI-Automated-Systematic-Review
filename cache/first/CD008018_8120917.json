@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008018",
+ "pmid": "8120917",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a310dcb6503c530fa83b6318196a7f9ddc1c8f207e1c6a65a9452f2824622f4",
+ "abstract_chars": 4163,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:25:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT examines GnRH analogue-based contraception effects on mammographic density, not prevention of chemotherapy-induced ovarian failure, so it does not meet the review's population/intervention comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1058,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This RCT examines GnRH analogue-based contraception effects on mammographic density, not prevention of chemotherapy-induced ovarian failure, so it does not meet the review's population/intervention comparison criteria."
+}

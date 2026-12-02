@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009591",
+ "pmid": "18241819",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "72eec9c8b8453221d9b9e3e87b6a8f98f2162d763d78ea0d0d916e9e8b1b90fa",
+ "abstract_chars": 1087,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:28:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prognostic/therapeutic study of OCP exposure and endometrioma recurrence, not a diagnostic test accuracy study comparing imaging to surgical findings.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a prognostic/therapeutic study of OCP exposure and endometrioma recurrence, not a diagnostic test accuracy study comparing imaging to surgical findings."
+}

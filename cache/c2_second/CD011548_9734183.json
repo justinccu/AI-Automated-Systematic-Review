@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011548",
+ "pmid": "9734183",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b3e55f3a726fac7f41839139ba18114c7755ae2ce7816a2e659972fdfd1f2e1b",
+ "abstract_chars": 826,
+ "latency_s": 3.87,
+ "timestamp": "2026-11-30T02:48:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on fetal cholelithiasis (gallbladder stones in fetuses) rather than common bile duct stones in people suspected of having them, and does not compare ultrasound versus liver function tests with the required reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 564,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on fetal cholelithiasis (gallbladder stones in fetuses) rather than common bile duct stones in people suspected of having them, and does not compare ultrasound versus liver function tests with the required reference standard."
+}

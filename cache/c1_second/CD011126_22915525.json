@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "22915525",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "29aac622a087ffc96d804469890c1d54f5a671b9311ab4e65cbe3b66c154a7e7",
+ "abstract_chars": 1650,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-13T22:41:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates tissue characterization of deep infiltrating endometriosis using 3D MGV, not the diagnostic accuracy of 2D vs 3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 922,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates tissue characterization of deep infiltrating endometriosis using 3D MGV, not the diagnostic accuracy of 2D vs 3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference."
+}

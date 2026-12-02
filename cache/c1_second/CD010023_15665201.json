@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010023",
+ "pmid": "15665201",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "de784529eaaccbad499283d73e348c6c65db0f0e7c37583b2814d7e90e73a911",
+ "abstract_chars": 2029,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:43:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness analysis of MRI in a randomized trial, not a diagnostic test accuracy study evaluating sensitivity/specificity against an adequate reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 765,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness analysis of MRI in a randomized trial, not a diagnostic test accuracy study evaluating sensitivity/specificity against an adequate reference standard."
+}

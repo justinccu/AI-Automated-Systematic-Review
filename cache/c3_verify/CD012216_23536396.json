@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23536396",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a263947f9b76c342e25acae091a115e2e2831cc612f8232db962ab3191c34d19",
+ "abstract_chars": 1795,
+ "latency_s": 4.65,
+ "timestamp": "2026-11-13T23:18:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses concordance between florbetapir PET and CSF A\u03b2 biomarkers rather than the accuracy of florbetapir PET for predicting progression from MCI to Alzheimer's or other dementias against a clinical reference standard (e.g., NINCDS-ADRDA/DSM-IV) at follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 888,
+  "completion": 90
+ },
+ "decision": "exclude",
+ "reason": "The study assesses concordance between florbetapir PET and CSF A\u03b2 biomarkers rather than the accuracy of florbetapir PET for predicting progression from MCI to Alzheimer's or other dementias against a clinical reference standard (e.g., NINCDS-ADRDA/DSM-IV) at follow-up."
+}

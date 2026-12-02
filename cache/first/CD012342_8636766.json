@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012342",
+ "pmid": "8636766",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d7561a5772a760e9ff8b7e2784e26ba114e130081ab9e8142dc8b66d75484050",
+ "abstract_chars": 1707,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T01:55:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates PIXY321 after autologous bone marrow transplantation (a stem cell transplant) and does not compare therapeutic-only versus prophylactic platelet transfusion policies, so it clearly does not meet the review's criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 788,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates PIXY321 after autologous bone marrow transplantation (a stem cell transplant) and does not compare therapeutic-only versus prophylactic platelet transfusion policies, so it clearly does not meet the review's criteria."
+}

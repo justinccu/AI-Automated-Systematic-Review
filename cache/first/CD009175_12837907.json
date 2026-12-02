@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "12837907",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b292459bfd336b0f190d4334ed8a3b27400e53ca3db37cac0f896f2ba618817",
+ "abstract_chars": 923,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-13T22:35:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of group A streptococcal pneumonia, not a study of Mycoplasma pneumoniae diagnostic accuracy with prospectively and consecutively recruited children and 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 500,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of group A streptococcal pneumonia, not a study of Mycoplasma pneumoniae diagnostic accuracy with prospectively and consecutively recruited children and 2x2 data."
+}

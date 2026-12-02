@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011436",
+ "pmid": "16735814",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "05d40aa760f1db12418cb4a86c5a016ca38fd5b3bfc1ac6d46b3532871ba63bc",
+ "abstract_chars": 1610,
+ "latency_s": 5.16,
+ "timestamp": "2026-11-30T02:54:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of controversies in paediatric regional anaesthesia, not a parallel randomized controlled trial evaluating ultrasound guidance, so it fails the study-design criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of controversies in paediatric regional anaesthesia, not a parallel randomized controlled trial evaluating ultrasound guidance, so it fails the study-design criterion."
+}

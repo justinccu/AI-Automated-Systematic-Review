@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "14579083",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e135d3f363ad9736c45b2d9bfe08ac79ea4b144c2ddefdcd343c9038223c004",
+ "abstract_chars": 2831,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:35:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This diagnostic accuracy study evaluates a 14C-urea breath test (an eligible index test) against histological examination (the reference standard) in dyspeptic patients, meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 982,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This diagnostic accuracy study evaluates a 14C-urea breath test (an eligible index test) against histological examination (the reference standard) in dyspeptic patients, meeting the selection criteria."
+}

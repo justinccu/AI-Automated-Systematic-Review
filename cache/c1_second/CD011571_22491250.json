@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011571",
+ "pmid": "22491250",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9a8400256aa00c1fd7843bcaab781c8100c693fcb85bdddd687956902d88c2c2",
+ "abstract_chars": 1278,
+ "latency_s": 0.69,
+ "timestamp": "2026-11-30T02:46:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised controlled trial of tonsillectomy (an antistreptococcal intervention) versus control in patients with chronic plaque psoriasis, directly matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 488,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This is a randomised controlled trial of tonsillectomy (an antistreptococcal intervention) versus control in patients with chronic plaque psoriasis, directly matching the review's selection criteria."
+}

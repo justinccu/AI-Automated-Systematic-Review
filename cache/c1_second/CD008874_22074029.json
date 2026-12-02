@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "22074029",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c8e8bd0afa8399d091116f7978d75870197fc3afff86718e4bc3c8a6e56facf3",
+ "abstract_chars": 903,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:40:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a bench/manikin study of bougie plasticity after sterilisation, not a diagnostic test accuracy study of airway physical examination tests in adult patients undergoing laryngoscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a bench/manikin study of bougie plasticity after sterilisation, not a diagnostic test accuracy study of airway physical examination tests in adult patients undergoing laryngoscopy."
+}

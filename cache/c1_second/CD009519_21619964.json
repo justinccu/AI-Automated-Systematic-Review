@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "21619964",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "28502222efbc59f20274a3d89f009cfe2a7d49a13b75d7a6d73555ecfcd28f9e",
+ "abstract_chars": 1746,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:42:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study compares PET-CT for nodal assessment in NSCLC patients and reports accuracy for N staging, which could plausibly meet the criteria, and the abstract does not clearly state whether integrated PET-CT with pathology reference standard and per-participant analysis were used, so it cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 629,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This study compares PET-CT for nodal assessment in NSCLC patients and reports accuracy for N staging, which could plausibly meet the criteria, and the abstract does not clearly state whether integrated PET-CT with pathology reference standard and per-participant analysis were used, so it cannot be ruled out."
+}

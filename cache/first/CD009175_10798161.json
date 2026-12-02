@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "10798161",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cba1a876409b2c0188654f879b4a3e9b21800c0863f1677043ab9c79261e7c7a",
+ "abstract_chars": 1376,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:35:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on treatment and diagnosis of unusual pneumonia organisms without prospectively and consecutively recruited children with CAP or reported 2x2 data on clinical symptoms/signs, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 549,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on treatment and diagnosis of unusual pneumonia organisms without prospectively and consecutively recruited children with CAP or reported 2x2 data on clinical symptoms/signs, so it clearly does not meet the selection criteria."
+}

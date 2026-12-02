@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "20977540",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6736bcda38866daf0aad48c27512cb80281660d22c0a465da8b8a8a9ee873168",
+ "abstract_chars": 1847,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:37:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular epidemiological characterization of S. aureus isolates, not a diagnostic accuracy study evaluating a molecular assay against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular epidemiological characterization of S. aureus isolates, not a diagnostic accuracy study evaluating a molecular assay against microbial culture in neonates with suspected sepsis."
+}

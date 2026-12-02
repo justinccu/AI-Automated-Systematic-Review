@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012083",
+ "pmid": "8925754",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "23e881b2723bc6ee54c02f939761ba0afa4b5f547a6a7dc143b3145413c82c6a",
+ "abstract_chars": 1490,
+ "latency_s": 3.09,
+ "timestamp": "2026-11-30T03:03:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of gastric dilatation management, not a diagnostic accuracy study of ultrasound for gastric tube placement confirmation.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 599,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of gastric dilatation management, not a diagnostic accuracy study of ultrasound for gastric tube placement confirmation."
+}

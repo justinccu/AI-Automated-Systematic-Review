@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009372",
+ "pmid": "2665206",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4de1f9542d460610cdb717d27857c50878ab5a9469415ae7ece97e990e031902",
+ "abstract_chars": 927,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:41:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares angiography with transcranial Doppler in acute ischemic stroke, not CTA or MRA versus IADSA for detection of intracranial vascular malformations after ICH.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 406,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study compares angiography with transcranial Doppler in acute ischemic stroke, not CTA or MRA versus IADSA for detection of intracranial vascular malformations after ICH."
+}

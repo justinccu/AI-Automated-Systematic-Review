@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "20579918",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "21ae83bbbbd6c3a47bee44a60266ea5c69798a60a60017ad24cadd52fcdb270e",
+ "abstract_chars": 1531,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T23:02:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates uterine artery Doppler waveforms for predicting obstetric complications in antiphospholipid syndrome, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 732,
+  "completion": 81
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates uterine artery Doppler waveforms for predicting obstetric complications in antiphospholipid syndrome, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly fails the index test and target condition criteria."
+}

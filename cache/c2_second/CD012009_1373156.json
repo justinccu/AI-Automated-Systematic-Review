@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "1373156",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "50c3ace3ad8dc0be2d9ef3ed74593b9857241d3c431c004cfdbdaa93152208fe",
+ "abstract_chars": 1021,
+ "latency_s": 3.22,
+ "timestamp": "2026-11-13T22:43:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates amylase in pseudocyst fluid for treatment outcomes in patients with acute pancreatitis, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 537,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates amylase in pseudocyst fluid for treatment outcomes in patients with acute pancreatitis, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010019",
+ "pmid": "27684841",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9b1edb9d16a252261a1734b0f4f639a4e352d35559ada1482c4c09d2161bb4de",
+ "abstract_chars": 1582,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:43:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This meta-analysis concerns tranexamic acid in bilateral total knee arthroplasty, not outpatient versus inpatient treatment of acute pulmonary embolism, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 588,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This meta-analysis concerns tranexamic acid in bilateral total knee arthroplasty, not outpatient versus inpatient treatment of acute pulmonary embolism, so it clearly does not meet the selection criteria."
+}

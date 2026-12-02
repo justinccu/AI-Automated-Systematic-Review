@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "19820570",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "688714e7f4ebb90bca695a854012b17a3b91ed8b007e11c4bacd90b9aa41119b",
+ "abstract_chars": 2243,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:41:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes a spinal clearance protocol and imaging methods but does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study describes a spinal clearance protocol and imaging methods but does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule."
+}

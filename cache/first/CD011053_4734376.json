@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "4734376",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ce2c14753031406d0ec5f5a82aeef19477000c5a4357f8611e824d54f27b322",
+ "abstract_chars": 457,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:37:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns puerperal thromboembolic disease screening with fibrinogen uptake and Doppler ultrasound, not imaging (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnant patients suspected of PE.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 324,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study concerns puerperal thromboembolic disease screening with fibrinogen uptake and Doppler ultrasound, not imaging (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnant patients suspected of PE."
+}

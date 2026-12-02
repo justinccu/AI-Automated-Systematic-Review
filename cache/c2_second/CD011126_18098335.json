@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "18098335",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "146aa9fc5bef5e54d37ccc8ae2a7ced0a637a4b3020c67a9e0aa93c3cb981fec",
+ "abstract_chars": 1910,
+ "latency_s": 21.46,
+ "timestamp": "2026-11-13T23:01:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes ultrasound characteristics of ovarian sex cord-stromal tumors, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions against hysteroscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1057,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study describes ultrasound characteristics of ovarian sex cord-stromal tumors, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions against hysteroscopy."
+}

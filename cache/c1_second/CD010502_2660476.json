@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "2660476",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "599331b3e616eba25bf42466cab5fcf7e2103d21b29d666679f37e1fa1b81a7a",
+ "abstract_chars": 866,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:45:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns group B streptococcus epidemiology in a maternity clinic, not RADT accuracy for group A streptococcus pharyngitis in children, so it clearly fails the population, index test, and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 449,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study concerns group B streptococcus epidemiology in a maternity clinic, not RADT accuracy for group A streptococcus pharyngitis in children, so it clearly fails the population, index test, and target condition criteria."
+}

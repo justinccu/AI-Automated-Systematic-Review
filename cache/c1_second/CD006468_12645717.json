@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "12645717",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "07be542b0598329b303b7e9719be03999971f463cbcd40939391aff56d108015",
+ "abstract_chars": 1556,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:37:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pediatric cardiac surgery study of heparin-coated bypass perfusion systems and inflammatory response, not a trial of anticoagulation for thromboprophylaxis in people with cancer and central venous catheters.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a pediatric cardiac surgery study of heparin-coated bypass perfusion systems and inflammatory response, not a trial of anticoagulation for thromboprophylaxis in people with cancer and central venous catheters."
+}

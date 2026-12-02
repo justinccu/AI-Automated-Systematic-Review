@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010386",
+ "pmid": "22811995",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6bbdd18aca1226b89e9123e7d8ee2ac7d7c4b2f17aad958b1caa2a9c604bb263",
+ "abstract_chars": 878,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:31:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general narrative review of AD biomarkers without a prospectively defined MCI cohort with baseline 11C-PIB-PET and reference-standard dementia diagnosis, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 451,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a general narrative review of AD biomarkers without a prospectively defined MCI cohort with baseline 11C-PIB-PET and reference-standard dementia diagnosis, so it clearly does not meet the selection criteria."
+}

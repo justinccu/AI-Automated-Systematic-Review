@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "17097154",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8890f54fa39391fe116ef672872de051bec93b4c3cf68d1d49c95e18c4727857",
+ "abstract_chars": 1586,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T22:58:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates ultrasonographic diagnosis of cervical (neck) lymphadenopathy in children, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 681,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates ultrasonographic diagnosis of cervical (neck) lymphadenopathy in children, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

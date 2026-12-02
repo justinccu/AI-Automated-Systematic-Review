@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "18728915",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "16c0f6b0fd6e85e46e8f17af5bb748005be8cfb7a2f0a1e9e89f67a4109ed818",
+ "abstract_chars": 1336,
+ "latency_s": 5.14,
+ "timestamp": "2026-11-13T23:01:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates CT-based virtual endoscopy for endoscopic sinus surgery, which does not involve 2D/3D saline infusion sonography, intracavitary uterine lesions, or the population of women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 863,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates CT-based virtual endoscopy for endoscopic sinus surgery, which does not involve 2D/3D saline infusion sonography, intracavitary uterine lesions, or the population of women with AUB or subfertility."
+}

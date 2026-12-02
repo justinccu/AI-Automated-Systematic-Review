@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "22805116",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f2ce4bf1f0a6e79417d19ffed3b7ba5662f5502de21c7005c5a264e830a2af0e",
+ "abstract_chars": 1209,
+ "latency_s": 4.0,
+ "timestamp": "2026-11-13T22:59:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates clinical predictors of peripheral lymphadenopathy aetiology in HIV-infected adults, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates clinical predictors of peripheral lymphadenopathy aetiology in HIV-infected adults, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

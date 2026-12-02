@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "11865843",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2982b4a7b668994d8023b56e60ab3053c13295c99466aa02cde02ae573be8e1d",
+ "abstract_chars": 991,
+ "latency_s": 2.15,
+ "timestamp": "2026-11-13T22:44:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid dipstick RDT for typhoid fever in symptomatic patients in an endemic area (Indonesia), using blood and bone marrow culture reference standards that meet the Grade 1/Grade 2 criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid dipstick RDT for typhoid fever in symptomatic patients in an endemic area (Indonesia), using blood and bone marrow culture reference standards that meet the Grade 1/Grade 2 criteria."
+}

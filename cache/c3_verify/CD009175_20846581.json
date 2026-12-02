@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "20846581",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f9a75a5c81da1c35b19386b3b409c0555f0d945565c44a6f4e5c28d3a5be2901",
+ "abstract_chars": 1673,
+ "latency_s": 3.69,
+ "timestamp": "2026-11-13T22:51:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited children hospitalized with lower respiratory tract infections and confirmed M. pneumoniae using serology with or without other methods, and the abstract does not provide enough information to rule out whether clinical symptoms and signs data were reported in sufficient detail to construct 2 x 2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 799,
+  "completion": 76
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited children hospitalized with lower respiratory tract infections and confirmed M. pneumoniae using serology with or without other methods, and the abstract does not provide enough information to rule out whether clinical symptoms and signs data were reported in sufficient detail to construct 2 x 2 tables."
+}

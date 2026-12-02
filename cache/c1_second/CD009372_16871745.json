@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009372",
+ "pmid": "16871745",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "70cacb84211a5e8820e392498ba3ca58ce72afbd9381cef003d4fa9c89783109",
+ "abstract_chars": 1209,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:41:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes endoscopic diagnosis of a tumor causing hemorrhage and does not report contingency table data comparing CTA or MRA with IADSA for detecting intracranial vascular malformations.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This case report describes endoscopic diagnosis of a tumor causing hemorrhage and does not report contingency table data comparing CTA or MRA with IADSA for detecting intracranial vascular malformations."
+}

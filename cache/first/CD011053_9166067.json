@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "9166067",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4feb4f7cc8c95386c6e9ecee71c2f15048d05d609cfb7d2526fab3aa9202de3d",
+ "abstract_chars": 1289,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:37:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This retrospective series of 82 pregnant patients with suspected PE undergoing V/Q (lung scintigraphy) imaging with clinical follow-up appears to meet the index test and reference test criteria, and the abstract does not provide enough detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 532,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This retrospective series of 82 pregnant patients with suspected PE undergoing V/Q (lung scintigraphy) imaging with clinical follow-up appears to meet the index test and reference test criteria, and the abstract does not provide enough detail to rule it out."
+}

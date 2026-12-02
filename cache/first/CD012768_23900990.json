@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012768",
+ "pmid": "23900990",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2f0fe3a378b299604cde6fc77d6290843f96baccfd76ef69cd9fafe499e47371",
+ "abstract_chars": 0,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-30T02:36:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a diagnostic accuracy study of Xpert MTB/RIF for pleural TB, which is within the review's included sites, and no abstract is available to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 327,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "The title indicates a diagnostic accuracy study of Xpert MTB/RIF for pleural TB, which is within the review's included sites, and no abstract is available to rule it out."
+}

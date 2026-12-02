@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "11094004",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0853563877d6111fbb0dd6ff064ba27340cac89e2c7a7a21f4fd0197d9887d0e",
+ "abstract_chars": 1259,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:42:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares transdermal ketamine versus placebo after epidural lidocaine anesthesia, not continuous perioperative IV lidocaine infusion versus placebo/no treatment or TEA, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 557,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This trial compares transdermal ketamine versus placebo after epidural lidocaine anesthesia, not continuous perioperative IV lidocaine infusion versus placebo/no treatment or TEA, so it does not meet the intervention criterion."
+}

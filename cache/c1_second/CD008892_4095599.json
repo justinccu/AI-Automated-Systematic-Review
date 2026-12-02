@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "4095599",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e3c73a3febf93c770d7dcea070b66f2d7e5216caeea5e4daf390db2146034349",
+ "abstract_chars": 832,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:39:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a vaccine immunogenicity study in volunteers, not a diagnostic accuracy study of RDTs in symptomatic patients in endemic areas.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 439,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a vaccine immunogenicity study in volunteers, not a diagnostic accuracy study of RDTs in symptomatic patients in endemic areas."
+}

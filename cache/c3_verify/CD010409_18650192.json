@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "18650192",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "44172fa98465b890238233e6a53c02bc3ffdf081bb9daa096a0953bb05d0e7e1",
+ "abstract_chars": 940,
+ "latency_s": 37.17,
+ "timestamp": "2026-11-13T22:59:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns colon cancer, not vulval cancer, so it fails the population criterion of women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 539,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The record concerns colon cancer, not vulval cancer, so it fails the population criterion of women with vulval cancer."
+}

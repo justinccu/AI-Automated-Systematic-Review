@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "24612414",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ab26a2be96a511b52ce7e7d5348e38ecb2a9db6788dab6d3ba4f4c82caccb031",
+ "abstract_chars": 1761,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-30T02:41:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized placebo-controlled trial of perioperative IV lidocaine infusion started prior to skin incision and continued for 24 hours in adults undergoing laparoscopic colorectal surgery, meeting the inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 719,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "This is a randomized placebo-controlled trial of perioperative IV lidocaine infusion started prior to skin incision and continued for 24 hours in adults undergoing laparoscopic colorectal surgery, meeting the inclusion criteria."
+}

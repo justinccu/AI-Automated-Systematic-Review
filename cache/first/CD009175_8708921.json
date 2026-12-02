@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "8708921",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "63277d9d678eef386979d8131e4e6bf93d3052e0c53cf0df98ce97af5718d167",
+ "abstract_chars": 968,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-13T22:36:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of primary hyperparathyroidism, not a study prospectively and consecutively recruiting children with community-acquired pneumonia to assess diagnostic accuracy of symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 481,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of primary hyperparathyroidism, not a study prospectively and consecutively recruiting children with community-acquired pneumonia to assess diagnostic accuracy of symptoms/signs for M. pneumoniae."
+}

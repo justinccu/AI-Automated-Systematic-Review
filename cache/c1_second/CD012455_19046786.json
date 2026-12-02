@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012455",
+ "pmid": "19046786",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "55d51b8192abd965686b624fb3060630df8ed39f99f59b9ecf96054c51c53c16",
+ "abstract_chars": 659,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:49:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about cardiac resynchronization therapy for sleep apnea in heart failure patients, not melatonin given to adult ICU patients to promote sleep.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 423,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This record is about cardiac resynchronization therapy for sleep apnea in heart failure patients, not melatonin given to adult ICU patients to promote sleep."
+}

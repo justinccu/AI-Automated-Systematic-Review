@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009044",
+ "pmid": "23446992",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "21db1f68f4fd3db2f4b4c029555d1c16728b2e76adf7d183ee85249c427aa74d",
+ "abstract_chars": 865,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:41:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The PEP-3 is not one of the six included diagnostic tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS), and the study assesses cognitive/language skills rather than diagnostic test accuracy for ASD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 765,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The PEP-3 is not one of the six included diagnostic tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS), and the study assesses cognitive/language skills rather than diagnostic test accuracy for ASD."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "3309353",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9d61c0d29bf73c23486b1e0d27463bfc61734acc586f2bf6ec92a81291fe04c8",
+ "abstract_chars": 891,
+ "latency_s": 3.61,
+ "timestamp": "2026-11-13T23:10:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates imaging modalities (LCV, FCS, CT) rather than the NEXUS criteria or Canadian C-spine Rule, so it clearly does not meet the selection criteria for index tests.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates imaging modalities (LCV, FCS, CT) rather than the NEXUS criteria or Canadian C-spine Rule, so it clearly does not meet the selection criteria for index tests."
+}

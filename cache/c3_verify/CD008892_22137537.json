@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "22137537",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b61f641c9c7d5cf86c829bd2aa7674563b195e46602fea2002dc8da7d237990e",
+ "abstract_chars": 1113,
+ "latency_s": 70.47,
+ "timestamp": "2026-11-13T22:47:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological surveillance study of bloodstream infection trends and does not evaluate the diagnostic accuracy of any rapid diagnostic test for enteric fever against a Grade 1 or Grade 2 reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 639,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological surveillance study of bloodstream infection trends and does not evaluate the diagnostic accuracy of any rapid diagnostic test for enteric fever against a Grade 1 or Grade 2 reference standard."
+}

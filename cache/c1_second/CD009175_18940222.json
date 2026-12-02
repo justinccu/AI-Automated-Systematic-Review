@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "18940222",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b2203f9e754b158a51b08ba3d7863807356e264afaddbce315547ab8a381b6dc",
+ "abstract_chars": 1140,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:39:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-of-illness study of influenza in Australia, not a study of diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-of-illness study of influenza in Australia, not a study of diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

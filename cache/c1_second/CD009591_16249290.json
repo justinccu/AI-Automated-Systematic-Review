@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "16249290",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f139b69c29c3386ff84548b67b6d42f51f13f25cb5c5273b0a34e363cfea022e",
+ "abstract_chars": 1892,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:42:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a gene expression profiling study of tissue biopsies, not a diagnostic test accuracy study comparing an imaging modality against surgical visualization.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 723,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a gene expression profiling study of tissue biopsies, not a diagnostic test accuracy study comparing an imaging modality against surgical visualization."
+}

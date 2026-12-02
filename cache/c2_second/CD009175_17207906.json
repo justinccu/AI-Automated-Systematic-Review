@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "17207906",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "49246394e5bbb38eff159cdddea93bc93161f2e863320de1c5b683ac05bf4bc9",
+ "abstract_chars": 1372,
+ "latency_s": 3.15,
+ "timestamp": "2026-11-13T22:48:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates color Doppler ultrasound for differentiating benign pulmonary lesions from lung cancer, not clinical symptoms/signs for diagnosing M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 618,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates color Doppler ultrasound for differentiating benign pulmonary lesions from lung cancer, not clinical symptoms/signs for diagnosing M. pneumoniae in children with community-acquired pneumonia."
+}

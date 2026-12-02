@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012080",
+ "pmid": "11940370",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "59bd76539cea949f9f5626f4a6c3d52ce6b245ca800e32e0e85a39fc8bfdba58",
+ "abstract_chars": 1015,
+ "latency_s": 4.0,
+ "timestamp": "2026-11-30T03:02:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a non-invasive serological test (ELISA for H. pylori antigen) for diagnosing H. pylori infection, which falls under the index test category of serology, and it is unclear from the abstract whether the reference standard meets the criteria, so it cannot be ruled out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "The study evaluates a non-invasive serological test (ELISA for H. pylori antigen) for diagnosing H. pylori infection, which falls under the index test category of serology, and it is unclear from the abstract whether the reference standard meets the criteria, so it cannot be ruled out."
+}

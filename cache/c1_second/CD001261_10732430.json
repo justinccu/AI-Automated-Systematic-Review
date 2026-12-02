@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD001261",
+ "pmid": "10732430",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b5110886e5ec406b15bcc8b985520c56124227fbb9ac01e09182a56ecbbdbbf1",
+ "abstract_chars": 2573,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:37:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of vaccine technologies, not a randomized or quasi-randomized controlled trial comparing typhoid vaccines with another vaccine or inactive agent.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of vaccine technologies, not a randomized or quasi-randomized controlled trial comparing typhoid vaccines with another vaccine or inactive agent."
+}

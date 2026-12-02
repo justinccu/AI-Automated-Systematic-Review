@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012669",
+ "pmid": "23974908",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d8973aeb7ff94140cae22bb3730373c84e2b759bc7a699ed3ed36925b9152aa9",
+ "abstract_chars": 1746,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-30T03:07:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates pocket-size cardiac ultrasound for cardiac pathology in patients with chest pain or suspected heart failure, not for thoracoabdominal injuries in patients with blunt trauma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 721,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates pocket-size cardiac ultrasound for cardiac pathology in patients with chest pain or suspected heart failure, not for thoracoabdominal injuries in patients with blunt trauma."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012669",
+ "pmid": "22707655",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3e63a0485d53f308f8b938f0aa09690dfba040cab85afa15919c0dcb0e480cab",
+ "abstract_chars": 770,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-30T03:07:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report, not a diagnostic cohort study, and cannot provide sufficient data to construct a 2x2 diagnostic accuracy table.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report, not a diagnostic cohort study, and cannot provide sufficient data to construct a 2x2 diagnostic accuracy table."
+}

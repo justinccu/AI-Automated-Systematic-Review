@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010239",
+ "pmid": "11331696",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5309306645a2673f1bb765fea19a197759dd5c89549bbbf8c11259c7d2ba9911",
+ "abstract_chars": 2079,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:30:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial studied closed-loop versus manual FiO2 titration in already-ventilated VLBW infants days after birth, not lower versus higher initial oxygen concentrations during resuscitation at birth.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 864,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This trial studied closed-loop versus manual FiO2 titration in already-ventilated VLBW infants days after birth, not lower versus higher initial oxygen concentrations during resuscitation at birth."
+}

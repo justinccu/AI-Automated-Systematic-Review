@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "18839242",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4865ca242c796e03ce2aeca45da19334ed28e7d18c48b6dd6cfc881a00e5d11b",
+ "abstract_chars": 0,
+ "latency_s": 2.12,
+ "timestamp": "2026-11-13T22:58:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a response letter regarding IVC filter retrieval complications, not a study evaluating the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 299,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This record is a response letter regarding IVC filter retrieval complications, not a study evaluating the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients."
+}

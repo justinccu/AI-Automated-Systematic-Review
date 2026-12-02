@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "15758866",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "47b46853bc0814700e8da39d1d949f59816a8caec1f7c69beaa34560daeb2d69",
+ "abstract_chars": 1262,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:42:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of diagnosis and treatment, not a primary cross-sectional or randomised study reporting imaging test accuracy against surgical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 552,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of diagnosis and treatment, not a primary cross-sectional or randomised study reporting imaging test accuracy against surgical reference standard."
+}

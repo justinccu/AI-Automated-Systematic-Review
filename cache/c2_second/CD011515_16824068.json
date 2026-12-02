@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011515",
+ "pmid": "16824068",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f9375b784df3663c9e7d9513957cdc3c5c1a0d3421a99b7399dede4cff2bf89e",
+ "abstract_chars": 1493,
+ "latency_s": 3.76,
+ "timestamp": "2026-11-30T02:47:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on characterizing a specific pancreatic carcinoma phenotype (complete Wirsung duct obstruction without MPD dilatation) using ERCP findings, rather than evaluating the diagnostic accuracy of MRI, PET, or EUS for assessing resectability with curative intent in pancreatic or periampullary cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 655,
+  "completion": 80
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on characterizing a specific pancreatic carcinoma phenotype (complete Wirsung duct obstruction without MPD dilatation) using ERCP findings, rather than evaluating the diagnostic accuracy of MRI, PET, or EUS for assessing resectability with curative intent in pancreatic or periampullary cancer."
+}

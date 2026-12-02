@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "21600558",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "76b69664848d1d9dc5382b0eda7693752b6e48268654ce5c84697e8830de1f19",
+ "abstract_chars": 1155,
+ "latency_s": 2.84,
+ "timestamp": "2026-11-13T23:16:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a surgical technique (duct-to-mucosa pancreaticogastrostomy) for preventing pancreatic fistula and does not assess the diagnostic accuracy of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 628,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a surgical technique (duct-to-mucosa pancreaticogastrostomy) for preventing pancreatic fistula and does not assess the diagnostic accuracy of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak."
+}

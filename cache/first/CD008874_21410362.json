@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "21410362",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9b6d8020896208f819dfe5b2ddb29952591115372fd8752408f238bcad2c43f7",
+ "abstract_chars": 1321,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:27:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a technique description for nasotracheal intubation, not a diagnostic test accuracy study evaluating airway physical examination tests against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a technique description for nasotracheal intubation, not a diagnostic test accuracy study evaluating airway physical examination tests against a reference standard."
+}

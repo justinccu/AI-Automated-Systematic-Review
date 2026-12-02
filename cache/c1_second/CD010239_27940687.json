@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010239",
+ "pmid": "27940687",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95b97799fc7e48a9073a72dfece57af222fc9be3bd1a752901d243c03c4e79ce",
+ "abstract_chars": 1785,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-30T02:44:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised controlled trial enrolling preterm infants requiring stabilization at birth and comparing an initial FiO2 of 0.3 (lower) versus 0.6-0.65 (higher) titrated to target oxygen saturations, directly meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 636,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a randomised controlled trial enrolling preterm infants requiring stabilization at birth and comparing an initial FiO2 of 0.3 (lower) versus 0.6-0.65 (higher) titrated to target oxygen saturations, directly meeting the selection criteria."
+}

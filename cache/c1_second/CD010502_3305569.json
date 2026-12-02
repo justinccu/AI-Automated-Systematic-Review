@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "3305569",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d0c7d31b7af7073aa67181d0e78e5085ab22c2b3c3af59d2cb4dc7879518761",
+ "abstract_chars": 404,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:45:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates an achromopeptidase extraction method for serogrouping streptococcal colonies, not a rapid antigen detection test compared with throat culture in children with pharyngitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 365,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates an achromopeptidase extraction method for serogrouping streptococcal colonies, not a rapid antigen detection test compared with throat culture in children with pharyngitis."
+}

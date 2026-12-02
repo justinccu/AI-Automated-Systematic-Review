@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011548",
+ "pmid": "16167714",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "35b06706d1743f250e588455a8e70b947ac1c7a1e8fea9f7833c2f3ef6083a16",
+ "abstract_chars": 1140,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:44:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports sensitivity and specificity of ultrasonography for choledocholithiasis in patients undergoing operation, plausibly meeting the criteria for diagnostic accuracy data with surgical confirmation, though full 2x2 data are not shown in the abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 580,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study reports sensitivity and specificity of ultrasonography for choledocholithiasis in patients undergoing operation, plausibly meeting the criteria for diagnostic accuracy data with surgical confirmation, though full 2x2 data are not shown in the abstract."
+}

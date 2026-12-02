@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011912",
+ "pmid": "25033075",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c8e6f733c232cd7e563c97c8fdc25a24ae223e76503a569bc2aa36ccc1c42654",
+ "abstract_chars": 1831,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-30T02:56:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the physiological effects of echocardiography in extremely preterm infants (23-27 weeks), not the diagnostic accuracy of pulse oximetry screening for CCHD in term/late preterm asymptomatic newborns.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 951,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the physiological effects of echocardiography in extremely preterm infants (23-27 weeks), not the diagnostic accuracy of pulse oximetry screening for CCHD in term/late preterm asymptomatic newborns."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "9050617",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "71ff44cf8de3268e308e7462fd773191353e372bf8c90430512616e97b582020",
+ "abstract_chars": 1855,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:42:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective/prospective observational study of adhesion prevalence at laparoscopy, not a diagnostic test accuracy study comparing an imaging modality against surgical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 740,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective/prospective observational study of adhesion prevalence at laparoscopy, not a diagnostic test accuracy study comparing an imaging modality against surgical reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "11171816",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f0bad3f19a0105907c53f63ec9bcfcd6d87242682d2cc5788e730028cdcff2bf",
+ "abstract_chars": 1737,
+ "latency_s": 0.76,
+ "timestamp": "2026-11-30T02:43:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates EUS as a predictor of lymphoma regression after H. pylori treatment in gastric MALT lymphoma, not diagnostic accuracy of EUS for T/N staging of primary gastric carcinoma compared with pathology.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates EUS as a predictor of lymphoma regression after H. pylori treatment in gastric MALT lymphoma, not diagnostic accuracy of EUS for T/N staging of primary gastric carcinoma compared with pathology."
+}

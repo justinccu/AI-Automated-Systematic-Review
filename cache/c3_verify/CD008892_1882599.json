@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "1882599",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4811cc9d54c112ac8af92ecca6285cdca6ef3e62d00e8c8454c660126aeebbd8",
+ "abstract_chars": 1632,
+ "latency_s": 3.29,
+ "timestamp": "2026-11-13T22:46:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns Shigella sonnei endotoxin protein characterization and antibody detection in rabbit sera, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A in symptomatic patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 763,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record concerns Shigella sonnei endotoxin protein characterization and antibody detection in rabbit sera, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A in symptomatic patients in endemic areas."
+}

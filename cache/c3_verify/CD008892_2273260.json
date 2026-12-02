@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "2273260",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "86a47089faffad04b24f99958ef2230271f1f09a1cf3b61c41a3e6da2eb6796a",
+ "abstract_chars": 1207,
+ "latency_s": 3.09,
+ "timestamp": "2026-11-13T22:47:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory assay development study measuring analytical sensitivity for endotoxin detection in solutions, not a diagnostic accuracy study of an RDT in febrile patients in endemic areas with a Grade 1 or 2 reference standard (blood/bone marrow culture or PCR).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 668,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory assay development study measuring analytical sensitivity for endotoxin detection in solutions, not a diagnostic accuracy study of an RDT in febrile patients in endemic areas with a Grade 1 or 2 reference standard (blood/bone marrow culture or PCR)."
+}

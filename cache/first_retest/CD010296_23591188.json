@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD010296",
+ "pmid": "23591188",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e389079f9f01c049744720630a78d8ac4d29d9d4d456c2f203eec9293938f31e",
+ "abstract_chars": 1451,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:38:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cross-sectional diagnostic accuracy study comparing CEUS with MS-CT for endoleak detection in EVAR follow-up, directly matching the review's population, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "This is a cross-sectional diagnostic accuracy study comparing CEUS with MS-CT for endoleak detection in EVAR follow-up, directly matching the review's population, index test, and reference standard criteria."
+}

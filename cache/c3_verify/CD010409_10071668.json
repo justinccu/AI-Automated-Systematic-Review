@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "10071668",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9c4e36fb954b2345d54f1cb541e7af958658d66ef6d8054e5c1fce03c6cb09e6",
+ "abstract_chars": 981,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-13T22:57:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a traceable agent (lymphazurin) for sentinel node identification in vulvar cancer patients, and the abstract does not provide enough information to rule out that accuracy data versus complete lymphadenectomy are available.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study evaluates a traceable agent (lymphazurin) for sentinel node identification in vulvar cancer patients, and the abstract does not provide enough information to rule out that accuracy data versus complete lymphadenectomy are available."
+}

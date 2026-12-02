@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "25573186",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7638b7e24ab78ba89db808182159cd792a68fa52c0fe274f7a36725de7452dbe",
+ "abstract_chars": 2206,
+ "latency_s": 56.87,
+ "timestamp": "2026-11-13T23:07:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography for focal intracavitary lesions, instead assessing sonographic endometrial thickening in postmenopausal women after endometrial ablation, which falls outside the index tests and population of interest.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1198,
+  "completion": 80
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography for focal intracavitary lesions, instead assessing sonographic endometrial thickening in postmenopausal women after endometrial ablation, which falls outside the index tests and population of interest."
+}

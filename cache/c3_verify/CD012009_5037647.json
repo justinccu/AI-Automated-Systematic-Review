@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "5037647",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f88f17b33582ea63a054c75b0255e10bd608fd923e0dbd71fd5026b13c3138cc",
+ "abstract_chars": 0,
+ "latency_s": 20.92,
+ "timestamp": "2026-11-13T23:18:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns blunt pancreatic trauma rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 374,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record concerns blunt pancreatic trauma rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection, so it clearly does not meet the selection criteria."
+}

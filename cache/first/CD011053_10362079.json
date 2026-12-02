@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "10362079",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dcbfedd3bb1dd3757f342330af40cd519a0eb12e65efce1fad1700ceeac71e47",
+ "abstract_chars": 305,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:36:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns Prader-Willi syndrome and fetal goiter, not imaging for suspected pulmonary embolism in pregnancy, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 302,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns Prader-Willi syndrome and fetal goiter, not imaging for suspected pulmonary embolism in pregnancy, so it clearly does not meet the review's population or index test criteria."
+}

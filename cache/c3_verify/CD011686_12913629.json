@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "12913629",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cbcdba6c75675bb9935c0b012fdd484f02fa5692bdb386b0c1dbec508e134141",
+ "abstract_chars": 1976,
+ "latency_s": 37.62,
+ "timestamp": "2026-11-13T23:08:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves adult patients (ages 18-89) and evaluates CSR versus CTC rather than the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 788,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study involves adult patients (ages 18-89) and evaluates CSR versus CTC rather than the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in children."
+}

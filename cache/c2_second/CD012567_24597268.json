@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012567",
+ "pmid": "24597268",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7178bda6476175699923e37945a5de1b8a24d68a5fccdc0bb65ace874c93a8ce",
+ "abstract_chars": 1161,
+ "latency_s": 5.21,
+ "timestamp": "2026-11-30T03:07:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns benign uterine leiomyomas, not advanced epithelial ovarian/fallopian tube/primary peritoneal cancer, and does not assess PET/CT or MRI accuracy for tumour resectability.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 589,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns benign uterine leiomyomas, not advanced epithelial ovarian/fallopian tube/primary peritoneal cancer, and does not assess PET/CT or MRI accuracy for tumour resectability."
+}

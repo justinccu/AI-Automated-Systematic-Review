@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "15799612",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c1e7dffb5552474f65f56554283255bb2d23366cbdd8067964e14e37e05932c9",
+ "abstract_chars": 3036,
+ "latency_s": 2.86,
+ "timestamp": "2026-11-13T23:04:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses acceptability and bleeding outcomes of a levonorgestrel intrauterine system for hormone therapy and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy for intracavitary lesions, so it clearly fails the index test/reference standard selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1417,
+  "completion": 84
+ },
+ "decision": "exclude",
+ "reason": "The study assesses acceptability and bleeding outcomes of a levonorgestrel intrauterine system for hormone therapy and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy for intracavitary lesions, so it clearly fails the index test/reference standard selection criteria."
+}

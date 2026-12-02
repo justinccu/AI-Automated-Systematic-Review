@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "15872239",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d7495468500ede29da1c88296db4b4c6961f686a1bccbdf0447ccfa9329ab738",
+ "abstract_chars": 1224,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:38:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record evaluates galactomannan/antigen detection for invasive aspergillosis in immunocompromised patients, and the abstract lacks sufficient detail on study design and reference standard to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 499,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The record evaluates galactomannan/antigen detection for invasive aspergillosis in immunocompromised patients, and the abstract lacks sufficient detail on study design and reference standard to rule it out."
+}

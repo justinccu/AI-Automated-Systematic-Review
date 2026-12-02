@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD006715",
+ "pmid": "26071592",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a55434aae04412f75459b217a623b49e84107ff3c1c23b854608ec0e5fff2e8c",
+ "abstract_chars": 1850,
+ "latency_s": 2.65,
+ "timestamp": "2026-11-30T02:26:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT compares ketamine versus placebo as adjuncts to intravenous morphine, not epidural analgesia versus another pain treatment modality.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 691,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This RCT compares ketamine versus placebo as adjuncts to intravenous morphine, not epidural analgesia versus another pain treatment modality."
+}

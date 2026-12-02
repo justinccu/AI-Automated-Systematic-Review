@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009263",
+ "pmid": "9923179",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "00540ce8f8e540cd9fe5703b3666a675d877cfde97250ee6e8b4e0fa1ee21216",
+ "abstract_chars": 390,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-30T02:41:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is about pets and human health, not about 123I-MIBG scintigraphy or 18F-FDG-PET imaging for diagnosing neuroblastoma in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 612,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The record is about pets and human health, not about 123I-MIBG scintigraphy or 18F-FDG-PET imaging for diagnosing neuroblastoma in children."
+}

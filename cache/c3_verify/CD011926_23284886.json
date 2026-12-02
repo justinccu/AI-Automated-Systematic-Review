@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23284886",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "605e17c2f9785913a74b51712c6ab080880901b69a0e6c6070781cff12ade8ab",
+ "abstract_chars": 1890,
+ "latency_s": 11.05,
+ "timestamp": "2026-11-13T23:14:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study characterizes resistance genes in bacterial isolates rather than evaluating the diagnostic accuracy of molecular assays in neonates with suspected sepsis against microbial culture, so it clearly fails the participants and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 940,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study characterizes resistance genes in bacterial isolates rather than evaluating the diagnostic accuracy of molecular assays in neonates with suspected sepsis against microbial culture, so it clearly fails the participants and index test criteria."
+}

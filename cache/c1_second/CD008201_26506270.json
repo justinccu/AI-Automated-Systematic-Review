@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008201",
+ "pmid": "26506270",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14f8728c1bfa20403fb3a576adc8018a98e7415dd19593ccb5aed8a6afe54061",
+ "abstract_chars": 2285,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:39:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-arm prospective trial of a carotid stenting device for stroke prevention, not an RCT of a system-wide intervention to increase thromboprophylaxis implementation or reduce VTE.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 820,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a single-arm prospective trial of a carotid stenting device for stroke prevention, not an RCT of a system-wide intervention to increase thromboprophylaxis implementation or reduce VTE."
+}

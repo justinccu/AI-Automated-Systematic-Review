@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23763009",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2ceae2c4dcaf17fb3157687778a932b74c4d22b12e6d8ec286f65e8457cedcaa",
+ "abstract_chars": 1358,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-13T23:06:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a retrospective case series on translocated IUDs and their surgical management, not a diagnostic accuracy study of 2D or 3D saline infusion sonography against hysteroscopy for focal intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 976,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record is a retrospective case series on translocated IUDs and their surgical management, not a diagnostic accuracy study of 2D or 3D saline infusion sonography against hysteroscopy for focal intracavitary lesions."
+}

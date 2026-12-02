@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "20510282",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "443dc1b23855355307e0e0e1e18a950f77c204da6c88f61a27c0687774969106",
+ "abstract_chars": 1414,
+ "latency_s": 2.1,
+ "timestamp": "2026-11-13T22:45:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a systematic review of bloodstream infection epidemiology in Africa, not a diagnostic accuracy study evaluating rapid diagnostic tests for enteric fever against a blood culture reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 616,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a systematic review of bloodstream infection epidemiology in Africa, not a diagnostic accuracy study evaluating rapid diagnostic tests for enteric fever against a blood culture reference standard."
+}

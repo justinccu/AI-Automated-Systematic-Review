@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "22016793",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7d3866cb340dddd7066146d2a3e560805a0b77a26ce4d07446058916df1c7eb0",
+ "abstract_chars": 2044,
+ "latency_s": 3.0,
+ "timestamp": "2026-11-13T23:13:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates molecular identification of airway colonization in ventilated preterm infants for BPD pathogenesis, not diagnostic accuracy of molecular assays versus microbial cultures in neonates with suspected sepsis, so it fails the participants/index test/reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 803,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates molecular identification of airway colonization in ventilated preterm infants for BPD pathogenesis, not diagnostic accuracy of molecular assays versus microbial cultures in neonates with suspected sepsis, so it fails the participants/index test/reference standard criteria."
+}

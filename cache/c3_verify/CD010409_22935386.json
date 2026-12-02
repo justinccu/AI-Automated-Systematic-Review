@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "22935386",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b0390dbdc0fcb9e3270e10f6ea80274c98d33a979a4dd0a52af9810c99b66ce0",
+ "abstract_chars": 0,
+ "latency_s": 14.65,
+ "timestamp": "2026-11-13T22:59:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract and a title that does not reveal the study's content, the record cannot be clearly excluded as failing the selection criteria, so it should proceed to full-text screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 371,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "With no abstract and a title that does not reveal the study's content, the record cannot be clearly excluded as failing the selection criteria, so it should proceed to full-text screening."
+}

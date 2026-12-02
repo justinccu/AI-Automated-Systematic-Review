@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "21827513",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "38b95a561f1c6d2bb4d1f49bc146428dc0ef9033520d43f73a57f7b30434f95b",
+ "abstract_chars": 0,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:34:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the record cannot be ruled out against the selection criteria (non-randomised design, methylphenidate exposure, ADHD in children/adolescents), and it plausibly reports an adverse event of methylphenidate.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 378,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the record cannot be ruled out against the selection criteria (non-randomised design, methylphenidate exposure, ADHD in children/adolescents), and it plausibly reports an adverse event of methylphenidate."
+}

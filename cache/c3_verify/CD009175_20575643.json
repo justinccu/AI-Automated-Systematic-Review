@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "20575643",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "877b4f404621c9e28ae50c287fd00bd83a0f717b57a45e43dee2d822118e031c",
+ "abstract_chars": 542,
+ "latency_s": 3.31,
+ "timestamp": "2026-11-13T22:51:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of phlebovirus meningoencephalitis complicated by hospital-acquired Pseudomonas aeruginosa pneumonia, not a prospective study of children with community-acquired pneumonia assessing clinical signs against M. pneumoniae confirmation with 2x2 data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of phlebovirus meningoencephalitis complicated by hospital-acquired Pseudomonas aeruginosa pneumonia, not a prospective study of children with community-acquired pneumonia assessing clinical signs against M. pneumoniae confirmation with 2x2 data."
+}

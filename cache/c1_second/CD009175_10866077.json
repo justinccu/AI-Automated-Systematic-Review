@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "10866077",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ecc9700f22ed8e67560803fa052eac4c3fb3c01fbbe199a8bf2e0806ef1796da",
+ "abstract_chars": 1322,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:39:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about CT features of pulmonary disease in adult liver transplant recipients, not children/adolescents with community-acquired pneumonia, and does not assess symptoms/signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study is about CT features of pulmonary disease in adult liver transplant recipients, not children/adolescents with community-acquired pneumonia, and does not assess symptoms/signs for M. pneumoniae diagnosis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012120",
+ "pmid": "25597614",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "331b5455dd4c7514400aacfb3be79402a4ac1b92dfd811d7e28354524d0ce4b1",
+ "abstract_chars": 1034,
+ "latency_s": 3.56,
+ "timestamp": "2026-11-30T01:56:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is not a randomized controlled trial or quasi-RCT, as it appears to be a single-group feasibility study without a comparator, failing the study design criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 505,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study is not a randomized controlled trial or quasi-RCT, as it appears to be a single-group feasibility study without a comparator, failing the study design criterion."
+}

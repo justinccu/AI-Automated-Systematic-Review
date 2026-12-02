@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "12487164",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b7087886a1dc6cbdab71a648fa55f076af0a530f39399098fab420125f85ac8a",
+ "abstract_chars": 1538,
+ "latency_s": 2.66,
+ "timestamp": "2026-11-13T22:47:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on Chlamydia pneumoniae rather than Mycoplasma pneumoniae, and the population includes adults (about 50% over 60 years old), not children and adolescents with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on Chlamydia pneumoniae rather than Mycoplasma pneumoniae, and the population includes adults (about 50% over 60 years old), not children and adolescents with community-acquired pneumonia."
+}

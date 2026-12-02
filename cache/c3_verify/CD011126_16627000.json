@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "16627000",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "83120e5561195ef6487f4e0426d4a465da2d7b2fd217bbcd377b3f0da3b71600",
+ "abstract_chars": 655,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T23:04:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses primary ovarian abscess management, not diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy reference, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 788,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record addresses primary ovarian abscess management, not diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy reference, so it clearly fails the selection criteria."
+}

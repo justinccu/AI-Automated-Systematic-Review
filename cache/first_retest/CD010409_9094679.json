@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD010409",
+ "pmid": "9094679",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f469cee64000d3be7c558ab374f74eaad6062bce139a472225c090b75433193f",
+ "abstract_chars": 1928,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:38:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study of SHIV/HIV infection in macaques and does not evaluate sentinel node assessment for groin lymph node metastasis in women with vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 792,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study of SHIV/HIV infection in macaques and does not evaluate sentinel node assessment for groin lymph node metastasis in women with vulval cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "22718551",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "734b7204f5f5788d158dc80d986d2fe633775300223e6262a563f11eb38f6ce1",
+ "abstract_chars": 0,
+ "latency_s": 3.78,
+ "timestamp": "2026-11-13T23:18:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title references florbetapir and prognostic prediction, and with no abstract available there is insufficient information to rule out that this is a prospective MCI cohort study of 18F-florbetapir PET for predicting progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 439,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The title references florbetapir and prognostic prediction, and with no abstract available there is insufficient information to rule out that this is a prospective MCI cohort study of 18F-florbetapir PET for predicting progression to dementia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "24448460",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "25d6129763ee353aa627e59b772c5512462b9850376eed04df477e72cbdf0977",
+ "abstract_chars": 1014,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:34:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised prospective cohort of children/adolescents with ADHD receiving methylphenidate, matching the review's design and population criteria, with no exclusion criterion clearly met.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 606,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised prospective cohort of children/adolescents with ADHD receiving methylphenidate, matching the review's design and population criteria, with no exclusion criterion clearly met."
+}

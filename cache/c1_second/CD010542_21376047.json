@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010542",
+ "pmid": "21376047",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c07a1d230c6d795319e063f043cb82dccb36ed486583aeabac78e582fa79dbd",
+ "abstract_chars": 1898,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:45:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population has chronic hepatitis C, which is explicitly excluded by the review criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 665,
+  "completion": 29
+ },
+ "decision": "exclude",
+ "reason": "The study population has chronic hepatitis C, which is explicitly excluded by the review criteria."
+}

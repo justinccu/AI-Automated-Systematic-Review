@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "19218991",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d6beb2f76f6e70da75065a2a5f12bd9e487222dd0219a88a29d9a8178b1f403",
+ "abstract_chars": 1835,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:24:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective case series (not a randomized controlled trial) and it evaluates macular edema due to central retinal vein occlusion rather than neovascular age-related macular degeneration, so it clearly fails the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 930,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective case series (not a randomized controlled trial) and it evaluates macular edema due to central retinal vein occlusion rather than neovascular age-related macular degeneration, so it clearly fails the selection criteria."
+}

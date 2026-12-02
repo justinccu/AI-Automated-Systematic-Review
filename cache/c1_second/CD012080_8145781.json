@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "8145781",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b76a346334d609f7eb28da61fa42e86ae647bd715e383e34771ad42056310343",
+ "abstract_chars": 1784,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:49:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a nested case-control study of H. pylori serology as a risk factor for gastric lymphoma, not a diagnostic accuracy study comparing an index test against histopathological reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 646,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a nested case-control study of H. pylori serology as a risk factor for gastric lymphoma, not a diagnostic accuracy study comparing an index test against histopathological reference standard."
+}

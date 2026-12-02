@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "3887793",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "99b4c77a5c17fb3c5a288e4896ed3def23937606bc1a5a044011fccccaa92632",
+ "abstract_chars": 0,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:45:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns persistence of L forms of group A streptococcus in recurrent erysipelas, not diagnostic accuracy of RADT versus throat culture in children with pharyngitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 269,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The record concerns persistence of L forms of group A streptococcus in recurrent erysipelas, not diagnostic accuracy of RADT versus throat culture in children with pharyngitis."
+}

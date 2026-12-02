@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "13814975",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1660eeb3a9c37b57dd66c3137f47376f11d3fab54ecadced33a334349148019f",
+ "abstract_chars": 0,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-13T22:35:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a study of Widal sero-agglutination in disseminated lupus erythematosus, not a diagnostic accuracy study of enteric fever RDTs in febrile patients in endemic areas.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 288,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a study of Widal sero-agglutination in disseminated lupus erythematosus, not a diagnostic accuracy study of enteric fever RDTs in febrile patients in endemic areas."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "25624545",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0a0fc57875f944547e91f3ab1149e9333c5ef0bdcee319479a7bc55656956282",
+ "abstract_chars": 0,
+ "latency_s": 3.5,
+ "timestamp": "2026-11-30T02:36:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a prospective diagnostic accuracy study of screening tests for predicting difficult intubation, which plausibly meets the criteria, and the absence of an abstract means it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 436,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The title indicates a prospective diagnostic accuracy study of screening tests for predicting difficult intubation, which plausibly meets the criteria, and the absence of an abstract means it cannot be ruled out at title/abstract screening."
+}

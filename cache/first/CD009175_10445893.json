@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "10445893",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6aa886c36b354de948dac5c7b809e74120cb7e56ad461f15305c139dc6bc5530",
+ "abstract_chars": 389,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:35:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of aplastic anemia complicating M. pneumoniae infection, not a study prospectively and consecutively recruiting children with community-acquired pneumonia that reports diagnostic accuracy data for symptoms and signs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 367,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of aplastic anemia complicating M. pneumoniae infection, not a study prospectively and consecutively recruiting children with community-acquired pneumonia that reports diagnostic accuracy data for symptoms and signs."
+}

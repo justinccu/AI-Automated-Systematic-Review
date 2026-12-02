@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "22008586",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "59bf44bfab74258cbfa7f89d378bd4b4c26db089d9fd0b0bce9564a312b78afe",
+ "abstract_chars": 1464,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-30T03:10:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates predictors of difficult intubation in a prehospital emergency population including patients with airway obstruction, rather than the diagnostic accuracy of specified airway examination index tests in apparently normal adults undergoing standard laryngoscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 871,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates predictors of difficult intubation in a prehospital emergency population including patients with airway obstruction, rather than the diagnostic accuracy of specified airway examination index tests in apparently normal adults undergoing standard laryngoscopy."
+}

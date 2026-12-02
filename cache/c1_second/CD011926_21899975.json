@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "21899975",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "09726bc03f84be9e0a19fc3a921d64bfa571825ccd8d5e1b4bf4d329022406ba",
+ "abstract_chars": 1125,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:41:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates Clostridium difficile detection in pediatric stool samples, not molecular assays for bacterial/fungal sepsis in neonates with suspected sepsis compared to microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates Clostridium difficile detection in pediatric stool samples, not molecular assays for bacterial/fungal sepsis in neonates with suspected sepsis compared to microbial cultures."
+}

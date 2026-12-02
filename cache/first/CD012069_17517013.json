@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "17517013",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3ebb434e59c77149f6c342760562e99886145985ea1a94f3e7b1398c02a0bf3e",
+ "abstract_chars": 837,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:34:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study examines children taking methylphenidate formulations (Ritalin, Adderall, Concerta) and reports biomarker/adverse-event-type outcomes, and the abstract does not provide enough information to rule out eligibility (e.g., ADHD diagnosis, age, intellectual capacity).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 567,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study examines children taking methylphenidate formulations (Ritalin, Adderall, Concerta) and reports biomarker/adverse-event-type outcomes, and the abstract does not provide enough information to rule out eligibility (e.g., ADHD diagnosis, age, intellectual capacity)."
+}

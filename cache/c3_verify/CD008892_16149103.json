@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "16149103",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d190f84ba45d63b21969a7b71391086afb4159b408b2068bfc5d403a8a5e8a9d",
+ "abstract_chars": 1597,
+ "latency_s": 5.31,
+ "timestamp": "2026-11-13T22:45:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic science study of neuraminidase enzyme inhibition for antiviral drug discovery, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever in symptomatic patients from endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 717,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a basic science study of neuraminidase enzyme inhibition for antiviral drug discovery, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever in symptomatic patients from endemic areas."
+}

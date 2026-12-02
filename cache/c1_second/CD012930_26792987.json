@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "26792987",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "21bf75307f55215d764a7006595f7c189239dd4dd249b7f6b04b237d15383dca",
+ "abstract_chars": 937,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:50:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a twice-daily aclidinium/formoterol fixed-dose combination and does not report a randomised placebo-controlled trial of a once-daily LABA/LAMA combination, so it clearly does not meet the once-daily LABA/LAMA versus placebo RCT criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 515,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The record describes a twice-daily aclidinium/formoterol fixed-dose combination and does not report a randomised placebo-controlled trial of a once-daily LABA/LAMA combination, so it clearly does not meet the once-daily LABA/LAMA versus placebo RCT criterion."
+}

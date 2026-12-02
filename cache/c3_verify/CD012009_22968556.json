@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "22968556",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4565b242bb5ca62db96724d919fcec4e3d259f1886a37f7c3e9c86c919c4e560",
+ "abstract_chars": 1311,
+ "latency_s": 2.71,
+ "timestamp": "2026-11-13T23:16:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population underwent gastric cancer surgery with lymphadenectomy rather than pancreatic resection, and it evaluates octreotide prophylaxis rather than the diagnostic accuracy of drain fluid amylase for pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 745,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study population underwent gastric cancer surgery with lymphadenectomy rather than pancreatic resection, and it evaluates octreotide prophylaxis rather than the diagnostic accuracy of drain fluid amylase for pancreatic leak."
+}

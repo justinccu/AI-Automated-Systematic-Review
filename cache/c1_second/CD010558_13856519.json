@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "13856519",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7415ceb29db086f4c28307ecaf88cccd03edfd96e90d0c9b0dfbc4643cb31cb4",
+ "abstract_chars": 0,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:15:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract available and the title suggests a trial of imipramine in refractory (treatment-resistant) depression, so it cannot be ruled out without full-text review.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 341,
+  "completion": 43
+ },
+ "decision": "include",
+ "reason": "No abstract available and the title suggests a trial of imipramine in refractory (treatment-resistant) depression, so it cannot be ruled out without full-text review."
+}

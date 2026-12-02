@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "13294879",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6ca94b99a7da8bd53b16acaac4cff58e67fec2568e14fb20fc36e7bd08b21987",
+ "abstract_chars": 0,
+ "latency_s": 2.1,
+ "timestamp": "2026-11-13T22:57:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses diagnosis of pulmonary lesions, which clearly does not involve sentinel node assessment for groin lymph node metastasis in women with vulval cancer, failing the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 377,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record addresses diagnosis of pulmonary lesions, which clearly does not involve sentinel node assessment for groin lymph node metastasis in women with vulval cancer, failing the population and index test criteria."
+}

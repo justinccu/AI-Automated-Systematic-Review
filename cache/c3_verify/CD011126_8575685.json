@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "8575685",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c08892b07157a8005def1e21689577e7778de72288c7770df5134b84dc59228b",
+ "abstract_chars": 907,
+ "latency_s": 5.94,
+ "timestamp": "2026-11-13T23:07:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses endometrial thickness/echo patterns as predictors of pregnancy rates in luteal phase defect patients, not the diagnostic accuracy of 2D/3D saline infusion sonography against hysteroscopy for focal intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 863,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study assesses endometrial thickness/echo patterns as predictors of pregnancy rates in luteal phase defect patients, not the diagnostic accuracy of 2D/3D saline infusion sonography against hysteroscopy for focal intracavitary lesions."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012223",
+ "pmid": "2669435",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0e8fba4e114c7c7242b08e5d63cc67a86a4f3f677fd3235f62c8a0faafef5f9c",
+ "abstract_chars": 938,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:49:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares laser trabeculoplasty versus medication as primary therapy in newly detected open-angle glaucoma, not a cyclodestructive procedure for refractory glaucoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 432,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This trial compares laser trabeculoplasty versus medication as primary therapy in newly detected open-angle glaucoma, not a cyclodestructive procedure for refractory glaucoma."
+}

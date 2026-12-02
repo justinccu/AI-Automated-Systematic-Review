@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24237181",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d9913069ba5aebc28d78cbcfc5554b9bb64a1ac9bb9d13fdb8ed0f2eb9609788",
+ "abstract_chars": 1997,
+ "latency_s": 2.94,
+ "timestamp": "2026-11-13T23:06:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The population (prepubertal girls with precocious adrenarche) and index test (standard pelvic ultrasound, not 2D/3D saline infusion sonography with hysteroscopy reference) clearly do not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1191,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The population (prepubertal girls with precocious adrenarche) and index test (standard pelvic ultrasound, not 2D/3D saline infusion sonography with hysteroscopy reference) clearly do not meet the selection criteria."
+}

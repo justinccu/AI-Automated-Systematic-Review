@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "22968161",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8b7a9defc367d3f09b43f078f3dea174ba039fcae48b5a07db5e81251c4e4dfb",
+ "abstract_chars": 3011,
+ "latency_s": 3.46,
+ "timestamp": "2026-11-13T23:06:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or 2D+3D SIS against hysteroscopy for intracavitary lesions, instead examining oocyte cytoskeletal organization in obese IVF patients, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1393,
+  "completion": 84
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or 2D+3D SIS against hysteroscopy for intracavitary lesions, instead examining oocyte cytoskeletal organization in obese IVF patients, so it clearly fails the index test and target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "4002054",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "59d373a57f622a1fa2541e07ceea569208c0f9b5a28937372878b945c9782ba4",
+ "abstract_chars": 0,
+ "latency_s": 6.55,
+ "timestamp": "2026-11-13T23:00:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns differentiated thyroid carcinoma, not vulval cancer, so it clearly fails the population criterion of women with FIGO stage IB or higher vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 367,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record concerns differentiated thyroid carcinoma, not vulval cancer, so it clearly fails the population criterion of women with FIGO stage IB or higher vulval cancer."
+}

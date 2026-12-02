@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "21550019",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3e1ff3fc438c2c3b2a23a5f9f078cdbf6f508cc61cef09bef54ce0de55701c73",
+ "abstract_chars": 1744,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:48:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised cohort study of methylphenidate in children with ADHD that reports adverse events (dose titration until significant adverse events) and does not clearly violate the age, IQ, diagnosis, or co-intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 767,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised cohort study of methylphenidate in children with ADHD that reports adverse events (dose titration until significant adverse events) and does not clearly violate the age, IQ, diagnosis, or co-intervention criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "21221118",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "12f8734d53926c0eaa2dbd2b8871d6082d39087d73caf674e1cb3b319dc129e3",
+ "abstract_chars": 1713,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T23:09:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines risk factors for pressure ulceration in spinal cord injury patients and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study examines risk factors for pressure ulceration in spinal cord injury patients and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the index test criterion."
+}

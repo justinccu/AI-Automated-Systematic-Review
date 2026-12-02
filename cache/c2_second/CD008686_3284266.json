@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008686",
+ "pmid": "3284266",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c6e0194eb0a87a00c00cf7105b50e23abbb017e2f6130fec473d4f2d7248f95c",
+ "abstract_chars": 1483,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-30T02:32:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates opioid treatment methods for cancer pain rather than assessing diagnostic accuracy of red flags for spinal malignancy in patients with low-back pain.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 557,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates opioid treatment methods for cancer pain rather than assessing diagnostic accuracy of red flags for spinal malignancy in patients with low-back pain."
+}

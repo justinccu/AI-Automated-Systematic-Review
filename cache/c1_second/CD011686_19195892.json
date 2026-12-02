@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "19195892",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aa9c0fe8eb3b325ccdf12085c2c57a768a544a7774508e13672c602eeeb74c01",
+ "abstract_chars": 859,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:41:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a spinal osteochondroma causing dysphagia and sleep apnea, with no evaluation of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 429,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a spinal osteochondroma causing dysphagia and sleep apnea, with no evaluation of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma."
+}

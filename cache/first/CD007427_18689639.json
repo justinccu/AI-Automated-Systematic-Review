@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007427",
+ "pmid": "18689639",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "039b57b2fb2d90081e23573c65e925ff261b03a24583d5179fd4b249ce54c6b5",
+ "abstract_chars": 1325,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-30T02:25:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns feline leukemia virus epizootiology in pumas and does not evaluate physical tests for shoulder impingement or related lesions in humans.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 605,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This record concerns feline leukemia virus epizootiology in pumas and does not evaluate physical tests for shoulder impingement or related lesions in humans."
+}

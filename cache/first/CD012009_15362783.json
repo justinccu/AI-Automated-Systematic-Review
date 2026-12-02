@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "15362783",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "159c3ea89e021be6af378db0a3d4a7950e4e41233c68a0147298f5350c5c3e63",
+ "abstract_chars": 1532,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-13T22:38:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates risk factors for pancreatic fistula and octreotide prophylaxis, not the diagnostic accuracy of drain fluid amylase at 48 hours or more, so it does not meet the review's diagnostic test accuracy selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates risk factors for pancreatic fistula and octreotide prophylaxis, not the diagnostic accuracy of drain fluid amylase at 48 hours or more, so it does not meet the review's diagnostic test accuracy selection criteria."
+}

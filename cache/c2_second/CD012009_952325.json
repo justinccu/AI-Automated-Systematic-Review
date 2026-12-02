@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "952325",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8347ff11d86b12bd299739610b047e784b8c4c9395ceace60420a6e57103a507",
+ "abstract_chars": 466,
+ "latency_s": 3.25,
+ "timestamp": "2026-11-13T23:13:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates pancreatic ascites and peritoneal lavage, not the diagnostic accuracy of drain fluid amylase at 48 hours or more after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 397,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates pancreatic ascites and peritoneal lavage, not the diagnostic accuracy of drain fluid amylase at 48 hours or more after pancreatic resection."
+}

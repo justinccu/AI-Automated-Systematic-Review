@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009323",
+ "pmid": "22868357",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "affd1229e3d43665cb9e2b2f7c9decc6cf4c7604a3eb59ffbfc75260bfc0747c",
+ "abstract_chars": 1964,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:41:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares surgical outcomes of robot-assisted versus laparoscopic distal pancreatectomy and does not evaluate the diagnostic accuracy of laparoscopy as an add-on test to CT for assessing resectability in pancreatic/periampullary cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 686,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study compares surgical outcomes of robot-assisted versus laparoscopic distal pancreatectomy and does not evaluate the diagnostic accuracy of laparoscopy as an add-on test to CT for assessing resectability in pancreatic/periampullary cancer."
+}

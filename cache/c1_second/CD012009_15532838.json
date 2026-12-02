@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "15532838",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2c1de52dec7b61817ccbd3b5aae2b482ea54650e9ad3e110342fda159ffe9019",
+ "abstract_chars": 1759,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:42:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study does not evaluate the diagnostic accuracy of drain fluid amylase (it reports serum amylase and risk factors for fistula), so it clearly does not meet the review's test-accuracy selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study does not evaluate the diagnostic accuracy of drain fluid amylase (it reports serum amylase and risk factors for fistula), so it clearly does not meet the review's test-accuracy selection criteria."
+}

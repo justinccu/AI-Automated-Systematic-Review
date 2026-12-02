@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "14571810",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b5cd729b13640e62b335c6e8c6c8ce6e7aad300fa090600cbb51ed6bec3360bd",
+ "abstract_chars": 1373,
+ "latency_s": 2.9,
+ "timestamp": "2026-11-13T22:43:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses drain fluid amylase as the reference standard to define pancreatic leak rather than evaluating its diagnostic accuracy against an independent reference standard, and focuses on incidence and management rather than test accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 588,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study uses drain fluid amylase as the reference standard to define pancreatic leak rather than evaluating its diagnostic accuracy against an independent reference standard, and focuses on incidence and management rather than test accuracy."
+}

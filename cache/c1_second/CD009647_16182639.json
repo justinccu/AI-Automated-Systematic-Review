@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009647",
+ "pmid": "16182639",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "94dbe498cdafd00e7f1446eff9c9ac10da17baff0ea5c09d82524587c83313ba",
+ "abstract_chars": 1840,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:42:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This cross-sectional study of community-dwelling adults aged 20-90 estimates hypertonicity (plasma osmolality \u2265295 mOsm/kg, the review's dehydration reference standard) and examines bioelectrical impedance and blood chemistry measures, so it plausibly contains data on a reference standard and index tests in people aged \u226565 and cannot be ruled out at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 752,
+  "completion": 89
+ },
+ "decision": "include",
+ "reason": "This cross-sectional study of community-dwelling adults aged 20-90 estimates hypertonicity (plasma osmolality \u2265295 mOsm/kg, the review's dehydration reference standard) and examines bioelectrical impedance and blood chemistry measures, so it plausibly contains data on a reference standard and index tests in people aged \u226565 and cannot be ruled out at title/abstract stage."
+}

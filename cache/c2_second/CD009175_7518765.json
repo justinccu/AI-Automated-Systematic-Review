@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "7518765",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b7db6cab2e5d3f604870282894af675d7e0d72b252ebe05f3ed48fcf38cb66bd",
+ "abstract_chars": 1574,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:51:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment efficacy trial of cefetamet pivoxil that does not assess diagnostic accuracy of clinical symptoms and signs against serologically confirmed M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 752,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment efficacy trial of cefetamet pivoxil that does not assess diagnostic accuracy of clinical symptoms and signs against serologically confirmed M. pneumoniae."
+}

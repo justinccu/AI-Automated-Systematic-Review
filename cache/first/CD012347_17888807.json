@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012347",
+ "pmid": "17888807",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "23e0c82121c5acc5821f95c94814f9bc5305d7fece35ce9de89099e0f1699d16",
+ "abstract_chars": 1828,
+ "latency_s": 0.77,
+ "timestamp": "2026-11-30T02:35:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational prevalence survey, not a randomised controlled trial of psychological therapies, so it clearly fails the RCT and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 725,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is an observational prevalence survey, not a randomised controlled trial of psychological therapies, so it clearly fails the RCT and intervention criteria."
+}

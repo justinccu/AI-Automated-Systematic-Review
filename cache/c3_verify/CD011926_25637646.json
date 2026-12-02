@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25637646",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "972d21c6f3d873310aa3a7f7bb4b463cd2194248f035390626c30d10d1687a22",
+ "abstract_chars": 1088,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T23:14:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates viral PCR in neonates with seizures and white matter injury, not molecular assays for suspected bacterial or fungal sepsis against microbial cultures as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates viral PCR in neonates with seizures and white matter injury, not molecular assays for suspected bacterial or fungal sepsis against microbial cultures as the reference standard."
+}

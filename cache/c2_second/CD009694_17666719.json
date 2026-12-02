@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009694",
+ "pmid": "17666719",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "81ad0da4f875d942acafbb125afe758a3c711ac337e1aba13820ffecad48429c",
+ "abstract_chars": 1536,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-30T02:42:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report about EEG limitations, not a large case series or cohort study comparing CT angiography with clinical brain death diagnosis as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report about EEG limitations, not a large case series or cohort study comparing CT angiography with clinical brain death diagnosis as required by the selection criteria."
+}

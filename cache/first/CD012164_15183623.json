@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012164",
+ "pmid": "15183623",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "87cb437f621a186d7748aa8724c9e083bd2b402db0157c16f6e765c544d033f3",
+ "abstract_chars": 1592,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:35:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates superficial venous surgery (ablation) plus compression versus compression alone, not subfascial endoscopic perforator surgery (SEPS), so it does not meet the criterion of examining SEPS.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates superficial venous surgery (ablation) plus compression versus compression alone, not subfascial endoscopic perforator surgery (SEPS), so it does not meet the criterion of examining SEPS."
+}

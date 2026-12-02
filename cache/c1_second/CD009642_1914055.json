@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "1914055",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ac4d97e5fd896738d261e7134a4ab817360c65e68e2056e06c36078b07d6c40",
+ "abstract_chars": 1721,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:42:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares epidural nalbuphine dosing and local anaesthetics for anaesthesia, not a continuous perioperative IV lidocaine infusion started before incision, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 699,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study compares epidural nalbuphine dosing and local anaesthetics for anaesthesia, not a continuous perioperative IV lidocaine infusion started before incision, so it does not meet the intervention criterion."
+}

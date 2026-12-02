@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "952325",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8347ff11d86b12bd299739610b047e784b8c4c9395ceace60420a6e57103a507",
+ "abstract_chars": 466,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:38:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns pancreatic ascites and peritoneal lavage, not the diagnostic accuracy of drain fluid amylase after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 362,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This record concerns pancreatic ascites and peritoneal lavage, not the diagnostic accuracy of drain fluid amylase after pancreatic resection."
+}

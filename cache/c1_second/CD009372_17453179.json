@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009372",
+ "pmid": "17453179",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "83f90f5d0d045d67fdb2da376c18f8bf20996dee0ecf1333ef6268116acc5ac4",
+ "abstract_chars": 1452,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:41:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares CTA with color Doppler sonography rather than intra-arterial digital subtraction angiography, and it addresses vertebral artery pathologies rather than intracranial vascular malformations after intracerebral haemorrhage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study compares CTA with color Doppler sonography rather than intra-arterial digital subtraction angiography, and it addresses vertebral artery pathologies rather than intracranial vascular malformations after intracerebral haemorrhage."
+}

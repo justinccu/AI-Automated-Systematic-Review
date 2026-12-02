@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012521",
+ "pmid": "26874081",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "997df3fb9fc1d2aed54ad2c5a0601d20d397910ea92fc01518438a6c5623fd8a",
+ "abstract_chars": 1957,
+ "latency_s": 3.38,
+ "timestamp": "2026-11-30T03:06:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational social network analysis of HIV risk behaviors among primarily men, not an interventional study (RCT or NRS) using social networking sites to promote contraception in women of reproductive age.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is an observational social network analysis of HIV risk behaviors among primarily men, not an interventional study (RCT or NRS) using social networking sites to promote contraception in women of reproductive age."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "22497944",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "053be5eb7383197e3ac56cd19a22c4a356c343fa7c5c69d772180cbee288c8eb",
+ "abstract_chars": 1304,
+ "latency_s": 2.83,
+ "timestamp": "2026-11-13T23:16:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study examines drain amylase on POD 3 (\u226548 hours) in relation to pancreatic fistula after pancreaticoduodenectomy, so it plausibly meets the index test and timing criteria and cannot be excluded at title/abstract stage.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 721,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The study examines drain amylase on POD 3 (\u226548 hours) in relation to pancreatic fistula after pancreaticoduodenectomy, so it plausibly meets the index test and timing criteria and cannot be excluded at title/abstract stage."
+}

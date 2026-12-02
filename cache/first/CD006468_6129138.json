@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006468",
+ "pmid": "6129138",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "455cd82867475b33981384d4433c0dadf1c229f9cd5e9103111f629851e072bc",
+ "abstract_chars": 1424,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-30T02:24:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not a randomized controlled trial of anticoagulation for thromboprophylaxis in cancer patients with central venous catheters; it is a surgical complications study with only incidental mention of heparin/marcoumar prophylaxis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 533,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is not a randomized controlled trial of anticoagulation for thromboprophylaxis in cancer patients with central venous catheters; it is a surgical complications study with only incidental mention of heparin/marcoumar prophylaxis."
+}

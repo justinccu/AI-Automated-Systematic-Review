@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005253",
+ "pmid": "1098826",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "884ee2ce8f7bfa269a1e473e0ca0727b319b0d082fb98f54d502b05916d5e220",
+ "abstract_chars": 1576,
+ "latency_s": 3.31,
+ "timestamp": "2026-11-30T02:25:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of thyrocalcitonin (calcitonin) in thyroid cancer and skeletal disorders, not a randomised trial of iodine supplementation in preterm infants.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 564,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a review of thyrocalcitonin (calcitonin) in thyroid cancer and skeletal disorders, not a randomised trial of iodine supplementation in preterm infants."
+}

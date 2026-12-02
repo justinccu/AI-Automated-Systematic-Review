@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "1259581",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "09983007e83a11964fc75cb824500caa47254c12c09bdd486fb0d370c5d183d0",
+ "abstract_chars": 1202,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T22:42:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ascitic fluid amylase for diagnosing pancreatic ascites (from leaking pseudocysts in chronic pancreatitis), not drain fluid amylase for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 555,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ascitic fluid amylase for diagnosing pancreatic ascites (from leaking pseudocysts in chronic pancreatitis), not drain fluid amylase for diagnosing pancreatic leak after pancreatic resection."
+}

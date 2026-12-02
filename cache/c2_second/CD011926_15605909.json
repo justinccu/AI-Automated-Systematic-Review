@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "15605909",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1be490e32826ad368493839dc9c79bade120860511ac746d315e58b18255aaba",
+ "abstract_chars": 944,
+ "latency_s": 2.23,
+ "timestamp": "2026-11-13T23:07:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a genetic case report about X chromosome duplication in a 2-year-old, not a study of molecular assays for diagnosing sepsis in neonates against microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 513,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a genetic case report about X chromosome duplication in a 2-year-old, not a study of molecular assays for diagnosing sepsis in neonates against microbial cultures."
+}

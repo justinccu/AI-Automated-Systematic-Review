@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009263",
+ "pmid": "19188874",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2930b6fb8c729d54f128504f6d3e0c03144cad4b3650adfd53e05d74f96c3548",
+ "abstract_chars": 2072,
+ "latency_s": 3.36,
+ "timestamp": "2026-11-30T02:38:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates electromagnetic-guided placement of postpyloric enteral tubes in critically ill children, which does not involve 123I-MIBG scintigraphy or 18F-FDG-PET imaging for diagnosing neuroblastoma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1053,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates electromagnetic-guided placement of postpyloric enteral tubes in critically ill children, which does not involve 123I-MIBG scintigraphy or 18F-FDG-PET imaging for diagnosing neuroblastoma."
+}

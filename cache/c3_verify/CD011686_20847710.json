@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "20847710",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "899cc6f6e4de3e434bb1e9ba8c83883baaaa3fd0f63f9711e80be54baf25c325",
+ "abstract_chars": 0,
+ "latency_s": 2.14,
+ "timestamp": "2026-11-13T23:09:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a symptom rating scale for cervical spine dysfunction rather than evaluating the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 350,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a symptom rating scale for cervical spine dysfunction rather than evaluating the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

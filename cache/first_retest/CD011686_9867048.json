@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011686",
+ "pmid": "9867048",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "94da1bc18f617f7c7b49bcd7f0417ebc900ead6f04db65bfd57a2a7a54376595",
+ "abstract_chars": 1534,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:38:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates agreement between EMTs and emergency physicians applying a local out-of-hospital clearance protocol, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and it is not a pediatric-specific accuracy study.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 585,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates agreement between EMTs and emergency physicians applying a local out-of-hospital clearance protocol, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and it is not a pediatric-specific accuracy study."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "6160076",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "75372ad622f9eb877bbab0e999177eb57ba706ed2480c6ff5907043a9e0e4b74",
+ "abstract_chars": 1386,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-13T23:12:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serum amylase isoenzymes for diagnosing pancreatic pseudocysts, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 681,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serum amylase isoenzymes for diagnosing pancreatic pseudocysts, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

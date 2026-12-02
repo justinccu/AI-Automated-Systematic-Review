@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008018",
+ "pmid": "27003301",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "99b817c776a81f8baa3663a9e1406693f194ab6ac3429ccd96b89c7f2be83dc6",
+ "abstract_chars": 2010,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:25:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT examines acute sex steroid suppression effects on adipose fatty acid storage, not GnRH analogue prevention of chemotherapy-induced ovarian failure, so it clearly does not meet the review's population/intervention/outcome criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This RCT examines acute sex steroid suppression effects on adipose fatty acid storage, not GnRH analogue prevention of chemotherapy-induced ovarian failure, so it clearly does not meet the review's population/intervention/outcome criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "7500403",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5a322af7f85844c76be49bddf16659c4641151e8e67fb8901f7363795b4d655a",
+ "abstract_chars": 944,
+ "latency_s": 2.3,
+ "timestamp": "2026-11-13T23:06:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates thoracolumbar spine fractures rather than cervical spine injury and does not assess the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 473,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates thoracolumbar spine fractures rather than cervical spine injury and does not assess the NEXUS criteria or Canadian C-spine Rule."
+}

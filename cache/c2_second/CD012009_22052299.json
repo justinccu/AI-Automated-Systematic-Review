@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "22052299",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "37328f1178e06b5ff9d299a41a9c9874d382b8ac2e296666ce0ae6e3d582141f",
+ "abstract_chars": 1766,
+ "latency_s": 3.34,
+ "timestamp": "2026-11-13T23:11:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates intraperitoneal metabolites and trypsinogen activation peptide (TAP) via microdialysis, not amylase in drain fluid, so the index test does not match the review criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates intraperitoneal metabolites and trypsinogen activation peptide (TAP) via microdialysis, not amylase in drain fluid, so the index test does not match the review criterion."
+}

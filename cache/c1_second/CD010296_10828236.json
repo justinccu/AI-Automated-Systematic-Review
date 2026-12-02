@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010296",
+ "pmid": "10828236",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "de82949fa104976bf6a47e108bb2941fe1bd202a62bc55a048f07d3ce0717cc4",
+ "abstract_chars": 1610,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-13T22:40:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cross-sectional diagnostic study comparing colour duplex ultrasound with CT scan for endoleak detection in patients after endoluminal AAA repair, matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 637,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "This is a cross-sectional diagnostic study comparing colour duplex ultrasound with CT scan for endoleak detection in patients after endoluminal AAA repair, matching the review's selection criteria."
+}

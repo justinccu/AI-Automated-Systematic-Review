@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "6513637",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e4f5308c57bc2cb8111c25ba5af7144c29f3719fc1f8d225d47b785e82f429a4",
+ "abstract_chars": 0,
+ "latency_s": 2.96,
+ "timestamp": "2026-11-13T22:48:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a serologic diagnostic study of typhoid fever and, with no abstract available, it cannot be ruled out as a diagnostic accuracy study of a rapid test in an endemic population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 369,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The title indicates a serologic diagnostic study of typhoid fever and, with no abstract available, it cannot be ruled out as a diagnostic accuracy study of a rapid test in an endemic population."
+}

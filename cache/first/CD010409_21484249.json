@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "21484249",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c88707f412190d11cd45ea28db32290b1edd32e18d2f4c34a3e912b7332d1eeb",
+ "abstract_chars": 1247,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:36:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a phase II chemotherapy trial in metastatic pancreatic cancer and does not evaluate sentinel node assessment or groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 587,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This record is a phase II chemotherapy trial in metastatic pancreatic cancer and does not evaluate sentinel node assessment or groin lymph node metastasis in vulval cancer."
+}

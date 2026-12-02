@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "21889362",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d323c9a0d546bf1767bf3301398539c47ee7849f87748bf726a5a1a6b9b7f03a",
+ "abstract_chars": 1557,
+ "latency_s": 3.66,
+ "timestamp": "2026-11-13T23:09:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines muscle activity patterns in adult neck pain patients using electromyography and does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study examines muscle activity patterns in adult neck pain patients using electromyography and does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

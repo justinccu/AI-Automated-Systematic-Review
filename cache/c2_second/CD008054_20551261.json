@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008054",
+ "pmid": "20551261",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a08ccb4f7f10d0b426aa0dc866fb522453c9085dc542211d37586640d820cf68",
+ "abstract_chars": 1353,
+ "latency_s": 3.96,
+ "timestamp": "2026-11-30T02:30:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates HPV testing (likely HC2) in women with ASC-US or LSIL with histologic verification via biopsy, meeting the secondary objective criterion for HC2 accuracy studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 877,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "The study evaluates HPV testing (likely HC2) in women with ASC-US or LSIL with histologic verification via biopsy, meeting the secondary objective criterion for HC2 accuracy studies."
+}

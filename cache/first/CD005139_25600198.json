@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "25600198",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1ceb3ef6a3f58c9eb0c71594d08aa8c4faeb73f04e5ef9880fdabc0a2a7ca866",
+ "abstract_chars": 1989,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:24:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cohort study within the CATT randomized trial of ranibizumab versus bevacizumab in neovascular AMD with 2-year follow-up, so it may contain relevant comparative data and cannot be clearly excluded at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1006,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a cohort study within the CATT randomized trial of ranibizumab versus bevacizumab in neovascular AMD with 2-year follow-up, so it may contain relevant comparative data and cannot be clearly excluded at title/abstract stage."
+}

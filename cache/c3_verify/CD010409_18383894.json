@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "18383894",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8d0b40717ed0a84bb8855bd8a733584ebf29e609f72eee8587543b3241110ba1",
+ "abstract_chars": 837,
+ "latency_s": 39.98,
+ "timestamp": "2026-11-13T22:59:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares postoperative morbidity between sentinel node dissection and complete lymphadenectomy and reports no diagnostic accuracy data (no two-by-two table comparing sentinel node histology against complete IFL histology), so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study compares postoperative morbidity between sentinel node dissection and complete lymphadenectomy and reports no diagnostic accuracy data (no two-by-two table comparing sentinel node histology against complete IFL histology), so it clearly fails the selection criteria."
+}

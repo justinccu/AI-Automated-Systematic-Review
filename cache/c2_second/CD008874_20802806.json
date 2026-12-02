@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "20802806",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8d93c1995cbd0be0cf053d1f79e8e9003ad4fc350dd3798c5cba7f78bfedddc6",
+ "abstract_chars": 1574,
+ "latency_s": 6.26,
+ "timestamp": "2026-11-30T02:35:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines Mallampati score as a predictor of OSA and desaturation during anesthesia induction, not as a diagnostic test for difficult airway management (difficult mask ventilation, laryngoscopy, intubation, or failed intubation) against the required reference standards.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "This study examines Mallampati score as a predictor of OSA and desaturation during anesthesia induction, not as a diagnostic test for difficult airway management (difficult mask ventilation, laryngoscopy, intubation, or failed intubation) against the required reference standards."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009020",
+ "pmid": "18162412",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ab66ed15c66a2927b179a73b827cc49bf85f0e705a7f4d304a8651ace5e14c6b",
+ "abstract_chars": 1873,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:41:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study measures acromiohumeral distance agreement between radiography, MRI, and CT and does not assess the diagnostic accuracy of MRI, MRA, or US against arthroscopy/open surgery for rotator cuff tears.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study measures acromiohumeral distance agreement between radiography, MRI, and CT and does not assess the diagnostic accuracy of MRI, MRA, or US against arthroscopy/open surgery for rotator cuff tears."
+}

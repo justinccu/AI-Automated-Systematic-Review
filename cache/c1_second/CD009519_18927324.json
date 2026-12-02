@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "18927324",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ca197b9819437c277fc7893ffdea2f4f403a9824f21eaa96b60907b9654f7c04",
+ "abstract_chars": 2131,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:42:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates reproducibility of H215O PET tumor perfusion measurements, not the diagnostic accuracy of integrated PET-CT for mediastinal N2 staging with pathology as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 717,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates reproducibility of H215O PET tumor perfusion measurements, not the diagnostic accuracy of integrated PET-CT for mediastinal N2 staging with pathology as reference standard."
+}

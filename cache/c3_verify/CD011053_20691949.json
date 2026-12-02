@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "20691949",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4a51331a1b36a02a98a84619a43804adf5d85507468ac5f1cf6db2ff1ba369b5",
+ "abstract_chars": 643,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-13T23:02:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes cerebral venous sinus thrombosis in a child and does not involve pregnant patients suspected of pulmonary embolism or any of the index imaging tests (CTPA, lung scintigraphy, MRA), so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 490,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The record describes cerebral venous sinus thrombosis in a child and does not involve pregnant patients suspected of pulmonary embolism or any of the index imaging tests (CTPA, lung scintigraphy, MRA), so it clearly fails the selection criteria."
+}

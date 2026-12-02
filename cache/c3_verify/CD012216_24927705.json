@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24927705",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "167336c47b30d7a94433b519df24a0b69524c07e79a26d8729b698ccbdc31243",
+ "abstract_chars": 1303,
+ "latency_s": 8.88,
+ "timestamp": "2026-11-13T23:19:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a patient with established dementia (not a prospectively defined MCI cohort) and provides no diagnostic test accuracy data on progression from MCI to dementia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 742,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a patient with established dementia (not a prospectively defined MCI cohort) and provides no diagnostic test accuracy data on progression from MCI to dementia, so it clearly fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010276",
+ "pmid": "2746863",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "037595d78b0b523919286b1987533604719d1fb092bdde55872de241eff08373",
+ "abstract_chars": 665,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:44:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates immunohistochemical localization of laminin as a marker of histological grade in known oral cancer specimens, not the diagnostic accuracy of vital staining, cytology, light-based detection, spectroscopy, or blood/saliva biomarkers as an adjunct to conventional oral examination.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 422,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates immunohistochemical localization of laminin as a marker of histological grade in known oral cancer specimens, not the diagnostic accuracy of vital staining, cytology, light-based detection, spectroscopy, or blood/saliva biomarkers as an adjunct to conventional oral examination."
+}

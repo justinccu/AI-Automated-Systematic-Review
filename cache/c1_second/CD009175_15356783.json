@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "15356783",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "89ce1eb3542fc48a842ec13bc507fbfa93720f1630085a220c08f7810a191577",
+ "abstract_chars": 1342,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:39:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study of hospitalized school-age children with CAP reports Mycoplasma pneumoniae diagnosed in 35% of cases, and the abstract does not rule out that clinical symptoms/signs data sufficient for 2x2 tables were collected.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This prospective study of hospitalized school-age children with CAP reports Mycoplasma pneumoniae diagnosed in 35% of cases, and the abstract does not rule out that clinical symptoms/signs data sufficient for 2x2 tables were collected."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "20003260",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "420b4391a2b1bd3dad616a8ce30a29f04d39177bfbbf615f4b8c916c2f11a9aa",
+ "abstract_chars": 2492,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:48:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised open-label study of methylphenidate (switching from oral ER-MPH to transdermal MPH) in children aged 6-12 with ADHD that reports adverse events, meeting the review's design, population, and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 934,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised open-label study of methylphenidate (switching from oral ER-MPH to transdermal MPH) in children aged 6-12 with ADHD that reports adverse events, meeting the review's design, population, and intervention criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012223",
+ "pmid": "8963853",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "efd989c6ae9424b6d82cb3806d0cb9b0b8bbd197a7d12b0d71041a87ed6732bd",
+ "abstract_chars": 917,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:35:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates brimonidine for IOP spikes after argon laser trabeculoplasty, not a cyclodestructive procedure versus another glaucoma treatment in refractory glaucoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 502,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates brimonidine for IOP spikes after argon laser trabeculoplasty, not a cyclodestructive procedure versus another glaucoma treatment in refractory glaucoma."
+}

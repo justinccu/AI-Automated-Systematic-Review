@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "26130622",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "aed892823f654c598f74014e78a320ff3f1d3fa1b385ed508f5eac626d7cd357",
+ "abstract_chars": 1113,
+ "latency_s": 8.99,
+ "timestamp": "2026-11-13T23:15:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This cross-sectional study evaluates a molecular assay (urine nested PCR) in neonates with suspected sepsis using blood culture as the reference standard, meeting the review's criteria for design, participants, index test, and reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "This cross-sectional study evaluates a molecular assay (urine nested PCR) in neonates with suspected sepsis using blood culture as the reference standard, meeting the review's criteria for design, participants, index test, and reference standard."
+}

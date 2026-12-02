@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008587",
+ "pmid": "19127262",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "768a558030245bdf93aef1096a56f7ea43c139bc952cbf6cc0974902b90c5ff4",
+ "abstract_chars": 1403,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:39:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study appears to compare HPV (HC2) and liquid-based cytology accuracy for detecting CIN2+ with histological verification in a screening population, plausibly meeting the comparative test accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 659,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The study appears to compare HPV (HC2) and liquid-based cytology accuracy for detecting CIN2+ with histological verification in a screening population, plausibly meeting the comparative test accuracy criteria."
+}

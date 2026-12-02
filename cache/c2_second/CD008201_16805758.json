@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008201",
+ "pmid": "16805758",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dd320dc00ac3e340dbfe4d8b74caad0f780f85d3c327b1a5845a231c0375075e",
+ "abstract_chars": 1188,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-30T02:31:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review about statin therapy for acute coronary syndrome, not an RCT of a system-wide intervention to increase thromboprophylaxis implementation in hospitalized patients at risk for VTE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review about statin therapy for acute coronary syndrome, not an RCT of a system-wide intervention to increase thromboprophylaxis implementation in hospitalized patients at risk for VTE."
+}

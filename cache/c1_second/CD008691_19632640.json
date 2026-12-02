@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "19632640",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dbb64182201d248313594cf00dd7bbf09752d9c96f2ca0bb655fe3e2e12cebac",
+ "abstract_chars": 0,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:39:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns inclusion/exclusion criteria for cardiac resynchronization therapy, not a diagnostic accuracy study comparing cardiac testing with coronary angiography in potential kidney transplant recipients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 244,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The title concerns inclusion/exclusion criteria for cardiac resynchronization therapy, not a diagnostic accuracy study comparing cardiac testing with coronary angiography in potential kidney transplant recipients."
+}

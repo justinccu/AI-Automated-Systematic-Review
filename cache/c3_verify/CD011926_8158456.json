@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "8158456",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c096c9ac15a026d532e7f07d9a6e0b13bd36329115042d55d73ab09b3264bedd",
+ "abstract_chars": 1082,
+ "latency_s": 14.48,
+ "timestamp": "2026-11-13T23:15:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is SIDS autopsy cases rather than neonates with suspected sepsis, and the index test targets respiratory viruses rather than bacterial or fungal sepsis confirmed by microbial culture.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study population is SIDS autopsy cases rather than neonates with suspected sepsis, and the index test targets respiratory viruses rather than bacterial or fungal sepsis confirmed by microbial culture."
+}

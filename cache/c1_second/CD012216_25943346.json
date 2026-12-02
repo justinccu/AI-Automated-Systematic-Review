@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "25943346",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4c02d6a3a96aed7461d29f24a5204ad1ee00d408b05cd7e8907489b3be4e5b0e",
+ "abstract_chars": 2328,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-13T22:42:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes MCI patients scanned with 18F-florbetapir PET, and the abstract does not report follow-up clinical outcomes or a reference standard, so it cannot be clearly ruled out at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 914,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The study includes MCI patients scanned with 18F-florbetapir PET, and the abstract does not report follow-up clinical outcomes or a reference standard, so it cannot be clearly ruled out at title/abstract stage."
+}

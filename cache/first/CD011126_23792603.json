@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "23792603",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7709cd9060961f3e448d4e6779be52ef46a0e54d64417ed44a3263c58ccb24de",
+ "abstract_chars": 2012,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:37:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns rectal dosimetry in 3D-planned brachytherapy for cervical cancer and does not evaluate 3D or 2D saline infusion sonography against hysteroscopy for intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 997,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study concerns rectal dosimetry in 3D-planned brachytherapy for cervical cancer and does not evaluate 3D or 2D saline infusion sonography against hysteroscopy for intracavitary lesions."
+}

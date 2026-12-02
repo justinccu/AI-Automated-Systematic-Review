@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "25450587",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6118c4939a3aa09104a9436dc731a9d2b8989502a96e1f3cab37c67fb462099b",
+ "abstract_chars": 1601,
+ "latency_s": 2.49,
+ "timestamp": "2026-11-13T23:03:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses preeclampsia pathophysiology and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 672,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record addresses preeclampsia pathophysiology and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "7787126",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "52c97d206cc59be1d43293a3aad3b4ff9827a1102aa9c78b7d106dfb091a32f6",
+ "abstract_chars": 0,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:41:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a placental venous lake case report, not a study of imaging test accuracy for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 239,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a placental venous lake case report, not a study of imaging test accuracy for pulmonary embolism in pregnancy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010038",
+ "pmid": "12690066",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "29b3e278d454b513fcfaed2365152babdcca94e50271aca4e0d03fa035d54dbb",
+ "abstract_chars": 1439,
+ "latency_s": 4.55,
+ "timestamp": "2026-11-30T02:46:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a non-randomised programme evaluation of a school-based vaccination delivery programme for preadolescents, not an RCT of a face-to-face educational intervention delivered to parents about early childhood vaccination.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 623,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a non-randomised programme evaluation of a school-based vaccination delivery programme for preadolescents, not an RCT of a face-to-face educational intervention delivered to parents about early childhood vaccination."
+}

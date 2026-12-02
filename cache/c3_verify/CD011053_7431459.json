@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "7431459",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "420ec8237f950438e154dbfbe86ccc0962a33dde7286166d10aad41fb2d48f7b",
+ "abstract_chars": 358,
+ "latency_s": 2.14,
+ "timestamp": "2026-11-13T23:03:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients, failing the index test and diagnostic accuracy criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 426,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients, failing the index test and diagnostic accuracy criteria."
+}

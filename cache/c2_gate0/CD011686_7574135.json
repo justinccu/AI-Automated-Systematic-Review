@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011686",
+ "pmid": "7574135",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aae3d341876c4654f198d1a95cbe590e6b38fa612bc39a4881701f88911c9048",
+ "abstract_chars": 982,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-30T01:55:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report discussing diagnosis and management of one infant's cervical spine injury, not a study evaluating the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 450,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report discussing diagnosis and management of one infant's cervical spine injury, not a study evaluating the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard."
+}

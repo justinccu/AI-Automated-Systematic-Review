@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "188025",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "86ca6e1a107253074ab001b3d262ac05798ac8ef06d49b9577aed14d093c9820",
+ "abstract_chars": 1096,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:42:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns amylase-rich pleural effusions in chronic pancreatitis and pseudocysts, not amylase in drain fluid after pancreatic resection, so it does not evaluate the review's target test or population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 540,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study concerns amylase-rich pleural effusions in chronic pancreatitis and pseudocysts, not amylase in drain fluid after pancreatic resection, so it does not evaluate the review's target test or population."
+}

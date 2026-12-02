@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "8835189",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "264e5eafbb794f7f3471cc28e1e9cc952e2f29f7426574bfba9c9436a67e3c09",
+ "abstract_chars": 1209,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:32:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational study of newborns exposed prenatally to cocaine, not an RCT of antidepressants in adults with insomnia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 482,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is an observational study of newborns exposed prenatally to cocaine, not an RCT of antidepressants in adults with insomnia."
+}

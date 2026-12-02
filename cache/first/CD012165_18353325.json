@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012165",
+ "pmid": "18353325",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e4edec1e82e78d89803df48cafa17682c3e8a98708a59d068b8ae7cb4b13ffc8",
+ "abstract_chars": 1381,
+ "latency_s": 0.75,
+ "timestamp": "2026-11-30T02:34:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case-control pathogenesis study comparing cyclin B1/Plk1 expression in eutopic vs ectopic endometria, not a diagnostic accuracy study reporting sensitivity/specificity of an endometrial biomarker against surgical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a case-control pathogenesis study comparing cyclin B1/Plk1 expression in eutopic vs ectopic endometria, not a diagnostic accuracy study reporting sensitivity/specificity of an endometrial biomarker against surgical reference standard."
+}

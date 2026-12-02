@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011134",
+ "pmid": "2824273",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6b00cc6fb4860f0113701329fb406ad12c71ec4b117d45bf604c282de32cc518",
+ "abstract_chars": 1437,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:32:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a nude mouse xenograft chemosensitivity study, not a diagnostic test accuracy study of blood CEA for detecting colorectal cancer recurrence in patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 534,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a nude mouse xenograft chemosensitivity study, not a diagnostic test accuracy study of blood CEA for detecting colorectal cancer recurrence in patients."
+}

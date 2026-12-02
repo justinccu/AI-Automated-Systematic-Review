@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012083",
+ "pmid": "22209831",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3bf49f0f53424781112f7bc2ea65bdbfecca726be9626fec1a17261362bd3822",
+ "abstract_chars": 1501,
+ "latency_s": 6.98,
+ "timestamp": "2026-11-30T03:03:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates the diagnostic accuracy of ultrasound for confirming gastric tube placement using X-ray as the reference standard, directly meeting the inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 620,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates the diagnostic accuracy of ultrasound for confirming gastric tube placement using X-ray as the reference standard, directly meeting the inclusion criteria."
+}

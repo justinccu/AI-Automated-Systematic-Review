@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "11211366",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bcc370b0270d2dae549697e10b1281cb9772b7cac4a1703780330284aa3e8138",
+ "abstract_chars": 1358,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:34:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind, placebo-controlled methylphenidate titration trial in children with ADHD, and the abstract reports dose-related adverse events, so it plausibly contains methylphenidate-group data relevant to the review's adverse-event assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 698,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a double-blind, placebo-controlled methylphenidate titration trial in children with ADHD, and the abstract reports dose-related adverse events, so it plausibly contains methylphenidate-group data relevant to the review's adverse-event assessment."
+}

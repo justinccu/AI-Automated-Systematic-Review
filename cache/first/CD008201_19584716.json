@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008201",
+ "pmid": "19584716",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c1d610140275120dd5cc990f176778198be0c29df801739e8d0ad8129bb04d1f",
+ "abstract_chars": 1661,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:26:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective controlled trial of a pharmacy-driven alert system aimed at increasing thromboprophylaxis in hospitalized adult medical inpatients, which plausibly meets the RCT/quasi-random allocation and intervention criteria and cannot be ruled out from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This is a prospective controlled trial of a pharmacy-driven alert system aimed at increasing thromboprophylaxis in hospitalized adult medical inpatients, which plausibly meets the RCT/quasi-random allocation and intervention criteria and cannot be ruled out from the title/abstract."
+}

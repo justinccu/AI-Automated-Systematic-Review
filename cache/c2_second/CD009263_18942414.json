@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009263",
+ "pmid": "18942414",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f14fcd497d7d5e60920ac1eef1cddc3b930f483db797da7a12089b4a91423426",
+ "abstract_chars": 407,
+ "latency_s": 13.39,
+ "timestamp": "2026-11-30T02:38:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record discusses 123I-MIBG scintigraphy for primary diagnosis of neuroblastoma, which aligns with the review's primary objective to determine its diagnostic accuracy, and the abstract does not provide enough information to exclude it.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 705,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The record discusses 123I-MIBG scintigraphy for primary diagnosis of neuroblastoma, which aligns with the review's primary objective to determine its diagnostic accuracy, and the abstract does not provide enough information to exclude it."
+}

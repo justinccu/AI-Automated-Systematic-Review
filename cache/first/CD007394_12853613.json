@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007394",
+ "pmid": "12853613",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b7e0083e186af01cace6ce9c205ad1529756945fa69fef8c23e960e0225ec4ff",
+ "abstract_chars": 1447,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:24:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic molecular biology study of histone deacetylases in fungi, not a diagnostic accuracy study of galactomannan detection for invasive aspergillosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 555,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a basic molecular biology study of histone deacetylases in fungi, not a diagnostic accuracy study of galactomannan detection for invasive aspergillosis."
+}

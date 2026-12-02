@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "10992718",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "954a8cbf24e601ed2c15d4034de11abd843db1a78ab873a9675eb355cf1af58c",
+ "abstract_chars": 1317,
+ "latency_s": 2.95,
+ "timestamp": "2026-11-13T22:44:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a retrospective laboratory surveillance of Salmonella blood culture and antibiotic sensitivity patterns and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study is a retrospective laboratory surveillance of Salmonella blood culture and antibiotic sensitivity patterns and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, so it clearly fails the selection criteria."
+}

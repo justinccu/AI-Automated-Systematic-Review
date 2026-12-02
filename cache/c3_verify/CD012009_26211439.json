@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "26211439",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "51a91ef49af7ad97b17e689daa72a99ad96a5adce03c2b87e285a558e5a08d83",
+ "abstract_chars": 1694,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-13T23:17:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This systematic review evaluates drain fluid amylase (including Day 3, i.e., \u226548 hours) for diagnosing pancreatic fistula after pancreatic surgery, so it plausibly meets the criteria and cannot be clearly excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 790,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This systematic review evaluates drain fluid amylase (including Day 3, i.e., \u226548 hours) for diagnosing pancreatic fistula after pancreatic surgery, so it plausibly meets the criteria and cannot be clearly excluded at title/abstract screening."
+}

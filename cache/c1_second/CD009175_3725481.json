@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "3725481",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e5cfab8493eee8fd2ae84d73fa851ee03a0e061327b2b2bf2bc42468dba0634",
+ "abstract_chars": 872,
+ "latency_s": 1.64,
+ "timestamp": "2026-11-13T22:40:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Weber-Christian syndrome, not a study prospectively and consecutively recruiting children with community-acquired pneumonia that reports clinical symptoms/signs with 2x2 data for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 453,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Weber-Christian syndrome, not a study prospectively and consecutively recruiting children with community-acquired pneumonia that reports clinical symptoms/signs with 2x2 data for M. pneumoniae diagnosis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "23048050",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "39a356b60a2d73303412a5387b0da4312dc3c88cd60e167f9ee1a520b2fd724b",
+ "abstract_chars": 1668,
+ "latency_s": 2.14,
+ "timestamp": "2026-11-13T22:55:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates transcatheter aortic valve implantation for failing bioprosthetic aortic valves, not ultrasound-based endoleak detection after EVAR, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 777,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates transcatheter aortic valve implantation for failing bioprosthetic aortic valves, not ultrasound-based endoleak detection after EVAR, so it clearly fails the population and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "23553344",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be106d92effbb8eb85d5e245d74727a04a5529b13739f0fbf23aa4c1dfbab744",
+ "abstract_chars": 1914,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:42:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional study of cognitively normal adults examining risk factors for amyloid deposition, not a cohort with MCI at baseline followed for progression to dementia, so it does not meet the review's population or DTA design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional study of cognitively normal adults examining risk factors for amyloid deposition, not a cohort with MCI at baseline followed for progression to dementia, so it does not meet the review's population or DTA design criteria."
+}

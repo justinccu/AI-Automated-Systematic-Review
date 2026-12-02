@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "6099589",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "94e9b726ebc14cd4002503e76014df4a47c2839c8a469a1bd139cfe8d0bae1d8",
+ "abstract_chars": 678,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:34:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The methylphenidate arm of this RCT provides a methylphenidate group in children with attention deficit disorder/hyperkinesis, which is eligible as a non-randomised data source per the criteria, and the abstract does not indicate exclusion (e.g., no co-intervention with another ADHD drug, age/intellectual capacity not contradicted).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 527,
+  "completion": 81
+ },
+ "decision": "include",
+ "reason": "The methylphenidate arm of this RCT provides a methylphenidate group in children with attention deficit disorder/hyperkinesis, which is eligible as a non-randomised data source per the criteria, and the abstract does not indicate exclusion (e.g., no co-intervention with another ADHD drug, age/intellectual capacity not contradicted)."
+}

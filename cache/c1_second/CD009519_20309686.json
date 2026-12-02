@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "20309686",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1365011738f35ebc8457b30a7aef43b9b345d2bb3e8ea097ea165bb696b0b414",
+ "abstract_chars": 1591,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:42:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares FLT versus FDG PET/CT for tumor proliferation and staging, not the diagnostic accuracy of integrated FDG PET-CT for N2 disease with pathology as reference standard and patients as unit of analysis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 671,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study compares FLT versus FDG PET/CT for tumor proliferation and staging, not the diagnostic accuracy of integrated FDG PET-CT for N2 disease with pathology as reference standard and patients as unit of analysis."
+}

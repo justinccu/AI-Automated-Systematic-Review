@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008170",
+ "pmid": "9797181",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "58d37c47840210ecf38ce49b2b6b88a88ec8018affbe3203d1a3e80d493fd52f",
+ "abstract_chars": 2118,
+ "latency_s": 3.48,
+ "timestamp": "2026-11-30T03:09:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind RCT with 48 weeks follow-up in hypertensive patients comparing a first-line RAS inhibitor (enalapril) directly with a first-line calcium channel blocker (nitrendipine), and it reports blood pressure outcomes, so it meets the active-controlled selection criteria despite also having a placebo arm and an LV mass primary outcome.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 899,
+  "completion": 89
+ },
+ "decision": "include",
+ "reason": "This is a double-blind RCT with 48 weeks follow-up in hypertensive patients comparing a first-line RAS inhibitor (enalapril) directly with a first-line calcium channel blocker (nitrendipine), and it reports blood pressure outcomes, so it meets the active-controlled selection criteria despite also having a placebo arm and an LV mass primary outcome."
+}

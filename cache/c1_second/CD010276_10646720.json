@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010276",
+ "pmid": "10646720",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "edbee172c35f74a974f3533068111de742093c41bc6d7cba84a0fb548d3189f0",
+ "abstract_chars": 1715,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:43:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates 5-ALA-induced PPIX fluorescence imaging, a light-based detection/oral spectroscopy index test, in patients with suspected oral cancer, reporting sensitivity and specificity against biopsy, which plausibly meets the review's criteria for light-based detection tests in clinically evident lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 643,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study evaluates 5-ALA-induced PPIX fluorescence imaging, a light-based detection/oral spectroscopy index test, in patients with suspected oral cancer, reporting sensitivity and specificity against biopsy, which plausibly meets the review's criteria for light-based detection tests in clinically evident lesions."
+}

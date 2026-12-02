@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "15974882",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0cf34164e9549120c150705de4fec4966c28e9c9a64ae341306b559e4591c846",
+ "abstract_chars": 1940,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:40:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns pharmacologic prevention of preeclampsia and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 605,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record concerns pharmacologic prevention of preeclampsia and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy."
+}

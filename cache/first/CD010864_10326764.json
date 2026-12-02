@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010864",
+ "pmid": "10326764",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "db68f031b226cb1059c84ddeaabec7219f93dedfd240ee093055091d9b4480ed",
+ "abstract_chars": 1756,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:32:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a study of serial D-dimer changes in trauma patients predicting hemostatic perturbations, not a cross-sectional diagnostic accuracy study of D-dimer for ruling out PE using V/Q, CTPA, angiography, or MRPA as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 716,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a study of serial D-dimer changes in trauma patients predicting hemostatic perturbations, not a cross-sectional diagnostic accuracy study of D-dimer for ruling out PE using V/Q, CTPA, angiography, or MRPA as reference standard."
+}

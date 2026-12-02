@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008782",
+ "pmid": "21170098",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "adc2a004de2d2f759c65d55d88db9f1cf886c9014892da7c28d884cad8d25b1b",
+ "abstract_chars": 1414,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-30T02:27:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns plasma and urine IgG4 in idiopathic membranous nephropathy, not plasma or CSF amyloid beta in MCI cohorts converting to dementia, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 679,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study concerns plasma and urine IgG4 in idiopathic membranous nephropathy, not plasma or CSF amyloid beta in MCI cohorts converting to dementia, so it clearly does not meet the review's population or index test criteria."
+}

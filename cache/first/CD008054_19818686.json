@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "19818686",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95ba21426a29cc2b3e638235d6bd5cf5eb2fbc4b188cfde8c11e7b17df317d12",
+ "abstract_chars": 2649,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:25:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective cohort study of cancer risk in HIV patients and does not evaluate HC2 HPV testing or repeat cytology accuracy against colposcopy/biopsy in women with ASCUS or LSIL.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1302,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective cohort study of cancer risk in HIV patients and does not evaluate HC2 HPV testing or repeat cytology accuracy against colposcopy/biopsy in women with ASCUS or LSIL."
+}

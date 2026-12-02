@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "14507003",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2037c90fc12c0bf33c232af2271c9e00f1b01e2ebe616a395b344def78675c2b",
+ "abstract_chars": 929,
+ "latency_s": 3.83,
+ "timestamp": "2026-11-30T02:53:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of carcinosarcoma (not a diagnostic test accuracy study of CEA in colorectal cancer recurrence), so it cannot provide extractable 2x2 accuracy data comparing CEA to a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 501,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of carcinosarcoma (not a diagnostic test accuracy study of CEA in colorectal cancer recurrence), so it cannot provide extractable 2x2 accuracy data comparing CEA to a reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20223606",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "874d475c7e59e35f0802df4effece985752b4fca80c1a56ac26c98e60e449b0b",
+ "abstract_chars": 1667,
+ "latency_s": 2.79,
+ "timestamp": "2026-11-13T23:13:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study evaluates molecular assays for bacterial detection in neonates investigated for suspected sepsis using culture as the reference standard, plausibly meeting the participants, index test, and reference standard criteria, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 750,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "This prospective study evaluates molecular assays for bacterial detection in neonates investigated for suspected sepsis using culture as the reference standard, plausibly meeting the participants, index test, and reference standard criteria, so it cannot be excluded at title/abstract screening."
+}

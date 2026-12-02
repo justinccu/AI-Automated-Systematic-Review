@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008686",
+ "pmid": "3696401",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e24bc25db4aac89ad043ddf3ab458c8be82d9d4e3c3442adef9578ae683c28d3",
+ "abstract_chars": 1191,
+ "latency_s": 3.81,
+ "timestamp": "2026-11-30T02:32:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the accuracy of MRI compared to other imaging modalities in patients with suspected metastatic spinal disease, rather than assessing clinical history or physical examination red flags against imaging in patients presenting with low-back pain.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 481,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the accuracy of MRI compared to other imaging modalities in patients with suspected metastatic spinal disease, rather than assessing clinical history or physical examination red flags against imaging in patients presenting with low-back pain."
+}

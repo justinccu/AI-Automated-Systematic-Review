@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "21074687",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "03fc406fafbcd8cd357c92df2f3e98c4f40db5c2c4e978932a5c205c42827c02",
+ "abstract_chars": 1593,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T22:56:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates histological/immunohistochemical features of teratoma in male patients, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates histological/immunohistochemical features of teratoma in male patients, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer."
+}

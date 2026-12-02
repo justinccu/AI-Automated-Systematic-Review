@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "1866037",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "02b57722f318eb88fcf50b34f80e42f3b8c653aed7725f3ab5d8f0afb4c03727",
+ "abstract_chars": 572,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:38:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns internal pancreatic fistulas with amylase assay in ascitic or pleural fluid, not amylase in drain fluid after pancreatic resection, so it clearly does not meet the review's population and test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 379,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This record concerns internal pancreatic fistulas with amylase assay in ascitic or pleural fluid, not amylase in drain fluid after pancreatic resection, so it clearly does not meet the review's population and test criteria."
+}

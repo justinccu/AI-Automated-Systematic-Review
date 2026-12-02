@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "19048853",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bc96550bc4a5ce1479b0b13218f87fd0f3e47ddc8b6a7eac30d6ffb05e551f1b",
+ "abstract_chars": 0,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:39:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract available, so the record cannot be ruled out against the selection criteria (prospective consecutive recruitment of children with CAP, M. pneumoniae confirmation, and clinical symptom/sign data).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 314,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "No abstract available, so the record cannot be ruled out against the selection criteria (prospective consecutive recruitment of children with CAP, M. pneumoniae confirmation, and clinical symptom/sign data)."
+}

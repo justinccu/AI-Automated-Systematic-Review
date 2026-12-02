@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "11941974",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e5347f7c2dc19da6160f99d29d90e0078e2285289f0c8e43b7b969aada3583d",
+ "abstract_chars": 1329,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:38:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on pancreatic pseudocyst-portal vein fistula, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 538,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on pancreatic pseudocyst-portal vein fistula, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection."
+}

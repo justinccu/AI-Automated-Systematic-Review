@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "15150648",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "917aa9bb6466379ca5a63b10d2054af21048b5a9ae4e72d71b1043b75d50f3d2",
+ "abstract_chars": 1017,
+ "latency_s": 48.51,
+ "timestamp": "2026-11-13T23:09:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study addresses implant removal after pelvic ring fixation in adults and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study addresses implant removal after pelvic ring fixation in adults and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for cervical spine injury in pediatric blunt trauma patients."
+}

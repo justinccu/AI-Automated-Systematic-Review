@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "22487410",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "adc0170bd3244d28e844b2b66b11615f14db0b9df57fe70ae5466bbcedd961e4",
+ "abstract_chars": 521,
+ "latency_s": 3.5,
+ "timestamp": "2026-11-13T22:47:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of extraintestinal Salmonella Enteritidis (non-typhoidal) infection that does not evaluate any rapid diagnostic test for S. Typhi or Paratyphi A, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 484,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of extraintestinal Salmonella Enteritidis (non-typhoidal) infection that does not evaluate any rapid diagnostic test for S. Typhi or Paratyphi A, so it clearly fails the selection criteria."
+}

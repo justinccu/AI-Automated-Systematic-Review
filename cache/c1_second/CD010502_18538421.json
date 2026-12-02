@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "18538421",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "335131c8229184ce0c3aac3a961a22295098a18a92104201816b1461727b18c6",
+ "abstract_chars": 1540,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:45:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares RADT with throat culture in children in a pediatric outpatient clinic, matching the review's population, test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 606,
+  "completion": 40
+ },
+ "decision": "include",
+ "reason": "The study compares RADT with throat culture in children in a pediatric outpatient clinic, matching the review's population, test, and reference standard criteria."
+}

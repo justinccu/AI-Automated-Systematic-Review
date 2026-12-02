@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "10362079",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dcbfedd3bb1dd3757f342330af40cd519a0eb12e65efce1fad1700ceeac71e47",
+ "abstract_chars": 305,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-13T22:40:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report of a newborn with Prader-Willi syndrome and fetal goiter does not involve pregnant patients suspected of pulmonary embolism or any of the index imaging tests (CTPA, lung scintigraphy, MRA).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 349,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This case report of a newborn with Prader-Willi syndrome and fetal goiter does not involve pregnant patients suspected of pulmonary embolism or any of the index imaging tests (CTPA, lung scintigraphy, MRA)."
+}

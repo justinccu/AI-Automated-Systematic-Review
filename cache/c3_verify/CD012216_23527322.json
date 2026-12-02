@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23527322",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6bef6f8f16b3d0a20184e23dfc4139111fd94e3263e0cf2b69394626e33a544c",
+ "abstract_chars": 1223,
+ "latency_s": 2.95,
+ "timestamp": "2026-11-13T23:18:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of florbetapir F 18's properties and regulatory approval, not a prospective cohort study evaluating the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 760,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of florbetapir F 18's properties and regulatory approval, not a prospective cohort study evaluating the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia against a reference standard."
+}

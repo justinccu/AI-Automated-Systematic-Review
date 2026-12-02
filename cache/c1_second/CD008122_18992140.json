@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "18992140",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4328fd386ed48eec095114752b09f2263db117bc3355ca2968ec6f55e326146c",
+ "abstract_chars": 2089,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:15:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates implementation of intermittent preventive treatment in pregnancy, not the diagnostic accuracy of rapid diagnostic tests against microscopy or PCR in symptomatic ambulatory patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 809,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates implementation of intermittent preventive treatment in pregnancy, not the diagnostic accuracy of rapid diagnostic tests against microscopy or PCR in symptomatic ambulatory patients."
+}

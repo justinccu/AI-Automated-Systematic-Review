@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "18634954",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "09deaf06095b158f2c1382d308ae92c01ece23df0b0751f24774e1f0476edf24",
+ "abstract_chars": 1785,
+ "latency_s": 2.64,
+ "timestamp": "2026-11-30T03:09:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of maxillofacial surgery patients who have apparent anatomical airway abnormalities, failing the criterion of adults without obvious airway abnormalities.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 889,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of maxillofacial surgery patients who have apparent anatomical airway abnormalities, failing the criterion of adults without obvious airway abnormalities."
+}

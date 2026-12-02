@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "21251558",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "48e10891e23c630f058f9606ca14ab437b04d74e117a524c7f85e89c4fb1849d",
+ "abstract_chars": 1075,
+ "latency_s": 3.27,
+ "timestamp": "2026-11-13T23:13:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a 16S rDNA molecular assay (index test) against bacterial culture (reference standard) specifically for early-onset neonatal sepsis in neonates (participants), meeting the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The study evaluates a 16S rDNA molecular assay (index test) against bacterial culture (reference standard) specifically for early-onset neonatal sepsis in neonates (participants), meeting the review's selection criteria."
+}

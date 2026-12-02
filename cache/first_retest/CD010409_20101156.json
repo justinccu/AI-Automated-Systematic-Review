@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD010409",
+ "pmid": "20101156",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c943a8ab1e0d05377b610f1304c38db67e12198f509add60ec831a6377d770ae",
+ "abstract_chars": 0,
+ "latency_s": 1.62,
+ "timestamp": "2026-11-13T22:38:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns nodal staging in lung cancer, not sentinel node assessment for groin lymph node involvement in vulval cancer, so it clearly does not meet the review's population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 289,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record concerns nodal staging in lung cancer, not sentinel node assessment for groin lymph node involvement in vulval cancer, so it clearly does not meet the review's population and intervention criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011602",
+ "pmid": "20329442",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4563621c828099b22a116f19d8d389d29ff1142ff2ed0e106288d18ea0c27382",
+ "abstract_chars": 602,
+ "latency_s": 0.73,
+ "timestamp": "2026-11-30T02:33:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cryptogenic cirrhosis etiology and does not evaluate ultrasonography against liver biopsy in people with alcoholic liver disease.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 456,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cryptogenic cirrhosis etiology and does not evaluate ultrasonography against liver biopsy in people with alcoholic liver disease."
+}

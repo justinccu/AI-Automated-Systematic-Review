@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "27316465",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "75324e4aa1629a752891ee8586d7b9fcbddce3eb3a86d74337d16264f43ba40b",
+ "abstract_chars": 2001,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-30T02:50:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a post hoc analysis of 12-week RCTs comparing once-daily tiotropium + olodaterol (a LABA/LAMA FDC) versus placebo in adults with stable COPD, meeting the design, duration, population, and comparator criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 792,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a post hoc analysis of 12-week RCTs comparing once-daily tiotropium + olodaterol (a LABA/LAMA FDC) versus placebo in adults with stable COPD, meeting the design, duration, population, and comparator criteria."
+}

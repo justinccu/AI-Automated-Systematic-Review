@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008122",
+ "pmid": "10497842",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c23f682fa8a8e23efb7c4f1a0c7a45badae9c3364ec4e6942f5787265ec9e1ee",
+ "abstract_chars": 431,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:14:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates ParaSight-F against microscopy in febrile patients at a malaria clinic in an endemic area, which plausibly meets the criteria for RDT accuracy in symptomatic ambulatory patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 366,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "The study evaluates ParaSight-F against microscopy in febrile patients at a malaria clinic in an endemic area, which plausibly meets the criteria for RDT accuracy in symptomatic ambulatory patients."
+}

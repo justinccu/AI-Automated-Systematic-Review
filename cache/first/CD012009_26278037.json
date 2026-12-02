@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "26278037",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c9fbb66c6f598763fcca18d74ec167f70830052cca6e058a932aeb905adcd69a",
+ "abstract_chars": 2062,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:38:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates drain amylase on postoperative day 1 only, which does not meet the criterion of amylase at 48 hours or more for diagnosing pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 790,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates drain amylase on postoperative day 1 only, which does not meet the criterion of amylase at 48 hours or more for diagnosing pancreatic leak."
+}

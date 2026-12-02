@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "15475993",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e7183531d2e83d223907fadb3f9e8a7c839c29c75b7f50f3ab5ce9dd693fd15",
+ "abstract_chars": 1783,
+ "latency_s": 3.29,
+ "timestamp": "2026-11-30T02:49:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns prevention of neonatal group B streptococcus infection, not diagnostic accuracy of rapid antigen detection tests for group A streptococcus pharyngitis in children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record concerns prevention of neonatal group B streptococcus infection, not diagnostic accuracy of rapid antigen detection tests for group A streptococcus pharyngitis in children."
+}

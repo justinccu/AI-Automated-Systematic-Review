@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "1384249",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "54a681180f66ae31b98a873ebe0b03e4a83294da47ffdc3984495a82912af55d",
+ "abstract_chars": 1321,
+ "latency_s": 4.48,
+ "timestamp": "2026-11-13T22:43:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates cystogastric catheter drainage of pancreatic pseudocysts, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates cystogastric catheter drainage of pancreatic pseudocysts, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

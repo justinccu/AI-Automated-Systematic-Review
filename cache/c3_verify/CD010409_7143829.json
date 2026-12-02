@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "7143829",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a9b6b154eda139d44204cbad78514135d78754f5bdd953d50ada607f248ac173",
+ "abstract_chars": 0,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T23:00:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns transbronchial lung biopsy for sarcoidosis, which clearly does not involve sentinel node assessment with traceable agents in women with vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 377,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record concerns transbronchial lung biopsy for sarcoidosis, which clearly does not involve sentinel node assessment with traceable agents in women with vulval cancer as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "22647511",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aa1935210840a599c0a700d8ca0213ed99d86b75a3f8dc229033569a812440a6",
+ "abstract_chars": 847,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T22:59:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a neonate with a vein of Galen malformation, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 488,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a neonate with a vein of Galen malformation, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

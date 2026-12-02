@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010778",
+ "pmid": "25143849",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b8c83280f8b5188acd2675053a89f9682c6cfdb32eaefe5f4d85218db2a39a83",
+ "abstract_chars": 1122,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:45:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of clear cell chondrosarcoma (not central low-grade chondrosarcoma of long bones) and does not evaluate comparative outcomes of intralesional treatment versus wide resection as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of clear cell chondrosarcoma (not central low-grade chondrosarcoma of long bones) and does not evaluate comparative outcomes of intralesional treatment versus wide resection as required by the selection criteria."
+}

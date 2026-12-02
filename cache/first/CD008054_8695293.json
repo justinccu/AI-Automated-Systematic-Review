@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "8695293",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d0616701e0f46e1efc69f12ec265a6c4908e0406dc04fe4e234c3d87ce7d71ae",
+ "abstract_chars": 0,
+ "latency_s": 1.72,
+ "timestamp": "2026-11-30T02:25:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the record cannot be ruled out against the selection criteria requiring women with ASCUS/LSIL undergoing HC2 testing and colposcopy/biopsy verification.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 439,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the record cannot be ruled out against the selection criteria requiring women with ASCUS/LSIL undergoing HC2 testing and colposcopy/biopsy verification."
+}

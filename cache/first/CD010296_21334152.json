@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010296",
+ "pmid": "21334152",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "004b9530a53ac2edc5ea0690ddd80dbab05a828020cebbbeb9a17e4270125a09",
+ "abstract_chars": 1708,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-13T22:36:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (murine) study of aortic graft monitoring, not a diagnostic accuracy study of ultrasound versus CT for endoleak detection in participants who received EVAR.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 588,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (murine) study of aortic graft monitoring, not a diagnostic accuracy study of ultrasound versus CT for endoleak detection in participants who received EVAR."
+}

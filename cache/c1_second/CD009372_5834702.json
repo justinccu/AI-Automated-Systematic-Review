@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009372",
+ "pmid": "5834702",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a4dfb93c245c655f2025f42a02d8944af6ab046cbb078809900f86923d7679a7",
+ "abstract_chars": 0,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:41:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns vascular malformations not visualized by angiography and, with no abstract, provides no indication of comparing CTA or MRA against IADSA in patients with ICH, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 254,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record concerns vascular malformations not visualized by angiography and, with no abstract, provides no indication of comparing CTA or MRA against IADSA in patients with ICH, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "10099032",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef10ea989751f6a3fa99d3b010129e927bd24268ee1716c27e36a3b772305ffa",
+ "abstract_chars": 1672,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:45:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pharmacokinetic drug-interaction study in patients with seizures, not an RCT of an antidepressant for adults with insomnia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a pharmacokinetic drug-interaction study in patients with seizures, not an RCT of an antidepressant for adults with insomnia."
+}

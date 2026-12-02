@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD001261",
+ "pmid": "17984806",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d74ea4438ae96e10c2916865c07b48f62491bf70edfe514ff30be502e6bae4b9",
+ "abstract_chars": 1807,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-30T02:24:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, placebo-controlled trial of a typhoid Vi polysaccharide vaccine in children, meeting the RCT design and comparison criteria even though outcomes are immunogenicity/safety rather than clinical efficacy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 654,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This is a randomized, placebo-controlled trial of a typhoid Vi polysaccharide vaccine in children, meeting the RCT design and comparison criteria even though outcomes are immunogenicity/safety rather than clinical efficacy."
+}

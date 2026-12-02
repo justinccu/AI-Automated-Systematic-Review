@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012010",
+ "pmid": "1697797",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4dc1087fface1edb4051ae392788c4f08a9276cbdf1a085a526084b40937e8f5",
+ "abstract_chars": 920,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:47:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates serum lipase and amylase for diagnosing acute pancreatitis in patients with upper abdominal pain, which matches the review's tests and target population, and the abstract does not indicate a case-control design or an ineligible reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 491,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study evaluates serum lipase and amylase for diagnosing acute pancreatitis in patients with upper abdominal pain, which matches the review's tests and target population, and the abstract does not indicate a case-control design or an ineligible reference standard."
+}

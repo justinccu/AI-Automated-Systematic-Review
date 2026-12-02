@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009372",
+ "pmid": "14968401",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2201ad89ed7d833fbcf579dc9c4ce6f445c466bb08362a87fbf42359b65653e0",
+ "abstract_chars": 1658,
+ "latency_s": 3.77,
+ "timestamp": "2026-11-30T02:39:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates risk factors for hydrocephalus after subarachnoid hemorrhage and does not compare CTA or MRA with IADSA for detection of intracranial vascular malformations following intracerebral hemorrhage.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 665,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates risk factors for hydrocephalus after subarachnoid hemorrhage and does not compare CTA or MRA with IADSA for detection of intracranial vascular malformations following intracerebral hemorrhage."
+}

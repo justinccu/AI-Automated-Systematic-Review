@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "1047798",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ff8667da340abacd17a7101446719b0abd73a2abf29f7e0d9ea20764ae4233ec",
+ "abstract_chars": 0,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:41:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a nursing grand rounds discussion of general care for dependent patients, with no mention of pediatric trauma, NEXUS criteria, or Canadian C-spine Rule, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 264,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a nursing grand rounds discussion of general care for dependent patients, with no mention of pediatric trauma, NEXUS criteria, or Canadian C-spine Rule, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "10359187",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b15ac73012108876fc9d69029fa0088577f272a8e45bb1e0b91c6b4a363d0cee",
+ "abstract_chars": 3154,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:38:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns management of pediatric blunt pancreatic trauma, not diagnostic accuracy of drain fluid amylase after pancreatic resection, so it clearly does not meet the review's population or test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 870,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study concerns management of pediatric blunt pancreatic trauma, not diagnostic accuracy of drain fluid amylase after pancreatic resection, so it clearly does not meet the review's population or test criteria."
+}

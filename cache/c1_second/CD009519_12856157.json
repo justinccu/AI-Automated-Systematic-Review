@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "12856157",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "71ec7a759f20e2dc5360a3001cc2d7ba8790c965fcc66374a8a2cf8a6afc5480",
+ "abstract_chars": 1591,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:41:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates FDOPA and FDG PET in small cell lung carcinoma, not integrated PET-CT for N2 staging in resectable NSCLC, so it clearly does not meet the population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 691,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates FDOPA and FDG PET in small cell lung carcinoma, not integrated PET-CT for N2 staging in resectable NSCLC, so it clearly does not meet the population or index test criteria."
+}

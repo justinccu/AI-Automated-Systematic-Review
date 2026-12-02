@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "16810709",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "32be7664c380a27df613d1f8f7d999d75a289d734762d0351de1d801c9361806",
+ "abstract_chars": 1742,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:43:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates second-trimester maternal serum markers (PAPP-A, DIA, AFP, uE3, hCG) for Down's syndrome detection in Down syndrome and unaffected pregnancies, which plausibly meets the selection criteria for second-trimester serum testing.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study evaluates second-trimester maternal serum markers (PAPP-A, DIA, AFP, uE3, hCG) for Down's syndrome detection in Down syndrome and unaffected pregnancies, which plausibly meets the selection criteria for second-trimester serum testing."
+}

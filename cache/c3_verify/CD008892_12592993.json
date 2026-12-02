@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "12592993",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b94cdc06a85bbad60f6aaa26284612dfd7679e7509e8fc8c1288615744582266",
+ "abstract_chars": 1134,
+ "latency_s": 7.2,
+ "timestamp": "2026-11-13T22:45:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates the Typhidot RDT against a blood culture reference standard (Grade 2) in patients with suspected typhoid fever in an endemic area, meeting the selection criteria for diagnostic accuracy studies of enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 656,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This study evaluates the Typhidot RDT against a blood culture reference standard (Grade 2) in patients with suspected typhoid fever in an endemic area, meeting the selection criteria for diagnostic accuracy studies of enteric fever RDTs."
+}

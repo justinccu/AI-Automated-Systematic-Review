@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "2255222",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ddee49dd49830780170b416114120b3d3e5200ebe4e19a719badbe0e7a996cd",
+ "abstract_chars": 2111,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:37:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of neurologic complications of pregnancy with no mention of imaging tests (CTPA, lung scintigraphy, MRA) or suspected pulmonary embolism, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of neurologic complications of pregnancy with no mention of imaging tests (CTPA, lung scintigraphy, MRA) or suspected pulmonary embolism, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009944",
+ "pmid": "12584637",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "56c79b4b342747fcef4724ff3722fe3cc1b856f67df8e5f157fdaf3cb31f59bc",
+ "abstract_chars": 1046,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:29:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates EMR as treatment for gastric carcinoid tumors, not EUS staging accuracy against pathology, and has fewer than 10 patients, so it clearly fails the inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 536,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates EMR as treatment for gastric carcinoid tumors, not EUS staging accuracy against pathology, and has fewer than 10 patients, so it clearly fails the inclusion criteria."
+}

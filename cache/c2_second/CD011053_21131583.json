@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "21131583",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a153dc0807154c369390f6b478de8a30a4e10e6831b5f3f08fed9f3e6924e9b",
+ "abstract_chars": 2196,
+ "latency_s": 3.24,
+ "timestamp": "2026-11-13T22:59:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study involves pregnant patients suspected of PE who underwent the index tests (CTPA and lung scintigraphy), and while it focuses on test performance and agreement rather than accuracy against a reference standard, the abstract does not provide enough information to rule out the use of clinical follow-up, so it should be included for full-text assessment.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 816,
+  "completion": 84
+ },
+ "decision": "include",
+ "reason": "The study involves pregnant patients suspected of PE who underwent the index tests (CTPA and lung scintigraphy), and while it focuses on test performance and agreement rather than accuracy against a reference standard, the abstract does not provide enough information to rule out the use of clinical follow-up, so it should be included for full-text assessment."
+}

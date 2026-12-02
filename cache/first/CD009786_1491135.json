@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009786",
+ "pmid": "1491135",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3c78eb48e7e899dc6a416b4f505872c8500a007b1c79b78bd8cc45581dbc0548",
+ "abstract_chars": 293,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:29:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns a complication of laparoscopy (rectus abdominis hematoma), not the diagnostic accuracy of laparoscopy for determining resectability in advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 305,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns a complication of laparoscopy (rectus abdominis hematoma), not the diagnostic accuracy of laparoscopy for determining resectability in advanced ovarian cancer."
+}

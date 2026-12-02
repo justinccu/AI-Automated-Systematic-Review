@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD004414",
+ "pmid": "3536293",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "72ddc7f4e57ac2124f35e3289b5f821df549b0b8f656250e5b1c8d95e3c16447",
+ "abstract_chars": 315,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:23:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial in patients with existing hand eczema (nickel dermatitis), not a primary prevention trial in healthy workers, so it fails the review's population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 319,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial in patients with existing hand eczema (nickel dermatitis), not a primary prevention trial in healthy workers, so it fails the review's population and intervention criteria."
+}

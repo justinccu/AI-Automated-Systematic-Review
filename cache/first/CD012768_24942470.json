@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012768",
+ "pmid": "24942470",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d7856bf7d4b8545809828e445d97e54f6a9cf2da5f2e567ef6a7a1d6cb04b46f",
+ "abstract_chars": 2043,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:36:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of Xpert MTB/RIF in people with suspected tuberculous pericarditis, which is one of the included extrapulmonary TB sites, using culture as the reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 900,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of Xpert MTB/RIF in people with suspected tuberculous pericarditis, which is one of the included extrapulmonary TB sites, using culture as the reference standard."
+}

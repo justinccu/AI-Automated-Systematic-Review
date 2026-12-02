@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "15381589",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ff6c894cf71aecbbbd7ff6a0212f89f6e680a7fd4fdd32a91e786af10352839",
+ "abstract_chars": 1867,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:25:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey of pediatric otolaryngologists about recurrent respiratory papillomatosis management, not a diagnostic accuracy study of HC2 HPV testing versus repeat cytology in women with ASCUS/LSIL.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 824,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a survey of pediatric otolaryngologists about recurrent respiratory papillomatosis management, not a diagnostic accuracy study of HC2 HPV testing versus repeat cytology in women with ASCUS/LSIL."
+}

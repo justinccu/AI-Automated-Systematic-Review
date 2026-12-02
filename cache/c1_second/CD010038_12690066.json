@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010038",
+ "pmid": "12690066",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "29b3e278d454b513fcfaed2365152babdcca94e50271aca4e0d03fa035d54dbb",
+ "abstract_chars": 1439,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:43:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a school-based hepatitis B vaccination program for preadolescents, not a face-to-face intervention informing or educating parents about early childhood vaccination, and it is not an RCT.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a school-based hepatitis B vaccination program for preadolescents, not a face-to-face intervention informing or educating parents about early childhood vaccination, and it is not an RCT."
+}

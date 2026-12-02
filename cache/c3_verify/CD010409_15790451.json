@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "15790451",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "33bb682f972598b10cead94bb52a8019f34b984cea9422fc94dfaec2a014645c",
+ "abstract_chars": 1563,
+ "latency_s": 8.79,
+ "timestamp": "2026-11-13T22:58:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluated sentinel node assessment using a traceable agent (99mTc nanocolloid) with histological examination against complete bilateral inguinofemoral lymphadenectomy in vulval cancer patients, meeting the index test and reference standard criteria with data on accuracy (no false negatives, metastatic sentinel nodes) allowing 2x2 table construction.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 721,
+  "completion": 89
+ },
+ "decision": "include",
+ "reason": "This study evaluated sentinel node assessment using a traceable agent (99mTc nanocolloid) with histological examination against complete bilateral inguinofemoral lymphadenectomy in vulval cancer patients, meeting the index test and reference standard criteria with data on accuracy (no false negatives, metastatic sentinel nodes) allowing 2x2 table construction."
+}

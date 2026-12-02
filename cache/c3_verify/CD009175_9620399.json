@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "9620399",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0510001f369c3ac61ff67a84c08d691a9a76491c825edc896c9aa73483fe45d5",
+ "abstract_chars": 807,
+ "latency_s": 2.13,
+ "timestamp": "2026-11-13T22:52:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of Flexispira rappini bacteremia, not a prospective consecutive study of children with community-acquired pneumonia evaluating M. pneumoniae diagnostic accuracy with 2x2 table data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of Flexispira rappini bacteremia, not a prospective consecutive study of children with community-acquired pneumonia evaluating M. pneumoniae diagnostic accuracy with 2x2 table data."
+}

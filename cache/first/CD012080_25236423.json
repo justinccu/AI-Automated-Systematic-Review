@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "25236423",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2932f535e306e8e64f94c67b1ac151c4441d04ccc29c6f30afefd26892c45075",
+ "abstract_chars": 2023,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:35:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment efficacy study using the 13C-urea breath test only to confirm eradication, not a diagnostic accuracy study evaluating an index test against histopathology as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 795,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment efficacy study using the 13C-urea breath test only to confirm eradication, not a diagnostic accuracy study evaluating an index test against histopathology as required by the selection criteria."
+}

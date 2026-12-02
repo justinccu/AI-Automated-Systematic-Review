@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012669",
+ "pmid": "21156305",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "711ddad97b20bafc5999de23d1a3e8b29c6d551bd6de0f652ebf24685e15ea66",
+ "abstract_chars": 2410,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:36:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an intervention study of teamwork training on clinical care efficiency, not a diagnostic accuracy study of point-of-care ultrasonography, so it does not meet the criterion of providing 2x2 diagnostic accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 860,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is an intervention study of teamwork training on clinical care efficiency, not a diagnostic accuracy study of point-of-care ultrasonography, so it does not meet the criterion of providing 2x2 diagnostic accuracy data."
+}

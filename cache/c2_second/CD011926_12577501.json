@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "12577501",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "48eb710e5142b9ebca446acd83ab8affb77bc9b2533d560b5d3084ce282fcb4d",
+ "abstract_chars": 542,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T22:42:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pregnant women being screened for preterm labor risk, not neonates with suspected sepsis, so it fails the participant criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 420,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study population is pregnant women being screened for preterm labor risk, not neonates with suspected sepsis, so it fails the participant criterion."
+}

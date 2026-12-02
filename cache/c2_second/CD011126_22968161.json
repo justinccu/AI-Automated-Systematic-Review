@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "22968161",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "24ba5bebd5701317b45492efdd7f280a526d9612b6c9dfba90f46e7d3a602741",
+ "abstract_chars": 3011,
+ "latency_s": 9.72,
+ "timestamp": "2026-11-13T23:02:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines oocyte cytoskeletal organization in IVF patients and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS for intracavitary lesions against hysteroscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1312,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study examines oocyte cytoskeletal organization in IVF patients and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS for intracavitary lesions against hysteroscopy."
+}

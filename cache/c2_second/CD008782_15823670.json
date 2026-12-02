@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008782",
+ "pmid": "15823670",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "971e7cd8c6d5177ae1c9b6cf384e566548f259a7215b85d7676234b0819db78e",
+ "abstract_chars": 1201,
+ "latency_s": 3.19,
+ "timestamp": "2026-11-30T02:34:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record discusses CSF A\u00df biomarkers for diagnosing early Alzheimer's disease in MCI patients, which plausibly meets the selection criteria, though it is unclear if it provides sufficient data for two-by-two tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 607,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The record discusses CSF A\u00df biomarkers for diagnosing early Alzheimer's disease in MCI patients, which plausibly meets the selection criteria, though it is unclear if it provides sufficient data for two-by-two tables."
+}

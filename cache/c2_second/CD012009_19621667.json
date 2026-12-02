@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "19621667",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d8f53d0670d62247673e7423a64d59fe444ebc86c6f51ea46d86a8a884174ab",
+ "abstract_chars": 999,
+ "latency_s": 21.83,
+ "timestamp": "2026-11-13T23:11:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares surgical reconstruction methods after pancreatoduodenectomy and reports drain amylase levels as a complication outcome, but does not evaluate the diagnostic test accuracy of drain fluid amylase for diagnosing pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 567,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study compares surgical reconstruction methods after pancreatoduodenectomy and reports drain amylase levels as a complication outcome, but does not evaluate the diagnostic test accuracy of drain fluid amylase for diagnosing pancreatic leak."
+}

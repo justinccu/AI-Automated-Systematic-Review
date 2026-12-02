@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010239",
+ "pmid": "16061589",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "02c358bba29e7849e28ddb7f9949de2c149ceebefd7f18f0a2323656d56a43f3",
+ "abstract_chars": 2396,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:30:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares morphine versus placebo, not lower versus higher initial oxygen concentrations titrated to target saturations during birth resuscitation, so it clearly does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This trial compares morphine versus placebo, not lower versus higher initial oxygen concentrations titrated to target saturations during birth resuscitation, so it clearly does not meet the intervention criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010778",
+ "pmid": "12218796",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1d9b144a1f4250851891228456e84084c0e6a3f175ecf5495486a54e4e1d304b",
+ "abstract_chars": 826,
+ "latency_s": 3.78,
+ "timestamp": "2026-11-30T02:52:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes synovial chondromatosis of the temporomandibular joint, not central low-grade chondrosarcoma of the long bones, so it clearly does not meet the population/condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 494,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record describes synovial chondromatosis of the temporomandibular joint, not central low-grade chondrosarcoma of the long bones, so it clearly does not meet the population/condition criterion."
+}

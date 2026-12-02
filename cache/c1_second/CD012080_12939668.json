@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "12939668",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fc94cb18b5c354de1f0980aef410e2e6c9c8b42c56ebb939716cb8aee4e34cda",
+ "abstract_chars": 1766,
+ "latency_s": 1.67,
+ "timestamp": "2026-11-30T02:48:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study uses serology (ELISA anti-H. pylori antibodies), one of the review's index tests, to assess H. pylori prevalence, and the abstract does not clearly rule out eligibility, so it should be included for full-text assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 639,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This study uses serology (ELISA anti-H. pylori antibodies), one of the review's index tests, to assess H. pylori prevalence, and the abstract does not clearly rule out eligibility, so it should be included for full-text assessment."
+}

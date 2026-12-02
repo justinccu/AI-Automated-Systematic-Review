@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009069",
+ "pmid": "17931528",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6109d498a56139425df4dbc1ef16305c7a6910de637373ac10e2286a823bfb17",
+ "abstract_chars": 2370,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:27:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a mathematical modelling study of population-level HPV transmission, not a randomised controlled trial comparing HPV vaccines with placebo in females.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 680,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a mathematical modelling study of population-level HPV transmission, not a randomised controlled trial comparing HPV vaccines with placebo in females."
+}

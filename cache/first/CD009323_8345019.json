@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009323",
+ "pmid": "8345019",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2785c84f9c61a851f29fa6d7973cf1c3b33eca9c14509e8e96951ffe16be067c",
+ "abstract_chars": 609,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:28:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series reporting outcomes of laparoscopic choledochoduodenal anastomosis as a therapeutic procedure, not a diagnostic accuracy study of laparoscopy for assessing resectability.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 426,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case series reporting outcomes of laparoscopic choledochoduodenal anastomosis as a therapeutic procedure, not a diagnostic accuracy study of laparoscopy for assessing resectability."
+}

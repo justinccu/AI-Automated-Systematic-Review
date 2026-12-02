@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007867",
+ "pmid": "26069530",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fa363d1aa19e634324e7f16baa2c3eb167baeb31d287ef4c4c5b4a65e69759fd",
+ "abstract_chars": 1946,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-30T02:25:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (rat) study of glycyrrhizic acid on lipid metabolism, not a randomized/quasi-randomized trial of hypocaloric versus standard nutrition support in critically-ill adults in ICUs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 741,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (rat) study of glycyrrhizic acid on lipid metabolism, not a randomized/quasi-randomized trial of hypocaloric versus standard nutrition support in critically-ill adults in ICUs."
+}

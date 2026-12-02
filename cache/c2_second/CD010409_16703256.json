@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "16703256",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4f89542c4d2d80cf6792cba022300c9471654474b5b26c8eac31c62dccb3fbaa",
+ "abstract_chars": 1853,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T22:55:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients with oral and oropharyngeal cancer, not vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 696,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients with oral and oropharyngeal cancer, not vulval cancer as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "25078385",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a7e8e0ea9676e6804da635da0a05c9271d545c787ecf3e822c9e57ae0b811442",
+ "abstract_chars": 1701,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:42:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind randomized controlled trial of continuous IV lignocaine infusion started before incision and continued until 1 h post-surgery versus saline placebo in adults undergoing open abdominal surgery, assessing postoperative pain and recovery outcomes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 707,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a double-blind randomized controlled trial of continuous IV lignocaine infusion started before incision and continued until 1 h post-surgery versus saline placebo in adults undergoing open abdominal surgery, assessing postoperative pain and recovery outcomes."
+}

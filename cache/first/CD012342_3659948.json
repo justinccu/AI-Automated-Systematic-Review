@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012342",
+ "pmid": "3659948",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8725b983db403c703e50b66550b3cf7a41d7720f5f44162c520e1473b5f0f5b2",
+ "abstract_chars": 0,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T01:55:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates patients with thrombotic microangiopathy, not congenital or acquired bone marrow failure disorders, and no abstract is available to suggest otherwise.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 389,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The title indicates patients with thrombotic microangiopathy, not congenital or acquired bone marrow failure disorders, and no abstract is available to suggest otherwise."
+}

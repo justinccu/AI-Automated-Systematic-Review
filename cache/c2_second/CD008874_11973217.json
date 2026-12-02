@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "11973217",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d212a66b4f8610952b2c6f11bc9aa260ba24c702be0b558b99d64eee57d11933",
+ "abstract_chars": 1841,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-30T02:35:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines normal morphometric airway measurements across age and sex groups rather than evaluating the diagnostic accuracy of index tests against a reference standard of difficult airway management.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 792,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study examines normal morphometric airway measurements across age and sex groups rather than evaluating the diagnostic accuracy of index tests against a reference standard of difficult airway management."
+}

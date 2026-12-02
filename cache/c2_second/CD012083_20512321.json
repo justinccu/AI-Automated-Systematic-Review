@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012083",
+ "pmid": "20512321",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e8b03e2d25094c03ec77ffeee477a13d16405120fff94155d582dede5dadc781",
+ "abstract_chars": 677,
+ "latency_s": 6.58,
+ "timestamp": "2026-11-30T03:03:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of pediatric gastrointestinal interventions focusing on gastrostomy and other procedures, not a diagnostic accuracy study of ultrasound versus X-ray for naso/orogastric tube placement confirmation.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 400,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of pediatric gastrointestinal interventions focusing on gastrostomy and other procedures, not a diagnostic accuracy study of ultrasound versus X-ray for naso/orogastric tube placement confirmation."
+}

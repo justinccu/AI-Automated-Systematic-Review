@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009786",
+ "pmid": "22487546",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5cf49596ae6a37f23c99aba14c99e63800bcc4e403fdc9dee189c466398ecf29",
+ "abstract_chars": 1847,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:43:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns treatment costs and outcomes of laparoscopic versus abdominal surgery for endometrial cancer, not the diagnostic accuracy of laparoscopy for predicting resectability in suspected advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 642,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study concerns treatment costs and outcomes of laparoscopic versus abdominal surgery for endometrial cancer, not the diagnostic accuracy of laparoscopy for predicting resectability in suspected advanced ovarian cancer."
+}

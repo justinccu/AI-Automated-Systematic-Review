@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008691",
+ "pmid": "7900665",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7f65db744262c80173411408518283c21c82b9c3a0b496703d74fe5df93aaafc",
+ "abstract_chars": 1477,
+ "latency_s": 3.22,
+ "timestamp": "2026-11-30T02:33:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This diagnostic accuracy study compares dobutamine stress echocardiography with coronary angiography in ESRD patients undergoing preoperative evaluation before renal transplantation listing, directly matching the review's population and index test/reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This diagnostic accuracy study compares dobutamine stress echocardiography with coronary angiography in ESRD patients undergoing preoperative evaluation before renal transplantation listing, directly matching the review's population and index test/reference standard criteria."
+}

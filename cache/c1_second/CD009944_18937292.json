@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "18937292",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9ee6cc0ffb4feccf3640e3cd4c21edcd90f60a28173d945fa4d3fc895d70e54b",
+ "abstract_chars": 1266,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:43:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares EUS with surgical pathology for T and N staging in over 10 patients with histologically-proven gastric cancer, plausibly meeting the sample size and index/reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The study compares EUS with surgical pathology for T and N staging in over 10 patients with histologically-proven gastric cancer, plausibly meeting the sample size and index/reference standard criteria."
+}

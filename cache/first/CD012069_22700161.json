@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "22700161",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9d7a744ea95aaeabb054f1b32a847de16905a5fdd132a288843b152db54761da",
+ "abstract_chars": 1477,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:34:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This RCT contains a methylphenidate-treated ADHD group (both arms received methylphenidate) with adverse event data, and the review includes methylphenidate groups from RCTs and does not exclude nortriptyline as a co-intervention since it is not another ADHD drug.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 679,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This RCT contains a methylphenidate-treated ADHD group (both arms received methylphenidate) with adverse event data, and the review includes methylphenidate groups from RCTs and does not exclude nortriptyline as a co-intervention since it is not another ADHD drug."
+}

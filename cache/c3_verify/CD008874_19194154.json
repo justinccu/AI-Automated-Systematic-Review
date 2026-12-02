@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "19194154",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d17aebfeec5c0efcfb3729c74a481d31105a291cb69aac8f7e8a2baa5002df4a",
+ "abstract_chars": 1454,
+ "latency_s": 3.36,
+ "timestamp": "2026-11-30T03:09:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is body mass index, which is not one of the eligible airway physical examination tests (Mallampati, Wilson risk score, thyromental/sternomental distance, mouth opening, upper lip bite test, or combinations) specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 927,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The index test is body mass index, which is not one of the eligible airway physical examination tests (Mallampati, Wilson risk score, thyromental/sternomental distance, mouth opening, upper lip bite test, or combinations) specified in the selection criteria."
+}

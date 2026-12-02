@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010438",
+ "pmid": "20798588",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d65aca67b1b803d7c32ac93a4f4da8aba169996a12502d5b509adab7f3c697e",
+ "abstract_chars": 1575,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-30T02:49:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates bacterial biodegradation of organic compounds (where TEG refers to tetraethyleneglycol, a chemical) in wastewater, not thromboelastography in adult trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 870,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study investigates bacterial biodegradation of organic compounds (where TEG refers to tetraethyleneglycol, a chemical) in wastewater, not thromboelastography in adult trauma patients."
+}

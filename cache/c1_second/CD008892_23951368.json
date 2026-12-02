@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "23951368",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "91f222b21e0e036cf1bd0918831c92d5c3da4e492b52a539a27bc0e3acfa12f2",
+ "abstract_chars": 2037,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-13T22:39:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of an enteric fever assay (TPTest) in febrile/suspected enteric fever patients in an endemic area (Dhaka, Bangladesh) using blood culture confirmation, plausibly meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 700,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of an enteric fever assay (TPTest) in febrile/suspected enteric fever patients in an endemic area (Dhaka, Bangladesh) using blood culture confirmation, plausibly meeting the review's selection criteria."
+}

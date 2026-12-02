@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009694",
+ "pmid": "16498220",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "698c4990326939dee8783dcb097b5a0c8aa7b88752dc77a88b2c9ce09039c11b",
+ "abstract_chars": 1437,
+ "latency_s": 9.2,
+ "timestamp": "2026-11-30T02:42:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a two-case report of meningeal hemangiopericytoma that does not evaluate CT angiography as a confirmatory test against the clinical diagnosis of brain death, so it does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a two-case report of meningeal hemangiopericytoma that does not evaluate CT angiography as a confirmatory test against the clinical diagnosis of brain death, so it does not meet the selection criteria."
+}

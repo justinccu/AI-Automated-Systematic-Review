@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "28039844",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b0848634cc4ad2528833bbc5ec522d725bba368551a2d06fcbbda8df7eaa7d6",
+ "abstract_chars": 1643,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:37:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness modeling analysis of treatment for cancer-associated thrombosis, not an RCT of anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 580,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness modeling analysis of treatment for cancer-associated thrombosis, not an RCT of anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter."
+}

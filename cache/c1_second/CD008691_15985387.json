@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "15985387",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "61f206184212eb64ba778311da5cf93afed49d84a4748f09a980047178b5fd61",
+ "abstract_chars": 2425,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:39:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study comparing dobutamine stress echocardiography and cardiac troponin T with coronary angiography in patients referred for renal transplantation, matching the review's population, tests, and reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 800,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study comparing dobutamine stress echocardiography and cardiac troponin T with coronary angiography in patients referred for renal transplantation, matching the review's population, tests, and reference standard."
+}

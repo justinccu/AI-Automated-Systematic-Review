@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "21872935",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7efc3a482a7c5d97996b8331cbe68c783fd5287b0c50a9eb4d693be247dc87e2",
+ "abstract_chars": 2660,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-30T02:37:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This record reports outcomes from three phase III randomized controlled trials comparing ranibizumab to control (PDT or sham) in neovascular AMD with 2-year follow-up, which could plausibly meet the review's selection criteria for RCTs of anti-VEGF versus control followed at least one year.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1097,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "This record reports outcomes from three phase III randomized controlled trials comparing ranibizumab to control (PDT or sham) in neovascular AMD with 2-year follow-up, which could plausibly meet the review's selection criteria for RCTs of anti-VEGF versus control followed at least one year."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20714004",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "aa8daca094897d4de43715d28ee523ab45975a858e2e02c553c2771febf8a174",
+ "abstract_chars": 1223,
+ "latency_s": 28.35,
+ "timestamp": "2026-11-13T23:13:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses management of hepatitis C virus infection in children, not molecular assays for diagnosing bacterial or fungal sepsis in neonates, failing both the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record addresses management of hepatitis C virus infection in children, not molecular assays for diagnosing bacterial or fungal sepsis in neonates, failing both the population and index test criteria."
+}

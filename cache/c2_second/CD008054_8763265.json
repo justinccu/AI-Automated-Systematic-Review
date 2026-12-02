@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008054",
+ "pmid": "8763265",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6aa2bcf11e01299b58dc572633a0506f2181516e464a44cbdbd201caf6388327",
+ "abstract_chars": 1302,
+ "latency_s": 3.83,
+ "timestamp": "2026-11-30T02:30:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses non-isotopic in situ hybridisation and PCR rather than the HC2 assay, and the reference standard is follow-up cytology with histology only 'where appropriate' rather than systematic colposcopy and biopsy verification.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 762,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study uses non-isotopic in situ hybridisation and PCR rather than the HC2 assay, and the reference standard is follow-up cytology with histology only 'where appropriate' rather than systematic colposcopy and biopsy verification."
+}

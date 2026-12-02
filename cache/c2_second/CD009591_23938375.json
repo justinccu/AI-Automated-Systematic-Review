@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "23938375",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "16b99d5ca8cab48afd4e95be91ecb488c9448c6556fbd688647ca758f617af4d",
+ "abstract_chars": 1521,
+ "latency_s": 4.48,
+ "timestamp": "2026-11-30T02:41:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines MMR deficiency in endometrial carcinomas using immunohistochemistry, not imaging modalities for diagnosing endometriosis in women suspected of the condition.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study examines MMR deficiency in endometrial carcinomas using immunohistochemistry, not imaging modalities for diagnosing endometriosis in women suspected of the condition."
+}

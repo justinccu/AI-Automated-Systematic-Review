@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "2600428",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef015aef6845f2d5535b18bccec99075a1377a9648e337442a9f6c8409300aa8",
+ "abstract_chars": 1347,
+ "latency_s": 31.28,
+ "timestamp": "2026-11-13T22:47:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on Brucella melitensis antibody detection methods, not on rapid diagnostic tests for Salmonella Typhi or Paratyphi A (enteric fever), so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 619,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on Brucella melitensis antibody detection methods, not on rapid diagnostic tests for Salmonella Typhi or Paratyphi A (enteric fever), so it clearly does not meet the selection criteria."
+}

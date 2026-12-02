@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011380",
+ "pmid": "23278618",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ae0c15fb946f4b2cf5c894966e4c0a9af18a1bc0318633cd20d73105c1c9c3cb",
+ "abstract_chars": 1697,
+ "latency_s": 5.18,
+ "timestamp": "2026-11-30T02:54:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of subjects aged 2-62 years with head lice infestation, not children from birth to 24 months with infantile seborrhoeic dermatitis or cradle cap.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of subjects aged 2-62 years with head lice infestation, not children from birth to 24 months with infantile seborrhoeic dermatitis or cradle cap."
+}

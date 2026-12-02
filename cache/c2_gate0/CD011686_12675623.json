@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011686",
+ "pmid": "12675623",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2c25fdd06211bd3f1557d88e227f2b351acc51179341d1c27420dec21e10e560",
+ "abstract_chars": 2277,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-30T01:55:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a modified adult protocol's clinical outcomes and compliance rather than assessing the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 731,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a modified adult protocol's clinical outcomes and compliance rather than assessing the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard."
+}

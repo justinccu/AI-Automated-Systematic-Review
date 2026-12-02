@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "308238",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4576231ef4d390f4b8004c363977cad89fb3bb0b900973a5a9f4c63f8fc0fd88",
+ "abstract_chars": 386,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:37:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns vertebral manifestations of histiocytosis X and does not evaluate the NEXUS criteria or Canadian C-spine Rule for cervical spine injury triage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 329,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record concerns vertebral manifestations of histiocytosis X and does not evaluate the NEXUS criteria or Canadian C-spine Rule for cervical spine injury triage."
+}

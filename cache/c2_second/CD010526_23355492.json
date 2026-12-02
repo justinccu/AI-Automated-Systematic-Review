@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010526",
+ "pmid": "23355492",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5860bb919bfd32b90e26f275f4c450d63d58d5d7ed8eb3e8c83d95fa37b7290",
+ "abstract_chars": 1304,
+ "latency_s": 4.25,
+ "timestamp": "2026-11-30T02:50:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares GIC lining versus no lining under occlusal (Class I) resin composite restorations in permanent molars, and the abstract does not clearly state whether allocation was randomized, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The study compares GIC lining versus no lining under occlusal (Class I) resin composite restorations in permanent molars, and the abstract does not clearly state whether allocation was randomized, so it cannot be ruled out at title/abstract screening."
+}

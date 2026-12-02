@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "22414353",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "724bedc9cbb9d68a971fde62e7986180f1e1dcd3bc40a2e3e2e25a4cf1754620",
+ "abstract_chars": 1824,
+ "latency_s": 3.09,
+ "timestamp": "2026-11-13T22:47:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates antibiotic susceptibility of blood culture-confirmed Salmonella isolates and does not assess the diagnostic accuracy of any rapid diagnostic test for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 868,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates antibiotic susceptibility of blood culture-confirmed Salmonella isolates and does not assess the diagnostic accuracy of any rapid diagnostic test for enteric fever."
+}

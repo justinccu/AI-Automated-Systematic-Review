@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "10773905",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "582fbc1ef28447c917091b380e74f962179aba4d29421b65c3ff634cd66fb83a",
+ "abstract_chars": 804,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:35:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a rapid diagnostic test (RPHA) for S. typhi antigen in patients with clinically suspected typhoid fever, which could plausibly meet the criteria for enteric fever RDT accuracy studies in symptomatic patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 436,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The study evaluates a rapid diagnostic test (RPHA) for S. typhi antigen in patients with clinically suspected typhoid fever, which could plausibly meet the criteria for enteric fever RDT accuracy studies in symptomatic patients."
+}

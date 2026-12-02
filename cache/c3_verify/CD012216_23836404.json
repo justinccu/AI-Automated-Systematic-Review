@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23836404",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "eedcae1ef76f87b43cd0de43a1b4ddb6bc6f1a431caef19f7e0ba1b4035cfe17",
+ "abstract_chars": 2077,
+ "latency_s": 2.9,
+ "timestamp": "2026-11-13T23:19:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a genetic association study of neuritic plaque pathology in deceased subjects and cognitively normal adults, not a DTA study of 18F-florbetapir PET in a prospectively defined MCI cohort with follow-up for progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 903,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study is a genetic association study of neuritic plaque pathology in deceased subjects and cognitively normal adults, not a DTA study of 18F-florbetapir PET in a prospectively defined MCI cohort with follow-up for progression to dementia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "22281484",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "29a7ef73313a2a95ce717f578e3431a194e0ae3491a5ba2d861919cfcbbd7bf7",
+ "abstract_chars": 1777,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-13T23:05:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, nor does it focus on detecting cervical spine injury in pediatric trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, nor does it focus on detecting cervical spine injury in pediatric trauma patients."
+}

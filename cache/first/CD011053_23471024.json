@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "23471024",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a7aabaf9dc4df406f1a151015292e2c6c99fbff86f7e2a00e87ca2cedf42ebff",
+ "abstract_chars": 1507,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:37:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates unenhanced brain CT for cerebral venous sinus thrombosis, not CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients, so it clearly does not meet the index test, target condition, or population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates unenhanced brain CT for cerebral venous sinus thrombosis, not CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients, so it clearly does not meet the index test, target condition, or population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "7796772",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f2a49b2b3b4a0e1c7b4a280015822495e2684653531f813c88c21d09d4aaba2f",
+ "abstract_chars": 875,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T23:10:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the yield of plain cervical spine radiography in head trauma patients and does not assess the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which the selection criteria require as the index tests.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the yield of plain cervical spine radiography in head trauma patients and does not assess the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which the selection criteria require as the index tests."
+}

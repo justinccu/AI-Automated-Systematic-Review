@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "15129207",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b8f119b4a46c60934fe05bd0ea0a30fd684976c24b735b6a24b63241d307dbfd",
+ "abstract_chars": 1930,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:41:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on chiropractic treatment of neuropsychiatric symptoms, not a study evaluating the diagnostic accuracy of NEXUS or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on chiropractic treatment of neuropsychiatric symptoms, not a study evaluating the diagnostic accuracy of NEXUS or the Canadian C-spine Rule in pediatric blunt trauma."
+}

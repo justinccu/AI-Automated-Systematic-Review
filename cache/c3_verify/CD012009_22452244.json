@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "22452244",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5cab35db5cea15ee8b9acbc75d894414ad0754949d694feb9c8d108e46490cf0",
+ "abstract_chars": 1068,
+ "latency_s": 2.04,
+ "timestamp": "2026-11-13T23:16:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses acute pancreatitis in children and its general management, not the diagnostic accuracy of amylase in drain fluid for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record addresses acute pancreatitis in children and its general management, not the diagnostic accuracy of amylase in drain fluid for pancreatic leak after pancreatic resection."
+}

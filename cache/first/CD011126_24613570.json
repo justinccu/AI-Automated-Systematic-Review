@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "24613570",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d3d7495a017177d8d108e54fe2674b54461b5e82a0a408d82fa2cca2dd79072b",
+ "abstract_chars": 1576,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:37:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates CT-based interstitial brachytherapy outcomes in gynecologic malignancies and does not assess 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 950,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates CT-based interstitial brachytherapy outcomes in gynecologic malignancies and does not assess 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions."
+}

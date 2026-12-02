@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "18413993",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cbb6c82bb835280b97119a5d54760b3e3ff8ab6df727e257549ee380ec298341",
+ "abstract_chars": 1467,
+ "latency_s": 7.29,
+ "timestamp": "2026-11-13T23:02:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is about aortic dissection diagnosis and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record is about aortic dissection diagnosis and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria."
+}

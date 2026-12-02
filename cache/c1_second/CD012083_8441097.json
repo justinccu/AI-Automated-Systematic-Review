@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "8441097",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "698a6c405f7c554289049acd7f32b54f6c5487466039722f23029cf2b3c86d36",
+ "abstract_chars": 309,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:49:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates transpyloric feeding tube placement, which is an enteric tube explicitly excluded by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 300,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates transpyloric feeding tube placement, which is an enteric tube explicitly excluded by the selection criteria."
+}

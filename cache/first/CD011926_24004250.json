@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "24004250",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d5ff8a24c1796247489cb3942da571d1a6022c6bb14ebe4837d225329e94907b",
+ "abstract_chars": 1642,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:38:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological and case-control investigation of fungaemia risk factors and molecular typing, not a diagnostic accuracy study comparing a molecular assay against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 633,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological and case-control investigation of fungaemia risk factors and molecular typing, not a diagnostic accuracy study comparing a molecular assay against microbial culture in neonates with suspected sepsis."
+}

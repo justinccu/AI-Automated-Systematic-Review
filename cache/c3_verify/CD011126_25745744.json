@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "25745744",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f0a1fbf752ba355bb87612d3bfc1388e26eba60f30149b8e96321f87fc36419a",
+ "abstract_chars": 1380,
+ "latency_s": 36.04,
+ "timestamp": "2026-11-13T23:07:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is postpartum women (not premenopausal women with AUB or subfertility) and the index test is transabdominal ultrasound rather than 2D or 3D saline infusion sonography with hysteroscopy as reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 990,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study population is postpartum women (not premenopausal women with AUB or subfertility) and the index test is transabdominal ultrasound rather than 2D or 3D saline infusion sonography with hysteroscopy as reference standard."
+}

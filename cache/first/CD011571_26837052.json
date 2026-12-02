@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011571",
+ "pmid": "26837052",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cfb1425bb28d25e2fdbbd31167cca2a5dd86f1aec7499c7ef75fac4cf823aced",
+ "abstract_chars": 1198,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:33:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record evaluates apremilast, a phosphodiesterase inhibitor, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics), so it clearly fails the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 569,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This record evaluates apremilast, a phosphodiesterase inhibitor, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics), so it clearly fails the intervention criterion."
+}

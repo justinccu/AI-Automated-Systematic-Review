@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "9012444",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6b8b1e59c761356e1ecb5121df0fce68483a1c7bcf02517b3c33d5a764c29d53",
+ "abstract_chars": 1128,
+ "latency_s": 2.22,
+ "timestamp": "2026-11-13T22:48:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory mechanistic study of oxidative burst in cell lines, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory mechanistic study of oxidative burst in cell lines, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients in endemic areas."
+}

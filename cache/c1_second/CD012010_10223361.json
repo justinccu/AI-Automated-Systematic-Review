@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012010",
+ "pmid": "10223361",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "003bd3d0fcf28af7d7f1f511f1762887d5bc862fe76b62e20b4e6b8de25dae16",
+ "abstract_chars": 1960,
+ "latency_s": 2.0,
+ "timestamp": "2026-11-30T02:47:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serum amylase for predicting post-ERCP pancreatic reaction, not for diagnosing acute pancreatitis in patients presenting with acute epigastric/abdominal pain, so it does not meet the review's target condition and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 725,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serum amylase for predicting post-ERCP pancreatic reaction, not for diagnosing acute pancreatitis in patients presenting with acute epigastric/abdominal pain, so it does not meet the review's target condition and population criteria."
+}

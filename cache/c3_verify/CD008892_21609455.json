@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21609455",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ea3efb122281299629b6459370635be84ddfabef1d4a865fac1aa90f3b5829a5",
+ "abstract_chars": 1641,
+ "latency_s": 3.86,
+ "timestamp": "2026-11-13T22:46:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a commercially available typhoid RDT (Tubex) in febrile children in an endemic area (Tanzania) using blood culture as the reference standard (Grade 2), meeting all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a commercially available typhoid RDT (Tubex) in febrile children in an endemic area (Tanzania) using blood culture as the reference standard (Grade 2), meeting all selection criteria."
+}

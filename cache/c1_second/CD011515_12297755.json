@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011515",
+ "pmid": "12297755",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a42f24f6c7ca8221b6193d71cb397f6ff04fa7037d1739a8aac668be88e920be",
+ "abstract_chars": 0,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-30T02:44:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract available and the title does not provide enough information to rule out relevance to imaging-based resectability assessment, so it cannot be clearly excluded at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 295,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "No abstract available and the title does not provide enough information to rule out relevance to imaging-based resectability assessment, so it cannot be clearly excluded at title/abstract screening."
+}

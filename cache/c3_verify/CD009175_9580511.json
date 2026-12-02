@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "9580511",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "87a0b2f413dffe846f0bdb7f83539eaa6fccef620fbf733123dd4e16972109fc",
+ "abstract_chars": 1631,
+ "latency_s": 2.93,
+ "timestamp": "2026-11-13T22:52:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled children with respiratory infections (mostly pneumonia) and confirmed M. pneumoniae by serology, and it reports on clinical features and the predictive value of a clinical sign (cryoagglutinins), so it cannot be ruled out as potentially providing symptom/sign accuracy data against the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 773,
+  "completion": 82
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled children with respiratory infections (mostly pneumonia) and confirmed M. pneumoniae by serology, and it reports on clinical features and the predictive value of a clinical sign (cryoagglutinins), so it cannot be ruled out as potentially providing symptom/sign accuracy data against the selection criteria."
+}

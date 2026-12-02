@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010542",
+ "pmid": "22173167",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1b3af19d6ab1e2e213935da9e517b054fa2b2d149de62338cbe959903dc55068",
+ "abstract_chars": 1920,
+ "latency_s": 3.31,
+ "timestamp": "2026-11-30T03:10:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study cohort consists of patients with mixed chronic liver disease etiologies rather than exclusively alcoholic liver disease, and the abstract provides no indication that diagnostic accuracy results are reported separately for an ALD subgroup, so it clearly does not meet the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 817,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study cohort consists of patients with mixed chronic liver disease etiologies rather than exclusively alcoholic liver disease, and the abstract provides no indication that diagnostic accuracy results are reported separately for an ALD subgroup, so it clearly does not meet the population criterion."
+}

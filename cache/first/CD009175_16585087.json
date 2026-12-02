@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "16585087",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2f06854291ad93f161095beaac6860adb2b92db4325555f49af1e6f2b525940d",
+ "abstract_chars": 1311,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:35:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled hospitalised adults (not children/adolescents) and did not report symptom/sign data sufficient to construct 2x2 tables for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 564,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled hospitalised adults (not children/adolescents) and did not report symptom/sign data sufficient to construct 2x2 tables for M. pneumoniae diagnosis."
+}

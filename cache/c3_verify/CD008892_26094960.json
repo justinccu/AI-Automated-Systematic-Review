@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "26094960",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7db054bea36089a459d20ae694c879dcb991d4deec7531a06d40bc5ecbe486fa",
+ "abstract_chars": 5449,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T22:47:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of three commercial typhoid RDTs in febrile patients in an endemic area (Bangladesh) using blood culture and/or PCR as the reference standard, meeting the Grade 2 criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 2076,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of three commercial typhoid RDTs in febrile patients in an endemic area (Bangladesh) using blood culture and/or PCR as the reference standard, meeting the Grade 2 criterion."
+}

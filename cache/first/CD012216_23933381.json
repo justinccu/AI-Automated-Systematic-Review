@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "23933381",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "87438de32f4ea7f94d6894ee478fb70ef94fcac7d7d9bc6d4a12496e9d07ea06",
+ "abstract_chars": 1561,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:38:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The abstract discusses 11C-PIB and 18F-FDG PET generally without reporting use of 18F-florbetapir or diagnostic accuracy data for progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 659,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The abstract discusses 11C-PIB and 18F-FDG PET generally without reporting use of 18F-florbetapir or diagnostic accuracy data for progression from MCI to dementia."
+}

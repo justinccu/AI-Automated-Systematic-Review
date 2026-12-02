@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012233",
+ "pmid": "16447086",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "301c301ae162f833d286bc67c5bcd236005731500afde571c02d481972fef453",
+ "abstract_chars": 647,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:14:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of contrast-enhanced US findings with no diagnostic accuracy data (true/false positives and negatives) reported, so it cannot meet the requirement for studies reporting diagnostic accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 477,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of contrast-enhanced US findings with no diagnostic accuracy data (true/false positives and negatives) reported, so it cannot meet the requirement for studies reporting diagnostic accuracy data."
+}

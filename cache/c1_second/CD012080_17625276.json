@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "17625276",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "04362b8d030d3a1ece2373cde90af019b4d4aed9472c3294e18cc509dd5cc54e",
+ "abstract_chars": 1519,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:49:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates urea breath test against histopathological examination as reference standard in children and youth suspected of H pylori infection, meeting the index test and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 43
+ },
+ "decision": "include",
+ "reason": "The study evaluates urea breath test against histopathological examination as reference standard in children and youth suspected of H pylori infection, meeting the index test and reference standard criteria."
+}

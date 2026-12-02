@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "9041578",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c99289976c45b896567cb7c1d5847f667a1be67f67be1fe621298d86dfe2c336",
+ "abstract_chars": 549,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:35:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report/series of a child with ADHD receiving methylphenidate, a non-randomised design meeting the review's inclusion criteria, and the abstract does not indicate exclusion (e.g., age \u226520, intellectual disability, or another ADHD drug co-intervention).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 475,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "This is a patient report/series of a child with ADHD receiving methylphenidate, a non-randomised design meeting the review's inclusion criteria, and the abstract does not indicate exclusion (e.g., age \u226520, intellectual disability, or another ADHD drug co-intervention)."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011602",
+ "pmid": "1646222",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9a38f4d7da96f5f98d1ad2e9450822cfb080d9229e415546958379d788f250e8",
+ "abstract_chars": 970,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:33:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study was performed in rats with experimental liver disease, not in people with alcoholic liver disease, and does not use liver biopsy in humans as the reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 535,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The study was performed in rats with experimental liver disease, not in people with alcoholic liver disease, and does not use liver biopsy in humans as the reference standard."
+}

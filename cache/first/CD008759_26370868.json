@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008759",
+ "pmid": "26370868",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e015cc86f22992b58a4ba00436f0c372fe20d3142cb024b1dd0f2715da6df346",
+ "abstract_chars": 680,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:26:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of polycythemia vera diagnosed after variceal rupture and does not evaluate the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 534,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of polycythemia vera diagnosed after variceal rupture and does not evaluate the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy."
+}

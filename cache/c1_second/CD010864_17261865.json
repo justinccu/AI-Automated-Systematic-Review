@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010864",
+ "pmid": "17261865",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "19a625d485a896b3cb6c259e93bf6754c3db38d9f13670fe5637b423a6c3ad16",
+ "abstract_chars": 533,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:46:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical practice guideline, not a cross-sectional diagnostic accuracy study of D-dimer using the specified reference standards.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 422,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical practice guideline, not a cross-sectional diagnostic accuracy study of D-dimer using the specified reference standards."
+}

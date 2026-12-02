@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "21899975",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "09726bc03f84be9e0a19fc3a921d64bfa571825ccd8d5e1b4bf4d329022406ba",
+ "abstract_chars": 1125,
+ "latency_s": 1.64,
+ "timestamp": "2026-11-13T22:38:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates Clostridium difficile infection in children using stool specimens, not bacterial or fungal sepsis in neonates, and uses toxigenic culture rather than microbial cultures for sepsis as the reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates Clostridium difficile infection in children using stool specimens, not bacterial or fungal sepsis in neonates, and uses toxigenic culture rather than microbial cultures for sepsis as the reference standard."
+}

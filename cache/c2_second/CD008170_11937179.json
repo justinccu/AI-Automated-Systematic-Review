@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008170",
+ "pmid": "11937179",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "92f1aa94e760a07af10077921544fa27eb19da741004eece56597a4a2e51639b",
+ "abstract_chars": 1803,
+ "latency_s": 6.1,
+ "timestamp": "2026-11-30T02:30:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-masked RCT with over 4 years follow-up comparing a first-line RAS inhibitor (losartan) against another first-line antihypertensive class (atenolol) in hypertensive patients, reporting cardiovascular morbidity and mortality outcomes.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 793,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "This is a double-masked RCT with over 4 years follow-up comparing a first-line RAS inhibitor (losartan) against another first-line antihypertensive class (atenolol) in hypertensive patients, reporting cardiovascular morbidity and mortality outcomes."
+}

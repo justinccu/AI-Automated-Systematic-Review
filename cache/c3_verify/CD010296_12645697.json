@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "12645697",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "489df97e9412fbe45790d4715712d8aa014602451494ba9e99999714d6bcd05b",
+ "abstract_chars": 2648,
+ "latency_s": 7.7,
+ "timestamp": "2026-11-13T22:53:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates stentless aortic valve replacement for infective endocarditis, not ultrasonography for endoleak detection after EVAR, so it fails the review's population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1018,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates stentless aortic valve replacement for infective endocarditis, not ultrasonography for endoleak detection after EVAR, so it fails the review's population and index test criteria."
+}

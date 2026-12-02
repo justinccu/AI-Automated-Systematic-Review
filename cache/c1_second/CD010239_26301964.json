@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010239",
+ "pmid": "26301964",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "549aff9c84938c577b060db314393272c5b592a2cb6af887986cc4ee52c01a37",
+ "abstract_chars": 2920,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-30T02:44:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This observational study compares ventilation modes (SIMV vs CPAP) and does not randomize preterm infants to lower versus higher initial oxygen concentrations titrated to saturation targets during birth resuscitation.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 995,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This observational study compares ventilation modes (SIMV vs CPAP) and does not randomize preterm infants to lower versus higher initial oxygen concentrations titrated to saturation targets during birth resuscitation."
+}

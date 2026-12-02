@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "20367932",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ad6a871603d2d80bf17f3fce990e42f840b96e79afbcceae5700cb1a1980e013",
+ "abstract_chars": 862,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:38:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates serum galactomannan diagnostic accuracy for invasive aspergillosis in hematological malignancy/HSCT patients (immunocompromised population), and the abstract does not specify the reference standard, so it cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 471,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The study evaluates serum galactomannan diagnostic accuracy for invasive aspergillosis in hematological malignancy/HSCT patients (immunocompromised population), and the abstract does not specify the reference standard, so it cannot be ruled out."
+}

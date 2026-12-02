@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "22696633",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a485258c4b33828eaac81da8c4775cda403dc02fad6991ac91df21ec4234a27a",
+ "abstract_chars": 813,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-13T22:47:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a single-patient case report describing clinical management of bowel perforation due to Salmonella Paratyphi A and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 560,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record is a single-patient case report describing clinical management of bowel perforation due to Salmonella Paratyphi A and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, so it clearly fails the selection criteria."
+}

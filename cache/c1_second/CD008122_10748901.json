@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "10748901",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6910c00e0091fc2f9f0d5bfabea5a9368b98fd6bad24802a9073835f460672e5",
+ "abstract_chars": 0,
+ "latency_s": 1.59,
+ "timestamp": "2026-11-30T02:15:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests evaluation of an RDT (ParaSight-F) in malaria patients in an endemic area, but without an abstract it cannot be ruled out against the selection criteria (population, reference standard, consecutive/random sampling).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 275,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The title suggests evaluation of an RDT (ParaSight-F) in malaria patients in an endemic area, but without an abstract it cannot be ruled out against the selection criteria (population, reference standard, consecutive/random sampling)."
+}

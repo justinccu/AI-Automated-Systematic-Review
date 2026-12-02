@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "2240868",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4c7d86108753b8852a8d913dd2493b6eb7ad0010666b686c218ad9526a601340",
+ "abstract_chars": 1494,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:42:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ERP for diagnosing blunt pancreatic trauma, not amylase in drain fluid for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 549,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ERP for diagnosing blunt pancreatic trauma, not amylase in drain fluid for pancreatic leak after pancreatic resection."
+}

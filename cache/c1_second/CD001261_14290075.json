@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD001261",
+ "pmid": "14290075",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ebc48da41f97939c9d76d3df108c918c842b8b1e4e9634ab985de3d8fd0b593c",
+ "abstract_chars": 1168,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:37:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a controlled field trial comparing multiple typhoid vaccines against a tetanus toxoid control vaccine, matching the RCT/quasi-RCT and comparator criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 491,
+  "completion": 42
+ },
+ "decision": "include",
+ "reason": "This is a controlled field trial comparing multiple typhoid vaccines against a tetanus toxoid control vaccine, matching the RCT/quasi-RCT and comparator criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "26265350",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "901c53e9c3ff79856199e5466bb769605ef5e19745b5d250c45f94d38ff75944",
+ "abstract_chars": 2075,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:31:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"All included trials treated primary (deciduous) teeth, whereas the review's selection criteria require Class I and Class II restorations in permanent teeth.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 668,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "All included trials treated primary (deciduous) teeth, whereas the review's selection criteria require Class I and Class II restorations in permanent teeth."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "4421211",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aa78e3d2bf1f14a802465ab8096fbe24d9282ff05537c6c9407cfd1fd2f0c222",
+ "abstract_chars": 0,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:40:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a case report of benign lymphoreticulosis (cat-scratch disease), which does not evaluate sentinel node assessment against inguinofemoral lymphadenectomy in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 292,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a case report of benign lymphoreticulosis (cat-scratch disease), which does not evaluate sentinel node assessment against inguinofemoral lymphadenectomy in vulval cancer."
+}

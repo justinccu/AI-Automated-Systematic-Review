@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008691",
+ "pmid": "7989797",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "94b00c88f22b52843b2058b363c4e5749987f0718d2ec50b7ffaceea1eef6641",
+ "abstract_chars": 727,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:26:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of acute postinfarction mitral insufficiency in a patient who is not a potential kidney transplant recipient and does not compare a cardiac test with coronary angiography for CAD diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 390,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of acute postinfarction mitral insufficiency in a patient who is not a potential kidney transplant recipient and does not compare a cardiac test with coronary angiography for CAD diagnosis."
+}

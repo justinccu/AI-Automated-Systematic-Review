@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009694",
+ "pmid": "8074104",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5bfb23aa5ad5b4074ee8d450b9a5822bdea193278949f2966a5fe08743a047d2",
+ "abstract_chars": 1354,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-30T02:43:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report describing autopsy findings of a traumatic injury, not a cohort study or case series comparing CT angiography with clinical diagnosis of brain death.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report describing autopsy findings of a traumatic injury, not a cohort study or case series comparing CT angiography with clinical diagnosis of brain death."
+}

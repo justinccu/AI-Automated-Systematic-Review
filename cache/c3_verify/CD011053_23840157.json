@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "23840157",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8b52e213d83d35114cd907b01fbc7fc6688cc26fa68430e80e6be978ad5084af",
+ "abstract_chars": 1130,
+ "latency_s": 19.17,
+ "timestamp": "2026-11-13T23:03:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a single case report of a rectal arterio-portal fistula and does not involve a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record is a single case report of a rectal arterio-portal fistula and does not involve a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

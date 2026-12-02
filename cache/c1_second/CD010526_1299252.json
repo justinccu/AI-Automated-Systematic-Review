@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010526",
+ "pmid": "1299252",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be3cf68667d84d544c84e47568036fb004a611c905dbc5fbcefbef20b592b8ad",
+ "abstract_chars": 1213,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:45:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record evaluates a resin composite inlay system in Class I and II preparations with a glass ionomer liner, which could plausibly assess effects of a cavity liner under resin-based composite restorations, and the abstract does not confirm randomization status or rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 501,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The record evaluates a resin composite inlay system in Class I and II preparations with a glass ionomer liner, which could plausibly assess effects of a cavity liner under resin-based composite restorations, and the abstract does not confirm randomization status or rule it out."
+}

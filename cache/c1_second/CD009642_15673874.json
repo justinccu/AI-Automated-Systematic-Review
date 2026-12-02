@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "15673874",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fe969c32539632318bd665b37a7ecf5a43fba6119b140edf6a06f8de248894fc",
+ "abstract_chars": 1241,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-30T02:42:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Randomized trial in adults undergoing laparoscopic cholecystectomy comparing IV lidocaine infusion started before incision versus control (saline), meeting the review's comparison and timing criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 585,
+  "completion": 45
+ },
+ "decision": "include",
+ "reason": "Randomized trial in adults undergoing laparoscopic cholecystectomy comparing IV lidocaine infusion started before incision versus control (saline), meeting the review's comparison and timing criteria."
+}

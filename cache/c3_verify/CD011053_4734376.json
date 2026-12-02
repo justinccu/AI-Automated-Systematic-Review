@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "4734376",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "42c7dabb2cc5a63658b63191bd361e8deaedb23f5358e9e865a1626d292de319",
+ "abstract_chars": 457,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T23:03:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates fibrinogen uptake and Doppler ultrasound for puerperal thromboembolic disease screening, not the specified index tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 456,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates fibrinogen uptake and Doppler ultrasound for puerperal thromboembolic disease screening, not the specified index tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnant patients."
+}

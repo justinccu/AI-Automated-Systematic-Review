@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011134",
+ "pmid": "17203190",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "99522233b143481120b2e9d62bb70be71e9f9d622b1db2640fe67b4d859d834a",
+ "abstract_chars": 1565,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:32:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prognostic study of preoperative CEA and survival after rectal cancer resection, not a diagnostic test accuracy study of post-resection CEA for detecting recurrence with extractable 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 629,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a prognostic study of preoperative CEA and survival after rectal cancer resection, not a diagnostic test accuracy study of post-resection CEA for detecting recurrence with extractable 2x2 data."
+}

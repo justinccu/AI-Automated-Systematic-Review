@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "5144151",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a7a1e35a9fd53217382876a0221f34af625f32a553394aee0e3ea3d4e67c5f61",
+ "abstract_chars": 0,
+ "latency_s": 4.05,
+ "timestamp": "2026-11-13T23:00:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses filariasis due to Brugia malayi, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 402,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record addresses filariasis due to Brugia malayi, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer, so it clearly fails the population and index test criteria."
+}

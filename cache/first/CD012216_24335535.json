@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "24335535",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12a282348591d0b09e8353c1bbe6a595e7b6ba4f7f6abe146c16fd7aa2094a4f",
+ "abstract_chars": 1571,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:38:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses florbetapir-PET against postmortem neuropathology in clinically/pathologically defined AD and nondemented patients, not the progression from MCI to dementia using a clinical reference standard, so it does not meet the review's population and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 697,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This study assesses florbetapir-PET against postmortem neuropathology in clinically/pathologically defined AD and nondemented patients, not the progression from MCI to dementia using a clinical reference standard, so it does not meet the review's population and reference standard criteria."
+}

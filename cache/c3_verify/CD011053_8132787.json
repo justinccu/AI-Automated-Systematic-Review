@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "8132787",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "543d8859486a8d37cd7895b3f6998fd91dc1ff418d8f5d8dbceffd42006aaf95",
+ "abstract_chars": 660,
+ "latency_s": 2.1,
+ "timestamp": "2026-11-13T23:03:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes neonates with IVC thrombus and adrenal hemorrhage diagnosed by ultrasound, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 530,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record describes neonates with IVC thrombus and adrenal hemorrhage diagnosed by ultrasound, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA as required by the selection criteria."
+}

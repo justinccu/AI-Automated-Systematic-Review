@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009372",
+ "pmid": "20448014",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "060fcade3defea736ade48efa6395f3cc38923f02ead8d47298ba623d2d9f2a7",
+ "abstract_chars": 1603,
+ "latency_s": 3.83,
+ "timestamp": "2026-11-30T02:39:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates image quality parameters of TR-3D-CE-MRA using conventional catheter angiography as reference in a mixed population (healthy volunteers and patients with arteriovenous shunts), not patients with intracerebral haemorrhage, and does not report diagnostic accuracy data for detecting vascular malformations as a cause of ICH.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 90
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates image quality parameters of TR-3D-CE-MRA using conventional catheter angiography as reference in a mixed population (healthy volunteers and patients with arteriovenous shunts), not patients with intracerebral haemorrhage, and does not report diagnostic accuracy data for detecting vascular malformations as a cause of ICH."
+}

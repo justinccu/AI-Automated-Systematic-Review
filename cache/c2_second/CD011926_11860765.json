@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "11860765",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5f9aab47a19992ab90a56e4ccce163147d60680e3be0def6b2d9dc1ab933661",
+ "abstract_chars": 1588,
+ "latency_s": 2.87,
+ "timestamp": "2026-11-13T22:42:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates Helicobacter pylori infection in children (not neonates with suspected sepsis) and does not compare molecular assays against microbial culture for sepsis diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 721,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates Helicobacter pylori infection in children (not neonates with suspected sepsis) and does not compare molecular assays against microbial culture for sepsis diagnosis."
+}

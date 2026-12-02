@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24919109",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1c536397e98b8e7a273465473e9ba55dfc954625d45ef0dde32e403107726f55",
+ "abstract_chars": 1354,
+ "latency_s": 11.96,
+ "timestamp": "2026-11-13T23:19:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of clinical utility and ethics of amyloid PET, not a primary study of 18F-florbetapir in a prospectively defined MCI cohort with follow-up against a dementia reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 704,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of clinical utility and ethics of amyloid PET, not a primary study of 18F-florbetapir in a prospectively defined MCI cohort with follow-up against a dementia reference standard."
+}

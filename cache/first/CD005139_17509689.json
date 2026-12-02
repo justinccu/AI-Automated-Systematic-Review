@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "17509689",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d0db8df43ef84a84a7899071a5224a94c34e1ef598e4583195b678e5fc8bfcb",
+ "abstract_chars": 2392,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-30T02:24:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-masked trial of pegaptanib in neovascular AMD with 1-year follow-up, potentially meeting the RCT and one-year criteria, though it lacks a non-anti-VEGF control arm and the abstract does not fully clarify eligibility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1046,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-masked trial of pegaptanib in neovascular AMD with 1-year follow-up, potentially meeting the RCT and one-year criteria, though it lacks a non-anti-VEGF control arm and the abstract does not fully clarify eligibility."
+}

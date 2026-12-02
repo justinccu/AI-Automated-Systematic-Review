@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007868",
+ "pmid": "15470832",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d869df567c743b982668112516cb4e00705fdb0991edb8b7b32d13cd589cc1cb",
+ "abstract_chars": 2987,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:25:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record reports fluorosis and enamel defect outcomes rather than caries increment, so it does not address the review's primary outcome of D(M)FS/T or d(m)fs/t.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 980,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This record reports fluorosis and enamel defect outcomes rather than caries increment, so it does not address the review's primary outcome of D(M)FS/T or d(m)fs/t."
+}

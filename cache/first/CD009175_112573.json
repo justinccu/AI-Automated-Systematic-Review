@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "112573",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68836e4948758be3df8f90cbc530e4e73cbbe52a08eea9e70a325e2a28437579",
+ "abstract_chars": 887,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:35:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of meningococcal group Y pneumonia, not a study of Mycoplasma pneumoniae diagnostic accuracy, so it clearly does not meet the review's pathogen and study design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 455,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of meningococcal group Y pneumonia, not a study of Mycoplasma pneumoniae diagnostic accuracy, so it clearly does not meet the review's pathogen and study design criteria."
+}

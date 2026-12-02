@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009323",
+ "pmid": "11180869",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee4d20390d6ba882a9275fdfb02a8fd4ca1191ee7b28a5e1376c1aa023ff2dcd",
+ "abstract_chars": 981,
+ "latency_s": 0.77,
+ "timestamp": "2026-11-30T02:41:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a gallbladder polyp in a child, not a diagnostic accuracy study of laparoscopy in people with pancreatic or periampullary cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 497,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a gallbladder polyp in a child, not a diagnostic accuracy study of laparoscopy in people with pancreatic or periampullary cancer."
+}

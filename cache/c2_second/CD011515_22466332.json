@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011515",
+ "pmid": "22466332",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a9febba46f16b61bf1e86051d1fddc65bf46639b1de0889f96aebce285fbbb04",
+ "abstract_chars": 1644,
+ "latency_s": 3.15,
+ "timestamp": "2026-11-30T02:47:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves PET imaging for hyperinsulinemic hypoglycemia (nesidioblastosis) after gastric bypass surgery, not for assessing resectability in pancreatic or periampullary cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 754,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study involves PET imaging for hyperinsulinemic hypoglycemia (nesidioblastosis) after gastric bypass surgery, not for assessing resectability in pancreatic or periampullary cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012080",
+ "pmid": "25236423",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2932f535e306e8e64f94c67b1ac151c4441d04ccc29c6f30afefd26892c45075",
+ "abstract_chars": 2023,
+ "latency_s": 4.05,
+ "timestamp": "2026-11-30T03:02:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment efficacy study of eradication regimens in penicillin-allergic patients, not a diagnostic accuracy study evaluating urea breath test, serology, or stool antigen test against a histopathological reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 865,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment efficacy study of eradication regimens in penicillin-allergic patients, not a diagnostic accuracy study evaluating urea breath test, serology, or stool antigen test against a histopathological reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "20571169",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a2b84254a3366ba9f7496494a389c59a34cfe6808c58af68736dc55dc2804eb0",
+ "abstract_chars": 1399,
+ "latency_s": 2.3,
+ "timestamp": "2026-11-13T22:46:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an outbreak investigation of risk factors using Widal serology descriptively, not a diagnostic accuracy study evaluating an enteric fever RDT against a Grade 1 or Grade 2 reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 681,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is an outbreak investigation of risk factors using Widal serology descriptively, not a diagnostic accuracy study evaluating an enteric fever RDT against a Grade 1 or Grade 2 reference standard."
+}

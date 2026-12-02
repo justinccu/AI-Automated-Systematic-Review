@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006468",
+ "pmid": "11707983",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1f6bb64a2485311fea858ec08e62e1d98e90ea3577f8cbe4b4dd5a74a2a63d11",
+ "abstract_chars": 1534,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:24:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a non-randomized case series of arterial port-catheter implantation for hepatic chemotherapy, not an RCT of anticoagulation (UFH, LMWH, VKA, or fondaparinux) for thromboprophylaxis in cancer patients with central venous catheters.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a non-randomized case series of arterial port-catheter implantation for hepatic chemotherapy, not an RCT of anticoagulation (UFH, LMWH, VKA, or fondaparinux) for thromboprophylaxis in cancer patients with central venous catheters."
+}

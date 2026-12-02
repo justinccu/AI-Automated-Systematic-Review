@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "11230418",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "01975701c2d2c25c8c48ef5f01d8d77b61911b333e043c9c16b4656ea8f921d1",
+ "abstract_chars": 2005,
+ "latency_s": 9.46,
+ "timestamp": "2026-11-13T22:45:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates commercially available rapid serological tests (anti-Salmonella Typhi IgM dipstick and IDeaL TUBEX) for typhoid diagnosis in a typhoid-endemic area of Vietnam, meeting the criteria for diagnostic accuracy studies of enteric fever RDTs in endemic settings.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 900,
+  "completion": 83
+ },
+ "decision": "include",
+ "reason": "The study evaluates commercially available rapid serological tests (anti-Salmonella Typhi IgM dipstick and IDeaL TUBEX) for typhoid diagnosis in a typhoid-endemic area of Vietnam, meeting the criteria for diagnostic accuracy studies of enteric fever RDTs in endemic settings."
+}

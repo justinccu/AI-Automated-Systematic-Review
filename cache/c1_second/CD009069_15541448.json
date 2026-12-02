@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009069",
+ "pmid": "15541448",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ea2294846478cb4e06d57eae019d1942b5164074846999c3efc93f1ed8a6def1",
+ "abstract_chars": 1648,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:41:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised, double-blind, placebo-controlled trial of a bivalent HPV vaccine in females assessing efficacy and safety, directly meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 43
+ },
+ "decision": "include",
+ "reason": "This is a randomised, double-blind, placebo-controlled trial of a bivalent HPV vaccine in females assessing efficacy and safety, directly meeting the review's selection criteria."
+}

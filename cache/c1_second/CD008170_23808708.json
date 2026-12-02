@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "23808708",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ae2403a19ca0b0859086689bb67c06029c7bff3f378b51aff635a71a62016a8c",
+ "abstract_chars": 370,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:39:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an editorial on Alzheimer's drug repositioning, not a randomized active-controlled double-blinded trial of RAS inhibitors versus other antihypertensives in hypertension.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 338,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is an editorial on Alzheimer's drug repositioning, not a randomized active-controlled double-blinded trial of RAS inhibitors versus other antihypertensives in hypertension."
+}

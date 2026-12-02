@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012521",
+ "pmid": "12285348",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cad934af38495515ecf6c3174f42fc3b1b73057dc494d2ed30676aaca767c003",
+ "abstract_chars": 1535,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:35:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention uses male opinion leaders and community meetings rather than social networking sites requiring a social profile within a bounded/restricted-access system, so it clearly does not meet the SNS criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 556,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The intervention uses male opinion leaders and community meetings rather than social networking sites requiring a social profile within a bounded/restricted-access system, so it clearly does not meet the SNS criterion."
+}

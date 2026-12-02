@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "21663428",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5fb22659ee473977800286e52967dceb91ce0c58ac54a7bd7d2339b838793471",
+ "abstract_chars": 2767,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-30T02:34:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized crossover study in children aged 6-12 with ADHD that reports adverse events (blood pressure elevations, serious adverse events) for methylphenidate, and RCT data are eligible under the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1002,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This is a randomized crossover study in children aged 6-12 with ADHD that reports adverse events (blood pressure elevations, serious adverse events) for methylphenidate, and RCT data are eligible under the review's selection criteria."
+}

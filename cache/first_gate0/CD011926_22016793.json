@@ -1,0 +1,24 @@
+{
+ "agent": "first_gate0",
+ "topic": "CD011926",
+ "pmid": "22016793",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "59d61c2f6028af63da9e88f4af35bf48d3fc84476abed6447e701edbb204ca97",
+ "abstract_chars": 2044,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-30T01:55:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes airway bacterial colonization in preterm infants using PCR/pyrosequencing without evaluating a molecular assay against microbial cultures as a reference standard for diagnosing sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 662,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes airway bacterial colonization in preterm infants using PCR/pyrosequencing without evaluating a molecular assay against microbial cultures as a reference standard for diagnosing sepsis."
+}

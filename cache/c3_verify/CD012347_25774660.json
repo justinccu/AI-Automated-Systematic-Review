@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012347",
+ "pmid": "25774660",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b691d23fa272e520c097af7268136c82822e49be3f938b18cb6cf04ec3644e5f",
+ "abstract_chars": 1793,
+ "latency_s": 3.29,
+ "timestamp": "2026-11-30T03:10:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is health-mentoring/self-management education, not a psychological therapy, and the study is a secondary analysis of physical activity outcomes rather than an RCT of psychological treatment for depression in COPD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 662,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The intervention is health-mentoring/self-management education, not a psychological therapy, and the study is a secondary analysis of physical activity outcomes rather than an RCT of psychological treatment for depression in COPD."
+}

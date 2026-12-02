@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011768",
+ "pmid": "25499237",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4a237c8ed12e8edd3639c03bcabcba000e02ff67748420e5535cce3e94ffab62",
+ "abstract_chars": 1669,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:47:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in Brandt's voles examining maternal protein supplementation, not an RCT of an educational intervention for caregivers of infants aged 4-24 months.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 607,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in Brandt's voles examining maternal protein supplementation, not an RCT of an educational intervention for caregivers of infants aged 4-24 months."
+}

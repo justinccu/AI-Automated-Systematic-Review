@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "20963506",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "794d5edef4f82dc21efbd177f76fd805f2f227827b8139c6076aca0ef9b3edc1",
+ "abstract_chars": 1034,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:40:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record describes a prospective study of hospitalized children with community-acquired pneumonia in which M. pneumoniae was identified and clinical parameters documented, and the title/abstract do not provide enough detail to rule out that symptoms and signs were reported sufficiently to construct 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The record describes a prospective study of hospitalized children with community-acquired pneumonia in which M. pneumoniae was identified and clinical parameters documented, and the title/abstract do not provide enough detail to rule out that symptoms and signs were reported sufficiently to construct 2x2 tables."
+}

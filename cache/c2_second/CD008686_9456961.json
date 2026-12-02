@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008686",
+ "pmid": "9456961",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "92dc3ab4a7b30434c9ba7b5fdb331855d80b5d1bfbe599975056e22e71372729",
+ "abstract_chars": 2270,
+ "latency_s": 4.07,
+ "timestamp": "2026-11-30T02:32:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses plain radiographs as the reference standard, which is not among the eligible imaging modalities (MRI, CT, myelography) specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 733,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study uses plain radiographs as the reference standard, which is not among the eligible imaging modalities (MRI, CT, myelography) specified in the selection criteria."
+}

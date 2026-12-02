@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "9575608",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a820303a070b9f573df1235e7513cf252b042a5d23f745a42ede872239dbe240",
+ "abstract_chars": 0,
+ "latency_s": 4.1,
+ "timestamp": "2026-11-13T23:04:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record clearly does not meet the selection criteria as it focuses on jugular vein thrombosis rather than pulmonary embolism in pregnancy and does not involve the specified index tests (CTPA, lung scintigraphy, or MRA).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 359,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record clearly does not meet the selection criteria as it focuses on jugular vein thrombosis rather than pulmonary embolism in pregnancy and does not involve the specified index tests (CTPA, lung scintigraphy, or MRA)."
+}

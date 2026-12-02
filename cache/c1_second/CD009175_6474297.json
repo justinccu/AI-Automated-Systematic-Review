@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "6474297",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5bb8404c231602f101cf5089a5567e96944393b0255a884a7cb1f6ed6eea8905",
+ "abstract_chars": 863,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:40:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective follow-up study of pneumonia sequelae does not prospectively and consecutively recruit children with community-acquired pneumonia nor report diagnostic accuracy of symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 450,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This retrospective follow-up study of pneumonia sequelae does not prospectively and consecutively recruit children with community-acquired pneumonia nor report diagnostic accuracy of symptoms/signs for M. pneumoniae."
+}

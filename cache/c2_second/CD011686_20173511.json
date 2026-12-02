@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "20173511",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c85a080b9bfc0cf4fb2e86a9805ed73fd4c6d116c764949e541d1963a3f1bc39",
+ "abstract_chars": 2000,
+ "latency_s": 3.56,
+ "timestamp": "2026-11-13T23:05:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on surgical treatment of craniovertebral junction tumors (chordomas), not on diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 706,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on surgical treatment of craniovertebral junction tumors (chordomas), not on diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for cervical spine injury in pediatric blunt trauma patients."
+}

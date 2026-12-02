@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "18276100",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6c9024b06652373d8b1873beacf25add3f4582703e3bb1a3aac718c463418e79",
+ "abstract_chars": 1128,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:35:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid point-of-care typhoid test evaluated in an endemic area against culture, which plausibly meets the review's criteria for enteric fever RDT accuracy studies.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid point-of-care typhoid test evaluated in an endemic area against culture, which plausibly meets the review's criteria for enteric fever RDT accuracy studies."
+}

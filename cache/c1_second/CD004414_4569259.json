@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD004414",
+ "pmid": "4569259",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0a93a40cbd0ca918fffeca9ceceaae00b254594fb3f2e43f1a32232f559fa722",
+ "abstract_chars": 0,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:37:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns treatment of chronic hand eczema rather than primary prevention in healthy workers, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 279,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "The record concerns treatment of chronic hand eczema rather than primary prevention in healthy workers, so it clearly does not meet the review's selection criteria."
+}

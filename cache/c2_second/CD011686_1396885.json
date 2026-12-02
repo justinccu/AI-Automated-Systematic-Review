@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "1396885",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9a8691b4aa26452b37219ccd867d6172545b08028b8d2aaf3d61042af9880587",
+ "abstract_chars": 928,
+ "latency_s": 15.73,
+ "timestamp": "2026-11-13T23:03:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of spinal cord compression due to a leukemic epidural mass, not a study evaluating the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 477,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of spinal cord compression due to a leukemic epidural mass, not a study evaluating the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

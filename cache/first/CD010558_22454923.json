@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010558",
+ "pmid": "22454923",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb48167dca9b7f917e2281531084f3fbae634e0bab9bf18945d841e6c0b4b45f",
+ "abstract_chars": 1614,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:14:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical pharmacology study of an antidepressant drug (viloxazine) versus placebo/imipramine, not a trial of psychological therapy for treatment-resistant depression.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 680,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical pharmacology study of an antidepressant drug (viloxazine) versus placebo/imipramine, not a trial of psychological therapy for treatment-resistant depression."
+}

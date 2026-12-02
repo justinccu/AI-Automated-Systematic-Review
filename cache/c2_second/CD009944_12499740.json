@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009944",
+ "pmid": "12499740",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a8853060a996c6034744b4535f0dbd4e74616b2f85127b731f362def145b59c8",
+ "abstract_chars": 1344,
+ "latency_s": 3.16,
+ "timestamp": "2026-11-30T02:44:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns laparoscopic ultrasound for staging gastrointestinal malignancies, not endoscopic ultrasonography (EUS) for T/N staging of primary gastric cancer as required by the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record concerns laparoscopic ultrasound for staging gastrointestinal malignancies, not endoscopic ultrasonography (EUS) for T/N staging of primary gastric cancer as required by the index test and target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012120",
+ "pmid": "21754985",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "47ea64c595911a5340941b74acd5d36f0a8f8f332c5ab440bd39146cf851c348",
+ "abstract_chars": 1958,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-30T01:56:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is a pharmacological treatment (valproic acid and L-carnitine), not physical exercise training as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 762,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The intervention is a pharmacological treatment (valproic acid and L-carnitine), not physical exercise training as required by the selection criteria."
+}

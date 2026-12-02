@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009263",
+ "pmid": "14962967",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e048356087e12901dfe497fa3ec0af1be3e8e10236d02906a3d190aeea9ce115",
+ "abstract_chars": 1861,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-30T02:41:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a randomized placebo-controlled trial of shoulder joint distension for stiff shoulder and does not evaluate 123I-MIBG scintigraphy or 18F-FDG-PET for diagnosing neuroblastoma in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 950,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This record is a randomized placebo-controlled trial of shoulder joint distension for stiff shoulder and does not evaluate 123I-MIBG scintigraphy or 18F-FDG-PET for diagnosing neuroblastoma in children."
+}

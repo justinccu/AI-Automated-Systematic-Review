@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010657",
+ "pmid": "21168903",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fdd4123b79cff8854e5c5568f9939dc24be862bcff8a0cb945b684ac8ad00c71",
+ "abstract_chars": 1787,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:41:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment outcome study of endoscopic incision for ureterocele, not a diagnostic accuracy study comparing DMSA scan or RBUS with VCUG in children with UTI.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment outcome study of endoscopic incision for ureterocele, not a diagnostic accuracy study comparing DMSA scan or RBUS with VCUG in children with UTI."
+}

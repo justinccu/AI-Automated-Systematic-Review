@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008686",
+ "pmid": "3284266",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c6e0194eb0a87a00c00cf7105b50e23abbb017e2f6130fec473d4f2d7248f95c",
+ "abstract_chars": 1483,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:26:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares opioid treatment routes for cancer pain management and does not evaluate clinical history or physical examination red flags against diagnostic imaging for spinal malignancy in LBP patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 521,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study compares opioid treatment routes for cancer pain management and does not evaluate clinical history or physical examination red flags against diagnostic imaging for spinal malignancy in LBP patients."
+}

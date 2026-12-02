@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "9764636",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7653b41677645b0f99c556fdaf862559d4d76486efa8886032fa2abc1897c4ba",
+ "abstract_chars": 2129,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:25:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes women with ASCUS/LSIL cytology who underwent HPV testing and colposcopy with biopsy, potentially meeting the review's eligibility criteria, and the abstract does not provide enough detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 976,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "The study includes women with ASCUS/LSIL cytology who underwent HPV testing and colposcopy with biopsy, potentially meeting the review's eligibility criteria, and the abstract does not provide enough detail to rule it out."
+}

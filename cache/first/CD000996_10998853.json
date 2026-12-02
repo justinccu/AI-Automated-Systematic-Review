@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD000996",
+ "pmid": "10998853",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3a454290a0f4199a5f6d7cd2fb34a3b0c45e194a50d518cd6b9aa6e1138b65a",
+ "abstract_chars": 1042,
+ "latency_s": 1.68,
+ "timestamp": "2026-11-30T02:23:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of chronic eosinophilic pneumonia explicitly without bronchiectasis, not an RCT of ICS in bronchiectasis patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 472,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of chronic eosinophilic pneumonia explicitly without bronchiectasis, not an RCT of ICS in bronchiectasis patients."
+}

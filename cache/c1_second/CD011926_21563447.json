@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "21563447",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "70dc43fbca571a785f641f9a99f3d73f0456009c74fa5808778830949a29a545",
+ "abstract_chars": 1633,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-13T22:41:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates neonatal screening for cystic fibrosis, not molecular assays for diagnosis of culture-positive sepsis in neonates, so it clearly fails the participants and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates neonatal screening for cystic fibrosis, not molecular assays for diagnosis of culture-positive sepsis in neonates, so it clearly fails the participants and target condition criteria."
+}

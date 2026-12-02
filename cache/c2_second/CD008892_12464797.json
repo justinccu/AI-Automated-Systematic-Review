@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "12464797",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d48c4b442303bfda52db5a164e494ed8a06192a7676743875f528f8317763f48",
+ "abstract_chars": 2177,
+ "latency_s": 25.65,
+ "timestamp": "2026-11-13T22:40:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory study of mutagenicity using Salmonella typhimurium strains expressing human sulfotransferase enzymes, not a diagnostic accuracy study of rapid diagnostic tests for detecting Salmonella Typhi or Paratyphi A infection in symptomatic patients from endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 911,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory study of mutagenicity using Salmonella typhimurium strains expressing human sulfotransferase enzymes, not a diagnostic accuracy study of rapid diagnostic tests for detecting Salmonella Typhi or Paratyphi A infection in symptomatic patients from endemic areas."
+}

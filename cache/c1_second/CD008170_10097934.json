@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "10097934",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "826c169ebde79a8db80addd5d53686d3e645d9dd7fb8dd507f3eadb9eba62472",
+ "abstract_chars": 2106,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:38:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a 1-year randomized double-blind active-controlled trial comparing an ACE inhibitor (lisinopril) with another antihypertensive class (nisoldipine) in hypertensive patients and reports blood pressure outcomes, so it could plausibly meet the criteria (diabetic nephropathy is not clearly proven secondary hypertension).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 817,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "This is a 1-year randomized double-blind active-controlled trial comparing an ACE inhibitor (lisinopril) with another antihypertensive class (nisoldipine) in hypertensive patients and reports blood pressure outcomes, so it could plausibly meet the criteria (diabetic nephropathy is not clearly proven secondary hypertension)."
+}

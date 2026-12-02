@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19718589",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c05793b25c3f8cd2c5f1978726cb9518235c464a901286c557218db03edacce5",
+ "abstract_chars": 485,
+ "latency_s": 3.57,
+ "timestamp": "2026-11-13T23:13:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of congenital CMV infection comparing PCR with serology, not a cohort/cross-sectional study of neonates with suspected sepsis evaluated against microbial culture as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 471,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of congenital CMV infection comparing PCR with serology, not a cohort/cross-sectional study of neonates with suspected sepsis evaluated against microbial culture as the reference standard."
+}

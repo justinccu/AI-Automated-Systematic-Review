@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "11392335",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e864690629cddfd0cfddf9818824ca4f04a3a695b2036474f7b57cb8d80c822a",
+ "abstract_chars": 0,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:48:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title reports explosive outbursts (an adverse event) associated with methylphenidate, and with no abstract available there is insufficient information to rule out meeting the non-randomised design, ADHD diagnosis, age, and co-intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 379,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The title reports explosive outbursts (an adverse event) associated with methylphenidate, and with no abstract available there is insufficient information to rule out meeting the non-randomised design, ADHD diagnosis, age, and co-intervention criteria."
+}

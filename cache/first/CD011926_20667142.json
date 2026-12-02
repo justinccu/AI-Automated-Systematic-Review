@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "20667142",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d72e006eb0b7c02b8eaae182f9b117979400fe8688b4fc2b42ecbc40c3bceee",
+ "abstract_chars": 1551,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:37:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (BrRNA-RT-qPCR) against blood culture as reference standard in neonates with suspected sepsis, matching the review's participants, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (BrRNA-RT-qPCR) against blood culture as reference standard in neonates with suspected sepsis, matching the review's participants, index test, and reference standard criteria."
+}

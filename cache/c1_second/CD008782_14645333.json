@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "14645333",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8412d56a9253e719f0282bdefdaa4076078fed33add88360329ca9671f3a4858",
+ "abstract_chars": 1259,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:40:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of management and pathophysiology of Alzheimer disease without a prospectively defined MCI cohort, baseline plasma/CSF amyloid beta measurements, or 2x2 diagnostic accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of management and pathophysiology of Alzheimer disease without a prospectively defined MCI cohort, baseline plasma/CSF amyloid beta measurements, or 2x2 diagnostic accuracy data."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009263",
+ "pmid": "12382987",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "db450930ec00cf155333e155cd3b7f3e39d3ac3040620f3ae99fb7057c0d06ef",
+ "abstract_chars": 927,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:28:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about memory subtypes in schizophrenia and does not evaluate 123I-MIBG scintigraphy or 18F-FDG-PET for diagnosing neuroblastoma in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 727,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study is about memory subtypes in schizophrenia and does not evaluate 123I-MIBG scintigraphy or 18F-FDG-PET for diagnosing neuroblastoma in children."
+}

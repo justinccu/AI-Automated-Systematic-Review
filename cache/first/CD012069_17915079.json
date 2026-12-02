@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "17915079",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "156d8c1e2ca8d49861bfb865c4d61e08f037ab2daf91503c5c2165b36f6e19a8",
+ "abstract_chars": 0,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:34:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the record cannot be ruled out against the selection criteria and must be included for full-text assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 373,
+  "completion": 36
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the record cannot be ruled out against the selection criteria and must be included for full-text assessment."
+}

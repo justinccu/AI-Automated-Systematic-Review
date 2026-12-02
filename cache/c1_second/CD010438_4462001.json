@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010438",
+ "pmid": "4462001",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6625dbd9d62299bf516a60d813078e9158ed0a2fbeed6ebb3fc3320e5b3a64a3",
+ "abstract_chars": 0,
+ "latency_s": 1.53,
+ "timestamp": "2026-11-30T02:44:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title does not provide enough information to rule out adult trauma patients with suspected coagulopathy, so it cannot be clearly excluded at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 316,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title does not provide enough information to rule out adult trauma patients with suspected coagulopathy, so it cannot be clearly excluded at title/abstract screening."
+}

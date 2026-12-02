@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009044",
+ "pmid": "22049014",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "62207c336df8fb354e73ad34fdc1fcabf35b09bc95b6b5886e17f2a217c28376",
+ "abstract_chars": 1049,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:41:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This qualitative discourse analysis of parents' constructions does not report diagnostic test accuracy for any of the six included tools, so it clearly fails selection criterion 1.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 781,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This qualitative discourse analysis of parents' constructions does not report diagnostic test accuracy for any of the six included tools, so it clearly fails selection criterion 1."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "12149310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "977a49476eb4596aa1256ef84b0bb9c3b8dc1e17d850e532acf65994c9126d33",
+ "abstract_chars": 0,
+ "latency_s": 1.97,
+ "timestamp": "2026-11-13T22:40:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns melanoma, not vulval cancer, and evaluates PET scanning rather than sentinel node assessment with traceable agents.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 335,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The record concerns melanoma, not vulval cancer, and evaluates PET scanning rather than sentinel node assessment with traceable agents."
+}

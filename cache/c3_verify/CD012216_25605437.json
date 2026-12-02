@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25605437",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f5429967612ac1f81fbe95d2f43779d27e1176e39ae026ec1150fbb7df80e472",
+ "abstract_chars": 0,
+ "latency_s": 7.02,
+ "timestamp": "2026-11-13T23:19:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns primary cerebral amyloidoma rather than a prospectively defined MCI cohort assessed for progression to Alzheimer's or other dementias, so it clearly fails the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 455,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record concerns primary cerebral amyloidoma rather than a prospectively defined MCI cohort assessed for progression to Alzheimer's or other dementias, so it clearly fails the population criterion."
+}

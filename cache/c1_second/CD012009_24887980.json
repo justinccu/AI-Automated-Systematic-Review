@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "24887980",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bca4165e23ea4b2efef5864697ff5bbf93c0bb08486d68883f28f68f75addc7f",
+ "abstract_chars": 0,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:42:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title suggests evaluation of amylase (though serum rather than drain fluid) in post-pancreaticoduodenectomy patients, so it cannot be clearly ruled out on title alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 296,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title suggests evaluation of amylase (though serum rather than drain fluid) in post-pancreaticoduodenectomy patients, so it cannot be clearly ruled out on title alone."
+}

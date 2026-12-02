@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009044",
+ "pmid": "23295265",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6e60e36571bd3cedbcce2b8bb8005b2df5649a6b2e153243842e3dfe8b028309",
+ "abstract_chars": 1668,
+ "latency_s": 5.09,
+ "timestamp": "2026-11-30T02:37:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates inflammation-related proteins and illnesses as predictors of cognitive impairment in preterm infants, not the diagnostic accuracy of any of the six specified ASD tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS) for autism spectrum disorder.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 967,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates inflammation-related proteins and illnesses as predictors of cognitive impairment in preterm infants, not the diagnostic accuracy of any of the six specified ASD tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS) for autism spectrum disorder."
+}

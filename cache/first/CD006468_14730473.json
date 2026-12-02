@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006468",
+ "pmid": "14730473",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2de40302de17130736926fc2306bcafb89baaaed75f0182837efb87c99c1c8d3",
+ "abstract_chars": 687,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:24:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative/review discussion of LMWH biology in cancer without reporting an RCT of anticoagulation in people with cancer and a central venous catheter.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 363,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative/review discussion of LMWH biology in cancer without reporting an RCT of anticoagulation in people with cancer and a central venous catheter."
+}

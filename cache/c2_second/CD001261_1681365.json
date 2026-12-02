@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD001261",
+ "pmid": "1681365",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5a67e2675fc31dd1807ff3e73ee3b8c326c0aea90e5cac2beb5ad51ff4e0dbd1",
+ "abstract_chars": 2809,
+ "latency_s": 2.92,
+ "timestamp": "2026-11-30T02:24:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blind controlled trial comparing typhoid vaccine (Ty21a) formulations with placebo in adults and children, which meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 856,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blind controlled trial comparing typhoid vaccine (Ty21a) formulations with placebo in adults and children, which meets the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "11891521",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "771e226d483f7ea0d8b3914205db935c5b3ded9080c2b69f2e599d6a297a4867",
+ "abstract_chars": 1063,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T22:47:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on chronic/recurrent pneumonia management, not a prospective diagnostic accuracy study of clinical signs for M. pneumoniae with serological confirmation and 2x2 table data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 521,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on chronic/recurrent pneumonia management, not a prospective diagnostic accuracy study of clinical signs for M. pneumoniae with serological confirmation and 2x2 table data."
+}

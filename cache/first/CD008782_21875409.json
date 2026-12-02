@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008782",
+ "pmid": "21875409",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e937c52d00b5389c3f38d162fce518d817f6097f5624a34529c447ba51408d8a",
+ "abstract_chars": 1125,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:27:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study measures platelet EGF, MMP-2, and other markers rather than plasma or CSF amyloid beta levels, so it does not meet the review's requirement for baseline plasma or CSF A\u03b2 biomarker data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 556,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study measures platelet EGF, MMP-2, and other markers rather than plasma or CSF amyloid beta levels, so it does not meet the review's requirement for baseline plasma or CSF A\u03b2 biomarker data."
+}

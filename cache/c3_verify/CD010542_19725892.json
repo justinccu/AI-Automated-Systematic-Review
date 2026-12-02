@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010542",
+ "pmid": "19725892",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2955dadecdb2fd5898ca0b736c97cdc078deeb84a82746f1e8826089c8a6178d",
+ "abstract_chars": 2044,
+ "latency_s": 3.16,
+ "timestamp": "2026-11-30T03:10:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study includes a mixed-etiology chronic liver disease population and does not provide data separately for participants with alcoholic liver disease, so it clearly does not meet the criterion requiring assessment of hepatic fibrosis in people with alcoholic liver disease.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 879,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study includes a mixed-etiology chronic liver disease population and does not provide data separately for participants with alcoholic liver disease, so it clearly does not meet the criterion requiring assessment of hepatic fibrosis in people with alcoholic liver disease."
+}

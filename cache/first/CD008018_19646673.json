@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008018",
+ "pmid": "19646673",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b78df2dd585031fc4c999df3abbb6544aa43d1bf951a52b941eb42fab4b664a",
+ "abstract_chars": 1628,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:25:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective chart review, not a randomised controlled trial, and it does not examine GnRH analogues for prevention of chemotherapy-induced ovarian failure.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 567,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective chart review, not a randomised controlled trial, and it does not examine GnRH analogues for prevention of chemotherapy-induced ovarian failure."
+}

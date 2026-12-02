@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012010",
+ "pmid": "9436862",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3be4b93df8d2d81daab0ae3a321961c2427687fb835f4d72cbe3d018c42e81de",
+ "abstract_chars": 1700,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:47:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective cohort of patients with acute abdominal pain evaluating serum lipase and amylase against a radiological reference standard (CT/ultrasound), matching the review's tests, population, and acceptable reference standards.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This is a prospective cohort of patients with acute abdominal pain evaluating serum lipase and amylase against a radiological reference standard (CT/ultrasound), matching the review's tests, population, and acceptable reference standards."
+}

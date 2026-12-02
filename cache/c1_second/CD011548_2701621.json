@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011548",
+ "pmid": "2701621",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3ceb96f7686855de29ef78f3f6232d7da13b00bad2aea254117fc80a85c6c409",
+ "abstract_chars": 569,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-30T02:44:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study correlates ultrasound with operative findings in patients with suspected choledocholithiasis, which could provide the true positive, false positive, false negative, and true negative data using surgical confirmation as the reference standard required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 473,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study correlates ultrasound with operative findings in patients with suspected choledocholithiasis, which could provide the true positive, false positive, false negative, and true negative data using surgical confirmation as the reference standard required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "11902310",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "18c5f0c8546b401d1cd50dfa71c4e2a5182502b4e9d75cd65eb601c74945ff71",
+ "abstract_chars": 668,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:39:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a child with Down syndrome describing bone marrow findings, not a diagnostic accuracy study of a rapid diagnostic test for enteric fever.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 408,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a child with Down syndrome describing bone marrow findings, not a diagnostic accuracy study of a rapid diagnostic test for enteric fever."
+}

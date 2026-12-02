@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "21596845",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "85a070de05ba0bb960810896602f6299bf513fe70bdd79a73c13c786868a3ec6",
+ "abstract_chars": 606,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:36:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The abstract reports only laboratory detection (serology and PCR) of M. pneumoniae without any data on clinical symptoms and signs, so it cannot contribute 2 x 2 tables for symptom/sign accuracy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 428,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The abstract reports only laboratory detection (serology and PCR) of M. pneumoniae without any data on clinical symptoms and signs, so it cannot contribute 2 x 2 tables for symptom/sign accuracy."
+}

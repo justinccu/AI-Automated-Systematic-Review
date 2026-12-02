@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011768",
+ "pmid": "19258244",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "33b63abbd01b89352de62f2d707f8ce8002d3466767d70efe73a15804063c046",
+ "abstract_chars": 2487,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:47:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns phytosterol-fortified foods and cholesterol lowering, not an educational intervention for caregiver complementary feeding practices.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 813,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This record concerns phytosterol-fortified foods and cholesterol lowering, not an educational intervention for caregiver complementary feeding practices."
+}

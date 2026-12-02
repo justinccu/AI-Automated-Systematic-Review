@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "9350892",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b605e2665b22f0df31a8bc8ee1dc9ad0b8e45e059f9e1866878d447eae8deec",
+ "abstract_chars": 1010,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:38:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluated a 16S rRNA PCR molecular assay in 33 neonates at risk for early-onset sepsis compared with blood culture, matching the review's participants, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 435,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The study evaluated a 16S rRNA PCR molecular assay in 33 neonates at risk for early-onset sepsis compared with blood culture, matching the review's participants, index test, and reference standard criteria."
+}

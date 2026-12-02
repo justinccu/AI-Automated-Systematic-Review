@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012083",
+ "pmid": "15006581",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "781121700255c1ba430f1b7a5ca53a993e2fc1afc9b259be90a21f1c96cbb9df",
+ "abstract_chars": 1187,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-30T02:35:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a surgical/angiographic technique for evaluating gastric tube blood flow, not a diagnostic accuracy study of ultrasound for gastric tube placement confirmation with X-ray as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 493,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a surgical/angiographic technique for evaluating gastric tube blood flow, not a diagnostic accuracy study of ultrasound for gastric tube placement confirmation with X-ray as reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "2332479",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c54285fae0bdbca168415d462a85127d32c218c7482e4f7030ef99c7254d7f24",
+ "abstract_chars": 465,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:35:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a culture-based method (mononuclear cell-platelet layer culture) rather than a rapid diagnostic test/prototype for enteric fever, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 387,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a culture-based method (mononuclear cell-platelet layer culture) rather than a rapid diagnostic test/prototype for enteric fever, so it does not meet the intervention criterion."
+}

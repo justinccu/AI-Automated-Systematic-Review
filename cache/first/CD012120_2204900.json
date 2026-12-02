@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012120",
+ "pmid": "2204900",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7c3beed711d1992b8eda26f96de632222e8125bffccabfe8f5b24d66492788f2",
+ "abstract_chars": 773,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T01:55:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns cervical spondylotic myelopathy, not physical exercise training for SMA type 3, so it clearly does not meet the population or intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 405,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record concerns cervical spondylotic myelopathy, not physical exercise training for SMA type 3, so it clearly does not meet the population or intervention criteria."
+}

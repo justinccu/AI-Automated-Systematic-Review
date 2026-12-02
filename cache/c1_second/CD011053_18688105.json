@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "18688105",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a2ea1f0ce405641a988542588195a8d3bcc68f23f8bbb67e9d2b395394e98749",
+ "abstract_chars": 5139,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:40:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns tumescent liposuction guidelines and does not involve pregnant patients with suspected pulmonary embolism or any of the index tests (CTPA, lung scintigraphy, MRA).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1219,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record concerns tumescent liposuction guidelines and does not involve pregnant patients with suspected pulmonary embolism or any of the index tests (CTPA, lung scintigraphy, MRA)."
+}

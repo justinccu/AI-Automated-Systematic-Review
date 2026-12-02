@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "11940370",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "59bd76539cea949f9f5626f4a6c3d52ce6b245ca800e32e0e85a39fc8bfdba58",
+ "abstract_chars": 1015,
+ "latency_s": 1.8,
+ "timestamp": "2026-11-30T02:48:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a serum-based serological/immunocomplex assay for diagnosing H pylori infection, which could plausibly be a serology index test, and the abstract does not clearly rule it out against the required reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 518,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The study evaluates a serum-based serological/immunocomplex assay for diagnosing H pylori infection, which could plausibly be a serology index test, and the abstract does not clearly rule it out against the required reference standard."
+}

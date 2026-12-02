@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "16372580",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e6c045b2df09a3c789aace38e05521dfd882dae8e9f7e08e89f9bf2f0af74157",
+ "abstract_chars": 935,
+ "latency_s": 0.77,
+ "timestamp": "2026-11-30T02:48:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates the 14C urea breath test against histology as reference standard in patients with dyspeptic symptoms, matching the review's index test and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "The study evaluates the 14C urea breath test against histology as reference standard in patients with dyspeptic symptoms, matching the review's index test and reference standard criteria."
+}

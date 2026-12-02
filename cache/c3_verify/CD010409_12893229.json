@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "12893229",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "790999d5de8afca602bafb26e525f3488d43a1455ba0e25e00e490adb3cb613e",
+ "abstract_chars": 0,
+ "latency_s": 5.64,
+ "timestamp": "2026-11-13T22:57:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available, the title alone ('Sentinel lymph node procedure in early vulvar cancer') plausibly matches the review's scope of sentinel node assessment in vulval cancer, so it cannot be ruled out and must proceed to full-text assessment.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 368,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "With no abstract available, the title alone ('Sentinel lymph node procedure in early vulvar cancer') plausibly matches the review's scope of sentinel node assessment in vulval cancer, so it cannot be ruled out and must proceed to full-text assessment."
+}

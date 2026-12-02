@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "21789222",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "46b302e285016ed6294cffec1a97ceeeb376187faf516164b27557ac81d6dd4c",
+ "abstract_chars": 1916,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-30T02:47:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines claudin-7 expression in ovarian cancer tissue, not endometrial biomarkers for diagnosing pelvic endometriosis, so it clearly does not meet the review's target condition or biomarker criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 658,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study examines claudin-7 expression in ovarian cancer tissue, not endometrial biomarkers for diagnosing pelvic endometriosis, so it clearly does not meet the review's target condition or biomarker criteria."
+}

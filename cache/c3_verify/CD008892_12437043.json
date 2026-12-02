@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "12437043",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "11b1f909afea1cf3a397a54e2f563add5cf58895e9bffe55320526fabe127083",
+ "abstract_chars": 1164,
+ "latency_s": 19.18,
+ "timestamp": "2026-11-13T22:45:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates commercial rapid diagnostic tests (Typhidot, PanBio ELISA) for typhoid fever against a blood culture reference standard in febrile patients in an endemic area (Kuala Lumpur), meeting the selection criteria for diagnostic accuracy studies of enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 77
+ },
+ "decision": "include",
+ "reason": "The study evaluates commercial rapid diagnostic tests (Typhidot, PanBio ELISA) for typhoid fever against a blood culture reference standard in febrile patients in an endemic area (Kuala Lumpur), meeting the selection criteria for diagnostic accuracy studies of enteric fever RDTs."
+}

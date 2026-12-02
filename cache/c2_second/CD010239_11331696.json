@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010239",
+ "pmid": "11331696",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5309306645a2673f1bb765fea19a197759dd5c89549bbbf8c11259c7d2ba9911",
+ "abstract_chars": 2079,
+ "latency_s": 4.46,
+ "timestamp": "2026-11-30T02:47:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves mechanically ventilated infants at 26 days of age, not resuscitation of preterm infants at birth, and compares closed-loop versus manual FiO2 control rather than lower versus higher initial oxygen concentrations.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 912,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study involves mechanically ventilated infants at 26 days of age, not resuscitation of preterm infants at birth, and compares closed-loop versus manual FiO2 control rather than lower versus higher initial oxygen concentrations."
+}

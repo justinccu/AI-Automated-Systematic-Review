@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008170",
+ "pmid": "18235083",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "770da8ce6c13ae25883788c564285d3ecb3a3803c4c2c9878329fa3491f4c5b0",
+ "abstract_chars": 1318,
+ "latency_s": 2.15,
+ "timestamp": "2026-11-30T02:30:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in transgenic rats and in vitro experiments, not a randomized controlled trial in people with hypertension.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in transgenic rats and in vitro experiments, not a randomized controlled trial in people with hypertension."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "15098273",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "481c2d847d12e17bc3039348cce2447c8e5e7404bcf485717b7859c4640f6885",
+ "abstract_chars": 0,
+ "latency_s": 44.21,
+ "timestamp": "2026-11-13T22:50:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a report on pneumatoceles (a complication/imaging finding) rather than a prospective diagnostic accuracy study of clinical symptoms and signs with 2x2 table data, and with no abstract there is no information suggesting it meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 416,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a report on pneumatoceles (a complication/imaging finding) rather than a prospective diagnostic accuracy study of clinical symptoms and signs with 2x2 table data, and with no abstract there is no information suggesting it meets the selection criteria."
+}

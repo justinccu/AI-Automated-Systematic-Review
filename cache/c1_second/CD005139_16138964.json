@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "16138964",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "18673a3c6609726e6d1e207760461a1d59b38e3d3b8b6dd6ff7ee59a12496736",
+ "abstract_chars": 0,
+ "latency_s": 0.78,
+ "timestamp": "2026-11-30T02:37:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Title suggests antiangiogenesis (anti-VEGF) therapy for AMD, and with no abstract available there is insufficient information to rule out eligibility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 508,
+  "completion": 39
+ },
+ "decision": "include",
+ "reason": "Title suggests antiangiogenesis (anti-VEGF) therapy for AMD, and with no abstract available there is insufficient information to rule out eligibility."
+}

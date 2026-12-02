@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010355",
+ "pmid": "25033701",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d92106011a8cbde20586d69c5cd793ad4df387b1b9dfe64480d9b2cf0ba4113",
+ "abstract_chars": 1811,
+ "latency_s": 3.69,
+ "timestamp": "2026-11-30T02:48:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a non-randomized phase I pilot study evaluating intraoperative ventilation strategy (not postoperative NIPPV) with each patient as their own control, failing to meet the criterion of randomized/quasi-randomized trials comparing postoperative NIPPV with no intervention or conventional respiratory therapy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "This is a non-randomized phase I pilot study evaluating intraoperative ventilation strategy (not postoperative NIPPV) with each patient as their own control, failing to meet the criterion of randomized/quasi-randomized trials comparing postoperative NIPPV with no intervention or conventional respiratory therapy."
+}

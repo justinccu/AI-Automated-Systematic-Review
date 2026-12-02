@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "26343377",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8d60904d01c7a2a822bd820519d09c6ebb96dc8996588543dd465b205e7d45b7",
+ "abstract_chars": 2060,
+ "latency_s": 0.71,
+ "timestamp": "2026-11-30T02:32:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of atomoxetine for adults with ADHD, not an RCT of an antidepressant for adults with a primary diagnosis of insomnia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 688,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a review of atomoxetine for adults with ADHD, not an RCT of an antidepressant for adults with a primary diagnosis of insomnia."
+}

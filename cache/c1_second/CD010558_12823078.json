@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "12823078",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "39bb0db7fe7a0aec382769193936698b9cabd9f820d3aa04be40cadccbde9c18",
+ "abstract_chars": 1739,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:15:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a trial of light therapy (not a psychological therapy) and includes bipolar disorder patients, so it does not meet the review's intervention or population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a trial of light therapy (not a psychological therapy) and includes bipolar disorder patients, so it does not meet the review's intervention or population criteria."
+}

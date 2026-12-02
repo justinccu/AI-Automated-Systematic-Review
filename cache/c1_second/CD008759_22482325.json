@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "22482325",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "736d47e471147d3079fdf63158e3e720a50de18fdbcfbe807e1ba5aba28b86f2",
+ "abstract_chars": 1134,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:40:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a single patient with portal vein thrombosis and varices that does not evaluate the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a single patient with portal vein thrombosis and varices that does not evaluate the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy."
+}

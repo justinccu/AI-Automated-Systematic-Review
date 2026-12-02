@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "20182201",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bac793042fbe827096a6c88671f238b65b78514cd2dcbfd7bde2263e53144afb",
+ "abstract_chars": 566,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:37:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes clival epidural hematoma with sixth nerve palsy and occipitocervical injury and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 374,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This record describes clival epidural hematoma with sixth nerve palsy and occipitocervical injury and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule."
+}

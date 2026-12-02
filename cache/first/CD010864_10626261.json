@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010864",
+ "pmid": "10626261",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d34e00e43a0050d43de9c0113263403ef0e07a8d3ea962c73d579ef4abd4592",
+ "abstract_chars": 1520,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:32:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates D-dimer as a marker of postoperative thromboembolic risk in maxillofacial surgery patients, not as a diagnostic test for excluding acute PE against imaging reference standards in outpatient/A&E patients with pre-test probability determined by a clinical prediction rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates D-dimer as a marker of postoperative thromboembolic risk in maxillofacial surgery patients, not as a diagnostic test for excluding acute PE against imaging reference standards in outpatient/A&E patients with pre-test probability determined by a clinical prediction rule."
+}

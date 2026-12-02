@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010526",
+ "pmid": "19903639",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bfb02ace61c700f74683bd7475059a1593f6d9ff7d892748c3a301cd5f64812f",
+ "abstract_chars": 1351,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:45:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory mechanical testing study, not a randomized controlled trial assessing clinical effects of liners in Class I/II composite restorations.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 546,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory mechanical testing study, not a randomized controlled trial assessing clinical effects of liners in Class I/II composite restorations."
+}

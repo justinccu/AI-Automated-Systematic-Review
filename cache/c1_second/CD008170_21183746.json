@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "21183746",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9cc9a090c3d54c05fea240fc670ae66d2b76e9eaea013d964577ae8f159ece77",
+ "abstract_chars": 2122,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:39:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an ancillary analysis of the ALLHAT randomized double-blind trial comparing lisinopril (RAS inhibitor) with chlorthalidone/amlodipine/doxazosin and reports stroke outcomes, so it could plausibly meet the criteria pending confirmation of follow-up duration and blood pressure eligibility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 792,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "This is an ancillary analysis of the ALLHAT randomized double-blind trial comparing lisinopril (RAS inhibitor) with chlorthalidone/amlodipine/doxazosin and reports stroke outcomes, so it could plausibly meet the criteria pending confirmation of follow-up duration and blood pressure eligibility."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "12201565",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6333e6cca5da2f15be8cea620183d4c86379c24ba80ae8238e6b7b8609e6d7e7",
+ "abstract_chars": 2024,
+ "latency_s": 5.32,
+ "timestamp": "2026-11-13T22:42:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study measures amylase in gastric fluid (not drain fluid) to assess gastric acidity neutralization, not the diagnostic accuracy of drain fluid amylase for pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 790,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study measures amylase in gastric fluid (not drain fluid) to assess gastric acidity neutralization, not the diagnostic accuracy of drain fluid amylase for pancreatic leak."
+}

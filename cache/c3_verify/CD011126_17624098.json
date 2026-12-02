@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "17624098",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "27c76ceb377191b7cc9d025a55138cb94f13c525f4ae765308f974dae6e0904c",
+ "abstract_chars": 660,
+ "latency_s": 2.14,
+ "timestamp": "2026-11-13T23:04:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of endometrial carcinoma presenting as hematometra that does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or 2D+3D SIS against hysteroscopy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 821,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of endometrial carcinoma presenting as hematometra that does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or 2D+3D SIS against hysteroscopy, so it clearly fails the selection criteria."
+}

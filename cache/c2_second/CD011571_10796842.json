@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011571",
+ "pmid": "10796842",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "84b7f6d0d4d5b84e43078c6b7c1a9f81a08a5bd0ed0a647c5ee8205cec336926",
+ "abstract_chars": 2595,
+ "latency_s": 3.48,
+ "timestamp": "2026-11-30T02:55:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is itself a systematic review (the Cochrane review matching the review title), not a randomised controlled trial assessing an antistreptococcal intervention, so it does not meet the selection criterion of being an RCT.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 829,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This record is itself a systematic review (the Cochrane review matching the review title), not a randomised controlled trial assessing an antistreptococcal intervention, so it does not meet the selection criterion of being an RCT."
+}

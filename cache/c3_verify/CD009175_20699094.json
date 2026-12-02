@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "20699094",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9b091b6d2866d44097f4f97d118c8495efeb67dabf807cd570bce81443c37e1d",
+ "abstract_chars": 1503,
+ "latency_s": 3.0,
+ "timestamp": "2026-11-13T22:51:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled hospitalized adults (mean age 64.3 years) with CAP and evaluated inflammatory markers and mortality rather than the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae in children and adolescents, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 854,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled hospitalized adults (mean age 64.3 years) with CAP and evaluated inflammatory markers and mortality rather than the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae in children and adolescents, so it clearly fails the population and index test criteria."
+}

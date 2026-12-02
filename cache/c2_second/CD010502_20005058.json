@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "20005058",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d73ddbcb0ae130e33fb5c5c1321a8e778c7e797426af9bf4c051e68d77f4aad",
+ "abstract_chars": 1141,
+ "latency_s": 5.64,
+ "timestamp": "2026-11-30T02:49:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates a rapid streptococcal antigen test against throat culture in children with pharyngitis in an ambulatory primary care setting, reporting sensitivity and specificity, which matches the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates a rapid streptococcal antigen test against throat culture in children with pharyngitis in an ambulatory primary care setting, reporting sensitivity and specificity, which matches the selection criteria."
+}

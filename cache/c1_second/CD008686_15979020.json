@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008686",
+ "pmid": "15979020",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fc772dc67c10ebfdd243cd3dd5a7e2077588228c781fa32e8b405a79b83511c8",
+ "abstract_chars": 1634,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:39:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses pain epidemiology in pediatric oncology patients without evaluating red flags from history/physical exam against imaging for spinal malignancy in LBP patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This study assesses pain epidemiology in pediatric oncology patients without evaluating red flags from history/physical exam against imaging for spinal malignancy in LBP patients."
+}

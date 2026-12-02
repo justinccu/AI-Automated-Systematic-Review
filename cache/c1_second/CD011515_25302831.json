@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011515",
+ "pmid": "25302831",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "32a385bb34fe04c55726af12d1f2e61f415d312c19bbda524e354ff91ff98e83",
+ "abstract_chars": 2135,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:44:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This diagnostic accuracy study evaluates MRI with MRCP for assessing surgical resectability in pancreatic IPMNs, which may plausibly meet the review's criteria for MRI as an add-on test in pancreatic/periampullary cancer, and the abstract does not clearly rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 850,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "This diagnostic accuracy study evaluates MRI with MRCP for assessing surgical resectability in pancreatic IPMNs, which may plausibly meet the review's criteria for MRI as an add-on test in pancreatic/periampullary cancer, and the abstract does not clearly rule it out."
+}

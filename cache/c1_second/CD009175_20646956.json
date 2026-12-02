@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "20646956",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e02d10509af346718b5cd2ef2702a17eea60e7865526c230fbe83e774ce84427",
+ "abstract_chars": 1796,
+ "latency_s": 1.55,
+ "timestamp": "2026-11-13T22:40:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates viral/bacterial load and co-infections with disease severity in LRTI, not the diagnostic accuracy of symptoms and signs for M. pneumoniae, and does not report 2x2 data for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates viral/bacterial load and co-infections with disease severity in LRTI, not the diagnostic accuracy of symptoms and signs for M. pneumoniae, and does not report 2x2 data for M. pneumoniae diagnosis."
+}

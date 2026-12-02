@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012120",
+ "pmid": "15229669",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a62b4a512b80e6cfe15f7872831ce3e53539cc4cf107901bc8fa1678c9c7e5dd",
+ "abstract_chars": 1401,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T01:55:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is mixed neuromuscular diseases rather than confirmed SMA type 3, and the intervention is climate-based rehabilitation rather than physical exercise training.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 531,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "The study population is mixed neuromuscular diseases rather than confirmed SMA type 3, and the intervention is climate-based rehabilitation rather than physical exercise training."
+}

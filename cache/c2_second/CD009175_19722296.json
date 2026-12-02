@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "19722296",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3422c9ed86e5bf99687a9c2975e9ceb1cce509c2de8b1f818626d18ef63583e",
+ "abstract_chars": 1655,
+ "latency_s": 4.72,
+ "timestamp": "2026-11-13T22:49:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates the incidence and management of paediatric empyema and pneumonia using retrospective coding data, with no assessment of diagnostic accuracy of clinical symptoms or signs for Mycoplasma pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 757,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study investigates the incidence and management of paediatric empyema and pneumonia using retrospective coding data, with no assessment of diagnostic accuracy of clinical symptoms or signs for Mycoplasma pneumoniae."
+}

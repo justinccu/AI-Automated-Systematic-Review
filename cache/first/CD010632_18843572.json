@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010632",
+ "pmid": "18843572",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3baa7fdc261e291dafbfd2cddbac20754b243543152f6ef12085c212101bd708",
+ "abstract_chars": 942,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-30T02:32:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of PET in Parkinsonian states, not a diagnostic accuracy study of 18F-FDG PET for conversion from MCI to Alzheimer's disease or other dementias.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 472,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of PET in Parkinsonian states, not a diagnostic accuracy study of 18F-FDG PET for conversion from MCI to Alzheimer's disease or other dementias."
+}

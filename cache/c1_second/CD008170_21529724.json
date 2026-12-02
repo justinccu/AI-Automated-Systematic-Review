@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "21529724",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "57f4b01533f08008acb2198350829b9929ca00526b3b8f6874aaf51e7a3e007e",
+ "abstract_chars": 1846,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:39:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational study of post-MI patients examining LDL cholesterol and LV remodeling, not a randomized double-blinded active-controlled trial of first-line antihypertensive drugs in hypertension.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 635,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is an observational study of post-MI patients examining LDL cholesterol and LV remodeling, not a randomized double-blinded active-controlled trial of first-line antihypertensive drugs in hypertension."
+}

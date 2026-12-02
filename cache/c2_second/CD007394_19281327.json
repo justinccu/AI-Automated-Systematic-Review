@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007394",
+ "pmid": "19281327",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5bbcf40f268e3538a6b9e0d043bb31df3f66851d1cabfb3766f79873b9bcd477",
+ "abstract_chars": 2229,
+ "latency_s": 3.58,
+ "timestamp": "2026-11-30T02:27:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized controlled trial comparing empirical versus preemptive antifungal treatment strategies, not a diagnostic accuracy study assessing galactomannan detection against the EORTC/MSG reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 789,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized controlled trial comparing empirical versus preemptive antifungal treatment strategies, not a diagnostic accuracy study assessing galactomannan detection against the EORTC/MSG reference standard."
+}

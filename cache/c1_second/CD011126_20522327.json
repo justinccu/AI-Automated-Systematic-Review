@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "20522327",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3cb463cdc4d74f087ba55a882b09166fe304bec1a173f6c6c494e699bcfb6f17",
+ "abstract_chars": 1382,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-13T22:41:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ovarian reserve markers against primordial follicle count and does not assess 2D or 3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 843,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ovarian reserve markers against primordial follicle count and does not assess 2D or 3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference."
+}

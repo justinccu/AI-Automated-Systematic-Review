@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009694",
+ "pmid": "16733422",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a31f799f8854fdfd046f9ee4fec5409dbad842a4ca26abb334a71e2346812a51",
+ "abstract_chars": 1330,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:42:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a case series of 15 patients comparing spiral CT angiography findings with the clinical diagnosis of brain death confirmed by apnea test, matching the review's target condition and reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 506,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "This is a case series of 15 patients comparing spiral CT angiography findings with the clinical diagnosis of brain death confirmed by apnea test, matching the review's target condition and reference standard."
+}

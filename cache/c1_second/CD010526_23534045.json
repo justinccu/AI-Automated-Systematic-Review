@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010526",
+ "pmid": "23534045",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "43a675fe30440013d8af2ea20d8e575e5b57ed27556214d2ed76dc50037ef25a",
+ "abstract_chars": 1512,
+ "latency_s": 0.7,
+ "timestamp": "2026-11-30T02:45:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a literature review of calcium hydroxide in primary teeth, not a randomized controlled trial of cavity liners under Class I/II resin-based composite restorations in permanent teeth.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a literature review of calcium hydroxide in primary teeth, not a randomized controlled trial of cavity liners under Class I/II resin-based composite restorations in permanent teeth."
+}

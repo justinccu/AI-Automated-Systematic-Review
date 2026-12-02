@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "18656264",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ac0332a3a272fd2cda2f0f637a17c8987d4205a3fc3c8d06cda79757b7f0dee9",
+ "abstract_chars": 1440,
+ "latency_s": 2.38,
+ "timestamp": "2026-11-13T22:50:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment efficacy case-series of refractory M. pneumoniae pneumonia, not a diagnostic accuracy study of symptoms and signs reporting 2x2 table data, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 724,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment efficacy case-series of refractory M. pneumoniae pneumonia, not a diagnostic accuracy study of symptoms and signs reporting 2x2 table data, so it clearly fails the selection criteria."
+}

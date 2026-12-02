@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012521",
+ "pmid": "10619691",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ceee143b4a6236fe0f1c6252d00b7995556fe04b722fdebb7dbb65ebe153634e",
+ "abstract_chars": 1365,
+ "latency_s": 4.1,
+ "timestamp": "2026-11-30T03:05:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention uses in-person social network group discussions led by field workers, not social networking sites (SNSs) requiring a social profile within a bounded online system of shared connections.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 529,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The intervention uses in-person social network group discussions led by field workers, not social networking sites (SNSs) requiring a social profile within a bounded online system of shared connections."
+}

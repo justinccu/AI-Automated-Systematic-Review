@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "20223606",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "34a2636339baca27284c7199e427162cff042cd14b281f7d1c0e847885b7c9b8",
+ "abstract_chars": 1667,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-13T22:37:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study evaluates molecular methods for bacterial detection in neonates with suspected sepsis compared with culture, which plausibly meets the participants, index test, and reference standard criteria, though the specimen is gastric aspirate rather than blood.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This prospective study evaluates molecular methods for bacterial detection in neonates with suspected sepsis compared with culture, which plausibly meets the participants, index test, and reference standard criteria, though the specimen is gastric aspirate rather than blood."
+}

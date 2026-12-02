@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "18573218",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "72bab691170c320c70fb531dda1c1ee22139867b66cf43c42db0858b3572dc8d",
+ "abstract_chars": 1645,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:37:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness modeling study, not a randomized controlled trial evaluating anti-VEGF agents versus control or each other, so it fails the selection criterion requiring RCTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 882,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness modeling study, not a randomized controlled trial evaluating anti-VEGF agents versus control or each other, so it fails the selection criterion requiring RCTs."
+}

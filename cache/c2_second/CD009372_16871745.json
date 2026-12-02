@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009372",
+ "pmid": "16871745",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "70cacb84211a5e8820e392498ba3ca58ce72afbd9381cef003d4fa9c89783109",
+ "abstract_chars": 1209,
+ "latency_s": 3.03,
+ "timestamp": "2026-11-30T02:39:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report that does not compare CTA or MRA with IADSA in the same patients for detection of intracranial vascular malformations, so it cannot provide contingency table data meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 545,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report that does not compare CTA or MRA with IADSA in the same patients for detection of intracranial vascular malformations, so it cannot provide contingency table data meeting the selection criteria."
+}

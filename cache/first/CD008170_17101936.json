@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "17101936",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3ab0c28a941380b6edf0040c2e6915c5b87a3f968c8b1b2396e36e0962c65813",
+ "abstract_chars": 2181,
+ "latency_s": 1.55,
+ "timestamp": "2026-11-30T02:25:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a post hoc analysis of an RCT comparing a first-line RAS inhibitor (lisinopril) with other first-line antihypertensive classes (chlorthalidone, amlodipine) in hypertensive adults with long follow-up, and the abstract does not clearly rule out eligibility, so it should be included for full-text assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 825,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "This is a post hoc analysis of an RCT comparing a first-line RAS inhibitor (lisinopril) with other first-line antihypertensive classes (chlorthalidone, amlodipine) in hypertensive adults with long follow-up, and the abstract does not clearly rule out eligibility, so it should be included for full-text assessment."
+}

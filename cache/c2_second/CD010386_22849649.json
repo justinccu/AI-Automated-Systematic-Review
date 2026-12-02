@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010386",
+ "pmid": "22849649",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "108786329822fe29ae524af6d52b6deb603762b87e26e6fa08d45d145b47fe4d",
+ "abstract_chars": 2229,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-30T02:48:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates computer-aided diagnosis algorithms using SPECT and PET imaging for cross-sectional Alzheimer's disease diagnosis, not 11C-PIB-PET for predicting conversion from MCI to dementia in a prospective cohort.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 795,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates computer-aided diagnosis algorithms using SPECT and PET imaging for cross-sectional Alzheimer's disease diagnosis, not 11C-PIB-PET for predicting conversion from MCI to dementia in a prospective cohort."
+}

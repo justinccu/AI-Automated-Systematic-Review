@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "19501006",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "824cb0fa68b4cc36a0dc165495a5a8d05be19b5d13332d2a35b96fdfd5d7c489",
+ "abstract_chars": 1157,
+ "latency_s": 4.18,
+ "timestamp": "2026-11-13T22:51:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Gordonia polyisoprenivorans infection in an immunocompromised patient, not a study prospectively recruiting children with community-acquired pneumonia to assess diagnostic accuracy of clinical symptoms and signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 642,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Gordonia polyisoprenivorans infection in an immunocompromised patient, not a study prospectively recruiting children with community-acquired pneumonia to assess diagnostic accuracy of clinical symptoms and signs for M. pneumoniae."
+}

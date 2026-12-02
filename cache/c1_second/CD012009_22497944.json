@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "22497944",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3025ee11feff2c1926b938a2c860927df9837fbc3d66b2f4889b7334151ff42a",
+ "abstract_chars": 1304,
+ "latency_s": 1.5,
+ "timestamp": "2026-11-13T22:42:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates drain amylase on POD 1 (not at 48 hours or more) as a risk factor for pancreatic fistula, so it does not assess the review's target test timing.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 589,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates drain amylase on POD 1 (not at 48 hours or more) as a risk factor for pancreatic fistula, so it does not assess the review's target test timing."
+}

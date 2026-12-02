@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "19565285",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8fb668de855f5c341557abc288dd8049a70bda8e34669c0acaa50950c39ede0f",
+ "abstract_chars": 1694,
+ "latency_s": 4.36,
+ "timestamp": "2026-11-30T02:53:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study is a cohort of post-resection colorectal cancer patients followed for recurrence that reports CEA diagnostic accuracy data (AUC) against clinical recurrence, so it could plausibly provide extractable 2x2 CEA accuracy data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 793,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The study is a cohort of post-resection colorectal cancer patients followed for recurrence that reports CEA diagnostic accuracy data (AUC) against clinical recurrence, so it could plausibly provide extractable 2x2 CEA accuracy data."
+}

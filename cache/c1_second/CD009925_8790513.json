@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "8790513",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "417c6e571e44cba61ed0637cee11035d526de4a8bddb0ec03baaa5a20c4a6792",
+ "abstract_chars": 2125,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:43:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates second trimester maternal serum AFP and hCG screening for Down's syndrome against diagnostic/prenatal and birth ascertainment, which could plausibly meet the review's criteria and cannot be ruled out from the abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "The study evaluates second trimester maternal serum AFP and hCG screening for Down's syndrome against diagnostic/prenatal and birth ascertainment, which could plausibly meet the review's criteria and cannot be ruled out from the abstract."
+}

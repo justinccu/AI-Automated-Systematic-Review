@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011912",
+ "pmid": "21414077",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2e8f98c6e5b91c1a10a45928d9e5bcb3e4fc5d927dab3b544a29c0a3da306ad8",
+ "abstract_chars": 893,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:47:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns cerebral near-infrared spectroscopy monitoring during pediatric cardiac anesthesia, not pulse oximetry screening for critical congenital heart defects in asymptomatic newborns.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This record concerns cerebral near-infrared spectroscopy monitoring during pediatric cardiac anesthesia, not pulse oximetry screening for critical congenital heart defects in asymptomatic newborns."
+}

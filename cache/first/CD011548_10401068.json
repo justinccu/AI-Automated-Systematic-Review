@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011548",
+ "pmid": "10401068",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a0474c892d6bb8fe16a606f0bf25ae9d14b5cbd555ec295da7b770b0e8603ff",
+ "abstract_chars": 817,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:31:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review/discussion of imaging techniques without providing 2x2 data (true positives, false positives, false negatives, true negatives) for ultrasound or liver function tests against the required reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 505,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review/discussion of imaging techniques without providing 2x2 data (true positives, false positives, false negatives, true negatives) for ultrasound or liver function tests against the required reference standard."
+}

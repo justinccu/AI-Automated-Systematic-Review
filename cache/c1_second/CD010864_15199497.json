@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010864",
+ "pmid": "15199497",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "71205d7638c1ea396ff561194dc51973ec0e19d0b732fff6c2cbb99c17483bae",
+ "abstract_chars": 1115,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:46:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on clinical probability assessment without reporting D-dimer test accuracy against a reference standard, so it does not meet the cross-sectional D-dimer accuracy study criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on clinical probability assessment without reporting D-dimer test accuracy against a reference standard, so it does not meet the cross-sectional D-dimer accuracy study criterion."
+}

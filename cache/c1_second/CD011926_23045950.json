@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "23045950",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "533c7c12ae9fcaba7368a214634141d5a9728c16e089e6f4a093a6784c22e96c",
+ "abstract_chars": 1314,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:41:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates panbacterial PCR (a molecular assay) in neonates with suspected sepsis against blood cultures, matching the review's participants, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 557,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "The study evaluates panbacterial PCR (a molecular assay) in neonates with suspected sepsis against blood cultures, matching the review's participants, index test, and reference standard criteria."
+}

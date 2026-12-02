@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010276",
+ "pmid": "7785248",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3002c25582369b8f9e1e3b5f17164bbdef7f31e4d5c0f1f1ebe768f58aa0257e",
+ "abstract_chars": 1508,
+ "latency_s": 4.37,
+ "timestamp": "2026-11-30T02:47:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on skin cancer screening programs and does not evaluate any of the specified index tests (vital staining, oral cytology, light-based detection, or blood/saliva biomarkers) for detecting oral cancer or PMD of the lip and oral cavity.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on skin cancer screening programs and does not evaluate any of the specified index tests (vital staining, oral cytology, light-based detection, or blood/saliva biomarkers) for detecting oral cancer or PMD of the lip and oral cavity."
+}

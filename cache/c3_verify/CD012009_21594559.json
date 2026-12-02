@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "21594559",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "920be939c6558a43a7d8c82f08c78cb2cbef96ab078ff435f16fd614aee02be4",
+ "abstract_chars": 1630,
+ "latency_s": 28.56,
+ "timestamp": "2026-11-13T23:17:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase (including POD3, i.e., \u226548 hours) for predicting pancreatic fistula after pancreatic resection (PD and DP, not total pancreatectomy), which plausibly meets the review's diagnostic accuracy criteria and cannot be clearly excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 804,
+  "completion": 81
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase (including POD3, i.e., \u226548 hours) for predicting pancreatic fistula after pancreatic resection (PD and DP, not total pancreatectomy), which plausibly meets the review's diagnostic accuracy criteria and cannot be clearly excluded at title/abstract screening."
+}

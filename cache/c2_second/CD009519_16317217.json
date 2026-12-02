@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009519",
+ "pmid": "16317217",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e3426556adf5509d94d5af76fda838972b9ac922738a85df0b2e417c0423b36e",
+ "abstract_chars": 2173,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-30T02:40:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses CT tumor density by histologic type, not the diagnostic accuracy of integrated PET-CT for mediastinal lymph node (N2) staging, and does not use pathology of lymph nodes as a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 844,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study assesses CT tumor density by histologic type, not the diagnostic accuracy of integrated PET-CT for mediastinal lymph node (N2) staging, and does not use pathology of lymph nodes as a reference standard."
+}

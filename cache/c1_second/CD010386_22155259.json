@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010386",
+ "pmid": "22155259",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d10b13e75be5f340d67f85c679187b0dd44e49b15bee4b05183ce6117a2d8bde",
+ "abstract_chars": 1523,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:44:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines personal identity and autobiographical memory in semantic dementia patients and does not involve MCI cohorts, 11C-PIB-PET scanning, or progression to Alzheimer's dementia as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 580,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study examines personal identity and autobiographical memory in semantic dementia patients and does not involve MCI cohorts, 11C-PIB-PET scanning, or progression to Alzheimer's dementia as required by the selection criteria."
+}

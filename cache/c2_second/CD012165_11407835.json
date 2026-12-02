@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012165",
+ "pmid": "11407835",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e21667744351799fb6c8d38782814e356686544abeea2c618b5c42a719db8137",
+ "abstract_chars": 0,
+ "latency_s": 4.75,
+ "timestamp": "2026-11-30T02:58:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns extrapelvic endometriosis (groin hernias) rather than the target conditions of ovarian, peritoneal, or deep infiltrating pelvic endometriosis, and there is no indication of endometrial biomarker diagnostic testing.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 312,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The record concerns extrapelvic endometriosis (groin hernias) rather than the target conditions of ovarian, peritoneal, or deep infiltrating pelvic endometriosis, and there is no indication of endometrial biomarker diagnostic testing."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "15479571",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d128558e52da4bf770c5723bd98ce3d45d6274f91ba723705d5f81cfdd574285",
+ "abstract_chars": 994,
+ "latency_s": 11.8,
+ "timestamp": "2026-11-13T23:12:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates RSV (a virus) detection in neonates with lower respiratory tract infection, not molecular assays for bacterial or fungal sepsis compared against microbial cultures as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates RSV (a virus) detection in neonates with lower respiratory tract infection, not molecular assays for bacterial or fungal sepsis compared against microbial cultures as the reference standard."
+}

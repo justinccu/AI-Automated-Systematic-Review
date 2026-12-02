@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011515",
+ "pmid": "18172349",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd2f2631675e4097015949e0a0a892c8534ff3b24c7da5872f89e5a111bef137",
+ "abstract_chars": 875,
+ "latency_s": 7.12,
+ "timestamp": "2026-11-30T02:47:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of groove pancreatitis (a benign condition), not a diagnostic accuracy study of MRI, PET, PET-CT, or EUS for assessing resectability in pancreatic or periampullary cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 495,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of groove pancreatitis (a benign condition), not a diagnostic accuracy study of MRI, PET, PET-CT, or EUS for assessing resectability in pancreatic or periampullary cancer."
+}

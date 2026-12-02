@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008018",
+ "pmid": "23709175",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b4d7779e07f86ad09a350b0e5da23f78a1d884dab4aa9d254d93df6217cdaab0",
+ "abstract_chars": 1317,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:25:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review summarizing existing trials, not a randomised controlled trial itself, so it does not meet the RCT study design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review summarizing existing trials, not a randomised controlled trial itself, so it does not meet the RCT study design criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "19940668",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e94de8ca0a3fd77fe044ae4acd36b9aa42e3baa4299faa5d68673e82b19a7c6e",
+ "abstract_chars": 1373,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:37:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses radiation dose and image quality of a reduced-dose CTPA protocol, not the diagnostic accuracy of the index tests against a reference test as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 578,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study assesses radiation dose and image quality of a reduced-dose CTPA protocol, not the diagnostic accuracy of the index tests against a reference test as required by the selection criteria."
+}

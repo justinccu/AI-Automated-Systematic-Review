@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "11112222",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8472d5f53868314b6737d6954c3183595932b06ad6b380dc76243405c4cb9270",
+ "abstract_chars": 900,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-13T23:11:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a stillborn fetus with adenoviral endomyocarditis, not a cohort or cross-sectional study of neonates with suspected sepsis comparing a molecular assay against microbial culture as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a stillborn fetus with adenoviral endomyocarditis, not a cohort or cross-sectional study of neonates with suspected sepsis comparing a molecular assay against microbial culture as the reference standard."
+}

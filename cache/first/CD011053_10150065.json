@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "10150065",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95269146b1b65c36e8dc3c0dba3e328032afeaab906bc71f97ba266baaec3f76",
+ "abstract_chars": 1245,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:36:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of venous thromboembolic disease diagnosis and treatment that does not report diagnostic accuracy data for CTPA, lung scintigraphy, or MRA in pregnant patients suspected of pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 435,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of venous thromboembolic disease diagnosis and treatment that does not report diagnostic accuracy data for CTPA, lung scintigraphy, or MRA in pregnant patients suspected of pulmonary embolism."
+}

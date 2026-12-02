@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "18023137",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e11387009fcbf01d9950a1c13564ebe89582bbee61712634e25403c9246d4cf0",
+ "abstract_chars": 1385,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:36:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on diagnosing ABPA in refractory asthma, not an RCT of inhaled corticosteroids in bronchiectasis, and it addresses systemic corticosteroids rather than ICS.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on diagnosing ABPA in refractory asthma, not an RCT of inhaled corticosteroids in bronchiectasis, and it addresses systemic corticosteroids rather than ICS."
+}

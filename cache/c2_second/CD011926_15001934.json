@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "15001934",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2d3c96a2f02ef73d8afbcd34a17d5b3d4ff1b35582449a78dd991fcfbedb5390",
+ "abstract_chars": 1396,
+ "latency_s": 2.94,
+ "timestamp": "2026-11-13T22:42:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study tests placental tissue rather than neonates with suspected sepsis, and does not compare a molecular assay against microbial culture for diagnosing neonatal sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study tests placental tissue rather than neonates with suspected sepsis, and does not compare a molecular assay against microbial culture for diagnosing neonatal sepsis."
+}

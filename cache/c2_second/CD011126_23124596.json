@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "23124596",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f3552ae8ad269046807d5d17da93086bf74cdded2324576a9acd22fd79663323",
+ "abstract_chars": 1495,
+ "latency_s": 3.73,
+ "timestamp": "2026-11-13T23:02:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of girls with precocious puberty, not women with abnormal uterine bleeding or subfertility, and the study does not evaluate 2D or 3D saline infusion sonography for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 918,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of girls with precocious puberty, not women with abnormal uterine bleeding or subfertility, and the study does not evaluate 2D or 3D saline infusion sonography for intracavitary lesions."
+}

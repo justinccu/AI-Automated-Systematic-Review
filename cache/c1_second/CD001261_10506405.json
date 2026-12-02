@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD001261",
+ "pmid": "10506405",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "96999e86555f9f48804a189dca97fda4c6877464a8fd6b4fc1c069c71eaab40f",
+ "abstract_chars": 1885,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:37:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract describes randomized, placebo-controlled field trials of Ty21a typhoid vaccine, meeting the criterion of RCTs comparing typhoid vaccines with placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 41
+ },
+ "decision": "include",
+ "reason": "The abstract describes randomized, placebo-controlled field trials of Ty21a typhoid vaccine, meeting the criterion of RCTs comparing typhoid vaccines with placebo."
+}

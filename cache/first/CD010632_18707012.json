@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010632",
+ "pmid": "18707012",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb4eb18bc323e3b0355c08d85e47684d80b8fd13f0043994a4105e1d2c413713",
+ "abstract_chars": 1828,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-30T02:32:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates plasma BDNF as a biomarker of cognitive function, not the diagnostic accuracy of 18F-FDG PET for conversion from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 780,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates plasma BDNF as a biomarker of cognitive function, not the diagnostic accuracy of 18F-FDG PET for conversion from MCI to dementia."
+}

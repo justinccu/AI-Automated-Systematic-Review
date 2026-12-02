@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009323",
+ "pmid": "10427654",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6b796357f42c83ebc25530e0bdc8b4bb8cd957d1801891f365d3a502cfd5db5a",
+ "abstract_chars": 1394,
+ "latency_s": 1.73,
+ "timestamp": "2026-11-30T02:41:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract describes diagnostic laparoscopy in pancreatic cancer patients prior to intended curative surgery with metastasis confirmation, which could plausibly meet the review's criteria for diagnostic accuracy of laparoscopy added to CT in pancreatic/periampullary cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The abstract describes diagnostic laparoscopy in pancreatic cancer patients prior to intended curative surgery with metastasis confirmation, which could plausibly meet the review's criteria for diagnostic accuracy of laparoscopy added to CT in pancreatic/periampullary cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007868",
+ "pmid": "1468100",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd41745e658ab42fc92f638d1be10aa39c6fae57f361a45cd022fd016a1ddfb9",
+ "abstract_chars": 1221,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:38:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (rat) study of erythritol as a sugar substitute, not a randomised controlled trial comparing fluoride toothpastes of different concentrations.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (rat) study of erythritol as a sugar substitute, not a randomised controlled trial comparing fluoride toothpastes of different concentrations."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012455",
+ "pmid": "14579210",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "07e181eaf7817f2789506f81b00d12166677e6c13a5cfe663eb4ff89bc5baa43",
+ "abstract_chars": 2041,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:35:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares dexmedetomidine versus propofol sedation and does not involve melatonin administration, so it clearly does not meet the criterion of melatonin given versus a comparator to promote sleep.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 793,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This trial compares dexmedetomidine versus propofol sedation and does not involve melatonin administration, so it clearly does not meet the criterion of melatonin given versus a comparator to promote sleep."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "22037716",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8063b2dd9215b6162468bcbb53703ec5b9b936e947f4fc19d5b973106956d578",
+ "abstract_chars": 1630,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:38:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates sTREM-1 and other markers in FNA fluid for infected pancreatic necrosis in severe acute pancreatitis, not amylase in drain fluid for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates sTREM-1 and other markers in FNA fluid for infected pancreatic necrosis in severe acute pancreatitis, not amylase in drain fluid for pancreatic leak after pancreatic resection."
+}

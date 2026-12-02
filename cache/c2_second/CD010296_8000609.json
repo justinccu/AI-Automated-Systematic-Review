@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "8000609",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6f58cc41b04973684fe8b8fceb99b81cbf43254e6e3e5165f8d597218ec1facd",
+ "abstract_chars": 1801,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T22:54:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates echocardiography for aortic valve bioprosthesis assessment, not ultrasound for endoleak detection after EVAR.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 680,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates echocardiography for aortic valve bioprosthesis assessment, not ultrasound for endoleak detection after EVAR."
+}

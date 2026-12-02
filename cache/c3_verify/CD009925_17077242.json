@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009925",
+ "pmid": "17077242",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "589cad05258d1aca1f7186c865d2f5406c0278f69845bf2f6f2f8e7c1dc4f7e4",
+ "abstract_chars": 1970,
+ "latency_s": 3.28,
+ "timestamp": "2026-11-30T03:10:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serum markers at 11-13 weeks of gestation, which falls outside the review's specified second trimester window of 14-24 weeks.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 751,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serum markers at 11-13 weeks of gestation, which falls outside the review's specified second trimester window of 14-24 weeks."
+}

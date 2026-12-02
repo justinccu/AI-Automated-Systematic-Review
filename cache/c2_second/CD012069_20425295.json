@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "20425295",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "edf439b59558d91188fd413ccec076247e0e6d609816ee5e8b83f053b91ecdf4",
+ "abstract_chars": 416,
+ "latency_s": 3.86,
+ "timestamp": "2026-11-30T03:00:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a case series (patient reports/series) of children with ADHD who developed adverse events (vasculopathy) during treatment with psychostimulants including methylphenidate, meeting the inclusion criteria for non-randomised study designs assessing adverse events.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 504,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "This is a case series (patient reports/series) of children with ADHD who developed adverse events (vasculopathy) during treatment with psychostimulants including methylphenidate, meeting the inclusion criteria for non-randomised study designs assessing adverse events."
+}

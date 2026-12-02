@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012342",
+ "pmid": "17219801",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "60d41edbc13b1fdd39cda84a8c1743e53d12aeb0c4d0469b34d9d845792e5ebb",
+ "abstract_chars": 1767,
+ "latency_s": 3.72,
+ "timestamp": "2026-11-30T01:56:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on pregnancy complicated by gestational or immune thrombocytopenia, not on people with congenital or acquired bone marrow failure disorders, and it does not compare therapeutic-only versus prophylactic platelet transfusion policies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 892,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on pregnancy complicated by gestational or immune thrombocytopenia, not on people with congenital or acquired bone marrow failure disorders, and it does not compare therapeutic-only versus prophylactic platelet transfusion policies."
+}

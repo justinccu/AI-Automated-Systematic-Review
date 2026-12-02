@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "18722071",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3aef543f6b89679357cf4d16df4460b3889d86bfb7bffb3175a0d53832d170f9",
+ "abstract_chars": 1066,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-30T02:49:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a stool antigen test and 14C-urea breath test against histology as reference standard in children with abdominal symptoms, matching the review's index tests and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "The study evaluates a stool antigen test and 14C-urea breath test against histology as reference standard in children with abdominal symptoms, matching the review's index tests and reference standard criteria."
+}

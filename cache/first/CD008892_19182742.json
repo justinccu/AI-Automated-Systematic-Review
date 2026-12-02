@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "19182742",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "feb10ef94e412623d3ffec02cdb85c8e824c30943f0b625d94c4f4051da2c1f0",
+ "abstract_chars": 1114,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-13T22:35:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid Typhidot IgM test for typhoid fever in clinically suspected patients, which plausibly meets the criteria for enteric fever RDT evaluation in an endemic area.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 548,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid Typhidot IgM test for typhoid fever in clinically suspected patients, which plausibly meets the criteria for enteric fever RDT evaluation in an endemic area."
+}

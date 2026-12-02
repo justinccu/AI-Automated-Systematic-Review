@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "1279373",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "097289eccb804e15887005ed3e3cbb4eed1d82b73d4adca8f78b8da34ff0d572",
+ "abstract_chars": 1195,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-13T22:42:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates amylase after major abdominal surgery generally, not specifically after pancreatic resection, and does not assess diagnostic accuracy for pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 526,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates amylase after major abdominal surgery generally, not specifically after pancreatic resection, and does not assess diagnostic accuracy for pancreatic leak."
+}

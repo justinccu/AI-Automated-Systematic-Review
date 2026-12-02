@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "18161399",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e1b348fc4004ee3106c5e5a574ccdb21f6c1b7d2932c4e3c51731f7a02cf0905",
+ "abstract_chars": 1326,
+ "latency_s": 22.98,
+ "timestamp": "2026-11-13T23:01:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates 3D ultrasound (not 3D saline infusion sonography) against HSG rather than comparing 2D SIS with 3D SIS, and it addresses intrauterine adhesions (Asherman's syndrome) rather than focal intracavitary lesions such as polyps or submucous fibroids.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 886,
+  "completion": 89
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates 3D ultrasound (not 3D saline infusion sonography) against HSG rather than comparing 2D SIS with 3D SIS, and it addresses intrauterine adhesions (Asherman's syndrome) rather than focal intracavitary lesions such as polyps or submucous fibroids."
+}

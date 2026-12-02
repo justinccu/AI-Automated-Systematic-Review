@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012083",
+ "pmid": "20622259",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "acb3be5e2a0ebcf38504c91cd5ff01fd5ddac0c45b386b8b12c925d83a456e3d",
+ "abstract_chars": 681,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:35:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of 3 patients reporting complications, which is explicitly excluded by the selection criteria (case series/case reports excluded), and it does not evaluate diagnostic accuracy against X-ray as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 377,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of 3 patients reporting complications, which is explicitly excluded by the selection criteria (case series/case reports excluded), and it does not evaluate diagnostic accuracy against X-ray as reference standard."
+}

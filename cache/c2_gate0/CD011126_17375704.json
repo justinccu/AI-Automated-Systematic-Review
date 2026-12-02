@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011126",
+ "pmid": "17375704",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a7857b8648e90a9def90d8eeb223ab64d769b5eb7e095a86682c28bc1942237c",
+ "abstract_chars": 1290,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-30T01:55:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates 3D SIS (3-D hysterosonography) against hysteroscopy in women with abnormal uterine bleeding, which meets the inclusion criterion allowing studies of 3D SIS alone due to lack of comparative data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 942,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "This study evaluates 3D SIS (3-D hysterosonography) against hysteroscopy in women with abnormal uterine bleeding, which meets the inclusion criterion allowing studies of 3D SIS alone due to lack of comparative data."
+}

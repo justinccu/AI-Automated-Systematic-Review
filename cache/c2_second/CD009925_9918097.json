@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009925",
+ "pmid": "9918097",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c8fdf51b1143945252cc915a856837d057694b48c7fb9f1ec9873c886320d939",
+ "abstract_chars": 0,
+ "latency_s": 3.28,
+ "timestamp": "2026-11-30T02:44:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns an ultrasound marker (echogenic foci in the fetal heart) rather than a second trimester maternal serum test for Down's syndrome.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 248,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The record concerns an ultrasound marker (echogenic foci in the fetal heart) rather than a second trimester maternal serum test for Down's syndrome."
+}

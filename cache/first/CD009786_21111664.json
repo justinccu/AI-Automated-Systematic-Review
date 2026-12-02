@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009786",
+ "pmid": "21111664",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "969788c7ac0e561f1dac37b2582d13a229b29279cf6a6e0267707b7ad5a79e38",
+ "abstract_chars": 0,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:29:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates laparoscopic treatment of a dermoid cyst, not evaluation of laparoscopy's diagnostic accuracy for predicting resectability in suspected advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 244,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The title indicates laparoscopic treatment of a dermoid cyst, not evaluation of laparoscopy's diagnostic accuracy for predicting resectability in suspected advanced ovarian cancer."
+}

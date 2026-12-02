@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "10192610",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e673067d48628b8ed523ab4f313da58b85288d299a18234c20eb89f47622583d",
+ "abstract_chars": 987,
+ "latency_s": 0.78,
+ "timestamp": "2026-11-30T02:35:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates the 13C urea breath test and serology against histologic diagnosis in children suspected of H pylori infection, matching the index tests and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 500,
+  "completion": 45
+ },
+ "decision": "include",
+ "reason": "The study evaluates the 13C urea breath test and serology against histologic diagnosis in children suspected of H pylori infection, matching the index tests and reference standard criteria."
+}

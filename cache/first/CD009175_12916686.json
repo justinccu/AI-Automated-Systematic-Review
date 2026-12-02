@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "12916686",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4e31f1544e31572344cd468cec22b1092f8b700c2bd05cd47fec1d0a31404b8c",
+ "abstract_chars": 1406,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:35:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns newborns with viral lower respiratory tract infections and does not address Mycoplasma pneumoniae diagnosis or report clinical symptoms/signs data for constructing 2x2 tables in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 564,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study concerns newborns with viral lower respiratory tract infections and does not address Mycoplasma pneumoniae diagnosis or report clinical symptoms/signs data for constructing 2x2 tables in children with community-acquired pneumonia."
+}

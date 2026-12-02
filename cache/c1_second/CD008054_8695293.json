@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "8695293",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d0616701e0f46e1efc69f12ec265a6c4908e0406dc04fe4e234c3d87ce7d71ae",
+ "abstract_chars": 0,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:38:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Title indicates a general update/review on human papillomavirus with no abstract, and nothing suggests it reports a primary diagnostic accuracy study of HC2 testing versus repeat cytology in women with ASCUS/LSIL verified by colposcopy and biopsy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 439,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "Title indicates a general update/review on human papillomavirus with no abstract, and nothing suggests it reports a primary diagnostic accuracy study of HC2 testing versus repeat cytology in women with ASCUS/LSIL verified by colposcopy and biopsy."
+}

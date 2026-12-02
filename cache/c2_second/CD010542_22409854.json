@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010542",
+ "pmid": "22409854",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "04572b93139339035091ff4552cad0175be651f55ae13168c987b078d0b7a1ef",
+ "abstract_chars": 1032,
+ "latency_s": 5.24,
+ "timestamp": "2026-11-30T02:51:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of patients with autoimmune hepatitis, which is explicitly excluded by the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of patients with autoimmune hepatitis, which is explicitly excluded by the review's selection criteria."
+}

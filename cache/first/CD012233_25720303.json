@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012233",
+ "pmid": "25720303",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5859b26b754ea168988926dddb3dec755651e54d360f3e2cad2a4fea0c3f18db",
+ "abstract_chars": 1465,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:14:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates postoperative pain from a rectus sheath block in laparoscopic cholecystectomy and reports no diagnostic accuracy data for TAUS or EUS in detecting or characterizing gallbladder polyps.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 676,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates postoperative pain from a rectus sheath block in laparoscopic cholecystectomy and reports no diagnostic accuracy data for TAUS or EUS in detecting or characterizing gallbladder polyps."
+}

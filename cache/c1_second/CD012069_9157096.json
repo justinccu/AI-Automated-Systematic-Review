@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "9157096",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8761b5e39c99bbeaaf225707a8767c0e696cc4b19ec55e58c58cea8644e3e0d5",
+ "abstract_chars": 467,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:48:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised single-case study of an 8-year-old with ADHD receiving methylphenidate versus placebo, which could plausibly meet the non-randomised design and participant criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 469,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised single-case study of an 8-year-old with ADHD receiving methylphenidate versus placebo, which could plausibly meet the non-randomised design and participant criteria."
+}

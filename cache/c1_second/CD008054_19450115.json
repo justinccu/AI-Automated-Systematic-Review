@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "19450115",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e5325f7d0a9404d5d800d9cc1c7342f3094254339600f4f4add8bdad1b7a679a",
+ "abstract_chars": 1401,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:38:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-of-illness study on the economic burden of HPV-related diseases and does not evaluate HC2 testing or repeat cytology accuracy against colposcopy/biopsy in women with ASCUS or LSIL.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 757,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-of-illness study on the economic burden of HPV-related diseases and does not evaluate HC2 testing or repeat cytology accuracy against colposcopy/biopsy in women with ASCUS or LSIL."
+}

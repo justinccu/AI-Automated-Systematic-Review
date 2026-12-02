@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "21726860",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "de3de0146ec8bd58c39efa91211decbe912ffdecf1d75f1bbc645979008fcc63",
+ "abstract_chars": 1863,
+ "latency_s": 5.24,
+ "timestamp": "2026-11-13T23:09:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates risk factors for cervical spine injury in a general trauma population rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates risk factors for cervical spine injury in a general trauma population rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric patients."
+}

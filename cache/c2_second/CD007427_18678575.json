@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007427",
+ "pmid": "18678575",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1884b230e279b99fdf2a21c9d7d67bb2759e62cea7076f35c186703efeae9fc8",
+ "abstract_chars": 1865,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-30T02:28:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study validates a patient-reported outcome measure (DASH questionnaire) for functional status, not the diagnostic accuracy of a physical index test against a reference standard for shoulder impingement or related lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 720,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study validates a patient-reported outcome measure (DASH questionnaire) for functional status, not the diagnostic accuracy of a physical index test against a reference standard for shoulder impingement or related lesions."
+}

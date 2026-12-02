@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009323",
+ "pmid": "11869005",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e2dcf37d189162626347f80a15123ec16649e843b443ce0b39b76e0f097b2e8a",
+ "abstract_chars": 1738,
+ "latency_s": 5.32,
+ "timestamp": "2026-11-30T02:39:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a review of management strategies for incidental gallbladder carcinoma and does not assess the diagnostic accuracy of laparoscopy as an add-on to CT for resectability in pancreatic or periampullary cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 724,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This record is a review of management strategies for incidental gallbladder carcinoma and does not assess the diagnostic accuracy of laparoscopy as an add-on to CT for resectability in pancreatic or periampullary cancer."
+}

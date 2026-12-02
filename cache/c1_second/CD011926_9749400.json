@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "9749400",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8278799378d354da740e0cec28b1657a14198ef1ace438a090c0b11069cc2e27",
+ "abstract_chars": 1745,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:42:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an outbreak investigation using RAPD typing for epidemiological characterization of Klebsiella, not a diagnostic accuracy study evaluating a molecular assay against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 605,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is an outbreak investigation using RAPD typing for epidemiological characterization of Klebsiella, not a diagnostic accuracy study evaluating a molecular assay against microbial culture in neonates with suspected sepsis."
+}

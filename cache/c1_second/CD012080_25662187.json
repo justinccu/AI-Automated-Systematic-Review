@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "25662187",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fa24b442b7523554d4fc700656488440a2d96d14ae4fd93523905b595232ec96",
+ "abstract_chars": 1426,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:49:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns Campylobacter jejuni antigen display on lactic acid bacteria for vaccination, not diagnostic accuracy of H pylori tests against the specified reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study concerns Campylobacter jejuni antigen display on lactic acid bacteria for vaccination, not diagnostic accuracy of H pylori tests against the specified reference standard."
+}

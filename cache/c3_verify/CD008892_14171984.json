@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "14171984",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "19f24a11a9d28a4743aad8fc79f2458803b9512be2494a2991bfd8e107e0e635",
+ "abstract_chars": 0,
+ "latency_s": 2.67,
+ "timestamp": "2026-11-13T22:45:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses migratory arthritis caused by Salmonella Typhimurium, not the diagnostic accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi A in febrile patients, so it clearly fails the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 417,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The record addresses migratory arthritis caused by Salmonella Typhimurium, not the diagnostic accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi A in febrile patients, so it clearly fails the review's selection criteria."
+}

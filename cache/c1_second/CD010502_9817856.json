@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "9817856",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "80ed0cfc542cb7166ade7f9e8699ed83be6ae194eced60ce85d323d522d749e1",
+ "abstract_chars": 2113,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:45:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a rapid optical immunoassay (Strep A OIA) against throat culture for GAS in patients including a pediatric clinic population, which could plausibly meet the criterion of comparing RADT with throat culture in children in ambulatory care, and the abstract does not provide enough detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 704,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study evaluates a rapid optical immunoassay (Strep A OIA) against throat culture for GAS in patients including a pediatric clinic population, which could plausibly meet the criterion of comparing RADT with throat culture in children in ambulatory care, and the abstract does not provide enough detail to rule it out."
+}

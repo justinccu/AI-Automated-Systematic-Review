@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010239",
+ "pmid": "1437342",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "809a27c1680159248752b1e6640f1bde901beeaebd90c7d8d3d4cfc7e9c033c5",
+ "abstract_chars": 1247,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:30:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares surfactant versus control, not lower versus higher initial oxygen concentrations titrated to target saturations during resuscitation at birth.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This trial compares surfactant versus control, not lower versus higher initial oxygen concentrations titrated to target saturations during resuscitation at birth."
+}

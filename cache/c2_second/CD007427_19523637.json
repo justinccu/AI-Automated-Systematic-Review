@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007427",
+ "pmid": "19523637",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0b73016b4829bc2a8e8028b75ff1fe56ba667eec554b270db9ff0656b4594027",
+ "abstract_chars": 1600,
+ "latency_s": 3.29,
+ "timestamp": "2026-11-30T02:28:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates lumbar spine biomechanics in cricket bowlers, not the diagnostic accuracy of physical tests for shoulder impingement against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study investigates lumbar spine biomechanics in cricket bowlers, not the diagnostic accuracy of physical tests for shoulder impingement against a reference standard."
+}

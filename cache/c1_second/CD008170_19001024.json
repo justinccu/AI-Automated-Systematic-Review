@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "19001024",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cf3e6e8c13355fb6ef59dc65dfb70580a199008d35416654d36646cb254f1a39",
+ "abstract_chars": 2291,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:39:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a secondary analysis of the randomized ALLHAT trial comparing lisinopril (a RAS inhibitor) with other first-line antihypertensive classes in hypertensive patients and reporting morbidity outcomes, so it could plausibly meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 955,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a secondary analysis of the randomized ALLHAT trial comparing lisinopril (a RAS inhibitor) with other first-line antihypertensive classes in hypertensive patients and reporting morbidity outcomes, so it could plausibly meet the selection criteria."
+}

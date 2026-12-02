@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006468",
+ "pmid": "28205078",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "61e4c08518d3275564f32169855b53e172337efb6b062ad93288cebddf7d1848",
+ "abstract_chars": 1966,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-30T02:24:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a non-randomized quality assessment study of therapeutic enoxaparin dose reduction for VTE in thrombocytopenic cancer patients, not an RCT of anticoagulation for thromboprophylaxis in cancer patients with central venous catheters.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a non-randomized quality assessment study of therapeutic enoxaparin dose reduction for VTE in thrombocytopenic cancer patients, not an RCT of anticoagulation for thromboprophylaxis in cancer patients with central venous catheters."
+}

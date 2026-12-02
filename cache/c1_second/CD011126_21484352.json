@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "21484352",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a9c233e5c43eba146f2fe3ed6eeb62007e3358bf4ed5af36eaf5e1ecf80f7611",
+ "abstract_chars": 1321,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-13T22:41:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is third-trimester pregnant women with late pregnancy bleeding, not premenopausal women with AUB/subfertility or postmenopausal women with AUB, and the index tests are MRI and Doppler-US rather than 2D/3D saline infusion sonography.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 834,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study population is third-trimester pregnant women with late pregnancy bleeding, not premenopausal women with AUB/subfertility or postmenopausal women with AUB, and the index tests are MRI and Doppler-US rather than 2D/3D saline infusion sonography."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "22503824",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f8d706d8a633bc51f22effb379cb8dd5228e283dece3e438ce7b695f096c1cf1",
+ "abstract_chars": 1904,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:40:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates sentinel node assay with lymphoscintigraphy and gamma probe in vulvar cancer patients, with SNB followed by inguinofemoral lymphadenectomy regardless of SLN status, and reports sensitivity/specificity/NPV, so it plausibly meets the DTA comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "This study evaluates sentinel node assay with lymphoscintigraphy and gamma probe in vulvar cancer patients, with SNB followed by inguinofemoral lymphadenectomy regardless of SLN status, and reports sensitivity/specificity/NPV, so it plausibly meets the DTA comparison criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012455",
+ "pmid": "23949834",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "03ecf2e5574bdca49926853bb34aa7a83b06957fb384ce50037720a94fa6a886",
+ "abstract_chars": 1224,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:35:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial enrolled neonates in a NICU and compared clonidine versus phenobarbital, so it does not involve adult ICU participants or melatonin, clearly failing the population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This trial enrolled neonates in a NICU and compared clonidine versus phenobarbital, so it does not involve adult ICU participants or melatonin, clearly failing the population and intervention criteria."
+}

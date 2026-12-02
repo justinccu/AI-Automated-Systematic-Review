@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "7684080",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee51cbb945801ae799c69a488f8c97fce8893d88cedd9387ad1f128138f0f146",
+ "abstract_chars": 921,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-30T02:46:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns head lice (pediculosis) treatments, not infantile seborrhoeic dermatitis, so it clearly does not meet the condition criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 412,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record concerns head lice (pediculosis) treatments, not infantile seborrhoeic dermatitis, so it clearly does not meet the condition criterion."
+}

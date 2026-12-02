@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008170",
+ "pmid": "9831696",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f9f35cdfa446301c873ba74afe099f389652f48249da03e93efac99dc5d7b6d9",
+ "abstract_chars": 3242,
+ "latency_s": 13.99,
+ "timestamp": "2026-11-30T02:31:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a 1-year double-blind RCT comparing a RAS inhibitor (lisinopril) with a calcium channel blocker (nisoldipine) in hypertensive patients, reporting blood pressure outcomes, which plausibly meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1186,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a 1-year double-blind RCT comparing a RAS inhibitor (lisinopril) with a calcium channel blocker (nisoldipine) in hypertensive patients, reporting blood pressure outcomes, which plausibly meets the selection criteria."
+}

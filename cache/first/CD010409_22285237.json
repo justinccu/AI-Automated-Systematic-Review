@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "22285237",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2973fe16c98870a45686b2ef320e10d6961cc238f368b4e6799fa21214736d9f",
+ "abstract_chars": 0,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:36:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates the study concerns nomograms for non-sentinel node status in breast cancer, which clearly does not meet the review's population (vulval cancer) or intervention/comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 300,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The title indicates the study concerns nomograms for non-sentinel node status in breast cancer, which clearly does not meet the review's population (vulval cancer) or intervention/comparison criteria."
+}

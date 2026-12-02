@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "23553344",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be106d92effbb8eb85d5e245d74727a04a5529b13739f0fbf23aa4c1dfbab744",
+ "abstract_chars": 1914,
+ "latency_s": 4.1,
+ "timestamp": "2026-11-13T23:13:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of cognitively normal adults, not people with MCI, and it is a cross-sectional risk-factor study rather than a longitudinal DTA study of progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of cognitively normal adults, not people with MCI, and it is a cross-sectional risk-factor study rather than a longitudinal DTA study of progression from MCI to dementia."
+}

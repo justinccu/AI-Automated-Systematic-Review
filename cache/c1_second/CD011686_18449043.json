@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "18449043",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c0b7aa7e3ebbb46e2d83f4c7ead8b24c0469d468ebfb7ebb4c2509e3653093e",
+ "abstract_chars": 2318,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:41:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns intraoperative spinal cord monitoring during kyphosis surgery, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study concerns intraoperative spinal cord monitoring during kyphosis surgery, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma."
+}

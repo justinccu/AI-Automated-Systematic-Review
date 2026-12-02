@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25192053",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d25900c638857fa7412a4d6f522370347e32664168de7cac0847133c2dfa3295",
+ "abstract_chars": 1841,
+ "latency_s": 9.52,
+ "timestamp": "2026-11-13T23:19:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a theoretical modeling study based on postmortem neuropathology data, not a prospective cohort of people with MCI at time of test with follow-up for progression to dementia, so it clearly fails the population and design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 895,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a theoretical modeling study based on postmortem neuropathology data, not a prospective cohort of people with MCI at time of test with follow-up for progression to dementia, so it clearly fails the population and design criteria."
+}

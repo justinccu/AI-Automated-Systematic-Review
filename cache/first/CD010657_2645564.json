@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010657",
+ "pmid": "2645564",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "13985d96d4b2fd0c28e7e76b0b3b382335d72ba8609b327c50e4aa667e196ab6",
+ "abstract_chars": 1484,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:28:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates intravenous pyelography (IVP) rather than the review's index tests (DMSA scan or RBUS) as the test of interest, so it does not compare DMSA or RBUS accuracy against VCUG.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 605,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates intravenous pyelography (IVP) rather than the review's index tests (DMSA scan or RBUS) as the test of interest, so it does not compare DMSA or RBUS accuracy against VCUG."
+}

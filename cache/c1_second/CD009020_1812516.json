@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009020",
+ "pmid": "1812516",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "444be328b277ae5f94bfa270b2c1063b90c2ac2e980923ffe7f785498965c4a3",
+ "abstract_chars": 859,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:41:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record describes patients examined by MRI and then operated for rotator cuff syndrome with correlation to surgical observations, which plausibly meets the criteria for a diagnostic accuracy study of MRI versus surgery, and the abstract does not provide enough information to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 499,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The record describes patients examined by MRI and then operated for rotator cuff syndrome with correlation to surgical observations, which plausibly meets the criteria for a diagnostic accuracy study of MRI versus surgery, and the abstract does not provide enough information to rule it out."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010239",
+ "pmid": "23897918",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2bdbe791b873a4245de9611dde5a6c1b3572e3dcbb5194c60dafde9df567d34d",
+ "abstract_chars": 1710,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-30T02:31:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares nasal tube versus face mask interfaces for ventilation, not lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 620,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This trial compares nasal tube versus face mask interfaces for ventilation, not lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD000996",
+ "pmid": "23188194",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "28caef1b9a1654971020709491fd4b324983cd8f44786d94644a96dad897b5f1",
+ "abstract_chars": 2252,
+ "latency_s": 2.86,
+ "timestamp": "2026-11-30T02:23:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of pulmonary involvement in ANCA-associated vasculitis, not an RCT of inhaled corticosteroids in bronchiectasis patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 816,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of pulmonary involvement in ANCA-associated vasculitis, not an RCT of inhaled corticosteroids in bronchiectasis patients."
+}

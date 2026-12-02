@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "7138639",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8a35c7bf8309d4d602d12340387769dee9af07f28fe80c771fd23815d0528000",
+ "abstract_chars": 0,
+ "latency_s": 2.26,
+ "timestamp": "2026-11-13T22:47:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates hemoculture and bone marrow culture (reference standard methods), not a rapid diagnostic test for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 314,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates hemoculture and bone marrow culture (reference standard methods), not a rapid diagnostic test for enteric fever."
+}

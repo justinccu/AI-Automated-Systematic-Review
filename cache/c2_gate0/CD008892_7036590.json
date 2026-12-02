@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD008892",
+ "pmid": "7036590",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abe243941aeeb58fb7acf62193e7b30676ff9eb7333d4b65152866c468b2ff86",
+ "abstract_chars": 2152,
+ "latency_s": 3.53,
+ "timestamp": "2026-11-30T01:55:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns serodiagnosis of Serratia marcescens infections and antigen cross-reactivity in non-infected patients and experimentally infected rabbits, not a rapid diagnostic test for Salmonella Typhi or Paratyphi in symptomatic patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1002,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study concerns serodiagnosis of Serratia marcescens infections and antigen cross-reactivity in non-infected patients and experimentally infected rabbits, not a rapid diagnostic test for Salmonella Typhi or Paratyphi in symptomatic patients in endemic areas."
+}

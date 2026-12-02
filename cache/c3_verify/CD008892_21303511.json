@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21303511",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "82446f5189a2254198816dc05c66e34f0e050f50e07d8c305bbc0cbee6232de2",
+ "abstract_chars": 2060,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T22:46:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates commercial Widal slide/tube agglutination serology kits rather than rapid diagnostic tests (RDTs) or prototypes for enteric fever, so it clearly fails the index-test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 851,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates commercial Widal slide/tube agglutination serology kits rather than rapid diagnostic tests (RDTs) or prototypes for enteric fever, so it clearly fails the index-test criterion."
+}

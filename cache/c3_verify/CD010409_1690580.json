@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "1690580",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6d3d2f029a6aecaa9f1156c7a7ede1c2f7be892865355b28b43f1cc1c44d9ed8",
+ "abstract_chars": 890,
+ "latency_s": 2.86,
+ "timestamp": "2026-11-13T22:58:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record studies CD5 and immunoglobulin V gene expression in B-cell lymphomas and CLL, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record studies CD5 and immunoglobulin V gene expression in B-cell lymphomas and CLL, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the selection criteria."
+}

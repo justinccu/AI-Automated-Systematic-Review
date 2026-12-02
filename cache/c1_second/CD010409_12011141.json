@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "12011141",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "51193b14f43304ef884313d6213b9848b7c9cad6b461bdfb91c692f7fb0b6483",
+ "abstract_chars": 0,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:40:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates the study concerns lymph node staging in non-small-cell lung cancer, not sentinel node assessment in vulval cancer, so it clearly does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 296,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The title indicates the study concerns lymph node staging in non-small-cell lung cancer, not sentinel node assessment in vulval cancer, so it clearly does not meet the population criterion."
+}

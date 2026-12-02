@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "23901810",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "906ad302d26d5bbba9950dd598db40bb0c2343ed30ec0182a31a67f94862f914",
+ "abstract_chars": 682,
+ "latency_s": 33.78,
+ "timestamp": "2026-11-13T23:10:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in children with blunt trauma, instead describing pathology of idiopathic intervertebral disc calcification.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 490,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in children with blunt trauma, instead describing pathology of idiopathic intervertebral disc calcification."
+}

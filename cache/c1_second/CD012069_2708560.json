@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "2708560",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b52e519e95fdb72d69dc1b02efaac2489daf17efbfbe3f152c228f761a8c0575",
+ "abstract_chars": 0,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:48:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the record cannot be reliably ruled out against the selection criteria (e.g., non-randomised design, methylphenidate exposure, ADHD diagnosis, age under 20).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 379,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the record cannot be reliably ruled out against the selection criteria (e.g., non-randomised design, methylphenidate exposure, ADHD diagnosis, age under 20)."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "2010525",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5843efd970db13d1c8e9628155e10a74bcb11cdbc5cf68490564aa3bef71ddc2",
+ "abstract_chars": 268,
+ "latency_s": 5.38,
+ "timestamp": "2026-11-13T23:09:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report on the natural history of os odontoideum and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 403,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report on the natural history of os odontoideum and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients."
+}

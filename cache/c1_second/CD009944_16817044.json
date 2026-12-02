@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "16817044",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7967227ef37e480a5faa6898710162e8281bfd90256dcf346029c1f66ba1eae2",
+ "abstract_chars": 2347,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:43:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares EUS with pathohistological staging of T- and N-stage in 82 patients with gastric cancer, meeting the minimum sample size and index test/reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 816,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "The study compares EUS with pathohistological staging of T- and N-stage in 82 patients with gastric cancer, meeting the minimum sample size and index test/reference standard criteria."
+}

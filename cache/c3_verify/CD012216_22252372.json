@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "22252372",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c3c79e380fd76dcebca4991daa328f122c8bcb7c6b184657ed74d9549e3b1ccc",
+ "abstract_chars": 2203,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-13T23:18:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is cross-sectional, comparing florbetapir PET between AD, MCI, and healthy controls at a single time point without prospective follow-up of MCI progression to dementia, failing the criterion of evaluating progression from MCI to ADD or other dementias against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1072,
+  "completion": 79
+ },
+ "decision": "exclude",
+ "reason": "The study is cross-sectional, comparing florbetapir PET between AD, MCI, and healthy controls at a single time point without prospective follow-up of MCI progression to dementia, failing the criterion of evaluating progression from MCI to ADD or other dementias against a clinical reference standard."
+}

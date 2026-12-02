@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011515",
+ "pmid": "9423593",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6b448dc69c91927ad4b479d073c91286464690fa91b5c982b8a5eb1f94dce6d7",
+ "abstract_chars": 1819,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-30T02:30:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MRCP in children with congenital biliary/pancreatic disease, not MRI/PET/EUS for assessing resectability in patients with pancreatic or periampullary cancer, so it clearly does not meet the population or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 702,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MRCP in children with congenital biliary/pancreatic disease, not MRI/PET/EUS for assessing resectability in patients with pancreatic or periampullary cancer, so it clearly does not meet the population or target condition criteria."
+}

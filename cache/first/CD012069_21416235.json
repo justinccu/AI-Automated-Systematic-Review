@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "21416235",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12658176f02f61556182f3615d4ed246bf995b9ed40ec2932b71374ab640e389",
+ "abstract_chars": 2268,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-30T02:34:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized methylphenidate-controlled trial in ADHD children, and the methylphenidate arm provides data on adverse events that the review explicitly includes from RCTs assessing methylphenidate versus other interventions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 868,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a randomized methylphenidate-controlled trial in ADHD children, and the methylphenidate arm provides data on adverse events that the review explicitly includes from RCTs assessing methylphenidate versus other interventions."
+}

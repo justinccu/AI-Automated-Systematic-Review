@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "10214786",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7209958d7f6d6db06b01de148109a843b9bbd973eb60323f3555d4d9a57c1745",
+ "abstract_chars": 1482,
+ "latency_s": 4.04,
+ "timestamp": "2026-11-30T02:35:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pediatric patients with existing airway obstruction, not apparently normal adults, and the index test (radiographs) is not among the specified airway physical examination tests.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 697,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study population is pediatric patients with existing airway obstruction, not apparently normal adults, and the index test (radiographs) is not among the specified airway physical examination tests."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008170",
+ "pmid": "8223847",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3085d5bd9f799acea211b0bfb14f9135a9cb8b474b6df559d4cdae421652d889",
+ "abstract_chars": 1355,
+ "latency_s": 6.01,
+ "timestamp": "2026-11-30T02:31:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind RCT comparing carvedilol (beta-blocker) with captopril (ACE inhibitor/RAS inhibitor) for 6 months in patients with essential hypertension, reporting blood pressure outcomes, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 688,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a double-blind RCT comparing carvedilol (beta-blocker) with captopril (ACE inhibitor/RAS inhibitor) for 6 months in patients with essential hypertension, reporting blood pressure outcomes, meeting the selection criteria."
+}

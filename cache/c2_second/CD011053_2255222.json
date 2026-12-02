@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "2255222",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ddee49dd49830780170b416114120b3d3e5200ebe4e19a719badbe0e7a996cd",
+ "abstract_chars": 2111,
+ "latency_s": 2.14,
+ "timestamp": "2026-11-13T22:59:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record focuses on neurologic complications of pregnancy and does not address diagnostic imaging for pulmonary embolism or the specified index tests (CTPA, lung scintigraphy, MRA).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This record focuses on neurologic complications of pregnancy and does not address diagnostic imaging for pulmonary embolism or the specified index tests (CTPA, lung scintigraphy, MRA)."
+}

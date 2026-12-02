@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010558",
+ "pmid": "15947516",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "837a922bbdec661c57d5e06ab9d7b92283e4380db895da49b4ce765ac917647a",
+ "abstract_chars": 1549,
+ "latency_s": 2.14,
+ "timestamp": "2026-11-30T02:15:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a non-randomised descriptive study of relapse prevention in remitted patients, not an RCT of treatment for acute treatment-resistant depression.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a non-randomised descriptive study of relapse prevention in remitted patients, not an RCT of treatment for acute treatment-resistant depression."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007867",
+ "pmid": "17909745",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "48b59637566730f36ea5ff910277af7418219d0f8e66d59620480b2663d5420d",
+ "abstract_chars": 1621,
+ "latency_s": 5.07,
+ "timestamp": "2026-11-30T02:28:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective case-controlled study examining the relationship between blood glucose control and enteral feeding intolerance, not a randomized or quasi-randomized controlled trial comparing hypocaloric to normo-/hypercaloric nutrition support or no nutrition support.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective case-controlled study examining the relationship between blood glucose control and enteral feeding intolerance, not a randomized or quasi-randomized controlled trial comparing hypocaloric to normo-/hypercaloric nutrition support or no nutrition support."
+}

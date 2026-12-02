@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011912",
+ "pmid": "16088415",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a66054eb369ce47f51bb9df4760687e54b45a5677b252a8569ad069ea8295b2f",
+ "abstract_chars": 1194,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:47:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study assesses pulse oximetry screening for CHD in asymptomatic newborns with echocardiography and clinical follow-up as reference standards, plausibly meeting the population, test, and outcome criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This study assesses pulse oximetry screening for CHD in asymptomatic newborns with echocardiography and clinical follow-up as reference standards, plausibly meeting the population, test, and outcome criteria."
+}

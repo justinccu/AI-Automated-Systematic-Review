@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "20681006",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d31bcea2edfe6f077f8eb64571ea3fb7ad1553ec64f8edcc20f0cb1f2617c69c",
+ "abstract_chars": 0,
+ "latency_s": 3.26,
+ "timestamp": "2026-11-13T23:01:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on transvaginal sonography for severe pelvic endometriosis, not on 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the index test or population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 78
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on transvaginal sonography for severe pelvic endometriosis, not on 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the index test or population criteria."
+}

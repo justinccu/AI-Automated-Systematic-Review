@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007394",
+ "pmid": "21139716",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "db17d8c898d125aa5849f47e6229ce7bb38da1d9378a04d0fdae0d983be10b39",
+ "abstract_chars": 1676,
+ "latency_s": 4.01,
+ "timestamp": "2026-11-30T02:27:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of post-tuberculosis patients with aspergilloma rather than immunocompromised/neutropenic patients with invasive aspergillosis, and the index test is anti-aspergillus antibody serology rather than galactomannan detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 685,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of post-tuberculosis patients with aspergilloma rather than immunocompromised/neutropenic patients with invasive aspergillosis, and the index test is anti-aspergillus antibody serology rather than galactomannan detection."
+}

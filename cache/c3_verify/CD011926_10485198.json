@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "10485198",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "97d692a03ff7ecfec55db2e6108f4df1edc4e9ebf9d9960656e0df7fd03c1119",
+ "abstract_chars": 0,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T23:11:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates the record concerns whooping cough (pertussis) diagnosis and prevention, not molecular assays for neonatal sepsis, so it clearly fails the participant/condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 351,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The title indicates the record concerns whooping cough (pertussis) diagnosis and prevention, not molecular assays for neonatal sepsis, so it clearly fails the participant/condition criterion."
+}

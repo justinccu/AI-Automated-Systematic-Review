@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "15053396",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bb8f144e29d5a89bc6eee8710dd5d36e4af931bfb8805f2b1fb4137859f58a55",
+ "abstract_chars": 1233,
+ "latency_s": 2.35,
+ "timestamp": "2026-11-13T23:11:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for perinatal HIV-1 infection rather than for culture-positive bacterial or fungal sepsis in neonates, so it clearly fails the review's target condition and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for perinatal HIV-1 infection rather than for culture-positive bacterial or fungal sepsis in neonates, so it clearly fails the review's target condition and reference standard criteria."
+}

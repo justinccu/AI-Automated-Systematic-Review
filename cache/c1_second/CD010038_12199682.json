@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010038",
+ "pmid": "12199682",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f26168eedbf12ebf77274a606124cb739ace732c881f3d3f8f68eab4e54666c4",
+ "abstract_chars": 2357,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:43:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record reports case studies of haemophilia and leukaemia and does not evaluate a face-to-face intervention to inform or educate parents about early childhood vaccination.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 727,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This record reports case studies of haemophilia and leukaemia and does not evaluate a face-to-face intervention to inform or educate parents about early childhood vaccination."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "20598667",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "619ed4c0e541fa33aac7f2e529294578b8538560813ed0bca4656d1d7b9a4118",
+ "abstract_chars": 1890,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:37:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-masked, sham-controlled trial of ranibizumab versus sham in neovascular AMD with 2-year follow-up, meeting the RCT, intervention, comparator, population, and at least one-year follow-up criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 980,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-masked, sham-controlled trial of ranibizumab versus sham in neovascular AMD with 2-year follow-up, meeting the RCT, intervention, comparator, population, and at least one-year follow-up criteria."
+}

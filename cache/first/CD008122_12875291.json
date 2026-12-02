@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008122",
+ "pmid": "12875291",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "28c3e9161634ed23c7376f4d26e308a1cd5ae768e3d9495c7906b8ab3a06bee9",
+ "abstract_chars": 1059,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:14:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ex vivo IFN-gamma immune responses to a malaria vaccine antigen, not the diagnostic accuracy of rapid diagnostic tests against microscopy or PCR in symptomatic patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 497,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ex vivo IFN-gamma immune responses to a malaria vaccine antigen, not the diagnostic accuracy of rapid diagnostic tests against microscopy or PCR in symptomatic patients."
+}

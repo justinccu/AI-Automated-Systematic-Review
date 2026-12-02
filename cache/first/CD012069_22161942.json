@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "22161942",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5f83c778deb593670707759d5c60f2ab65e7a7cd16f973015142299ed2e950c6",
+ "abstract_chars": 1347,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:34:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Participants were 16-22 years old at follow-up, and the study does not report methylphenidate adverse events, so it does not meet the age (<20 years) or adverse-event outcome criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 641,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "Participants were 16-22 years old at follow-up, and the study does not report methylphenidate adverse events, so it does not meet the age (<20 years) or adverse-event outcome criteria."
+}

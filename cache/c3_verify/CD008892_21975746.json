@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21975746",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "45d8294b99e3f52496e41ba9b46e6a26bb92c6f2de5697b42711497d98397110",
+ "abstract_chars": 4077,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-13T22:46:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a systematic review of fluoroquinolone treatment for enteric fever, not a diagnostic accuracy study of rapid diagnostic tests, so it clearly fails the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1323,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This record is a systematic review of fluoroquinolone treatment for enteric fever, not a diagnostic accuracy study of rapid diagnostic tests, so it clearly fails the review's selection criteria."
+}

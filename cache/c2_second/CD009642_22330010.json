@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "22330010",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "62d48a3e7f21e9b11e58fa669f12a3c19f5a77cdebf2dd4d1353b38f1fc830ec",
+ "abstract_chars": 1704,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-30T02:41:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is acupuncture, not a continuous perioperative intravenous lidocaine infusion started intraoperatively prior to incision.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 701,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The intervention is acupuncture, not a continuous perioperative intravenous lidocaine infusion started intraoperatively prior to incision."
+}

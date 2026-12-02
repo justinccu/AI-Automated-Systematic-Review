@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "11181776",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f97ad70a59a60b5455b0f24fdfb99575aba082d2f60ada378adf7ec3a003265e",
+ "abstract_chars": 1841,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:38:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This ALTS baseline report includes women with ASCUS who underwent both HC2 HPV testing and repeat cytology with colposcopy/biopsy reference verification, directly addressing the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 894,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This ALTS baseline report includes women with ASCUS who underwent both HC2 HPV testing and repeat cytology with colposcopy/biopsy reference verification, directly addressing the review's selection criteria."
+}

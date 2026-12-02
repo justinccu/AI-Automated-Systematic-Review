@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "1047600",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5c13c459f02b39ae6831337383cf5ab30d4b9da08043f2e9224e6a57e265a312",
+ "abstract_chars": 1271,
+ "latency_s": 2.98,
+ "timestamp": "2026-11-13T22:44:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on antibiotic resistance of S. typhi, not a diagnostic accuracy study of a rapid diagnostic test for enteric fever, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on antibiotic resistance of S. typhi, not a diagnostic accuracy study of a rapid diagnostic test for enteric fever, so it clearly does not meet the selection criteria."
+}

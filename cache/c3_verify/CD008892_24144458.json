@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "24144458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fec4d8d78c2dc49959d2fa6ea7450f7422e2dad3a837161c41385c8f9d46e616",
+ "abstract_chars": 1193,
+ "latency_s": 2.83,
+ "timestamp": "2026-11-13T22:47:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates abdominal ultrasound rather than a rapid diagnostic test for detecting Salmonella Typhi or Paratyphi A, so it clearly fails the review's index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates abdominal ultrasound rather than a rapid diagnostic test for detecting Salmonella Typhi or Paratyphi A, so it clearly fails the review's index test criterion."
+}

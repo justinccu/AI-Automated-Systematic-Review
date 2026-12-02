@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "3110448",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "831f3001a7e3aa5be135ea979124792e99e1fe94d590c7da2d675771bf320239",
+ "abstract_chars": 1026,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:42:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient study of enteral nutrition effects on pancreatic secretions, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 472,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient study of enteral nutrition effects on pancreatic secretions, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

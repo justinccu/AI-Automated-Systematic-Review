@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "14587946",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e0e09927ba5be855eb2fa84983310fe20a02a5859436fdf6b7df2b5fbc26a39b",
+ "abstract_chars": 404,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:49:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of meningitis after PEG placement, not a diagnostic accuracy study of ultrasound for gastric tube confirmation, and it involves a gastrostomy tube, which is excluded.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 342,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of meningitis after PEG placement, not a diagnostic accuracy study of ultrasound for gastric tube confirmation, and it involves a gastrostomy tube, which is excluded."
+}

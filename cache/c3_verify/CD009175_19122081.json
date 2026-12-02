@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "19122081",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0274d6942d69472e549e641d06db2b670cb0a238e39a66fc4fa418b39704053e",
+ "abstract_chars": 2513,
+ "latency_s": 39.56,
+ "timestamp": "2026-11-13T22:51:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not recruit children with community-acquired pneumonia or assess diagnostic accuracy of symptoms/signs for M. pneumoniae, as it focuses on complications of halo-vest immobilization in a general patient population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 923,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study does not recruit children with community-acquired pneumonia or assess diagnostic accuracy of symptoms/signs for M. pneumoniae, as it focuses on complications of halo-vest immobilization in a general patient population."
+}

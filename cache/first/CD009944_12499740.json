@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009944",
+ "pmid": "12499740",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a8853060a996c6034744b4535f0dbd4e74616b2f85127b731f362def145b59c8",
+ "abstract_chars": 1344,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:29:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of laparoscopic ultrasound for staging gastrointestinal malignancies, not a study comparing EUS with pathology for T- or N-staging of primary gastric cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of laparoscopic ultrasound for staging gastrointestinal malignancies, not a study comparing EUS with pathology for T- or N-staging of primary gastric cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008759",
+ "pmid": "4813509",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9bd55b379bdd4583d03f7b85d2bff7e0c336ddf8cb223b0d45a0cd47b20177e2",
+ "abstract_chars": 0,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:26:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of varices in agnogenic myeloid metaplasia (a myeloproliferative neoplasm, not chronic liver disease or portal vein thrombosis) and does not evaluate the diagnostic accuracy of platelet count, spleen length, or their ratio against endoscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 410,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of varices in agnogenic myeloid metaplasia (a myeloproliferative neoplasm, not chronic liver disease or portal vein thrombosis) and does not evaluate the diagnostic accuracy of platelet count, spleen length, or their ratio against endoscopy."
+}

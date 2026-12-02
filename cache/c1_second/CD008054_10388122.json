@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "10388122",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7364461a518cd0fa8fdfb09e48adbe5d6f28e868581301c8ddcbb06dfddb4f90",
+ "abstract_chars": 1672,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:38:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a general review of hereditary gynecologic cancer syndromes and does not study women with ASCUS/LSIL undergoing HC2 testing and colposcopy/biopsy verification.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 752,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record is a general review of hereditary gynecologic cancer syndromes and does not study women with ASCUS/LSIL undergoing HC2 testing and colposcopy/biopsy verification."
+}

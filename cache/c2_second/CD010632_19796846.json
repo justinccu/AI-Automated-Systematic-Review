@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010632",
+ "pmid": "19796846",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee25ca83688ea4da1f9fd4fd2a791168daae92fba9d593ba718076e97e9fceeb",
+ "abstract_chars": 1196,
+ "latency_s": 3.41,
+ "timestamp": "2026-11-30T02:51:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates pre-symptomatic presenilin 1 mutation carriers rather than people with mild cognitive impairment (MCI) at baseline, so it does not meet the review's population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates pre-symptomatic presenilin 1 mutation carriers rather than people with mild cognitive impairment (MCI) at baseline, so it does not meet the review's population criterion."
+}

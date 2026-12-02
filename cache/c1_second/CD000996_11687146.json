@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "11687146",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "63569973ca7bbcdcc21c7af37dd5ea2d409659a7625e30ff968a3903e5524382",
+ "abstract_chars": 1026,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:36:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of oral corticosteroids, not inhaled corticosteroids, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 466,
+  "completion": 33
+ },
+ "decision": "exclude",
+ "reason": "This is a review of oral corticosteroids, not inhaled corticosteroids, so it does not meet the intervention criterion."
+}

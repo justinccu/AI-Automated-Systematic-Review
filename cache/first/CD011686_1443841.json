@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "1443841",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a3e37e178da7bd042ba4cd5ce36e61b206e28d7e5a4f222c32100fe920010396",
+ "abstract_chars": 1881,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-13T22:37:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates low-risk criteria (a precursor to NEXUS) for cervical spine injury in blunt trauma patients, but the abstract does not specify the age range, so a pediatric population cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 613,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates low-risk criteria (a precursor to NEXUS) for cervical spine injury in blunt trauma patients, but the abstract does not specify the age range, so a pediatric population cannot be ruled out."
+}

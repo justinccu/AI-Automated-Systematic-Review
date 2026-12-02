@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "18089598",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bdba99071db2cd2260488691b6779a2b45e96a5e0d8bc69a0f8c4d5bfb7d8663",
+ "abstract_chars": 1404,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:47:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pathogenesis/expression study comparing aromatase and EST in endometrium and lesions versus controls, not a diagnostic accuracy study reporting sensitivity/specificity against surgical diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a pathogenesis/expression study comparing aromatase and EST in endometrium and lesions versus controls, not a diagnostic accuracy study reporting sensitivity/specificity against surgical diagnosis."
+}

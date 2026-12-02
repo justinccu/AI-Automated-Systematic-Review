@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010276",
+ "pmid": "1521305",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bff88669f6c70966455663494c9136ab711e9881bfde7eb7f8be9d5b469d6808",
+ "abstract_chars": 1327,
+ "latency_s": 3.01,
+ "timestamp": "2026-11-30T02:46:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in rats examining dental caries and salivary viscosity, not a diagnostic test accuracy study of oral cancer or PMD in humans presenting with clinically evident lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 605,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in rats examining dental caries and salivary viscosity, not a diagnostic test accuracy study of oral cancer or PMD in humans presenting with clinically evident lesions."
+}

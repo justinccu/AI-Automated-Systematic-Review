@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "17406857",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "036fef04aa7b80b7c682c1231448d94e5bd43752d7443c5d7487bd3aaae75ea5",
+ "abstract_chars": 1636,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-30T02:59:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in rats, whereas the review requires human participants (children and adolescents) with an ADHD diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 813,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in rats, whereas the review requires human participants (children and adolescents) with an ADHD diagnosis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "12559278",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ac14b0f744c0366f46d875b3f75c6366ce419ca3d856cfa0c93a30b6bd765c8b",
+ "abstract_chars": 1033,
+ "latency_s": 2.19,
+ "timestamp": "2026-11-13T22:57:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is bladder cancer patients undergoing radical cystectomy, not women with vulval cancer, and it does not evaluate sentinel node assessment with traceable agents, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study population is bladder cancer patients undergoing radical cystectomy, not women with vulval cancer, and it does not evaluate sentinel node assessment with traceable agents, so it clearly fails the population and index test criteria."
+}

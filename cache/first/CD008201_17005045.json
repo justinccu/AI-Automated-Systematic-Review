@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008201",
+ "pmid": "17005045",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "88d6e735d8e37ee88b20cee657b75089684e0cc4476d1581e6aed6faa2db9c4f",
+ "abstract_chars": 1767,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:25:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational database study comparing two prophylactic drugs, not an RCT of a system-wide implementation intervention, so it clearly fails the RCT and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 758,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is an observational database study comparing two prophylactic drugs, not an RCT of a system-wide implementation intervention, so it clearly fails the RCT and intervention criteria."
+}

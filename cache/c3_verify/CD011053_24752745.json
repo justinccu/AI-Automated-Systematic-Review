@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "24752745",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "38b58ef3dfab52a134400b0aa4b521273447a9f6c68406eefd07f25fc26dacbb",
+ "abstract_chars": 1188,
+ "latency_s": 3.35,
+ "timestamp": "2026-11-13T23:03:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates LMWH prophylaxis for adverse obstetric outcomes and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates LMWH prophylaxis for adverse obstetric outcomes and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria."
+}

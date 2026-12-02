@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "14730951",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ad9a4d31f51a521d7f45f235e60e4108874d804d95719c062ff0ce40a52761d3",
+ "abstract_chars": 1923,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:37:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares MRI sequences in healthy volunteers for cervical spondylosis imaging and does not evaluate the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 762,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study compares MRI sequences in healthy volunteers for cervical spondylosis imaging and does not evaluate the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "21596845",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "85a070de05ba0bb960810896602f6299bf513fe70bdd79a73c13c786868a3ec6",
+ "abstract_chars": 606,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T22:50:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR and serological tests for diagnosing M. pneumoniae, not the diagnostic accuracy of clinical symptoms and signs, and does not report data to construct 2x2 tables for symptoms/signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 478,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR and serological tests for diagnosing M. pneumoniae, not the diagnostic accuracy of clinical symptoms and signs, and does not report data to construct 2x2 tables for symptoms/signs."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008201",
+ "pmid": "11810736",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ed32ad6709c88d7ac342a64e7b11ede1b3bca3f273bd2f6fbde69abc8ee912b8",
+ "abstract_chars": 361,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:39:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of VTE treatment rather than a randomized trial of a system-wide implementation intervention, so it clearly does not meet the RCT and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 377,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of VTE treatment rather than a randomized trial of a system-wide implementation intervention, so it clearly does not meet the RCT and intervention criteria."
+}

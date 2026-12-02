@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010526",
+ "pmid": "8182381",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "861cbeed6fc85ac2976069ab5e1078faf290ea6bfabcc2524379514ec86f1101",
+ "abstract_chars": 735,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:45:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro study of root canal sealers and apical microleakage, not a randomized controlled trial of cavity liners under Class I/Class II resin-based composite restorations.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 416,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro study of root canal sealers and apical microleakage, not a randomized controlled trial of cavity liners under Class I/Class II resin-based composite restorations."
+}

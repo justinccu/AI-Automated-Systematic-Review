@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "23614819",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9f1fcdc376c2aa749c97f1f666d49245a00ae4c850acb9e338f726c2452fab90",
+ "abstract_chars": 1446,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:42:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Randomized double-blind placebo-controlled trial of perioperative IV lidocaine started preoperatively and continued throughout surgery in adults, matching the intervention and comparator criteria; timing details are consistent with starting prior to incision.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 577,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "Randomized double-blind placebo-controlled trial of perioperative IV lidocaine started preoperatively and continued throughout surgery in adults, matching the intervention and comparator criteria; timing details are consistent with starting prior to incision."
+}

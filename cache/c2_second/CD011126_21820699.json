@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "21820699",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "43eb060780128030584fd4b4115b7e71e6f3bd6fd1bc6371d310b525bf3603b3",
+ "abstract_chars": 683,
+ "latency_s": 22.45,
+ "timestamp": "2026-11-13T23:02:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a bladder leiomyoma in a 6-year-old boy, which does not involve the population of interest (premenopausal women with AUB or subfertility, or postmenopausal women with AUB) or the diagnostic tests (2D SIS, 3D SIS) and reference standard (hysteroscopy) specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 726,
+  "completion": 97
+ },
+ "decision": "exclude",
+ "reason": "The record describes a bladder leiomyoma in a 6-year-old boy, which does not involve the population of interest (premenopausal women with AUB or subfertility, or postmenopausal women with AUB) or the diagnostic tests (2D SIS, 3D SIS) and reference standard (hysteroscopy) specified in the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "15033196",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ff9603b474ad1ba5e74d19dc4b8784b376fd57683b89f72eaa8862d82a987076",
+ "abstract_chars": 1290,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:40:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns fetal stroke and MRI of the fetal brain, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 484,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This record concerns fetal stroke and MRI of the fetal brain, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients."
+}

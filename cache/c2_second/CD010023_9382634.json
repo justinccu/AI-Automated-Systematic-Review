@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010023",
+ "pmid": "9382634",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cf00722300c7332ea2f68f5c957090748daeaa1cd83ed3fd080c44ec141f0f73",
+ "abstract_chars": 570,
+ "latency_s": 3.29,
+ "timestamp": "2026-11-30T02:46:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review discussing pathomechanics, blood supply, classification, and treatment of scaphoid fractures rather than a study evaluating the diagnostic accuracy of BS, CT, or MRI.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 444,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review discussing pathomechanics, blood supply, classification, and treatment of scaphoid fractures rather than a study evaluating the diagnostic accuracy of BS, CT, or MRI."
+}

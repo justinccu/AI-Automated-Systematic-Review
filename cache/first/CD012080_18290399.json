@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "18290399",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bce230c7fd94d533239b7f672321a88a991d67167417b8f99dbf4e1502deb549",
+ "abstract_chars": 796,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:35:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a stool antigen test against histopathology of gastric biopsies as the reference standard in children suspected of H pylori infection, meeting the index test and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 454,
+  "completion": 45
+ },
+ "decision": "include",
+ "reason": "The study evaluates a stool antigen test against histopathology of gastric biopsies as the reference standard in children suspected of H pylori infection, meeting the index test and reference standard criteria."
+}

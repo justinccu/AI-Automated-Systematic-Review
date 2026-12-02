@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "20223606",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "34a2636339baca27284c7199e427162cff042cd14b281f7d1c0e847885b7c9b8",
+ "abstract_chars": 1667,
+ "latency_s": 5.51,
+ "timestamp": "2026-11-13T23:08:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study prospectively evaluates molecular assays for bacterial detection in neonates investigated for sepsis using culture as a comparator, which plausibly fits the index test vs reference standard criteria even though the specimen is gastric aspirate.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This study prospectively evaluates molecular assays for bacterial detection in neonates investigated for sepsis using culture as a comparator, which plausibly fits the index test vs reference standard criteria even though the specimen is gastric aspirate."
+}

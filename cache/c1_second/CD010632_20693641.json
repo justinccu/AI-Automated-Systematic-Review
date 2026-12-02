@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010632",
+ "pmid": "20693641",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd3e81429aa9baf54b5948ddc48222b89f65b30e0aa9afe8ede68f3ae04fc8f5",
+ "abstract_chars": 1648,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:45:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is [11C]-PIB PET (amyloid imaging), not 18F-FDG PET, and the study does not evaluate FDG PET accuracy for conversion from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 743,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The index test is [11C]-PIB PET (amyloid imaging), not 18F-FDG PET, and the study does not evaluate FDG PET accuracy for conversion from MCI to dementia."
+}

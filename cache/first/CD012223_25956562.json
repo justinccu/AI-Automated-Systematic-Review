@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012223",
+ "pmid": "25956562",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "304e177ac255d7cc54199eca82d4ad46f42a7aacd57c8c4df658aed9469c2119",
+ "abstract_chars": 1914,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-30T02:35:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective case series, not a randomized or quasi-randomized trial, so it does not meet the study design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective case series, not a randomized or quasi-randomized trial, so it does not meet the study design criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "17508125",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "644d91c501f71cd65b35daeb00b446cba0b0ba471f75ca43461109fbaa1708ea",
+ "abstract_chars": 1025,
+ "latency_s": 34.34,
+ "timestamp": "2026-11-13T23:09:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of congenital craniocervical instability associated with sacral agenesis, not a study of children with blunt trauma evaluating the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against an imaging reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 563,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of congenital craniocervical instability associated with sacral agenesis, not a study of children with blunt trauma evaluating the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against an imaging reference standard."
+}

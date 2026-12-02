@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD000996",
+ "pmid": "12477240",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b35a382829a9849c14f2a1a50ac69d3f99c073ade04900b9b6753874d4e3a81",
+ "abstract_chars": 754,
+ "latency_s": 1.59,
+ "timestamp": "2026-11-30T02:23:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of bronchiectasis in CREST syndrome, not a randomised controlled trial comparing inhaled corticosteroids with placebo or no medication.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 397,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of bronchiectasis in CREST syndrome, not a randomised controlled trial comparing inhaled corticosteroids with placebo or no medication."
+}

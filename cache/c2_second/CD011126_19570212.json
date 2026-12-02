@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "19570212",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d95279a3310399aa654a5cd084fd618070d487798f347317b75de37e8f907ec5",
+ "abstract_chars": 1715,
+ "latency_s": 3.01,
+ "timestamp": "2026-11-13T23:01:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates brachytherapy planning for cervical cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions, so it does not meet the index test or population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1052,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates brachytherapy planning for cervical cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions, so it does not meet the index test or population criteria."
+}

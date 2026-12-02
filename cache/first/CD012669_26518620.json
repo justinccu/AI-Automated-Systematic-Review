@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012669",
+ "pmid": "26518620",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "658220099d53bed972917b0143180ad44453ca166a4451f9168c64b7725b99f1",
+ "abstract_chars": 2415,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:36:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report, not a prospective or retrospective diagnostic cohort study providing 2 x 2 table data, so it clearly does not meet the study design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 794,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report, not a prospective or retrospective diagnostic cohort study providing 2 x 2 table data, so it clearly does not meet the study design criterion."
+}

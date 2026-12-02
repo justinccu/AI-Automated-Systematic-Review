@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "16582539",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6e1fa325466f31bf871ade03b3f7f72028055a0765c2d823a549f2fa299a34f1",
+ "abstract_chars": 2088,
+ "latency_s": 3.58,
+ "timestamp": "2026-11-13T22:58:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on neonatal brain damage and does not involve pregnant patients suspected of pulmonary embolism or the specified index tests (CTPA, lung scintigraphy, MRA).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on neonatal brain damage and does not involve pregnant patients suspected of pulmonary embolism or the specified index tests (CTPA, lung scintigraphy, MRA)."
+}

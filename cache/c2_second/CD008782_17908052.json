@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008782",
+ "pmid": "17908052",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1f0f7e321f7bbff34fadf9a70ab33ef5e9d0ed5d3981be4191e14671adad25df",
+ "abstract_chars": 1815,
+ "latency_s": 2.93,
+ "timestamp": "2026-11-30T02:34:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial in patients already diagnosed with mild-to-moderate Alzheimer's dementia, not a diagnostic accuracy study of CSF/plasma A\u03b2 in people with MCI without dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 792,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial in patients already diagnosed with mild-to-moderate Alzheimer's dementia, not a diagnostic accuracy study of CSF/plasma A\u03b2 in people with MCI without dementia."
+}

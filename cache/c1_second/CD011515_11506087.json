@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011515",
+ "pmid": "11506087",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f512b77f71f0cdc6a10bac6901410b13f18d3512b0284031300230af03f86093",
+ "abstract_chars": 404,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:44:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general narrative review of endoscopic ultrasonography without reporting diagnostic accuracy data for assessing resectability in pancreatic/periampullary cancer patients, so it cannot meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 365,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a general narrative review of endoscopic ultrasonography without reporting diagnostic accuracy data for assessing resectability in pancreatic/periampullary cancer patients, so it cannot meet the review's selection criteria."
+}

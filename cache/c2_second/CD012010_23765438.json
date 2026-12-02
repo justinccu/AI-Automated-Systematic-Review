@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012010",
+ "pmid": "23765438",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ea09b4242a794e595a83cecb3b071c10bc19fd0fca8cd8f24a6ad9a5d26ffd66",
+ "abstract_chars": 1852,
+ "latency_s": 3.96,
+ "timestamp": "2026-11-30T02:58:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro mechanistic study of resistin in rat pancreatic acinar cells, not a diagnostic test accuracy study of serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase in patients with suspected acute pancreatitis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 816,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro mechanistic study of resistin in rat pancreatic acinar cells, not a diagnostic test accuracy study of serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase in patients with suspected acute pancreatitis."
+}

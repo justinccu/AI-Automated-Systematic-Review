@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "24262818",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "057e9fc093c4af827963f70cd620d2f2796bde04739387e0051bf52cf3fec8eb",
+ "abstract_chars": 1447,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:15:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This economic evaluation is based on the CoBalT RCT of CBT plus usual care versus usual care alone in adults with treatment-resistant depression, a relevant comparison and population, and the title/abstract do not rule out eligibility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This economic evaluation is based on the CoBalT RCT of CBT plus usual care versus usual care alone in adults with treatment-resistant depression, a relevant comparison and population, and the title/abstract do not rule out eligibility."
+}

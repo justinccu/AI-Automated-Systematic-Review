@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "18272140",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d0a2073cceb2b8736f2c7f7ef3b93dec518d0d1dbf196f41f0658aa360cba5c",
+ "abstract_chars": 1815,
+ "latency_s": 4.63,
+ "timestamp": "2026-11-30T03:00:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised pre-post study of methylphenidate in adolescents with ADHD, and while focused on efficacy/neural outcomes, the title/abstract does not provide enough information to rule out adverse event data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 744,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised pre-post study of methylphenidate in adolescents with ADHD, and while focused on efficacy/neural outcomes, the title/abstract does not provide enough information to rule out adverse event data."
+}

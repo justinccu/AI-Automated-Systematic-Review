@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "20041158",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ad879bc61e75504d3c55c05a8d72e846892c6efc89af89b3c93ff4829c8ccbb",
+ "abstract_chars": 2218,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-13T23:08:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for respiratory viruses in respiratory samples, not molecular assays for diagnosing bacterial/fungal sepsis in neonates against a culture reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 769,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for respiratory viruses in respiratory samples, not molecular assays for diagnosing bacterial/fungal sepsis in neonates against a culture reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009372",
+ "pmid": "22532423",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f9d73bd0a8f2989bf20e5b10e96b72635ca24847c1e8185d7fb9908b68138d6a",
+ "abstract_chars": 1040,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:41:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a technical feasibility study of a novel noncontrast MRA method in healthy and diseased subjects, not a diagnostic accuracy study comparing CTA/MRA with IADSA for detecting intracranial vascular malformations after ICH.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 481,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a technical feasibility study of a novel noncontrast MRA method in healthy and diseased subjects, not a diagnostic accuracy study comparing CTA/MRA with IADSA for detecting intracranial vascular malformations after ICH."
+}

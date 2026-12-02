@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012164",
+ "pmid": "10512597",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "56fbda3dc057d379c43eec059912556ac53f5409ea9644bac1901f4d4c98bca5",
+ "abstract_chars": 1686,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:49:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of indications and results (including registry data), not a randomised controlled trial of SEPS for venous leg ulcers.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 528,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of indications and results (including registry data), not a randomised controlled trial of SEPS for venous leg ulcers."
+}

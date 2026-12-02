@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD012216",
+ "pmid": "26200930",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "07793c54c6efa7a6a68f6b3033713adea9ac491b93ec91824729fde8ab6e592c",
+ "abstract_chars": 1491,
+ "latency_s": 3.0,
+ "timestamp": "2026-11-30T01:55:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Cross-sectional study examining associations between physical activity and amyloid-\u03b2 deposition rather than evaluating the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 721,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "Cross-sectional study examining associations between physical activity and amyloid-\u03b2 deposition rather than evaluating the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia."
+}

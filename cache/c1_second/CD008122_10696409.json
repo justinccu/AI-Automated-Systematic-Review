@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "10696409",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2c544336a81f68c38b49b35c002919d7c49ca7f8ca30d6ec9bde5a9ecfeb02f6",
+ "abstract_chars": 0,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:15:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates comparison of a rapid immunochromatographic card test with expert microscopy for malaria diagnosis in rural Kenya, and the lack of an abstract means it cannot be ruled out against the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 284,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The title indicates comparison of a rapid immunochromatographic card test with expert microscopy for malaria diagnosis in rural Kenya, and the lack of an abstract means it cannot be ruled out against the selection criteria."
+}

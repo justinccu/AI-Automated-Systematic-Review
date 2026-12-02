@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD012216",
+ "pmid": "22517194",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c89f36bac64c7db16ca6855d9e4bcf8b509f1dc705f96c3395d5fd21393c7ef1",
+ "abstract_chars": 784,
+ "latency_s": 3.54,
+ "timestamp": "2026-11-30T01:55:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a PSEN1 mutation carrier with early-onset Alzheimer disease, not a prospective cohort study of MCI patients evaluating progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a PSEN1 mutation carrier with early-onset Alzheimer disease, not a prospective cohort study of MCI patients evaluating progression to dementia."
+}

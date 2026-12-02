@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD001261",
+ "pmid": "26260858",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "392ec78c866b0d2ac3daf457d78a9a248a4d40b2100ddb42a8eaf95093cfe822",
+ "abstract_chars": 1626,
+ "latency_s": 4.89,
+ "timestamp": "2026-11-30T02:24:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in pigs evaluating a vaccine against Salmonella Typhimurium (not typhoid fever caused by S. Typhi in humans), so it clearly does not meet the criterion of trials of typhoid fever vaccines in adults and children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 624,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in pigs evaluating a vaccine against Salmonella Typhimurium (not typhoid fever caused by S. Typhi in humans), so it clearly does not meet the criterion of trials of typhoid fever vaccines in adults and children."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011571",
+ "pmid": "28925560",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0cd566dd88f8798b1d87f19aee5be50c4cc40ce8413965e46d298e07a859683b",
+ "abstract_chars": 1789,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:46:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a real-world observational study of apremilast (a PDE-4 inhibitor), not an RCT of an antistreptococcal intervention such as tonsillectomy or systemic antibiotics.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a real-world observational study of apremilast (a PDE-4 inhibitor), not an RCT of an antistreptococcal intervention such as tonsillectomy or systemic antibiotics."
+}

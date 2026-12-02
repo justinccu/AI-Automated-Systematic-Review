@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012165",
+ "pmid": "16940291",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "38895b3a6ffa95f37c5314cae4c24f6535284e1f560f954b37825d38c70fb84c",
+ "abstract_chars": 1759,
+ "latency_s": 6.96,
+ "timestamp": "2026-11-30T03:10:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines the pathophysiology of angiogenesis in endometriotic lesions and eutopic endometrium but does not evaluate the diagnostic accuracy (sensitivity/specificity) of an endometrial biomarker against a surgical reference standard in women suspected of endometriosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 810,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "This study examines the pathophysiology of angiogenesis in endometriotic lesions and eutopic endometrium but does not evaluate the diagnostic accuracy (sensitivity/specificity) of an endometrial biomarker against a surgical reference standard in women suspected of endometriosis."
+}

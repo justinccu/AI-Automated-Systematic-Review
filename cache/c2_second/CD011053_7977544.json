@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "7977544",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "877ec472c8b8c686af5598e246d2ca31f5c8ad79fc1ef139fc2c86ac512bdb35",
+ "abstract_chars": 1745,
+ "latency_s": 3.39,
+ "timestamp": "2026-11-13T23:00:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record studies acute fatty liver of pregnancy and liver CT, not pulmonary embolism or the index tests (CTPA, lung scintigraphy, MRA) for PE diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 663,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record studies acute fatty liver of pregnancy and liver CT, not pulmonary embolism or the index tests (CTPA, lung scintigraphy, MRA) for PE diagnosis."
+}

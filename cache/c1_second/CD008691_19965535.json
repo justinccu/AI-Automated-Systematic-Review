@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "19965535",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3629b8dd0fa22281851f8b1e3327295072a587824fbde465c4d4bf1fe73bead",
+ "abstract_chars": 1750,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:39:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prognostic cohort study of coronary artery calcification and clinical outcomes in nondialyzed CKD patients, not a diagnostic test accuracy study comparing a cardiac test with coronary angiography in potential kidney transplant recipients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a prognostic cohort study of coronary artery calcification and clinical outcomes in nondialyzed CKD patients, not a diagnostic test accuracy study comparing a cardiac test with coronary angiography in potential kidney transplant recipients."
+}

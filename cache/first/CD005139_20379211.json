@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "20379211",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aa3824288999a62f32d770d6e6646decdeaa43e0d92f72c110f0d2bff67e3e71",
+ "abstract_chars": 1053,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:24:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective observational study, not a randomized controlled trial, and it does not compare anti-VEGF against control or another anti-VEGF agent with at least one-year follow-up.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 743,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective observational study, not a randomized controlled trial, and it does not compare anti-VEGF against control or another anti-VEGF agent with at least one-year follow-up."
+}

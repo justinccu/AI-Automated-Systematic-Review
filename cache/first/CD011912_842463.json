@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011912",
+ "pmid": "842463",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "97ce8955f5e116e2b439c2aa6e23a13f50fe8416fa9c4e73f325f7a043c5490a",
+ "abstract_chars": 2084,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:33:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a hemodynamic/angiographic study of bronchopulmonary circulation in d-transposition of the great arteries, not a study assessing the diagnostic accuracy of pulse oximetry screening for CCHD in asymptomatic newborns.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 829,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a hemodynamic/angiographic study of bronchopulmonary circulation in d-transposition of the great arteries, not a study assessing the diagnostic accuracy of pulse oximetry screening for CCHD in asymptomatic newborns."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012567",
+ "pmid": "26405412",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e3117e048a64701cab9105307d3de7bba360f7e930a63a281128b2997ca8d040",
+ "abstract_chars": 1016,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:50:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns ovarian metastases from colorectal cancer, not primary epithelial ovarian/fallopian tube/primary peritoneal cancer, and does not evaluate PET/CT or MRI accuracy for tumour resectability.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study concerns ovarian metastases from colorectal cancer, not primary epithelial ovarian/fallopian tube/primary peritoneal cancer, and does not evaluate PET/CT or MRI accuracy for tumour resectability."
+}

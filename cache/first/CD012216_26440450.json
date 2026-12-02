@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "26440450",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee052c8165072c0164d0f4f4e360a57e290d8f75a30787f360570a70dfa271a6",
+ "abstract_chars": 1173,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:38:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of 18F-flutemetamol PET, not a study using 18F-florbetapir to assess progression from MCI to dementia, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of 18F-flutemetamol PET, not a study using 18F-florbetapir to assess progression from MCI to dementia, so it clearly does not meet the selection criteria."
+}

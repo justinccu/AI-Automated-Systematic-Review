@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "9310521",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c4093dae5592c9345f0da63e51f911ee86c32356b891e1e5ff9d7b574e44564",
+ "abstract_chars": 2051,
+ "latency_s": 4.43,
+ "timestamp": "2026-11-30T03:01:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind crossover RCT comparing methylphenidate versus dexamphetamine in children with ADHD, and the selection criteria explicitly include methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 900,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This is a double-blind crossover RCT comparing methylphenidate versus dexamphetamine in children with ADHD, and the selection criteria explicitly include methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010632",
+ "pmid": "19796846",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee25ca83688ea4da1f9fd4fd2a791168daae92fba9d593ba718076e97e9fceeb",
+ "abstract_chars": 1196,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:32:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates FDG PET in pre-symptomatic carriers of a familial Alzheimer's mutation, not in people with MCI, so it does not address the review's target population of MCI converters.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates FDG PET in pre-symptomatic carriers of a familial Alzheimer's mutation, not in people with MCI, so it does not address the review's target population of MCI converters."
+}

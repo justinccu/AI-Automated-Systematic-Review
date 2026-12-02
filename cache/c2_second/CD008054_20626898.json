@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008054",
+ "pmid": "20626898",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e3c87393f84f98a3e8fb6eccf075b32095cef07f14b2b720e599118b836fd15",
+ "abstract_chars": 1726,
+ "latency_s": 4.01,
+ "timestamp": "2026-11-30T02:30:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a skin transplant surgical procedure for a xeroderma pigmentosa patient and does not involve women with ASCUS or LSIL cervical cytology, HC2 testing, repeat cytology, or colposcopy/biopsy verification for CIN2+ detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 840,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The record describes a skin transplant surgical procedure for a xeroderma pigmentosa patient and does not involve women with ASCUS or LSIL cervical cytology, HC2 testing, repeat cytology, or colposcopy/biopsy verification for CIN2+ detection."
+}

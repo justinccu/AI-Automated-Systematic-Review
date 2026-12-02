@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "340855",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d54e0077030c0984ff4611f87ea38d835383f5caffa8d9901342eb0a8a8f507",
+ "abstract_chars": 386,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:39:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an environmental sampling study isolating salmonellae from sewage/streams, not a diagnostic accuracy study of RDTs in febrile patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 382,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is an environmental sampling study isolating salmonellae from sewage/streams, not a diagnostic accuracy study of RDTs in febrile patients."
+}

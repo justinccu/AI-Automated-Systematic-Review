@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "19010996",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "235d541a1f8a6fc4091122a024952c017b91ee0d3c984efdbc2e06b88607f270",
+ "abstract_chars": 1418,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-13T22:37:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates Chlamydia detection in children with chronic respiratory diseases, not molecular assays for culture-positive bacterial/fungal sepsis in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates Chlamydia detection in children with chronic respiratory diseases, not molecular assays for culture-positive bacterial/fungal sepsis in neonates with suspected sepsis."
+}

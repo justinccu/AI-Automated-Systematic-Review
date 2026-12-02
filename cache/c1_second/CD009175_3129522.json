@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "3129522",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "77e876f49dd3f0b54d5962448518ee15254b2ad6a43d51780cb1167e9990a0e2",
+ "abstract_chars": 759,
+ "latency_s": 1.66,
+ "timestamp": "2026-11-13T22:40:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports clinical symptoms/signs (fever, wheeze) in children with lower-respiratory-tract infections and confirms M. pneumoniae by culture and serology, and the title/abstract do not clearly rule out prospective consecutive recruitment or sufficient 2x2 data, so it cannot be confidently excluded.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 462,
+  "completion": 76
+ },
+ "decision": "include",
+ "reason": "The study reports clinical symptoms/signs (fever, wheeze) in children with lower-respiratory-tract infections and confirms M. pneumoniae by culture and serology, and the title/abstract do not clearly rule out prospective consecutive recruitment or sufficient 2x2 data, so it cannot be confidently excluded."
+}

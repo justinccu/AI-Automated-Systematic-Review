@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "17044548",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f8e5b6a13177ae28c8a926641c4fda84f2bc69c9775fbcbc87e3fa2ab00845e0",
+ "abstract_chars": 883,
+ "latency_s": 2.25,
+ "timestamp": "2026-11-13T22:48:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost analysis of pneumonia treatment that does not assess diagnostic accuracy of clinical symptoms and signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a cost analysis of pneumonia treatment that does not assess diagnostic accuracy of clinical symptoms and signs for M. pneumoniae."
+}

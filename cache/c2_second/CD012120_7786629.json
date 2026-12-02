@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012120",
+ "pmid": "7786629",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7c1af579e1d04dafd9a6aab87ac94a481a9d1201108a9b079ecbc7e104daaa65",
+ "abstract_chars": 2829,
+ "latency_s": 16.44,
+ "timestamp": "2026-11-30T01:57:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a patient with type III glycogen storage disease, not SMA type 3, and does not involve a randomized controlled trial of physical exercise training.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 940,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a patient with type III glycogen storage disease, not SMA type 3, and does not involve a randomized controlled trial of physical exercise training."
+}

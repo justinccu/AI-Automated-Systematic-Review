@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD000996",
+ "pmid": "24124045",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d132fb6edae42c41492df001ee847cdd5c2ce62f5dc5c7ae43ff1364d77d9b9",
+ "abstract_chars": 1836,
+ "latency_s": 3.21,
+ "timestamp": "2026-11-30T02:23:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a systematic review of non-randomized studies on chronic rhinosinusitis in children with primary ciliary dyskinesia, not an RCT comparing ICS with placebo/no medication in bronchiectasis patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 686,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a systematic review of non-randomized studies on chronic rhinosinusitis in children with primary ciliary dyskinesia, not an RCT comparing ICS with placebo/no medication in bronchiectasis patients."
+}

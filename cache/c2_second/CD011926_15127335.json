@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "15127335",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1d24ddbc40f06ba2df36bb9ae73055bc880ef82f6c78cd7a61361b3aad6dc53a",
+ "abstract_chars": 1123,
+ "latency_s": 32.39,
+ "timestamp": "2026-11-13T23:07:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates virulence factors and outcomes of B. cepacia bacteremia rather than diagnostic accuracy of molecular assays compared to microbial cultures in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 549,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates virulence factors and outcomes of B. cepacia bacteremia rather than diagnostic accuracy of molecular assays compared to microbial cultures in neonates with suspected sepsis."
+}

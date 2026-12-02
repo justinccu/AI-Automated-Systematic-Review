@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010023",
+ "pmid": "1469345",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0941f9ac8ab4191223f40f1951d863afaf38acb50738ad9bd30920b6f150b3ba",
+ "abstract_chars": 532,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-30T02:30:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive case illustration of MRI features in three patients, not a study of a consecutive series evaluating diagnostic accuracy against an adequate reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 400,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive case illustration of MRI features in three patients, not a study of a consecutive series evaluating diagnostic accuracy against an adequate reference standard."
+}

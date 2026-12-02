@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008587",
+ "pmid": "22684726",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "02f17c2e108053f80f71220505e5701fdfe00efa72ca7f85f170613977e81227",
+ "abstract_chars": 1710,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:39:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a comparative test accuracy study in which eligible women received both HPV DNA (HC2) and Pap testing with verification by colposcopy/biopsy of screen-positive women, matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 732,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "This is a comparative test accuracy study in which eligible women received both HPV DNA (HC2) and Pap testing with verification by colposcopy/biopsy of screen-positive women, matching the review's selection criteria."
+}

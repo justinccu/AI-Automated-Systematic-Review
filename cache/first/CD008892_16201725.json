@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "16201725",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b5ddfac8cc4f5dc5842fed82b0819625570520e043283d1882d6d8197e648e8d",
+ "abstract_chars": 780,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-13T22:35:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the Widal and Felix tests, which are not rapid diagnostic tests, and lacks a Grade 1 or Grade 2 reference standard (blood/bone marrow culture or PCR), so it clearly does not meet the review's criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 475,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the Widal and Felix tests, which are not rapid diagnostic tests, and lacks a Grade 1 or Grade 2 reference standard (blood/bone marrow culture or PCR), so it clearly does not meet the review's criteria."
+}

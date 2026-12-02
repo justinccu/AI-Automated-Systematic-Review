@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "22265077",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d6a3ee4e9569060864d6057909b9bf8e23700c86ec4dc993f91c27df03f9cecc",
+ "abstract_chars": 958,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:41:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns chikungunya virus diagnosis in the general population, not molecular assays for bacterial/fungal sepsis in neonates.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 474,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This study concerns chikungunya virus diagnosis in the general population, not molecular assays for bacterial/fungal sepsis in neonates."
+}

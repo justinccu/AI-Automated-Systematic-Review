@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "8874307",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aae05be3060aaf97b95d5461eb12a2424aa75d2cc27e7cacda11a7fc1c94de8e",
+ "abstract_chars": 2460,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:49:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates sonography for guiding nasoenteric (postpyloric/small bowel) tube placement rather than confirming gastric tube placement, and does not assess diagnostic accuracy against X-ray as reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 785,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates sonography for guiding nasoenteric (postpyloric/small bowel) tube placement rather than confirming gastric tube placement, and does not assess diagnostic accuracy against X-ray as reference standard, so it clearly does not meet the selection criteria."
+}

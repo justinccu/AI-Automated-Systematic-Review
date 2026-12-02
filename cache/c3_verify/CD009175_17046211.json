@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "17046211",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6ddd374843813dc479b42458ab73d9925e8ca34b92e4325b706ec23fc2b786b1",
+ "abstract_chars": 867,
+ "latency_s": 2.64,
+ "timestamp": "2026-11-13T22:50:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not state that participants were children or adolescents, and it reports no clinical symptom/sign data that could be used to construct 2x2 tables against M. pneumoniae confirmation.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 606,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record does not state that participants were children or adolescents, and it reports no clinical symptom/sign data that could be used to construct 2x2 tables against M. pneumoniae confirmation."
+}

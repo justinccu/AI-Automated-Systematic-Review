@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "17693076",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c83559d4e1863052c45038c600fe692350d6ce69340a9060087fb84497fba45c",
+ "abstract_chars": 555,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-13T23:02:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of postpartum carotid artery dissection, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 470,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of postpartum carotid artery dissection, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the selection criteria."
+}

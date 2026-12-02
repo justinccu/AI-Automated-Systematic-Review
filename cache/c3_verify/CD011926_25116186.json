@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25116186",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "32e021a4c6bd5f04a92720a2671e4e32e0a71c1626565780d511b3ace3b94b54",
+ "abstract_chars": 1801,
+ "latency_s": 4.77,
+ "timestamp": "2026-11-13T23:14:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates dengue virus surveillance in patients with suspected dengue, not molecular assays for bacterial or fungal sepsis in neonates, so it clearly fails the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 806,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates dengue virus surveillance in patients with suspected dengue, not molecular assays for bacterial or fungal sepsis in neonates, so it clearly fails the population and target condition criteria."
+}

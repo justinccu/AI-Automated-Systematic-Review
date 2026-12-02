@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012567",
+ "pmid": "25611279",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14ef41d56e118dab98059e133b215264bb8f1a3eb0637b64a4f12767b85bf407",
+ "abstract_chars": 782,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-30T02:36:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a giant mucinous cystadenoma with borderline areas, not a diagnostic accuracy study of PET/CT or MRI for assessing tumour resectability in advanced stage III-IV epithelial ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 461,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a giant mucinous cystadenoma with borderline areas, not a diagnostic accuracy study of PET/CT or MRI for assessing tumour resectability in advanced stage III-IV epithelial ovarian cancer."
+}

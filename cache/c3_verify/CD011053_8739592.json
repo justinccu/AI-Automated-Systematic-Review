@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "8739592",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1e2d43755614af523871cbaed8f8549c9102cff566db90159210ea048e181038",
+ "abstract_chars": 808,
+ "latency_s": 34.64,
+ "timestamp": "2026-11-13T23:04:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses prenatal diagnosis of thrombocytopenia-absent radius syndrome and involves neither pregnant patients suspected of pulmonary embolism nor any of the index tests (CTPA, lung scintigraphy, MRA), so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 527,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record addresses prenatal diagnosis of thrombocytopenia-absent radius syndrome and involves neither pregnant patients suspected of pulmonary embolism nor any of the index tests (CTPA, lung scintigraphy, MRA), so it clearly fails the selection criteria."
+}

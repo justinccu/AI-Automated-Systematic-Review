@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007427",
+ "pmid": "18207431",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "de99fde39d931c2ae22e19257d5d189cb1fab1ec8d1c52e59d5e1b22512fd36e",
+ "abstract_chars": 1217,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:38:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a technical note on a surgical positioning/distraction device, not a diagnostic test accuracy study comparing a physical index test against a reference test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 548,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a technical note on a surgical positioning/distraction device, not a diagnostic test accuracy study comparing a physical index test against a reference test."
+}

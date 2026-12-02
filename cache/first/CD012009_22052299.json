@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "22052299",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "37328f1178e06b5ff9d299a41a9c9874d382b8ac2e296666ce0ae6e3d582141f",
+ "abstract_chars": 1766,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:38:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates intraperitoneal microdialysis metabolites and trypsinogen activation peptide, not amylase in drain fluid, so it does not assess the review's index test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates intraperitoneal microdialysis metabolites and trypsinogen activation peptide, not amylase in drain fluid, so it does not assess the review's index test."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "10955559",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "41af83ffe95b6fb4775e9181857c27f4c8259e86b3d607e5a0378ca75af60d79",
+ "abstract_chars": 1598,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:43:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates antenatal ultrasound for congenital duodenal obstruction, not maternal serum tests for Down's syndrome, so it does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates antenatal ultrasound for congenital duodenal obstruction, not maternal serum tests for Down's syndrome, so it does not meet the review's selection criteria."
+}

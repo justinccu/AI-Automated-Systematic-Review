@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "18850429",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ca47e669d2d983d5c147addabc38b3ceb47766cf32491588461d8c81dc32271",
+ "abstract_chars": 951,
+ "latency_s": 13.76,
+ "timestamp": "2026-11-13T23:01:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines cancer prevalence and endometrial sampling accuracy in women with polyps, not the diagnostic accuracy of 2D SIS versus 3D SIS for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 819,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study examines cancer prevalence and endometrial sampling accuracy in women with polyps, not the diagnostic accuracy of 2D SIS versus 3D SIS for intracavitary lesions."
+}

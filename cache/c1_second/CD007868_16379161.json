@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007868",
+ "pmid": "16379161",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "74c955f58d886893452465abae9dcc90ba899c31b6bd35f9f56572454eaf6f69",
+ "abstract_chars": 1602,
+ "latency_s": 0.71,
+ "timestamp": "2026-11-30T02:38:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional observational study of oral health-related quality of life, not a randomised controlled trial comparing fluoride toothpaste concentrations.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 619,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional observational study of oral health-related quality of life, not a randomised controlled trial comparing fluoride toothpaste concentrations."
+}

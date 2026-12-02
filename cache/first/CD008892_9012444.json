@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "9012444",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7dce00761b06b50bfc5bd74a95c1e27a0b477d806016f1d6019a6812b20da934",
+ "abstract_chars": 1128,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:35:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory mechanistic study of oxidative burst in U937 cells, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 499,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory mechanistic study of oxidative burst in U937 cells, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients."
+}

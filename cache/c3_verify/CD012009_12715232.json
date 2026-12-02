@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "12715232",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b35143a3611dfabd1f16f08e3a2dcf81affa9049293affc6f0dda1acee77e71d",
+ "abstract_chars": 1610,
+ "latency_s": 9.37,
+ "timestamp": "2026-11-13T23:16:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain fluid amylase measured through POD 7 (including \u226548 hours) against a reference standard for pancreatic leak in patients after pancreaticoduodenectomy, plausibly meeting the diagnostic accuracy selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 760,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain fluid amylase measured through POD 7 (including \u226548 hours) against a reference standard for pancreatic leak in patients after pancreaticoduodenectomy, plausibly meeting the diagnostic accuracy selection criteria."
+}

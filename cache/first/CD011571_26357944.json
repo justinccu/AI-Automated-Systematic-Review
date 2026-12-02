@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011571",
+ "pmid": "26357944",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9d75448b4373c9213b7a47562bcaa631e52dbc795703eb0f5e78e4bf1dbeddd0",
+ "abstract_chars": 1666,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:33:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates apremilast, a phosphodiesterase 4 inhibitor, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics), so it clearly does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates apremilast, a phosphodiesterase 4 inhibitor, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics), so it clearly does not meet the intervention criterion."
+}

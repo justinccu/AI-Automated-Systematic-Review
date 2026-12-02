@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011126",
+ "pmid": "23741967",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bf7fe4274e5665f49b7026cfc1fb7aedb445e0cfd7812405973eb71344e259e9",
+ "abstract_chars": 955,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:38:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of adenomyosis within a uterine septum that does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 747,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of adenomyosis within a uterine septum that does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy."
+}

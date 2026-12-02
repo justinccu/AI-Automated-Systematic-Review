@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "5798950",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "19a5b12a3f1fd9700414ebd4edb92eb2da179e9a265b721eeb8b5ce3f717a7e5",
+ "abstract_chars": 0,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-13T22:36:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a laboratory study of enzyme activities in lymphocytes of lymphatic tissues, not a diagnostic accuracy study of sentinel node assessment in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 305,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a laboratory study of enzyme activities in lymphocytes of lymphatic tissues, not a diagnostic accuracy study of sentinel node assessment in vulval cancer."
+}

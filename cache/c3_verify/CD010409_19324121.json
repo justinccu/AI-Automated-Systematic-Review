@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "19324121",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f6ab22583d285ca758fdf1c498398da9e5d0a8fb2522d0c539c72cfbf830923a",
+ "abstract_chars": 2091,
+ "latency_s": 5.18,
+ "timestamp": "2026-11-13T22:59:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates prognostic significance of N1 lymph node involvement in non-small cell lung cancer, not diagnostic accuracy of sentinel node assessment with traceable agents in vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 840,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates prognostic significance of N1 lymph node involvement in non-small cell lung cancer, not diagnostic accuracy of sentinel node assessment with traceable agents in vulval cancer as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006715",
+ "pmid": "22379905",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "49dc52efad611093abf2232ee5bb74c1bf3c42387e9cc5320876a962e2e4edff",
+ "abstract_chars": 1552,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:37:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT compares two epidural-based anesthetic techniques (sevoflurane vs isoflurane) rather than comparing epidural analgesia against another postoperative pain modality, so it does not meet the comparator criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This RCT compares two epidural-based anesthetic techniques (sevoflurane vs isoflurane) rather than comparing epidural analgesia against another postoperative pain modality, so it does not meet the comparator criterion."
+}

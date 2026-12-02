@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "28424359",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "89ef80cee0555062c1abed250e199cc8057c141c05f1642da10bf8d9f4979c51",
+ "abstract_chars": 1426,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:50:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised, double-blind, 6-week crossover trial of once-daily tiotropium/olodaterol FDC versus placebo in adults with stable COPD, meeting the design, duration (\u22653 weeks), population, and comparator criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is a randomised, double-blind, 6-week crossover trial of once-daily tiotropium/olodaterol FDC versus placebo in adults with stable COPD, meeting the design, duration (\u22653 weeks), population, and comparator criteria."
+}

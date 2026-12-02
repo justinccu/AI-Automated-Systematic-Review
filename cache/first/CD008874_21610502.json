@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "21610502",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e7f3768abefc18879122755cc40f9f3be9c3d5a6307023ad4a224d0387f26aed",
+ "abstract_chars": 2072,
+ "latency_s": 1.53,
+ "timestamp": "2026-11-30T02:27:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective diagnostic accuracy study of thyromental distance (an eligible index test) against direct laryngoscopy (an eligible reference standard) in adult patients undergoing endotracheal intubation, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 832,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a prospective diagnostic accuracy study of thyromental distance (an eligible index test) against direct laryngoscopy (an eligible reference standard) in adult patients undergoing endotracheal intubation, so it plausibly meets the selection criteria."
+}

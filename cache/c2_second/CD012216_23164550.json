@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "23164550",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a189422d3c47f4ba278d5627fc0cd0798181fe69e24efb165d6dd6fa42ad978f",
+ "abstract_chars": 1194,
+ "latency_s": 7.79,
+ "timestamp": "2026-11-13T21:55:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines cognitive decline as the outcome rather than progression to Alzheimer's disease dementia or other dementias, and includes 'nondemented' participants without a clearly defined MCI cohort.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study examines cognitive decline as the outcome rather than progression to Alzheimer's disease dementia or other dementias, and includes 'nondemented' participants without a clearly defined MCI cohort."
+}

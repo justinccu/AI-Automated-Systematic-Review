@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "15516457",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "529f382a51928d38252434674ba2ca972f5b96ba824ce629225ae97ef2d0790e",
+ "abstract_chars": 1621,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:36:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on management of cor triatriatum during pregnancy with no evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 543,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on management of cor triatriatum during pregnancy with no evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism."
+}

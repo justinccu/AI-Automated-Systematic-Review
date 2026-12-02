@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010038",
+ "pmid": "21552183",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3bd4bc78f1af13881dc53c6e07ac5286b697e8d1fbb36b639795c6790ae77130",
+ "abstract_chars": 1882,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-30T02:30:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a vaccine immunogenicity/safety trial in infants, not an RCT of a face-to-face intervention to inform or educate parents about early childhood vaccination.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 882,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a vaccine immunogenicity/safety trial in infants, not an RCT of a face-to-face intervention to inform or educate parents about early childhood vaccination."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010386",
+ "pmid": "21605674",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1d9b89cbf8c8918352bc52131771f9ed3a6a14c2d5bb3c2c636c1d510c810837",
+ "abstract_chars": 1598,
+ "latency_s": 4.61,
+ "timestamp": "2026-11-30T02:48:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study using a transgenic rat model with [F-18]FDDNP tracer, not a human MCI cohort study with baseline 11C-PIB-PET and clinical conversion follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study using a transgenic rat model with [F-18]FDDNP tracer, not a human MCI cohort study with baseline 11C-PIB-PET and clinical conversion follow-up."
+}

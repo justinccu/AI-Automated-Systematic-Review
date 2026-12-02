@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "9673565",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8bb122bf77507a5610121a02d92bee7824a078ddcf93c8d4ad5383e156a0adf6",
+ "abstract_chars": 1957,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-13T23:13:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns pancreas transplantation complications and cystoenteric conversion, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 784,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study concerns pancreas transplantation complications and cystoenteric conversion, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

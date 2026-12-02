@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "16861071",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8ac0cbff4f45c22d88379c6d351c0ebbfe41c87d3b41f556adb066047b5544e7",
+ "abstract_chars": 1422,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:31:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MTA partial pulpotomy for carious pulp exposure, not cavity liners under Class I/II resin-based composite restorations, and is not a randomized controlled trial of liners.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MTA partial pulpotomy for carious pulp exposure, not cavity liners under Class I/II resin-based composite restorations, and is not a randomized controlled trial of liners."
+}

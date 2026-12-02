@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "11691596",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "968560b2a88b3aab59c0b7fe70e8d0839b67f7d6e851db2c118a365f77972b19",
+ "abstract_chars": 1595,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:38:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study develops a psychometric scale on communication attitudes about Pap smears and does not evaluate HC2 HPV testing or repeat cytology against colposcopy/biopsy in women with ASCUS or LSIL.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 744,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study develops a psychometric scale on communication attitudes about Pap smears and does not evaluate HC2 HPV testing or repeat cytology against colposcopy/biopsy in women with ASCUS or LSIL."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009020",
+ "pmid": "14705470",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f089a13c80ecafff0dec1192af098a6329913702ceae54aa380999bd19b3e5f7",
+ "abstract_chars": 0,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:27:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title 'Strains and sprains' indicates a general soft-tissue injury topic, not a diagnostic accuracy study of MRI/MRA/US against surgery for rotator cuff tears, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 316,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The title 'Strains and sprains' indicates a general soft-tissue injury topic, not a diagnostic accuracy study of MRI/MRA/US against surgery for rotator cuff tears, so it clearly does not meet the selection criteria."
+}

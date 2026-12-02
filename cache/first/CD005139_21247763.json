@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "21247763",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d02fc80fe358ac11b2181f9f4d8c83fd63d6b0f8260a991bead059c60aa63322",
+ "abstract_chars": 254,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:24:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a medicinal chemistry report on compound optimization, not a randomized controlled trial of pegaptanib, ranibizumab, or bevacizumab in patients with neovascular AMD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a medicinal chemistry report on compound optimization, not a randomized controlled trial of pegaptanib, ranibizumab, or bevacizumab in patients with neovascular AMD."
+}

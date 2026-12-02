@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010632",
+ "pmid": "12902311",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1ef20b6f6a8e0635b8b29fdbe021a2a2502781f52f3907c0c84e99a93b584dc1",
+ "abstract_chars": 1886,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-30T02:32:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines FDG-PET hypometabolism in patients with progressive non-fluent aphasia versus controls and Alzheimer's disease, not the diagnostic accuracy of 18F-FDG PET for predicting conversion from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study examines FDG-PET hypometabolism in patients with progressive non-fluent aphasia versus controls and Alzheimer's disease, not the diagnostic accuracy of 18F-FDG PET for predicting conversion from MCI to dementia."
+}

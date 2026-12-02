@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "6779260",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5fd9e1bc5ab97db1e8b2bbeb6f41c2367b4e91583234994e7e9d63cec81a163b",
+ "abstract_chars": 599,
+ "latency_s": 38.19,
+ "timestamp": "2026-11-13T22:51:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an outbreak investigation of M. pneumoniae infection in a summer camp rather than a study evaluating the diagnostic accuracy of clinical symptoms and signs against a reference standard in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 464,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is an outbreak investigation of M. pneumoniae infection in a summer camp rather than a study evaluating the diagnostic accuracy of clinical symptoms and signs against a reference standard in children with community-acquired pneumonia."
+}

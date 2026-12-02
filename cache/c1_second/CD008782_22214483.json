@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "22214483",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd7ad818fb713cee203d987a61e3252e324afd12b17e74736b861412f1bbffe4",
+ "abstract_chars": 1552,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:40:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic in vitro cell study of siRNA against PS1 and A\u03b242 production, with no MCI cohort, no plasma/CSF A\u03b2 measurement for diagnostic accuracy, and no reference standard dementia diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 693,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a basic in vitro cell study of siRNA against PS1 and A\u03b242 production, with no MCI cohort, no plasma/CSF A\u03b2 measurement for diagnostic accuracy, and no reference standard dementia diagnosis."
+}

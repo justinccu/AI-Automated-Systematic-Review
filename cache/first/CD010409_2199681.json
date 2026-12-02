@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "2199681",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec13c8d0de91b7ef06a0b120608eebd84ed4ee234f0328786bf60b516f82d296",
+ "abstract_chars": 1199,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:36:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about tamoxifen effects on lipids in breast cancer patients and does not evaluate sentinel node assessment for groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 515,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study is about tamoxifen effects on lipids in breast cancer patients and does not evaluate sentinel node assessment for groin lymph node metastasis in vulval cancer."
+}

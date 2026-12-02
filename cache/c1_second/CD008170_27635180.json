@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "27635180",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d467357bfb386780ad059c1ad418603ceb63809b9e91836e4c058e380a0d40c3",
+ "abstract_chars": 1276,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:39:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares two RAS inhibitors (azilsartan vs olmesartan) rather than a RAS inhibitor against another first-line antihypertensive drug class, and it only followed patients for 12 weeks, which is less than the required six months.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This trial compares two RAS inhibitors (azilsartan vs olmesartan) rather than a RAS inhibitor against another first-line antihypertensive drug class, and it only followed patients for 12 weeks, which is less than the required six months."
+}

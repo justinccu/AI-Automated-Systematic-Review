@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "21410362",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9b6d8020896208f819dfe5b2ddb29952591115372fd8752408f238bcad2c43f7",
+ "abstract_chars": 1321,
+ "latency_s": 4.61,
+ "timestamp": "2026-11-30T02:36:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study describes a nasotracheal intubation technique to reduce nasopharyngeal trauma and does not evaluate the diagnostic accuracy of any airway physical examination index test against a difficult airway reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study describes a nasotracheal intubation technique to reduce nasopharyngeal trauma and does not evaluate the diagnostic accuracy of any airway physical examination index test against a difficult airway reference standard."
+}

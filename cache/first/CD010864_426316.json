@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010864",
+ "pmid": "426316",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0ce579d59f4d5bc8c00ee3f1e8da62ee67d6497dfbd4834490dc3be93da8a605",
+ "abstract_chars": 0,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:32:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a treatment study of plasminogen and urokinase for acute PE, not a diagnostic accuracy study of D-dimer, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 329,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a treatment study of plasminogen and urokinase for acute PE, not a diagnostic accuracy study of D-dimer, so it clearly does not meet the review's selection criteria."
+}

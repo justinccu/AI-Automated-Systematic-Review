@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011768",
+ "pmid": "10775569",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0ebae1d5f5491d845c145b9c346ace825e15e8899daeeeb2b39209b59772fa18",
+ "abstract_chars": 1938,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:33:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular/genetic study of cyclophilin B expression in hypertensive rats, not an RCT of an educational intervention for caregiver complementary feeding practices.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 658,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular/genetic study of cyclophilin B expression in hypertensive rats, not an RCT of an educational intervention for caregiver complementary feeding practices."
+}

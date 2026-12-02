@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD000996",
+ "pmid": "19138237",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e68e24ab07b6f27ec41416e01ea4a93ce0bd6f887dbbfa7a90e595a8b2b54ee3",
+ "abstract_chars": 1839,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:23:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a before-and-after withdrawal study without a placebo or no-medication randomised comparison, so it does not meet the criterion requiring randomised controlled trials comparing ICS with placebo or no medication.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 740,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a before-and-after withdrawal study without a placebo or no-medication randomised comparison, so it does not meet the criterion requiring randomised controlled trials comparing ICS with placebo or no medication."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "9350892",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "65ee789d0c2e09d7b86bc934cbab2340b9dc0fefcfd10eedb8679a89556476dc",
+ "abstract_chars": 1010,
+ "latency_s": 3.05,
+ "timestamp": "2026-11-13T23:15:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluated a 16S rRNA PCR molecular assay (index test) in neonates at risk for early-onset sepsis (participants) against blood culture (reference standard), meeting all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 570,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The study evaluated a 16S rRNA PCR molecular assay (index test) in neonates at risk for early-onset sepsis (participants) against blood culture (reference standard), meeting all selection criteria."
+}

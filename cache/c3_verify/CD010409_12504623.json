@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "12504623",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ac63adcbfcc95a2e5b3fcefef1189c534452942583579b0568397021e64a761f",
+ "abstract_chars": 1615,
+ "latency_s": 3.74,
+ "timestamp": "2026-11-13T22:57:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node identification using traceable agents (99mTc and blue dye) with histological ultrastaging compared against complete inguinofemoral lymphadenectomy in vulvar cancer patients, with data allowing construction of two-by-two tables (e.g., negative predictive value, metastatic SN and non-SN counts), meeting the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 756,
+  "completion": 91
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node identification using traceable agents (99mTc and blue dye) with histological ultrastaging compared against complete inguinofemoral lymphadenectomy in vulvar cancer patients, with data allowing construction of two-by-two tables (e.g., negative predictive value, metastatic SN and non-SN counts), meeting the review's selection criteria."
+}

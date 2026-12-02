@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "12038785",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b2e66db4c9ba6ca32e3f57eeb70b79d9411faa51b4e9c7f40590c98d991c0f3",
+ "abstract_chars": 1108,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:40:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This in vitro placental transfer study of fondaparinux does not evaluate the diagnostic accuracy of CTPA, lung scintigraphy, or MRA in pregnant patients with suspected pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 487,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This in vitro placental transfer study of fondaparinux does not evaluate the diagnostic accuracy of CTPA, lung scintigraphy, or MRA in pregnant patients with suspected pulmonary embolism."
+}

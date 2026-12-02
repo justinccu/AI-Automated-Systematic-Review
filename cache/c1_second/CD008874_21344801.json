@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "21344801",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "03d18a2ad153ee10c2070889e7f12716f2fd299204283f6c3f1a556c61e3b8de",
+ "abstract_chars": 2246,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-30T02:40:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an incident-report database study of patients with oropharyngolaryngeal/neck/maxillofacial pathology, not a diagnostic test accuracy study of airway examination tests in adults without apparent airway abnormalities.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 830,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is an incident-report database study of patients with oropharyngolaryngeal/neck/maxillofacial pathology, not a diagnostic test accuracy study of airway examination tests in adults without apparent airway abnormalities."
+}

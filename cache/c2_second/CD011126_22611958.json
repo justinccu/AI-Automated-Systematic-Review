@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "22611958",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ad1b6dbc70b25f00e60e1618eb574b2e14a9e2c0fe8bb67b5a8c4ac7993ea35",
+ "abstract_chars": 1094,
+ "latency_s": 4.01,
+ "timestamp": "2026-11-13T23:02:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates laparoscopic management of borderline ovarian tumors in women with adnexal masses, not the diagnostic accuracy of 2D SIS or 3D SIS for intracavitary lesions with hysteroscopy as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 850,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates laparoscopic management of borderline ovarian tumors in women with adnexal masses, not the diagnostic accuracy of 2D SIS or 3D SIS for intracavitary lesions with hysteroscopy as the reference standard."
+}

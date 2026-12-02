@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010632",
+ "pmid": "15708297",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "611a527e31d3930c107a3d227f292ca0b6e61ce597611d10539ceaa966666278",
+ "abstract_chars": 1344,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:32:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines FDG PET metabolism in cocaine addiction and anger/depression, not the diagnostic accuracy of 18F-FDG PET for conversion from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study examines FDG PET metabolism in cocaine addiction and anger/depression, not the diagnostic accuracy of 18F-FDG PET for conversion from MCI to dementia."
+}

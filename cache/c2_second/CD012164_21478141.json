@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012164",
+ "pmid": "21478141",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "54ad2cbe528ffda6de2d67d6d60b9c710d4caed0707f401672ee264019bf3b5f",
+ "abstract_chars": 2112,
+ "latency_s": 4.0,
+ "timestamp": "2026-11-30T03:03:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates physical therapies (HVS, ultrasound, LLLT, compression) and superficial venous surgery, but does not examine subfascial endoscopic perforator surgery (SEPS), which is the intervention required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 699,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates physical therapies (HVS, ultrasound, LLLT, compression) and superficial venous surgery, but does not examine subfascial endoscopic perforator surgery (SEPS), which is the intervention required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "15691138",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "09649d187cc3de49fe1ac211398841fff09d8939abae324fab464a7cf1c595d4",
+ "abstract_chars": 1631,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T22:45:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The Widal slide agglutination test is a rapid diagnostic test for enteric fever and this study evaluates its diagnostic accuracy against blood culture (Grade 2 reference standard) in febrile patients in an endemic area, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 755,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The Widal slide agglutination test is a rapid diagnostic test for enteric fever and this study evaluates its diagnostic accuracy against blood culture (Grade 2 reference standard) in febrile patients in an endemic area, meeting the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010239",
+ "pmid": "9606227",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0cb242ba8388225327fae9aa74f310d9c665dad53edcb527067933b55930411a",
+ "abstract_chars": 3346,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:44:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares two surfactant prophylaxis strategies, not lower versus higher initial oxygen concentrations titrated to target saturations, so it clearly does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 893,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This trial compares two surfactant prophylaxis strategies, not lower versus higher initial oxygen concentrations titrated to target saturations, so it clearly does not meet the intervention criterion."
+}

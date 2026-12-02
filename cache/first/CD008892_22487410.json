@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "22487410",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0cd9af0fdbe2656b81a65db62f67447ce9787d686c12adf0bb8694864c2ca55c",
+ "abstract_chars": 521,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-13T22:35:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of necrotizing fasciitis with Salmonella Enteritidis and does not evaluate the diagnostic accuracy of any rapid diagnostic test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 385,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of necrotizing fasciitis with Salmonella Enteritidis and does not evaluate the diagnostic accuracy of any rapid diagnostic test."
+}

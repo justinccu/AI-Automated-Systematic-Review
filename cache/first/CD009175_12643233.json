@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "12643233",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a30134af412ff5cce81c318640d73faae1467fcef8a66dcfcb18c568a1dae6a",
+ "abstract_chars": 1699,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:35:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract does not clearly rule out the study; it reports M. pneumoniae detection by PCR and serology in children with pneumonia, but it is unclear whether clinical symptoms/signs data sufficient for 2x2 tables were reported, so it cannot be confidently excluded at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The abstract does not clearly rule out the study; it reports M. pneumoniae detection by PCR and serology in children with pneumonia, but it is unclear whether clinical symptoms/signs data sufficient for 2x2 tables were reported, so it cannot be confidently excluded at title/abstract stage."
+}

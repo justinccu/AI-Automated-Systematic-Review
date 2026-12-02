@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008760",
+ "pmid": "18790438",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5db5b70e36245ed0a5253ea7be64e4c9ae2ebcf76d7eb8b1ca87d9b7a1ade46e",
+ "abstract_chars": 971,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:40:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of endoscopic haemostasis techniques for GI bleeding, not a study evaluating the diagnostic accuracy of capsule endoscopy for oesophageal varices against oesophago-gastroduodenoscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 460,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a review of endoscopic haemostasis techniques for GI bleeding, not a study evaluating the diagnostic accuracy of capsule endoscopy for oesophageal varices against oesophago-gastroduodenoscopy."
+}

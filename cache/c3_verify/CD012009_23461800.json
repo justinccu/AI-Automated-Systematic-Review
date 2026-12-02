@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "23461800",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "829ebbbfae098fd75d8189630cdef198729c1ef9474e8006f24cde471cf8b817",
+ "abstract_chars": 1640,
+ "latency_s": 1.94,
+ "timestamp": "2026-11-13T23:16:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population underwent laparoscopy-assisted gastrectomy for gastric cancer, not pancreatic resection, so it clearly fails the review's population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 755,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study population underwent laparoscopy-assisted gastrectomy for gastric cancer, not pancreatic resection, so it clearly fails the review's population criterion."
+}

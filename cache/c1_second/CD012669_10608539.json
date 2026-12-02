@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012669",
+ "pmid": "10608539",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "30737479c7279b8e936c7874fdc9b3156b77d3364ba02cd2fbf3ad8463fd302b",
+ "abstract_chars": 1855,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-30T02:50:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective diagnostic study of emergency sonography in blunt abdominal trauma patients reporting sensitivity and injury detection against CT/intraoperative findings, which plausibly meets the review's POCS diagnostic accuracy criteria and cannot be ruled out from the abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 712,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This is a prospective diagnostic study of emergency sonography in blunt abdominal trauma patients reporting sensitivity and injury detection against CT/intraoperative findings, which plausibly meets the review's POCS diagnostic accuracy criteria and cannot be ruled out from the abstract."
+}

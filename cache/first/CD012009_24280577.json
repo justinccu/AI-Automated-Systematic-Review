@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "24280577",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d94b455f98e1cb9c45e05cb8886295a3374c039b21117bbaa0a97d75b2bc1878",
+ "abstract_chars": 1635,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-13T22:38:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns serum amylase for diagnosing pancreatic trauma after earthquakes, not drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This study concerns serum amylase for diagnosing pancreatic trauma after earthquakes, not drain fluid amylase for pancreatic leak after pancreatic resection."
+}

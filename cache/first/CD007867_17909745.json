@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007867",
+ "pmid": "17909745",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "48b59637566730f36ea5ff910277af7418219d0f8e66d59620480b2663d5420d",
+ "abstract_chars": 1621,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:25:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective case-controlled observational study of blood glucose and feeding intolerance, not a randomized or quasi-randomized trial comparing hypocaloric to normo-/hypercaloric or no nutrition support.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 654,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective case-controlled observational study of blood glucose and feeding intolerance, not a randomized or quasi-randomized trial comparing hypocaloric to normo-/hypercaloric or no nutrition support."
+}

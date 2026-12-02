@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "25431308",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "323d0c44c08d29794f1c465fb8cbe75e4fb1ae5df8b4eed0ce29f81e1c3a7394",
+ "abstract_chars": 1891,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T02:27:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective cohort study reports Mallampati score III/IV as a risk factor for difficult intubation in obese adults, and the title/abstract do not clearly rule out that it provides diagnostic accuracy data for the index tests against difficult intubation.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 825,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This prospective cohort study reports Mallampati score III/IV as a risk factor for difficult intubation in obese adults, and the title/abstract do not clearly rule out that it provides diagnostic accuracy data for the index tests against difficult intubation."
+}

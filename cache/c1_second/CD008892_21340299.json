@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "21340299",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9089f7524aec7cdbce9b8f29701ca188d5a6a6878651272bf782c7b7ae0446d",
+ "abstract_chars": 1818,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:39:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of the Typhidot M RDT for typhoid fever in febrile children in a resource-poor (endemic) setting, validated against blood culture, which plausibly meets the review's inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 880,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of the Typhidot M RDT for typhoid fever in febrile children in a resource-poor (endemic) setting, validated against blood culture, which plausibly meets the review's inclusion criteria."
+}

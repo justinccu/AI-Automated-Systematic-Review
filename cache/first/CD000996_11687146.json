@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD000996",
+ "pmid": "11687146",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "63569973ca7bbcdcc21c7af37dd5ea2d409659a7625e30ff968a3903e5524382",
+ "abstract_chars": 1026,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:23:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a review of oral corticosteroids, not a randomised controlled trial comparing inhaled corticosteroids with placebo or no medication.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 466,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "This record is a review of oral corticosteroids, not a randomised controlled trial comparing inhaled corticosteroids with placebo or no medication."
+}

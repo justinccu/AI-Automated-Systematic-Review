@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "18985546",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2193cdc64dedeb1d53e2a01b3a29fdfaffd8e0b08aacb8fcc54d088d701ebbfd",
+ "abstract_chars": 368,
+ "latency_s": 22.17,
+ "timestamp": "2026-11-13T22:59:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of a male adnexal tumour of wolffian origin, which clearly does not involve women with vulval cancer or sentinel node assessment as required by the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 465,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of a male adnexal tumour of wolffian origin, which clearly does not involve women with vulval cancer or sentinel node assessment as required by the population and index test criteria."
+}

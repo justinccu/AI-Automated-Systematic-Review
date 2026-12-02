@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "9458489",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a9ed4f0d0d36fb8ef104c6357dae3f0d9531ba09b4f6ae322db3fdc00920cc46",
+ "abstract_chars": 1519,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:39:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population has chronic glomerulonephritis (a form of secondary hypertension/renal disease), which is excluded by the criterion excluding proven secondary hypertension.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The study population has chronic glomerulonephritis (a form of secondary hypertension/renal disease), which is excluded by the criterion excluding proven secondary hypertension."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009263",
+ "pmid": "8859403",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a221da0670eec702e68ac105aac482f1a35e8d9ad6bcf0e581f90553b5900f16",
+ "abstract_chars": 2675,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:28:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is about small caliber vascular grafts and does not concern 123I-MIBG scintigraphy or 18F-FDG-PET imaging for diagnosing neuroblastoma in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1050,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The record is about small caliber vascular grafts and does not concern 123I-MIBG scintigraphy or 18F-FDG-PET imaging for diagnosing neuroblastoma in children."
+}

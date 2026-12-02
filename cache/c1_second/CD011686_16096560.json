@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "16096560",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "85864058e8a2fef66435b8da45be7c552c8af08ebc4d29ccd0e14aa9cc5bb050",
+ "abstract_chars": 2498,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:41:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a CT-based clinical clearance protocol, not the NEXUS criteria or Canadian C-spine Rule, so it does not meet the requirement to assess accuracy of these specific triage tools.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a CT-based clinical clearance protocol, not the NEXUS criteria or Canadian C-spine Rule, so it does not meet the requirement to assess accuracy of these specific triage tools."
+}

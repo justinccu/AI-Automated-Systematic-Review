@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "17454195",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "44ed89fdd8f8fbc6c94f764a6710418a9e8651596e74ab1c4f64fae4183a2cdd",
+ "abstract_chars": 1328,
+ "latency_s": 3.4,
+ "timestamp": "2026-11-13T23:04:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates ovarian reserve markers (hormone levels and antral follicular count) in Hodgkin's disease survivors after chemotherapy, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 987,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates ovarian reserve markers (hormone levels and antral follicular count) in Hodgkin's disease survivors after chemotherapy, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference standard."
+}

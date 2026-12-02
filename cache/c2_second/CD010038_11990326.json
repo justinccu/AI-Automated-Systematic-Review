@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010038",
+ "pmid": "11990326",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "61bece550f7d401efd87ff86ade0c3955f17d73319c3586b7cdfc8b631a7083c",
+ "abstract_chars": 1651,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-30T02:46:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the immunological response to the hepatitis B vaccine in infants rather than the effect of a face-to-face educational intervention delivered to parents.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the immunological response to the hepatitis B vaccine in infants rather than the effect of a face-to-face educational intervention delivered to parents."
+}

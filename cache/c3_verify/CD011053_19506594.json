@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "19506594",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ff34589586e427b612c62d38fe441691786fbb097228d633871367c941d963ee",
+ "abstract_chars": 0,
+ "latency_s": 7.6,
+ "timestamp": "2026-11-13T23:02:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns postpartum cerebral venous sinus thrombosis, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 371,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record concerns postpartum cerebral venous sinus thrombosis, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria."
+}

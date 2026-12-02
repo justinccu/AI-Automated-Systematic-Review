@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "2483249",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0e1781d9de68d3c8fd1320f73a4a86434aeee62e74bfad2dccdb02c0888703a4",
+ "abstract_chars": 0,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:39:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract available and title alone does not clearly rule out relevance to enteric fever diagnostic tests, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 276,
+  "completion": 41
+ },
+ "decision": "include",
+ "reason": "No abstract available and title alone does not clearly rule out relevance to enteric fever diagnostic tests, so it cannot be excluded at title/abstract screening."
+}

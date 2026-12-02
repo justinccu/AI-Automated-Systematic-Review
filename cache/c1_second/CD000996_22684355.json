@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "22684355",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8bcc9287c9134171f40c8d370c2129d86a4e2c917871e504bc6fc218812eff73",
+ "abstract_chars": 1689,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-30T02:36:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised, double-blind, placebo-controlled trial of inhaled budesonide in patients with bronchiectasis not due to cystic fibrosis, directly matching the review's population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 628,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a randomised, double-blind, placebo-controlled trial of inhaled budesonide in patients with bronchiectasis not due to cystic fibrosis, directly matching the review's population and intervention criteria."
+}

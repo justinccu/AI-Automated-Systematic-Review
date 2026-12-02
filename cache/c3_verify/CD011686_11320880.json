@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "11320880",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6181e081d3382084dfc6fdb6d9c9e37a62169dd46c94b14b0acee37fa80b6f02",
+ "abstract_chars": 1223,
+ "latency_s": 3.11,
+ "timestamp": "2026-11-13T23:07:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a pediatric Ewing's sarcoma presenting as a neck tumor, not a diagnostic accuracy study of the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a pediatric Ewing's sarcoma presenting as a neck tumor, not a diagnostic accuracy study of the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma."
+}

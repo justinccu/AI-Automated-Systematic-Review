@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "12423712",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f7d759ce6712968a10b78c6aff98d06416942bb44679dbc9dff2e4a8f67016f",
+ "abstract_chars": 1751,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:39:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blind, active-controlled trial of at least 48 weeks comparing an RAS inhibitor (irbesartan) with another first-line class (atenolol) in hypertensive patients, and the abstract does not rule out reporting of eligible outcomes, so it could plausibly meet the criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 713,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blind, active-controlled trial of at least 48 weeks comparing an RAS inhibitor (irbesartan) with another first-line class (atenolol) in hypertensive patients, and the abstract does not rule out reporting of eligible outcomes, so it could plausibly meet the criteria."
+}

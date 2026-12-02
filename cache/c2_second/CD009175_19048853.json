@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "19048853",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bc96550bc4a5ce1479b0b13218f87fd0f3e47ddc8b6a7eac30d6ffb05e551f1b",
+ "abstract_chars": 0,
+ "latency_s": 8.44,
+ "timestamp": "2026-11-13T22:49:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record has no abstract and the title indicates a focus on pneumonia in vaccinated patients without mention of Mycoplasma pneumoniae diagnosis, making it clearly outside the scope of the review.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 347,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record has no abstract and the title indicates a focus on pneumonia in vaccinated patients without mention of Mycoplasma pneumoniae diagnosis, making it clearly outside the scope of the review."
+}

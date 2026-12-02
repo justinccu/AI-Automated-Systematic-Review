@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011768",
+ "pmid": "17380527",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "446b778328d16a05cba861660e6a26a410ef142fdc49f97816b338f8e72c40f3",
+ "abstract_chars": 1289,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:33:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in rats examining neonatal alcohol exposure and eyeblink conditioning, not an RCT of an educational intervention for caregivers of infants undergoing complementary feeding.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in rats examining neonatal alcohol exposure and eyeblink conditioning, not an RCT of an educational intervention for caregivers of infants undergoing complementary feeding."
+}

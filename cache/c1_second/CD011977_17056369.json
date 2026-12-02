@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011977",
+ "pmid": "17056369",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c26a204fbce69f3fc7b9252da53cacdb590a28ed8bcdac76cbe3fd07a314bc94",
+ "abstract_chars": 1078,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:47:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised clinical trial in adults undergoing cataract surgery comparing a yellow-tinted (blue-light filtering) IOL with a clear equivalent IOL, matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 496,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This is a randomised clinical trial in adults undergoing cataract surgery comparing a yellow-tinted (blue-light filtering) IOL with a clear equivalent IOL, matching the review's selection criteria."
+}

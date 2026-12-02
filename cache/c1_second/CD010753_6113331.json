@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "6113331",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9282e553a81a4aaaa50467d7dc2a9d1e2bbe49af7ba19f42d6d27fb4be37573e",
+ "abstract_chars": 0,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:45:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests a treatment study of insomnia in an adult, and with no abstract available there is insufficient information to rule out an RCT of an antidepressant (L-5-hydroxytryptophan).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 253,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "The title suggests a treatment study of insomnia in an adult, and with no abstract available there is insufficient information to rule out an RCT of an antidepressant (L-5-hydroxytryptophan)."
+}

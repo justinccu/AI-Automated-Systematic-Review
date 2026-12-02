@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD007394",
+ "pmid": "22949309",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "af035b4fe06ed2ed0732e66e08fcef63898edbec3e9237fe7a95729581c8cda0",
+ "abstract_chars": 1398,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-30T03:09:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test evaluated is galactomannan in bronchoalveolar lavage fluid, not in serum as required by the review's objectives and selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The index test evaluated is galactomannan in bronchoalveolar lavage fluid, not in serum as required by the review's objectives and selection criteria."
+}

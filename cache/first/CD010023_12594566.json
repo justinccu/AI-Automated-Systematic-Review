@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010023",
+ "pmid": "12594566",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6c79a09f3563589bf188fab438b6eb6160d4019c93c75fd7d098a5263013b732",
+ "abstract_chars": 1771,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:30:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates MRI accuracy in patients with clinical suspicion of wrist fractures and normal/indistinct radiographs, which could plausibly meet the review's criteria for suspected scaphoid fractures with negative plain radiographs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study evaluates MRI accuracy in patients with clinical suspicion of wrist fractures and normal/indistinct radiographs, which could plausibly meet the review's criteria for suspected scaphoid fractures with negative plain radiographs."
+}

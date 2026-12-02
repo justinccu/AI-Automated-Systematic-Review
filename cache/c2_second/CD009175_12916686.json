@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "12916686",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4e31f1544e31572344cd468cec22b1092f8b700c2bd05cd47fec1d0a31404b8c",
+ "abstract_chars": 1406,
+ "latency_s": 17.75,
+ "timestamp": "2026-11-13T22:48:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on newborns with viral lower respiratory tract infections, not children and adolescents with community-acquired pneumonia due to Mycoplasma pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 615,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on newborns with viral lower respiratory tract infections, not children and adolescents with community-acquired pneumonia due to Mycoplasma pneumoniae."
+}

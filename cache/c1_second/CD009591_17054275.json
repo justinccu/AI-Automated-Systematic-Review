@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "17054275",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef688bd9cb6a219c898725e45f591c551d8a2eba43d3781e70b2b9fc9b3a6bfa",
+ "abstract_chars": 2100,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:42:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a systematic review of oral contraceptive treatment for functional ovarian cysts, not a primary cross-sectional or randomised study evaluating imaging test accuracy against surgical diagnosis for endometriosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 725,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a systematic review of oral contraceptive treatment for functional ovarian cysts, not a primary cross-sectional or randomised study evaluating imaging test accuracy against surgical diagnosis for endometriosis."
+}

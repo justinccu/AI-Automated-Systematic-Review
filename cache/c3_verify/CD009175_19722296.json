@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "19722296",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "aab0d5a8519fc010b0d2a864526ae5c0a287617abe0d4ff6e2415ecdff7e663a",
+ "abstract_chars": 1655,
+ "latency_s": 2.83,
+ "timestamp": "2026-11-13T22:51:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective epidemiological study of empyema and pneumonia incidence and management trends, with no prospective recruitment of children with CAP, no M. pneumoniae serology confirmation, and no clinical symptom/sign data for 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 837,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective epidemiological study of empyema and pneumonia incidence and management trends, with no prospective recruitment of children with CAP, no M. pneumoniae serology confirmation, and no clinical symptom/sign data for 2x2 tables."
+}

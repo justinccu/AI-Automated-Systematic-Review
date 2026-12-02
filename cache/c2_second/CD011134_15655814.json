@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "15655814",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0df645b31064be7b6573aa840cb9037ef385df34403f7ddadbc0369a3d442ae1",
+ "abstract_chars": 2607,
+ "latency_s": 4.34,
+ "timestamp": "2026-11-30T02:53:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses a case-control design (169 patients vs 100 healthy blood donors) and focuses on diagnosis, staging, and prognosis rather than post-resection recurrence detection with extractable 2x2 accuracy data for recurrence.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 954,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study uses a case-control design (169 patients vs 100 healthy blood donors) and focuses on diagnosis, staging, and prognosis rather than post-resection recurrence detection with extractable 2x2 accuracy data for recurrence."
+}

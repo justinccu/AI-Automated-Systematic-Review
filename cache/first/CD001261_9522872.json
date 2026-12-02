@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "9522872",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "863f634bfa2db348178a8ddf61e3840cc8fc0020173179d96a3d7f1b72115596",
+ "abstract_chars": 2134,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:23:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of typhoid epidemiology and control in Papua New Guinea, not a randomized or quasi-randomized controlled trial of typhoid vaccines.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 641,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of typhoid epidemiology and control in Papua New Guinea, not a randomized or quasi-randomized controlled trial of typhoid vaccines."
+}

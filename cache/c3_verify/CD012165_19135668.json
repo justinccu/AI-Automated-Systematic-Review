@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012165",
+ "pmid": "19135668",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b6686616b298126ccb344d6a84f92e0810a2a5420ee9d1e548cea811f7c158fb",
+ "abstract_chars": 1912,
+ "latency_s": 5.35,
+ "timestamp": "2026-11-30T03:10:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case-control study of gene/protein expression comparing eutopic and ectopic tissues rather than a cross-sectional or RCT study evaluating diagnostic accuracy of an endometrial biomarker against surgical diagnosis in women suspected of endometriosis, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 878,
+  "completion": 78
+ },
+ "decision": "exclude",
+ "reason": "This is a case-control study of gene/protein expression comparing eutopic and ectopic tissues rather than a cross-sectional or RCT study evaluating diagnostic accuracy of an endometrial biomarker against surgical diagnosis in women suspected of endometriosis, so it clearly does not meet the selection criteria."
+}

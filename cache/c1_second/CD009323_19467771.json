@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009323",
+ "pmid": "19467771",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "27fd55f9fdd75a3c1c45c84b18d67e8354d0d5118ea995878a2c40638c4845e9",
+ "abstract_chars": 2424,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:41:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about perioperative morbidity of laparoscopic cryoablation of renal masses, not diagnostic accuracy of laparoscopy for assessing resectability in pancreatic or periampullary cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 853,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study is about perioperative morbidity of laparoscopic cryoablation of renal masses, not diagnostic accuracy of laparoscopy for assessing resectability in pancreatic or periampullary cancer."
+}

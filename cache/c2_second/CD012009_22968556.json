@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "22968556",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "245857ae4d57d2540770a6d2c98648f96a084306a465819143efb3f8e00ddbc2",
+ "abstract_chars": 1311,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-13T23:11:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates octreotide prophylaxis for acute pancreatitis after gastric cancer surgery, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates octreotide prophylaxis for acute pancreatitis after gastric cancer surgery, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

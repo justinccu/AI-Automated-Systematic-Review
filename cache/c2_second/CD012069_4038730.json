@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "4038730",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "21b702df3b714a8ff8e82890c678b651d52c5808d4ac0bba5c913b05a69ce794",
+ "abstract_chars": 0,
+ "latency_s": 23.62,
+ "timestamp": "2026-11-30T03:01:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests a potential association between methylphenidate and idiopathic thrombocytopenic purpura, which is an adverse event, and without an abstract, it cannot be ruled out as a non-randomised study of methylphenidate in children/adolescents with ADHD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 425,
+  "completion": 81
+ },
+ "decision": "include",
+ "reason": "The title suggests a potential association between methylphenidate and idiopathic thrombocytopenic purpura, which is an adverse event, and without an abstract, it cannot be ruled out as a non-randomised study of methylphenidate in children/adolescents with ADHD."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "8980591",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "92b8f9fc6fecb40262fcc22be437a7ecff6dc3332a983c26ee499fe65d8ae379",
+ "abstract_chars": 878,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:15:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates the ParaSight-F RDT against a reference standard in patients in a P. falciparum-endemic area, and the abstract does not specify that patients were asymptomatic or that sampling was non-consecutive, so it cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 448,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The study evaluates the ParaSight-F RDT against a reference standard in patients in a P. falciparum-endemic area, and the abstract does not specify that patients were asymptomatic or that sampling was non-consecutive, so it cannot be ruled out."
+}

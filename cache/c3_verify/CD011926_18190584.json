@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "18190584",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "700fe21fe4e51531435e6ccd67ee903393debab99a6659fb3f9fec7d8decad6b",
+ "abstract_chars": 1501,
+ "latency_s": 2.32,
+ "timestamp": "2026-11-13T23:12:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses a molecular assay only to characterize serotypes and resistance genes of already-identified GBS isolates, not to diagnose suspected sepsis in neonates against a culture reference standard, so it fails the index test/participants criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 818,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study uses a molecular assay only to characterize serotypes and resistance genes of already-identified GBS isolates, not to diagnose suspected sepsis in neonates against a culture reference standard, so it fails the index test/participants criteria."
+}

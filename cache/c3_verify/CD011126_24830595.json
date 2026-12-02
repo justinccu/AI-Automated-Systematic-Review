@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24830595",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "38ae52c0e5a0aef5e09fecf8c1efcc6d4d3aabfe60f093da108895526a79a2a8",
+ "abstract_chars": 1761,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T23:06:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of PCOS diagnosis and metabolic management and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1014,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of PCOS diagnosis and metabolic management and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria."
+}

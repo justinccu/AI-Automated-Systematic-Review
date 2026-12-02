@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD004414",
+ "pmid": "129056",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7465d73681035a0612df3f59734ea24df54a2aa6a649ce076b2d639a77b8e796",
+ "abstract_chars": 1135,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:23:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind placebo-controlled trial of a barrier/protective cream in cement workers at risk of irritant hand dermatitis, which plausibly meets the criteria for an RCT of barrier creams for primary prevention under field conditions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 494,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This is a double-blind placebo-controlled trial of a barrier/protective cream in cement workers at risk of irritant hand dermatitis, which plausibly meets the criteria for an RCT of barrier creams for primary prevention under field conditions."
+}

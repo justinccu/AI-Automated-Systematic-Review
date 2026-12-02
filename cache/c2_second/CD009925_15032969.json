@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009925",
+ "pmid": "15032969",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0fefa5d3c84e9651871472cbb4943605c6407cbfd3b993f39f30311a2f7bba8b",
+ "abstract_chars": 1196,
+ "latency_s": 2.68,
+ "timestamp": "2026-11-30T02:43:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates maternal serum markers for Down's syndrome screening including a second trimester window (weeks 15-19), which falls within the 14-24 week gestation criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The study evaluates maternal serum markers for Down's syndrome screening including a second trimester window (weeks 15-19), which falls within the 14-24 week gestation criterion."
+}

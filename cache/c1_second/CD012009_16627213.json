@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "16627213",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2756fb81a4dc65257db10d8109cdb390caf8162c58b95441e082635f55d6341b",
+ "abstract_chars": 2658,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-13T22:42:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This cohort of 207 patients undergoing pancreaticoduodenectomy evaluates drain fluid amylase (on/after POD 5) against clinical leak outcomes, matching the review's target test, timing, and population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 875,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This cohort of 207 patients undergoing pancreaticoduodenectomy evaluates drain fluid amylase (on/after POD 5) against clinical leak outcomes, matching the review's target test, timing, and population."
+}

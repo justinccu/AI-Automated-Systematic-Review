@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "25563864",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9f0c6b86a552129f0290b0dd4768c7441dbc4626d8ab3fee1a2f3306b233ae17",
+ "abstract_chars": 1624,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:38:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates drain amylase at postoperative day 1 only, whereas the review requires assessment at 48 hours or more.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 733,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates drain amylase at postoperative day 1 only, whereas the review requires assessment at 48 hours or more."
+}

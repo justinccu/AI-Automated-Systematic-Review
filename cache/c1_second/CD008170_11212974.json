@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "11212974",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "890430b1e6334e7e9b4928bf2f3929d7ae4d6c71e776f667655db92b6c43041d",
+ "abstract_chars": 1988,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:38:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind randomized active-controlled trial in hypertensive patients comparing an ACE inhibitor (lisinopril, a RAS inhibitor) with a calcium antagonist (amlodipine) for 2 years, and it reports blood pressure outcomes, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a double-blind randomized active-controlled trial in hypertensive patients comparing an ACE inhibitor (lisinopril, a RAS inhibitor) with a calcium antagonist (amlodipine) for 2 years, and it reports blood pressure outcomes, so it plausibly meets the selection criteria."
+}

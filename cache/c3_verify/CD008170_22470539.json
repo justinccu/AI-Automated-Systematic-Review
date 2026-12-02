@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008170",
+ "pmid": "22470539",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d21c77046df25a7cb084ef778d9142d73f1645e084f38b80db15d8a1f2a20bef",
+ "abstract_chars": 1890,
+ "latency_s": 3.25,
+ "timestamp": "2026-11-30T03:09:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pharmacogenetic secondary analysis of genotype-treatment interactions rather than a randomized comparison of first-line RAS inhibitors versus other antihypertensive drug classes reporting morbidity, mortality, or blood pressure outcomes by treatment arm.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 946,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a pharmacogenetic secondary analysis of genotype-treatment interactions rather than a randomized comparison of first-line RAS inhibitors versus other antihypertensive drug classes reporting morbidity, mortality, or blood pressure outcomes by treatment arm."
+}

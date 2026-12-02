@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010239",
+ "pmid": "26500107",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "059808f648438f564fa8db64a1cdfbeae4c641a83fd9c1f823e26f710fba00ea",
+ "abstract_chars": 1785,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-30T02:47:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates late surfactant treatment in ventilated preterm infants at 7-14 days of age, not initial oxygen concentrations titrated to target oxygen saturations during resuscitation at birth.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 783,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates late surfactant treatment in ventilated preterm infants at 7-14 days of age, not initial oxygen concentrations titrated to target oxygen saturations during resuscitation at birth."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012120",
+ "pmid": "14103867",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8d7a5b4e95984de562e2d1c106fe632ccfa33e6c2345eb5e9919cc7f63847a20",
+ "abstract_chars": 0,
+ "latency_s": 3.18,
+ "timestamp": "2026-11-30T01:56:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns electrophysiological diagnostic methods for progressive muscular atrophies, not an RCT of physical exercise training for SMA type 3.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 331,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The record concerns electrophysiological diagnostic methods for progressive muscular atrophies, not an RCT of physical exercise training for SMA type 3."
+}

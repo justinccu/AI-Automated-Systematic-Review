@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011686",
+ "pmid": "10707402",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "187085b6c6340b92d1fdee2f35eef05a7e6464691ece28fdebd25c5081798137",
+ "abstract_chars": 2439,
+ "latency_s": 4.16,
+ "timestamp": "2026-11-30T01:55:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case series does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which is required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 787,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This case series does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which is required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "12849862",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1b5ca053a552ce69665c01ec0bce77ac7a02083d1219d6f3d6ad71183b7cdad9",
+ "abstract_chars": 1080,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-13T23:01:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of trophoblastic remodeling and cytokines in preeclampsia that does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of trophoblastic remodeling and cytokines in preeclampsia that does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria."
+}

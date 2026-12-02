@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012233",
+ "pmid": "6745105",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bfd58fa08c14090c1da0244789533534b8229b0b6174a7d5121a9a7596309457",
+ "abstract_chars": 464,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:14:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract describes using sonography to differentiate cholesterol polyps from malignant polypoid lesions in 30 patients, which plausibly addresses TAUS diagnostic accuracy for gallbladder polyp differentiation, and the title/abstract do not provide enough detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 428,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The abstract describes using sonography to differentiate cholesterol polyps from malignant polypoid lesions in 30 patients, which plausibly addresses TAUS diagnostic accuracy for gallbladder polyp differentiation, and the title/abstract do not provide enough detail to rule it out."
+}

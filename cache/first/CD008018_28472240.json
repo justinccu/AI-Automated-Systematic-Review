@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008018",
+ "pmid": "28472240",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9316d739ed87d85b399d6dea28e6b450b6fbf555c5996c151492b710db77d446",
+ "abstract_chars": 1890,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:25:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial of a GnRH agonist (goserelin) given before and during chemotherapy in premenopausal women with early breast cancer, directly matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 663,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial of a GnRH agonist (goserelin) given before and during chemotherapy in premenopausal women with early breast cancer, directly matching the review's selection criteria."
+}

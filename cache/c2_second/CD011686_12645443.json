@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "12645443",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "548d7f04cbf362dbe3627c6c35b14ab2c602b660ece9fea81bbce2811a364f26",
+ "abstract_chars": 1462,
+ "latency_s": 4.27,
+ "timestamp": "2026-11-13T23:03:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates respiratory management and weaning outcomes in children with established spinal cord injuries rather than the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for detecting cervical spine injury.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 601,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates respiratory management and weaning outcomes in children with established spinal cord injuries rather than the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for detecting cervical spine injury."
+}

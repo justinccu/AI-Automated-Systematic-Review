@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "10655676",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b16cfc74857480fdfff263cc991806ba0acdec23c740cb017877e1326aae109f",
+ "abstract_chars": 1118,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:39:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled patients with acute lower respiratory tract infection (including bronchitis) rather than a prospectively and consecutively recruited cohort with community-acquired pneumonia, and does not report symptom/sign data in sufficient detail to construct 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 535,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled patients with acute lower respiratory tract infection (including bronchitis) rather than a prospectively and consecutively recruited cohort with community-acquired pneumonia, and does not report symptom/sign data in sufficient detail to construct 2x2 tables."
+}

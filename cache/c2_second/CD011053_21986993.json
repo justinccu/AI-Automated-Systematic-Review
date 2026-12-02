@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "21986993",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a180175ddd458f276e741618916ef48cdcd4bf1b0f23851624f32108615ba1c5",
+ "abstract_chars": 2044,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:59:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on placental protein analysis in preeclampsia and does not involve pregnant patients suspected of pulmonary embolism or the specified index tests (CTPA, lung scintigraphy, MRA).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 723,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on placental protein analysis in preeclampsia and does not involve pregnant patients suspected of pulmonary embolism or the specified index tests (CTPA, lung scintigraphy, MRA)."
+}

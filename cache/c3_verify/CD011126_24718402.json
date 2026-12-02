@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24718402",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c52cbcbb9e811c1dd4fe1cf7a8af53acf9d0c26fe7a09506728a664bbed75c8e",
+ "abstract_chars": 2012,
+ "latency_s": 2.49,
+ "timestamp": "2026-11-13T23:06:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the therapeutic efficacy of MRgFUS for uterine fibroids, not the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1075,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the therapeutic efficacy of MRgFUS for uterine fibroids, not the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy as required by the selection criteria."
+}

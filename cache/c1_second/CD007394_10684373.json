@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "10684373",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d30d302e4a7c3c8d9543da4629a0a3d647ebf620cc8bbe6f819fb708fdd31164",
+ "abstract_chars": 1879,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:38:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates bone marrow histology for mycobacterial and fungal infections in AIDS patients and does not assess galactomannan detection for invasive aspergillosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 652,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates bone marrow histology for mycobacterial and fungal infections in AIDS patients and does not assess galactomannan detection for invasive aspergillosis."
+}

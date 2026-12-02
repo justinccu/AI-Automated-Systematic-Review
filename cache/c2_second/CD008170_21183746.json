@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008170",
+ "pmid": "21183746",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9cc9a090c3d54c05fea240fc670ae66d2b76e9eaea013d964577ae8f159ece77",
+ "abstract_chars": 2122,
+ "latency_s": 4.56,
+ "timestamp": "2026-11-30T02:30:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an analysis of the ALLHAT randomized trial comparing lisinopril (a RAS inhibitor) versus chlorthalidone and other antihypertensive classes with stroke/morbidity outcomes, so it could plausibly meet the criteria despite the pharmacogenetic focus and unconfirmed double-blinding.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 872,
+  "completion": 83
+ },
+ "decision": "include",
+ "reason": "This is an analysis of the ALLHAT randomized trial comparing lisinopril (a RAS inhibitor) versus chlorthalidone and other antihypertensive classes with stroke/morbidity outcomes, so it could plausibly meet the criteria despite the pharmacogenetic focus and unconfirmed double-blinding."
+}

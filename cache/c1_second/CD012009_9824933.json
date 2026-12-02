@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "9824933",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "feccc8394d81b3c5e602f041736b1a24ab1b8ea4079f189df3f296153df51870",
+ "abstract_chars": 1373,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:42:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized trial of octreotide prophylaxis for fistula prevention, not a diagnostic test accuracy study evaluating amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized trial of octreotide prophylaxis for fistula prevention, not a diagnostic test accuracy study evaluating amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak."
+}

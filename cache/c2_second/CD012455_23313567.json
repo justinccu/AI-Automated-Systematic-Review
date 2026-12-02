@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012455",
+ "pmid": "23313567",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd51a6c3315b6286ad77dddf54594f2c1aafb5704101fc5b34a87e548aff480e",
+ "abstract_chars": 1657,
+ "latency_s": 3.24,
+ "timestamp": "2026-11-30T03:05:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Participants are preterm infants, not adults over the age of 16, and the study does not involve melatonin administration for sleep promotion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 766,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "Participants are preterm infants, not adults over the age of 16, and the study does not involve melatonin administration for sleep promotion."
+}

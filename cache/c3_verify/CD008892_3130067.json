@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "3130067",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e42ef92c7ab3c1265861ce89b0f0f319ba327fb74548a571e88d44936d1a6903",
+ "abstract_chars": 1165,
+ "latency_s": 19.07,
+ "timestamp": "2026-11-13T22:48:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is a laboratory-based double antibody sandwich ELISA, not a rapid diagnostic test or RDT prototype, so the record clearly fails the review's criterion that index tests be commercially available RDTs or prototypes.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The index test is a laboratory-based double antibody sandwich ELISA, not a rapid diagnostic test or RDT prototype, so the record clearly fails the review's criterion that index tests be commercially available RDTs or prototypes."
+}

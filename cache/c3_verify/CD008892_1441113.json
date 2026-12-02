@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "1441113",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "84ddfe3edf7fb2bfb9c39f710a692ac45c8703834c0d14e3dd8cb0b6266afa70",
+ "abstract_chars": 451,
+ "latency_s": 2.93,
+ "timestamp": "2026-11-13T22:45:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a latex agglutination kit for identifying Salmonella enteritidis (a non-typhoidal serovar) on laboratory isolates, not for detecting Salmonella Typhi or Paratyphi A in symptomatic patients living in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 495,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a latex agglutination kit for identifying Salmonella enteritidis (a non-typhoidal serovar) on laboratory isolates, not for detecting Salmonella Typhi or Paratyphi A in symptomatic patients living in endemic areas."
+}

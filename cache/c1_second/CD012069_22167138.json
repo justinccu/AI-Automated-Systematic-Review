@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "22167138",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d47372e96cbe994d78697b38222af9019c8c0464a57b2d4d8c7026ce355e5700",
+ "abstract_chars": 765,
+ "latency_s": 2.13,
+ "timestamp": "2026-11-30T02:48:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report/series of a child under 20 with ADHD receiving methylphenidate, reporting an adverse event (nocturnal hallucinations), which meets the non-randomised design and participant criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 540,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "This is a patient report/series of a child under 20 with ADHD receiving methylphenidate, reporting an adverse event (nocturnal hallucinations), which meets the non-randomised design and participant criteria."
+}

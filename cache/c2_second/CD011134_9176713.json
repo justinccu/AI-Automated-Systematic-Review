@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "9176713",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd61e6cd96883247ce9bac8ef7c4143ffcf80764104dc3c5c89799c762c90aca",
+ "abstract_chars": 1023,
+ "latency_s": 3.61,
+ "timestamp": "2026-11-30T02:54:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates serial serum CEA monitoring for detecting colorectal cancer recurrence in post-resection follow-up patients and reports sensitivity and specificity data, plausibly allowing extraction of 2x2 accuracy data against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 537,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This study evaluates serial serum CEA monitoring for detecting colorectal cancer recurrence in post-resection follow-up patients and reports sensitivity and specificity data, plausibly allowing extraction of 2x2 accuracy data against a reference standard."
+}

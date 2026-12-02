@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "3887793",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "99b4c77a5c17fb3c5a288e4896ed3def23937606bc1a5a044011fccccaa92632",
+ "abstract_chars": 0,
+ "latency_s": 3.6,
+ "timestamp": "2026-11-30T02:50:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on the persistence of L forms of Streptococcus in patients with recurrent erysipelas, not on the diagnostic accuracy of RADTs for GAS pharyngitis in children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 306,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on the persistence of L forms of Streptococcus in patients with recurrent erysipelas, not on the diagnostic accuracy of RADTs for GAS pharyngitis in children."
+}

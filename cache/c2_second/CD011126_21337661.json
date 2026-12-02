@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "21337661",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "80063bcf8da6f7861bb6be86d8cb4acecfecc0f71a1aae90e120504c5bd2cdb8",
+ "abstract_chars": 0,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T23:01:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes transabdominal color Doppler imaging of a uterine arteriovenous malformation, which does not involve saline infusion sonography (SIS) or the diagnosis of focal intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The record describes transabdominal color Doppler imaging of a uterine arteriovenous malformation, which does not involve saline infusion sonography (SIS) or the diagnosis of focal intracavitary lesions in women with AUB or subfertility."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009263",
+ "pmid": "17228856",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bb4ed59a5eb0cc99929b95df71c07601a85bb346a144da2eb1eeaa3bcbb767b6",
+ "abstract_chars": 1151,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:28:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns Merkel cell carcinoma in adults, not neuroblastoma in children aged 0-18, so it clearly does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 765,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The record concerns Merkel cell carcinoma in adults, not neuroblastoma in children aged 0-18, so it clearly does not meet the population criterion."
+}

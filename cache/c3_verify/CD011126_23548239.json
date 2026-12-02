@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23548239",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b7dee943d50883c1e0f373708919f3d33cc6d5190f217951783ca5792374e501",
+ "abstract_chars": 0,
+ "latency_s": 12.02,
+ "timestamp": "2026-11-13T23:06:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses uterus-sparing myomectomy for pyomyoma after cesarean section, which is a surgical treatment topic and not a diagnostic accuracy study of 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The record addresses uterus-sparing myomectomy for pyomyoma after cesarean section, which is a surgical treatment topic and not a diagnostic accuracy study of 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility."
+}

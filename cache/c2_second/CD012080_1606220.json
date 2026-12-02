@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012080",
+ "pmid": "1606220",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f996e05dd46558a9ab36adb63aaab674e519202023c7cd8c4ec3d93b7dee77ab",
+ "abstract_chars": 1610,
+ "latency_s": 4.72,
+ "timestamp": "2026-11-30T03:02:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates serology (an index test) against biopsy-based microbiologic and pathologic studies (reference standard) and reports sensitivity and specificity for H. pylori detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 693,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study evaluates serology (an index test) against biopsy-based microbiologic and pathologic studies (reference standard) and reports sensitivity and specificity for H. pylori detection."
+}

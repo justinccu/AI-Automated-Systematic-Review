@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "8416619",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7c835dbe938ba2f66ff3b734af67d487cc5c671ead0d99a2a68f5155f07a9f91",
+ "abstract_chars": 2119,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:41:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the safety of intracavitary urokinase for percutaneous abscess drainage and does not assess imaging tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the safety of intracavitary urokinase for percutaneous abscess drainage and does not assess imaging tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnancy."
+}

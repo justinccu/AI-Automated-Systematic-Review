@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "6473232",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cf5246e3adfd9094a0ce2f75c5353e66ddc33ff75e481e9bea6ec587e4ee3762",
+ "abstract_chars": 598,
+ "latency_s": 2.56,
+ "timestamp": "2026-11-13T22:48:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a surgical case series of typhoid gut perforation that does not evaluate the diagnostic accuracy of any rapid diagnostic test against the specified reference standards.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study is a surgical case series of typhoid gut perforation that does not evaluate the diagnostic accuracy of any rapid diagnostic test against the specified reference standards."
+}

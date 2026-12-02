@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009647",
+ "pmid": "17243955",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7f3bdc87d85ab282d3258b9f6223a86d449bd15add40839faee2fecaf180f578",
+ "abstract_chars": 1462,
+ "latency_s": 1.62,
+ "timestamp": "2026-11-30T02:42:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study measures skin hydration properties in patients with Sheehan's syndrome and does not assess clinical symptoms, signs, or tests against a reference standard for water-loss dehydration in people aged 65 and over.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 659,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study measures skin hydration properties in patients with Sheehan's syndrome and does not assess clinical symptoms, signs, or tests against a reference standard for water-loss dehydration in people aged 65 and over."
+}

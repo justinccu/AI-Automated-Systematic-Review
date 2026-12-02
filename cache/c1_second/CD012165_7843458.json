@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "7843458",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8f88b73c64c8cdb60529fd51d89877294a9f168a05120317b794df6bbfdd609c",
+ "abstract_chars": 0,
+ "latency_s": 0.79,
+ "timestamp": "2026-11-30T02:47:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the title/abstract do not provide enough information to rule out eligibility regarding endometrial biomarkers and surgically diagnosed endometriosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 263,
+  "completion": 40
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the title/abstract do not provide enough information to rule out eligibility regarding endometrial biomarkers and surgically diagnosed endometriosis."
+}

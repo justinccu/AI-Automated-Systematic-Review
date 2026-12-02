@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009263",
+ "pmid": "9526083",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dd4b46b43ae8ebfebdb457bbc046503035c457ceb613b5cb4803567ce192d4ed",
+ "abstract_chars": 1501,
+ "latency_s": 4.14,
+ "timestamp": "2026-11-30T02:39:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a cognitive neuroscience study of parahippocampal involvement in spatial memory using PET in healthy adults, which does not address neuroblastoma diagnosis in children or the specified imaging tests (123I-MIBG or 18F-FDG-PET for oncology).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 875,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The record is a cognitive neuroscience study of parahippocampal involvement in spatial memory using PET in healthy adults, which does not address neuroblastoma diagnosis in children or the specified imaging tests (123I-MIBG or 18F-FDG-PET for oncology)."
+}

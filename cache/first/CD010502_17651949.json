@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010502",
+ "pmid": "17651949",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1081e7448fa6e26709c8b152392ae8cde986c74a0e78c1002173d06737f6e89b",
+ "abstract_chars": 1146,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:31:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares a rapid antigen detection test for GAS pharyngitis against laboratory throat culture in children (mean age 4.8 years) in a pediatric emergency department, plausibly meeting the population, test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 553,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The study compares a rapid antigen detection test for GAS pharyngitis against laboratory throat culture in children (mean age 4.8 years) in a pediatric emergency department, plausibly meeting the population, test, and reference standard criteria."
+}

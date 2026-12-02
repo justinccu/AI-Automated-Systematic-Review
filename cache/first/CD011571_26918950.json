@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011571",
+ "pmid": "26918950",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f02d77f122300683ea097301a707c0ebfe53ba0450991571e9b14ae4caf6c9d6",
+ "abstract_chars": 1260,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:33:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This meta-analysis evaluates apremilast for psoriatic arthritis, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics) for guttate or chronic plaque psoriasis, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This meta-analysis evaluates apremilast for psoriatic arthritis, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics) for guttate or chronic plaque psoriasis, so it clearly does not meet the selection criteria."
+}

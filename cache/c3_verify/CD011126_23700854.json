@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23700854",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9ed3166774d37844da02f6cd959322765bb0e0a78784a8c0fad6e7c83107e672",
+ "abstract_chars": 1724,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-13T23:06:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report of a uterine PEComa that does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly fails the selection criteria requiring DTA studies, RCTs, or prospective cohorts assessing SIS accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1072,
+  "completion": 81
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report of a uterine PEComa that does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly fails the selection criteria requiring DTA studies, RCTs, or prospective cohorts assessing SIS accuracy."
+}

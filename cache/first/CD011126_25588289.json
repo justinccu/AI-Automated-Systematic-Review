@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "25588289",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "40484816c1bdc8212111db7589d266e6123af0a48a7cd05a4aa0af2a50432467",
+ "abstract_chars": 588,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:37:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of cervical tuberculosis mimicking cervical cancer and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 658,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of cervical tuberculosis mimicking cervical cancer and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions."
+}

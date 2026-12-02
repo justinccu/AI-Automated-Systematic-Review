@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012669",
+ "pmid": "21263325",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2969d220befee0d4ee116c7fc1c17be807eb35b32dd2a51ab0e872f9cb663730",
+ "abstract_chars": 1099,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:36:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of emergency chest ultrasound across multiple conditions, not a diagnostic cohort study providing 2x2 accuracy data in blunt trauma patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of emergency chest ultrasound across multiple conditions, not a diagnostic cohort study providing 2x2 accuracy data in blunt trauma patients."
+}

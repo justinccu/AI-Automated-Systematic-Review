@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "25906109",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4999bec6511e810cb4ace93c6dc3f61793851b8465dce8156648d809587abce1",
+ "abstract_chars": 1841,
+ "latency_s": 4.45,
+ "timestamp": "2026-11-13T23:14:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of patients with established mild Alzheimer disease dementia, not MCI, and it examines cross-sectional correlations between amyloid burden and brain volume/cognition rather than the diagnostic accuracy of florbetapir PET for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 896,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of patients with established mild Alzheimer disease dementia, not MCI, and it examines cross-sectional correlations between amyloid burden and brain volume/cognition rather than the diagnostic accuracy of florbetapir PET for predicting progression from MCI to dementia."
+}

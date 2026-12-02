@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008760",
+ "pmid": "20363433",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4429fa14d3f5610c29dc0b4d1e6f1d540a6ba275d62e4a77e70e1e6da869b2dc",
+ "abstract_chars": 1719,
+ "latency_s": 3.52,
+ "timestamp": "2026-11-30T02:34:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluated capsule endoscopy for diagnosing esophageal varices in patients with chronic liver disease (hepatosplenic schistosomiasis with portal hypertension), meeting the population and index test criteria, though the abstract does not explicitly state whether OGD was used as the reference standard in all patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 725,
+  "completion": 80
+ },
+ "decision": "include",
+ "reason": "This study evaluated capsule endoscopy for diagnosing esophageal varices in patients with chronic liver disease (hepatosplenic schistosomiasis with portal hypertension), meeting the population and index test criteria, though the abstract does not explicitly state whether OGD was used as the reference standard in all patients."
+}

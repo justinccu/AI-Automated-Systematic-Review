@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "2608643",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "914e1038e75a420253fbbc554ea4fe493c63edb6a57a1e582f8e63d9791b879c",
+ "abstract_chars": 1283,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-13T22:50:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines stress ulcer prophylaxis and ventilator-associated pneumonia in an ICU setting, not the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study examines stress ulcer prophylaxis and ventilator-associated pneumonia in an ICU setting, not the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

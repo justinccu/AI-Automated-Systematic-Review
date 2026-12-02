@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011912",
+ "pmid": "23734582",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b22214660358be038dd5387e8291f006a2e095014bc7c85d420ac64bb3d68440",
+ "abstract_chars": 1895,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:47:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates intraoperative near-infrared spectroscopy for predicting postoperative low output syndrome in infants undergoing cardiac surgery, not pulse oximetry screening for CCHD in asymptomatic newborns.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 852,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates intraoperative near-infrared spectroscopy for predicting postoperative low output syndrome in infants undergoing cardiac surgery, not pulse oximetry screening for CCHD in asymptomatic newborns."
+}

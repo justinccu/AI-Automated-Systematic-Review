@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009786",
+ "pmid": "14968412",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f40b5d9813de871cbfb5ad739544d02c2fd5e4d3e5afee6d9724b1e56c47d172",
+ "abstract_chars": 1936,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-30T02:29:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes normal ovarian surface epithelial cell cytology and does not evaluate the diagnostic accuracy of laparoscopy for determining resectability in advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 643,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes normal ovarian surface epithelial cell cytology and does not evaluate the diagnostic accuracy of laparoscopy for determining resectability in advanced ovarian cancer."
+}

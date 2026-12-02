@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "25745942",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f1f7aa0cbb78d5a7cf06fefd94e324ff8381333d6fb5e4b12d533f191e25ff5",
+ "abstract_chars": 1680,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:37:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative discussion of tetraspanins as a novel antiangiogenic target, not a randomized controlled trial evaluating pegaptanib, ranibizumab, or bevacizumab versus another agent or control in neovascular AMD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 819,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative discussion of tetraspanins as a novel antiangiogenic target, not a randomized controlled trial evaluating pegaptanib, ranibizumab, or bevacizumab versus another agent or control in neovascular AMD."
+}

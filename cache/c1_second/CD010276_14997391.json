@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010276",
+ "pmid": "14997391",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eacc182995a80b6ed07061724840cff74c36d8822a0350508354d37d183283c4",
+ "abstract_chars": 1575,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-30T02:44:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates p63 expression and isoforms as a molecular/prognostic marker in known OSCC tissue, not the diagnostic accuracy of an index test (vital staining, cytology, light-based detection, spectroscopy, or blood/saliva biomarkers) for detecting PMD or oral cancer in patients with clinically evident lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 613,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "This study investigates p63 expression and isoforms as a molecular/prognostic marker in known OSCC tissue, not the diagnostic accuracy of an index test (vital staining, cytology, light-based detection, spectroscopy, or blood/saliva biomarkers) for detecting PMD or oral cancer in patients with clinically evident lesions."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009020",
+ "pmid": "1518937",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1f87c979104bc1f386062d2aa6160b030629887cffe7ce81f7628bb387fe8ae5",
+ "abstract_chars": 493,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:27:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review/technique description with no prospective diagnostic accuracy study comparing US to arthroscopy or surgery, so it clearly does not meet the study design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 407,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review/technique description with no prospective diagnostic accuracy study comparing US to arthroscopy or surgery, so it clearly does not meet the study design criterion."
+}

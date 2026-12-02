@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011926",
+ "pmid": "16010158",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c2cbf30cc823869d1e20705982d0edb6ba0ffe82eb5dd605283229d32b0aa80c",
+ "abstract_chars": 1359,
+ "latency_s": 3.85,
+ "timestamp": "2026-11-30T01:55:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates an antigen assay for HIV-1 diagnosis in infants, not molecular assays for bacterial/fungal sepsis in neonates, failing the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates an antigen assay for HIV-1 diagnosis in infants, not molecular assays for bacterial/fungal sepsis in neonates, failing the index test and target condition criteria."
+}

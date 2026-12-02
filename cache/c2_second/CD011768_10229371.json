@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011768",
+ "pmid": "10229371",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6154fdd80d6288271c00e0f17c6cf91b9c776fb062b679b10b3867839fb81b58",
+ "abstract_chars": 2187,
+ "latency_s": 3.78,
+ "timestamp": "2026-11-30T02:56:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves anthelmintic treatment in beef heifers (animals), not educational interventions for human caregivers regarding complementary feeding practices.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 926,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study involves anthelmintic treatment in beef heifers (animals), not educational interventions for human caregivers regarding complementary feeding practices."
+}

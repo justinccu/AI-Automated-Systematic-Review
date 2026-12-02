@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23040512",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0b7b2c1608131cb95e70243835cf07eb51e20604b4a95f82a13d28b87313a52f",
+ "abstract_chars": 1026,
+ "latency_s": 6.61,
+ "timestamp": "2026-11-13T23:14:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for Mycoplasma pneumoniae respiratory infection in a general pediatric population, not molecular assays for suspected sepsis in neonates compared against microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for Mycoplasma pneumoniae respiratory infection in a general pediatric population, not molecular assays for suspected sepsis in neonates compared against microbial cultures."
+}

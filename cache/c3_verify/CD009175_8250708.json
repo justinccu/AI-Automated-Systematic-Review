@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "8250708",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e4576b9a870a70a9713c18b17919b2f9300a5202b2732fee94cb514b02f949f8",
+ "abstract_chars": 1457,
+ "latency_s": 2.07,
+ "timestamp": "2026-11-13T22:52:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves adult ICU patients with nosocomial pneumonia and does not address children with community-acquired pneumonia or diagnostic accuracy of symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 740,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study involves adult ICU patients with nosocomial pneumonia and does not address children with community-acquired pneumonia or diagnostic accuracy of symptoms/signs for M. pneumoniae."
+}

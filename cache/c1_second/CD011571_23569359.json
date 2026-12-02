@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011571",
+ "pmid": "23569359",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abc8b71743e5f164b400249538a33091fdd3f991798b2fae2bd6e797fd6a68ea",
+ "abstract_chars": 1821,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:46:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns apremilast, a phosphodiesterase 4 inhibitor, and does not evaluate antistreptococcal interventions (tonsillectomy or systemic antibiotics) in guttate or chronic plaque psoriasis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This record concerns apremilast, a phosphodiesterase 4 inhibitor, and does not evaluate antistreptococcal interventions (tonsillectomy or systemic antibiotics) in guttate or chronic plaque psoriasis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006715",
+ "pmid": "25239363",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b801e6053a9388244567d37f95561623491d0d5cf99ebdbeb453d6506aba85d1",
+ "abstract_chars": 2405,
+ "latency_s": 0.79,
+ "timestamp": "2026-11-30T02:24:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case-cohort observational study, not a randomized controlled trial, and it does not compare epidural analgesia as a postoperative pain intervention in cardiac surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 912,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a case-cohort observational study, not a randomized controlled trial, and it does not compare epidural analgesia as a postoperative pain intervention in cardiac surgery."
+}

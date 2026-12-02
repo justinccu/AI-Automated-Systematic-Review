@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010502",
+ "pmid": "1865780",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1f75d27c94508308e84e7b94c16e84ee4c54cd29b5c73d2b4b6630b6d655ad2b",
+ "abstract_chars": 1325,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-30T02:31:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a rapid streptococcal screening test against simultaneous throat cultures in ambulatory patients with pharyngitis, which could plausibly meet the criteria for RADT versus throat culture comparison, and the abstract does not specify whether children were included or excluded.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 508,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The study evaluates a rapid streptococcal screening test against simultaneous throat cultures in ambulatory patients with pharyngitis, which could plausibly meet the criteria for RADT versus throat culture comparison, and the abstract does not specify whether children were included or excluded."
+}

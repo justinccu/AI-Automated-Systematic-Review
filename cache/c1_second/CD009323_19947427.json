@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009323",
+ "pmid": "19947427",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "47f9c334546ddf187b84d0f7f3ed6b88a584cb3a55c3b6c10710756b77d8e385",
+ "abstract_chars": 0,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:41:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a laparoscopic pancreatic resection (treatment) study, not a diagnostic accuracy study of laparoscopy for assessing resectability, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 308,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a laparoscopic pancreatic resection (treatment) study, not a diagnostic accuracy study of laparoscopy for assessing resectability, so it clearly does not meet the review's selection criteria."
+}

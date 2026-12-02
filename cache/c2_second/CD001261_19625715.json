@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD001261",
+ "pmid": "19625715",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8df633a1d2905cabcfbc0d7019ec300410c045ffea6d3bd2ac1324737d53d043",
+ "abstract_chars": 1985,
+ "latency_s": 3.75,
+ "timestamp": "2026-11-30T02:24:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cluster-randomized controlled trial comparing Vi typhoid vaccine with an inactive agent (hepatitis A vaccine) in adults and children, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 690,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a cluster-randomized controlled trial comparing Vi typhoid vaccine with an inactive agent (hepatitis A vaccine) in adults and children, meeting the selection criteria."
+}

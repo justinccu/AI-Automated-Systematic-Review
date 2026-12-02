@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005253",
+ "pmid": "7027428",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "452b7a8e4303c4b5b4b8bb012bc42b0cead669d4caf64dd513adf87f4455a7b8",
+ "abstract_chars": 860,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-30T02:24:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational neonatal screening study of thyroid hormone levels in endemic goiter areas, not a randomised or quasi-randomised controlled trial of iodine supplementation in preterm infants.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 455,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is an observational neonatal screening study of thyroid hormone levels in endemic goiter areas, not a randomised or quasi-randomised controlled trial of iodine supplementation in preterm infants."
+}

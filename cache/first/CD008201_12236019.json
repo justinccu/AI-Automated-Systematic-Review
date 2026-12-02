@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008201",
+ "pmid": "12236019",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "98dc6c4493783d697e7479803b55ea50c333f3b3a5bc70b25d15f349fe04860a",
+ "abstract_chars": 1454,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-30T02:25:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of recurrent VTE risk and anticoagulation duration, not an RCT of a system-wide implementation intervention to increase thromboprophylaxis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of recurrent VTE risk and anticoagulation duration, not an RCT of a system-wide implementation intervention to increase thromboprophylaxis."
+}

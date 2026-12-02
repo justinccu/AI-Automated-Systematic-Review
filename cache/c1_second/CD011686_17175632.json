@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "17175632",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "115f95db4a996f26c3e56345c5820e36ac80a74236da24fe4d5e604356e94395",
+ "abstract_chars": 1334,
+ "latency_s": 0.8,
+ "timestamp": "2026-11-13T22:41:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of atlanto-occipital dislocation in an adult that does not evaluate the diagnostic accuracy of NEXUS or the Canadian C-spine Rule in a pediatric trauma population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 509,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of atlanto-occipital dislocation in an adult that does not evaluate the diagnostic accuracy of NEXUS or the Canadian C-spine Rule in a pediatric trauma population."
+}

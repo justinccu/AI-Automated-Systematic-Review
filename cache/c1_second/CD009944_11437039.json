@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "11437039",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f86d85ef57cc94b40eddfc11ebd143b64154c2f1e4bb9a7f2e184a52998cb07d",
+ "abstract_chars": 1828,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:43:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the clinical impact and diagnostic accuracy of EUS-FNAB for lymph node/tissue sampling rather than EUS locoregional T- and N-staging compared with pathology as required, and does not report EUS staging accuracy against the reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 702,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the clinical impact and diagnostic accuracy of EUS-FNAB for lymph node/tissue sampling rather than EUS locoregional T- and N-staging compared with pathology as required, and does not report EUS staging accuracy against the reference standard."
+}

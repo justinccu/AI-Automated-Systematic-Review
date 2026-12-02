@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009323",
+ "pmid": "8345019",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2785c84f9c61a851f29fa6d7973cf1c3b33eca9c14509e8e96951ffe16be067c",
+ "abstract_chars": 609,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:41:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series describing a surgical technique (laparoscopic choledochoduodenostomy) with no assessment of diagnostic laparoscopy accuracy against a histopathological reference standard, so it clearly does not meet the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 426,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a case series describing a surgical technique (laparoscopic choledochoduodenostomy) with no assessment of diagnostic laparoscopy accuracy against a histopathological reference standard, so it clearly does not meet the review's diagnostic accuracy criteria."
+}

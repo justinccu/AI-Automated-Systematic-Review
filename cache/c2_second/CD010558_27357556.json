@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010558",
+ "pmid": "27357556",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df1172f5af9331c9259c90087b6735131ad4fe9aa3155f63fc6b793a7d5ddf66",
+ "abstract_chars": 1223,
+ "latency_s": 2.88,
+ "timestamp": "2026-11-30T02:15:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is aerobic exercise, which is not a psychological therapy, and the record does not indicate that participants had treatment-resistant depression (no requirement of non-response to \u22654 weeks of antidepressant treatment).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 621,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The intervention is aerobic exercise, which is not a psychological therapy, and the record does not indicate that participants had treatment-resistant depression (no requirement of non-response to \u22654 weeks of antidepressant treatment)."
+}

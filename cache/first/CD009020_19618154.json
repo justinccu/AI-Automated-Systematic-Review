@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009020",
+ "pmid": "19618154",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3067a404ebf375dca476f41a2ee42aa6fd7904d1c463716246957b6d2a5ab60c",
+ "abstract_chars": 1255,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:27:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is people with proximal humeral fractures, not people with suspected rotator cuff tears for whom surgery is being considered, and it does not assess MRI/US against arthroscopy for rotator cuff tear diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study population is people with proximal humeral fractures, not people with suspected rotator cuff tears for whom surgery is being considered, and it does not assess MRI/US against arthroscopy for rotator cuff tear diagnosis."
+}

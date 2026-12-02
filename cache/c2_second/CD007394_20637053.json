@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007394",
+ "pmid": "20637053",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f837f6509bdffe7d67bbf175f40eb58435ecc52fb422f5d11ed852af2860c0b4",
+ "abstract_chars": 345,
+ "latency_s": 2.67,
+ "timestamp": "2026-11-30T02:27:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the 1,3-\u03b2-D-glucan test rather than galactomannan detection, and involves healthy volunteers rather than immunocompromised patients with suspected invasive aspergillosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 410,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the 1,3-\u03b2-D-glucan test rather than galactomannan detection, and involves healthy volunteers rather than immunocompromised patients with suspected invasive aspergillosis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010355",
+ "pmid": "23106907",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "afc64cd7072de603da30598419d10192f055a70c06ddf231eea261af0627b74d",
+ "abstract_chars": 1852,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:31:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a non-randomised retrospective/prospective descriptive study in children using a physiotherapy protocol (positive expiratory pressure mask, not NIPPV), so it does not meet the criteria of a randomised/quasi-randomised trial comparing NIPPV after pulmonary resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 569,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a non-randomised retrospective/prospective descriptive study in children using a physiotherapy protocol (positive expiratory pressure mask, not NIPPV), so it does not meet the criteria of a randomised/quasi-randomised trial comparing NIPPV after pulmonary resection."
+}

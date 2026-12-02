@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "2646629",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ec4afdf11288b3d100b92a441b80e744d0d42c4750120c7b366b4a132392dd3",
+ "abstract_chars": 0,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:40:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns breast cancer and axillary lymph node metastases, not sentinel node assessment in vulval cancer, so it clearly does not meet the population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 296,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The record concerns breast cancer and axillary lymph node metastases, not sentinel node assessment in vulval cancer, so it clearly does not meet the population and intervention criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "16109654",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "801b0d217d2f2c080270014415ff04b6ed29495b5713b575ede7e3ceca1b5313",
+ "abstract_chars": 1425,
+ "latency_s": 1.59,
+ "timestamp": "2026-11-30T02:48:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a stool antigen test (an eligible index test) in patients undergoing endoscopy, though the reference standard is a composite of UBT, serology, and histology rather than histology alone, so eligibility cannot be clearly ruled out from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study evaluates a stool antigen test (an eligible index test) in patients undergoing endoscopy, though the reference standard is a composite of UBT, serology, and histology rather than histology alone, so eligibility cannot be clearly ruled out from the title/abstract."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "25865974",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bfdff0b9616af70d0271b33df1da598b806190d568cbad92c51db0d3a2e7b80f",
+ "abstract_chars": 1811,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:35:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of two commercial rapid Salmonella-IgM tests (Typhidot-IgM and Enteroscreen-IgM) compared against blood culture in febrile patients, which plausibly meets the criteria for enteric fever RDT evaluation in an endemic area.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 701,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of two commercial rapid Salmonella-IgM tests (Typhidot-IgM and Enteroscreen-IgM) compared against blood culture in febrile patients, which plausibly meets the criteria for enteric fever RDT evaluation in an endemic area."
+}

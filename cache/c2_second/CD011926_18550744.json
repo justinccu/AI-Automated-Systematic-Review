@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "18550744",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "23cda6023caa1d9fd43751e1ae1469249c0902c3722082c47d0a39cc05e718d3",
+ "abstract_chars": 1509,
+ "latency_s": 23.39,
+ "timestamp": "2026-11-13T23:08:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (GSPBRT-PCR) in neonates with suspected sepsis using blood culture as the reference standard, directly meeting the selection criteria for index test, participants, and reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 635,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (GSPBRT-PCR) in neonates with suspected sepsis using blood culture as the reference standard, directly meeting the selection criteria for index test, participants, and reference standard."
+}

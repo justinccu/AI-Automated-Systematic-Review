@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "22009522",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7bacd14ff59e050f8b793ffba79132e05d4f55b8451738d6e268da7311cecb78",
+ "abstract_chars": 1298,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T22:59:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates prediction models for pre-eclampsia in pregnancy, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates prediction models for pre-eclampsia in pregnancy, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism."
+}

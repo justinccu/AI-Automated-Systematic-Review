@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008170",
+ "pmid": "15207952",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b964b2469239f9891b39f3b83af2fb4b6a44f9f65f92469a4f281de56b45589",
+ "abstract_chars": 1637,
+ "latency_s": 4.09,
+ "timestamp": "2026-11-30T02:30:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blind, active-controlled trial comparing a first-line RAS inhibitor (valsartan) with a first-line calcium channel blocker (amlodipine) in hypertensive patients, with over 4 years follow-up and morbidity/mortality and blood pressure outcomes, meeting all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 705,
+  "completion": 82
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blind, active-controlled trial comparing a first-line RAS inhibitor (valsartan) with a first-line calcium channel blocker (amlodipine) in hypertensive patients, with over 4 years follow-up and morbidity/mortality and blood pressure outcomes, meeting all selection criteria."
+}

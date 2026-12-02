@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008760",
+ "pmid": "23029720",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "09c7f6da674abda0825b4ab3108e62db75b522aa8b444100ba347ebc6f7ebf9e",
+ "abstract_chars": 806,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-30T02:34:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of capsule endoscopy applications that only mentions oesophageal capsule endoscopy for varices screening in passing, with no indication of diagnostic accuracy data comparing capsule endoscopy against oesophago-gastro-duodenoscopy in patients with chronic liver disease or portal vein thrombosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 80
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of capsule endoscopy applications that only mentions oesophageal capsule endoscopy for varices screening in passing, with no indication of diagnostic accuracy data comparing capsule endoscopy against oesophago-gastro-duodenoscopy in patients with chronic liver disease or portal vein thrombosis."
+}

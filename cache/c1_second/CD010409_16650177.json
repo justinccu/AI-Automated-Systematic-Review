@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "16650177",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8cc25ee9c5a3e35510605a12fe96137e2c4a93a5fc1487a4a53ab9d7fd6934b2",
+ "abstract_chars": 2502,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:40:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Kikuchi-Fujimoto disease with SLE and does not evaluate sentinel node assessment or groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 838,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Kikuchi-Fujimoto disease with SLE and does not evaluate sentinel node assessment or groin lymph node metastasis in vulval cancer."
+}

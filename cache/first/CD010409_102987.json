@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "102987",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e6054957b24b8fbb7562cdf545f452dfeb4ac913794a20de5eb3aa5fdb6acdfa",
+ "abstract_chars": 0,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:36:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a breast examination topic, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population or intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 281,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a breast examination topic, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population or intervention criteria."
+}

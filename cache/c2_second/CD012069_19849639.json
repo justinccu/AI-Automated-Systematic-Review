@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "19849639",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "06387aac579f56a8d7e0b0351712ff5442516e5bbc98c097b9b47afe38fb7243",
+ "abstract_chars": 2309,
+ "latency_s": 4.35,
+ "timestamp": "2026-11-30T03:00:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes children with ADHD treated with methylphenidate (MTS) and reports adverse events, fitting the criteria for inclusion as it involves a non-randomized phase and RCT follow-up data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 921,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study includes children with ADHD treated with methylphenidate (MTS) and reports adverse events, fitting the criteria for inclusion as it involves a non-randomized phase and RCT follow-up data."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "1523288",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f46e54a235d3ea9c2d5f63e9a8318ca9b10fd6c8f2ed14e584b4f706ec101eb6",
+ "abstract_chars": 652,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:45:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not an RCT of an antidepressant for insomnia; it is a pilot study of ritanserin (a 5-HT2 antagonist) on slow wave sleep in patients with generalised anxiety disorder, so it does not meet the criteria of adults with a primary diagnosis of insomnia receiving antidepressant monotherapy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 388,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This is not an RCT of an antidepressant for insomnia; it is a pilot study of ritanserin (a 5-HT2 antagonist) on slow wave sleep in patients with generalised anxiety disorder, so it does not meet the criteria of adults with a primary diagnosis of insomnia receiving antidepressant monotherapy."
+}

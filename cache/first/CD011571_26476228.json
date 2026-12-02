@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011571",
+ "pmid": "26476228",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fbaab65cc0f68f9b9b7bc548ab4a72bbfe97f924308acedbe6d914f3407294c7",
+ "abstract_chars": 724,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-30T02:33:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns treatment of psoriatic arthritis with DMARDs/biologics, not antistreptococcal interventions (tonsillectomy or systemic antibiotics) for guttate or chronic plaque psoriasis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 381,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This record concerns treatment of psoriatic arthritis with DMARDs/biologics, not antistreptococcal interventions (tonsillectomy or systemic antibiotics) for guttate or chronic plaque psoriasis."
+}

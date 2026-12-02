@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD006468",
+ "pmid": "14526768",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a0d6bcfb1a13c42873b6b9ae041b3e15982c54d133057714d93d87e4997aabc9",
+ "abstract_chars": 0,
+ "latency_s": 3.95,
+ "timestamp": "2026-11-30T02:26:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a comparison of dalteparin (LMWH) with an oral anticoagulant (likely VKA) for thromboprophylaxis in cancer patients, which plausibly meets the criteria, and the absence of an abstract means CVC status cannot be ruled out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 302,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "The title indicates a comparison of dalteparin (LMWH) with an oral anticoagulant (likely VKA) for thromboprophylaxis in cancer patients, which plausibly meets the criteria, and the absence of an abstract means CVC status cannot be ruled out."
+}

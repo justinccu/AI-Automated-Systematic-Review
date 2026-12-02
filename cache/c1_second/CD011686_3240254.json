@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "3240254",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6623e7a09ece0418ed3ec797a6b4f83c8598ba3c8575ebf454354a74027d9e10",
+ "abstract_chars": 0,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:41:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cervicomedullary compression in children with achondroplasia, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 270,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cervicomedullary compression in children with achondroplasia, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "6429780",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b16670bfe2356add7f6f6d07e9dbb6dabfcef86793de52f0c5b97afe5702b0fc",
+ "abstract_chars": 552,
+ "latency_s": 3.64,
+ "timestamp": "2026-11-13T23:00:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns CT diagnosis of puerperal ovarian vein thrombophlebitis, not pulmonary embolism, so it does not meet the review's criteria for imaging to exclude pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 411,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record concerns CT diagnosis of puerperal ovarian vein thrombophlebitis, not pulmonary embolism, so it does not meet the review's criteria for imaging to exclude pulmonary embolism in pregnancy."
+}

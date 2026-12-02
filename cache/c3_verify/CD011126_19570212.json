@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "19570212",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1a51c78a62daa3635d2d521ef3de149446897dcd41830c1c7c17c3b11f9b455d",
+ "abstract_chars": 1715,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T23:05:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates brachytherapy planning for cervical cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions with hysteroscopy as the reference standard, so it clearly fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1124,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates brachytherapy planning for cervical cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions with hysteroscopy as the reference standard, so it clearly fails the index test and population criteria."
+}

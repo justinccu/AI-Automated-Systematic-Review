@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009069",
+ "pmid": "18019286",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "371692b25d4a3d9325b3c45b54d7e30c8f397ff3e68082e6a9d5a26aba8a71eb",
+ "abstract_chars": 1203,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:27:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a qualitative focus-group study of women's beliefs and barriers, not a randomised controlled trial comparing HPV vaccine with placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 452,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a qualitative focus-group study of women's beliefs and barriers, not a randomised controlled trial comparing HPV vaccine with placebo."
+}

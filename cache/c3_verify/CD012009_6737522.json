@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "6737522",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "596c5c40ad12e6d34076def02a4d9df4b27e972ef80c30b6a954f20cac11ae58",
+ "abstract_chars": 1659,
+ "latency_s": 2.6,
+ "timestamp": "2026-11-13T23:17:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The population is duodenal trauma patients, not people who have undergone pancreatic resection, and the study does not evaluate the diagnostic accuracy of amylase in drain fluid at 48 hours or more for pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 718,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The population is duodenal trauma patients, not people who have undergone pancreatic resection, and the study does not evaluate the diagnostic accuracy of amylase in drain fluid at 48 hours or more for pancreatic leak."
+}

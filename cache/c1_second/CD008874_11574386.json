@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "11574386",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3458ca9eebf7d8c7112275943c2eb2db746c9ab9b50eed79c57bf2e69ce28898",
+ "abstract_chars": 394,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:40:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective diagnostic accuracy study evaluates the Mallampati classification (including class zero) as an index test against laryngoscopy grade as the reference standard in adult surgical patients, which plausibly meets the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 487,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This prospective diagnostic accuracy study evaluates the Mallampati classification (including class zero) as an index test against laryngoscopy grade as the reference standard in adult surgical patients, which plausibly meets the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "17634125",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c2025c7de8d6b75ff78ce6b7c43f52e256d1edbf4ff93581f2b6d5fd24c5e2a6",
+ "abstract_chars": 2526,
+ "latency_s": 3.27,
+ "timestamp": "2026-11-30T02:53:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates FDG-PET and intraoperative gamma probe detection, not blood CEA levels, as the index test for colorectal cancer recurrence.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 886,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates FDG-PET and intraoperative gamma probe detection, not blood CEA levels, as the index test for colorectal cancer recurrence."
+}

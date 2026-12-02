@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "25713403",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "97eea404fde730d3128fb16a64d2e7197862726c917ae34d877595a4427ca105",
+ "abstract_chars": 187,
+ "latency_s": 6.1,
+ "timestamp": "2026-11-13T23:14:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a scientific commentary on another article, not a primary study with a prospective MCI cohort evaluating 18F-florbetapir PET diagnostic accuracy against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 427,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a scientific commentary on another article, not a primary study with a prospective MCI cohort evaluating 18F-florbetapir PET diagnostic accuracy against a reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "2600428",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef015aef6845f2d5535b18bccec99075a1377a9648e337442a9f6c8409300aa8",
+ "abstract_chars": 1347,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:39:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns Brucella melitensis IgG antibody detection and only mentions Salmonella typhi antibodies incidentally, not a diagnostic accuracy study of enteric fever RDTs in febrile patients in endemic areas.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 571,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study concerns Brucella melitensis IgG antibody detection and only mentions Salmonella typhi antibodies incidentally, not a diagnostic accuracy study of enteric fever RDTs in febrile patients in endemic areas."
+}

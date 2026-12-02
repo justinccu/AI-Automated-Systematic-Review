@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "23287876",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "442822381f3d5525c4e820268c4eb795991c4df36fefeb34f6319bb3568ca564",
+ "abstract_chars": 1682,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:49:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a transesophageal echocardiography probe for hemodynamic monitoring, not the diagnostic accuracy of ultrasound for gastric tube placement confirmation against X-ray.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 631,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a transesophageal echocardiography probe for hemodynamic monitoring, not the diagnostic accuracy of ultrasound for gastric tube placement confirmation against X-ray."
+}

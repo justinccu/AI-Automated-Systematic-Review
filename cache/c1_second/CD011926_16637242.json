@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "16637242",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3452d86f50d2c4ee64045c736de7a8eaceefc3b1153ecfba08272e7860d4637",
+ "abstract_chars": 779,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:41:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns rotavirus surveillance in children with gastroenteritis, not molecular assays for diagnosis of bacterial/fungal sepsis in neonates, so it clearly fails the participants and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 404,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record concerns rotavirus surveillance in children with gastroenteritis, not molecular assays for diagnosis of bacterial/fungal sepsis in neonates, so it clearly fails the participants and target condition criteria."
+}

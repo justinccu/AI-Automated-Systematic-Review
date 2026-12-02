@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "20552212",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "507f69c4beeb55663a664c3f5ba6d330c9cbd3a9ae4252da743c75e847c6879b",
+ "abstract_chars": 2699,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:42:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MRI staging for endometrial cancer, not for the diagnosis of endometriosis, so it does not address the review's target condition or diagnostic question.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 844,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MRI staging for endometrial cancer, not for the diagnosis of endometriosis, so it does not address the review's target condition or diagnostic question."
+}

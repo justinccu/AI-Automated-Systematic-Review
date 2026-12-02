@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008122",
+ "pmid": "3516466",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb78d96a024315b49d99c653d6deb31931290728e27a028676223658b2f88e35",
+ "abstract_chars": 1517,
+ "latency_s": 4.71,
+ "timestamp": "2026-11-30T02:15:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes antibody isotype responses to P. falciparum using ELISA and immunofluorescence assays and does not evaluate the diagnostic accuracy of rapid diagnostic tests against microscopy or PCR in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes antibody isotype responses to P. falciparum using ELISA and immunofluorescence assays and does not evaluate the diagnostic accuracy of rapid diagnostic tests against microscopy or PCR in symptomatic patients."
+}

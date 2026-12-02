@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "7549736",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "524cdf775b06f4ad87d950bd04090fca817c1ddc043e93db7eb3be4592a7baa5",
+ "abstract_chars": 1326,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:49:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ultrasound for detecting small bowel Crohn disease, not for confirming gastric tube placement, so it clearly does not meet the review's population/index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ultrasound for detecting small bowel Crohn disease, not for confirming gastric tube placement, so it clearly does not meet the review's population/index test criteria."
+}

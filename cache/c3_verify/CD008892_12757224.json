@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "12757224",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8e3e30879fad55547dedcb955263f057bb5ffb2ebbc39e6374466a2ccb508c4f",
+ "abstract_chars": 1507,
+ "latency_s": 5.14,
+ "timestamp": "2026-11-13T22:45:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a blood culture etiology and antibiotic sensitivity survey that does not evaluate any rapid diagnostic test for enteric fever, so it fails the criterion requiring diagnostic accuracy studies of enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study is a blood culture etiology and antibiotic sensitivity survey that does not evaluate any rapid diagnostic test for enteric fever, so it fails the criterion requiring diagnostic accuracy studies of enteric fever RDTs."
+}

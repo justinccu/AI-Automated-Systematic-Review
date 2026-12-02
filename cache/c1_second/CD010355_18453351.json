@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010355",
+ "pmid": "18453351",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2778666837574252bdd8fd4fd3bcab5545040fb561b7a01738d18dab9c46adfc",
+ "abstract_chars": 1387,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:44:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of anesthetic considerations for lung volume reduction surgery, not a randomised or quasi-randomised trial of NIPPV after pulmonary resection for lung cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 441,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of anesthetic considerations for lung volume reduction surgery, not a randomised or quasi-randomised trial of NIPPV after pulmonary resection for lung cancer."
+}

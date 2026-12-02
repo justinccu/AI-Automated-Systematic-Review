@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "11315826",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ba7254769292bd9d84aa457f7f71fdeb8948bb9f275662004c93749b7f21157a",
+ "abstract_chars": 1658,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:38:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record reports baseline characteristics of a cohort rather than randomized active-controlled outcome comparisons of first-line RAS inhibitors versus other antihypertensive classes, so it does not meet the RCT design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 641,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This record reports baseline characteristics of a cohort rather than randomized active-controlled outcome comparisons of first-line RAS inhibitors versus other antihypertensive classes, so it does not meet the RCT design criterion."
+}

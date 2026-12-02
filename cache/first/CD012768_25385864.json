@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012768",
+ "pmid": "25385864",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f1cb4f6ab7332cf59a0145da579a4fcec66c3d90e949ea0d18721b8fa070ac01",
+ "abstract_chars": 1323,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:36:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective cohort of HIV-infected adults with suspected meningitis evaluated Xpert MTB/RIF on CSF, which could plausibly report diagnostic accuracy for TB meningitis against a reference standard, so it cannot be ruled out from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 599,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "This prospective cohort of HIV-infected adults with suspected meningitis evaluated Xpert MTB/RIF on CSF, which could plausibly report diagnostic accuracy for TB meningitis against a reference standard, so it cannot be ruled out from the title/abstract."
+}

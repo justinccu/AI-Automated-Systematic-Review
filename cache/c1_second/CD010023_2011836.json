@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010023",
+ "pmid": "2011836",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9cbde18eb9ef938c3fb94b0b2603cfbd5e44e34311631ec3dc9096e4b64123ed",
+ "abstract_chars": 1466,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:43:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns imaging diagnosis of osteoarthrosis, not the accuracy of CT, MRI, or bone scintigraphy for clinically suspected scaphoid fractures in patients with negative plain radiographs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This record concerns imaging diagnosis of osteoarthrosis, not the accuracy of CT, MRI, or bone scintigraphy for clinically suspected scaphoid fractures in patients with negative plain radiographs."
+}

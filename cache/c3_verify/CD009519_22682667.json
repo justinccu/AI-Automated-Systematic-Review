@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009519",
+ "pmid": "22682667",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "181e964d03a3a22e06374e6635129517ad65ebcba9f497e0b6f6e4546a24f6c0",
+ "abstract_chars": 1653,
+ "latency_s": 3.19,
+ "timestamp": "2026-11-30T03:10:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses the prognostic value of primary tumor SUVmax for survival rather than the diagnostic accuracy of integrated PET-CT for detecting mediastinal N2 nodal disease against a pathology reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 713,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study assesses the prognostic value of primary tumor SUVmax for survival rather than the diagnostic accuracy of integrated PET-CT for detecting mediastinal N2 nodal disease against a pathology reference standard."
+}

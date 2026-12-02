@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "20930282",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "036adc191f88f5ddeaa8d79f259e685cb73713b42cb4c63867944b156e2fd229",
+ "abstract_chars": 1657,
+ "latency_s": 1.5,
+ "timestamp": "2026-11-30T02:40:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively followed an MCI cohort with baseline CSF A\u03b21-42 levels and assessed conversion to AD dementia, potentially providing data to construct 2x2 tables for the review's target accuracy question.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 768,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study prospectively followed an MCI cohort with baseline CSF A\u03b21-42 levels and assessed conversion to AD dementia, potentially providing data to construct 2x2 tables for the review's target accuracy question."
+}

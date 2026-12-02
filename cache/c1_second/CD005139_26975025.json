@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "26975025",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d31b3e9005947c1820ad9642cd006d81ddd79771cfd516c368a806f9c5fe36f5",
+ "abstract_chars": 1829,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:37:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro study of cultured primary retinal pigment epithelial cells, not a randomized controlled trial in patients with neovascular AMD followed for at least one year.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 931,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro study of cultured primary retinal pigment epithelial cells, not a randomized controlled trial in patients with neovascular AMD followed for at least one year."
+}

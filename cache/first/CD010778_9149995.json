@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010778",
+ "pmid": "9149995",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4da4c0fae3cbfdf1ec77127a6e332c09e4258c8b59bae0209d281a077581dab6",
+ "abstract_chars": 516,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:32:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns enchondromas of the hand, not central low-grade chondrosarcoma of the long bones, so it clearly does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 388,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study concerns enchondromas of the hand, not central low-grade chondrosarcoma of the long bones, so it clearly does not meet the population criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "14515864",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3206f4e8ad86d8bdc8cd13a06bbf041d361cb6a356191f00a376e273f021afff",
+ "abstract_chars": 0,
+ "latency_s": 2.12,
+ "timestamp": "2026-11-13T22:57:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available, the title alone (sentinel lymph node identification and ultrastaging in vulvar cancer) cannot rule out that this is a diagnostic accuracy study of sentinel node assessment meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 408,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "With no abstract available, the title alone (sentinel lymph node identification and ultrastaging in vulvar cancer) cannot rule out that this is a diagnostic accuracy study of sentinel node assessment meeting the selection criteria."
+}

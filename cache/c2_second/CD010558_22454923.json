@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010558",
+ "pmid": "22454923",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb48167dca9b7f917e2281531084f3fbae634e0bab9bf18945d841e6c0b4b45f",
+ "abstract_chars": 1614,
+ "latency_s": 2.86,
+ "timestamp": "2026-11-30T02:15:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates pharmacological properties of antidepressants (viloxazine vs imipramine/placebo) rather than psychological therapies, and does not involve treatment-resistant depression.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 746,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates pharmacological properties of antidepressants (viloxazine vs imipramine/placebo) rather than psychological therapies, and does not involve treatment-resistant depression."
+}

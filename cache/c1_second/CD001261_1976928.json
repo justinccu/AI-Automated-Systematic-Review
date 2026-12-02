@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD001261",
+ "pmid": "1976928",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d0219a5c94e32508444b454b43e917d6cc87d0e75fc36e458dd214d0d464e77",
+ "abstract_chars": 852,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-30T02:37:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blind, controlled field trial comparing two typhoid vaccine formulations (Ty21a liquid vs enteric-coated capsules) versus placebo, meeting the RCT and typhoid vaccine comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 408,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blind, controlled field trial comparing two typhoid vaccine formulations (Ty21a liquid vs enteric-coated capsules) versus placebo, meeting the RCT and typhoid vaccine comparison criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "19901486",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cd0f0736c2464e7846e8fe123591e4d5dccce35ae49f529748677c21fbd259b9",
+ "abstract_chars": 1152,
+ "latency_s": 7.42,
+ "timestamp": "2026-11-13T22:46:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of false-positive Widal reactions in melioidosis patients, not a diagnostic accuracy study of enteric fever RDTs in symptomatic patients with an appropriate reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 611,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of false-positive Widal reactions in melioidosis patients, not a diagnostic accuracy study of enteric fever RDTs in symptomatic patients with an appropriate reference standard."
+}

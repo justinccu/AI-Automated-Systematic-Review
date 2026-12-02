@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "12020189",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6b1c93804e5837cfa27fffc1cee926e6c1156cba25e87024fa557df8b1d2c5e2",
+ "abstract_chars": 1816,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-13T22:36:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a consecutive series of 120 pregnant women with suspected PE who underwent lung scintigraphy (VQ scanning) with clinical follow-up, matching the index test and reference test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This is a consecutive series of 120 pregnant women with suspected PE who underwent lung scintigraphy (VQ scanning) with clinical follow-up, matching the index test and reference test criteria."
+}

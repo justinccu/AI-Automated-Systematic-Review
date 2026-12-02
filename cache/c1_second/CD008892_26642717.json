@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "26642717",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "582d80542d1f19b29e31081610ee2c7287756d52c2808a872e567b1c7f964288",
+ "abstract_chars": 1510,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:39:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a multiplex PCR assay, not a rapid diagnostic test (RDT) or prototype RDT, so it does not meet the review's requirement for enteric fever RDTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 610,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a multiplex PCR assay, not a rapid diagnostic test (RDT) or prototype RDT, so it does not meet the review's requirement for enteric fever RDTs."
+}

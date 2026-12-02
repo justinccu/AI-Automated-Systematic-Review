@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012223",
+ "pmid": "19603623",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1e4e159898e10e8918828ef72ea4cc7089c0fca69ee729f1d0b507eeef49d345",
+ "abstract_chars": 1717,
+ "latency_s": 3.52,
+ "timestamp": "2026-11-30T03:04:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a prospective follow-up study of photorefractive keratectomy for myopia, not a randomized trial of cyclodestructive procedures for refractory glaucoma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 803,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record describes a prospective follow-up study of photorefractive keratectomy for myopia, not a randomized trial of cyclodestructive procedures for refractory glaucoma."
+}

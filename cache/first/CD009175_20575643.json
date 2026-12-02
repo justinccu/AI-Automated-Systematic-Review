@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "20575643",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "49690568c7979855660a4fd478ac530c5f82e97cf8879674d629e8d96c7a134f",
+ "abstract_chars": 542,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:36:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of phlebovirus meningoencephalitis with Pseudomonas aeruginosa pneumonia, not a study of Mycoplasma pneumoniae diagnosis with prospectively recruited children and 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 420,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of phlebovirus meningoencephalitis with Pseudomonas aeruginosa pneumonia, not a study of Mycoplasma pneumoniae diagnosis with prospectively recruited children and 2x2 data."
+}

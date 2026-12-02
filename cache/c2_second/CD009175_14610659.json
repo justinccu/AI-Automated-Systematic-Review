@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "14610659",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "64551f4e824f61b38dff65e57e588e89717ac6f11c4a821e23b0e2ff4e5b7050",
+ "abstract_chars": 838,
+ "latency_s": 7.85,
+ "timestamp": "2026-11-13T22:48:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The abstract describes an aetiology/prevalence study and does not report diagnostic accuracy data on clinical symptoms and signs sufficient to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 551,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The abstract describes an aetiology/prevalence study and does not report diagnostic accuracy data on clinical symptoms and signs sufficient to construct 2x2 tables."
+}

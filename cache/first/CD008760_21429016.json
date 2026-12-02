@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008760",
+ "pmid": "21429016",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd5ef61358e918ec84c067e18180c77c5674f3ce8e111e8c5a96cd6bcc74fb48",
+ "abstract_chars": 1750,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:26:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates small intestinal mucosal abnormalities by capsule endoscopy in HCC patients, not the diagnostic accuracy of capsule endoscopy for oesophageal varices against oesophago-gastroduodenoscopy as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates small intestinal mucosal abnormalities by capsule endoscopy in HCC patients, not the diagnostic accuracy of capsule endoscopy for oesophageal varices against oesophago-gastroduodenoscopy as reference standard."
+}

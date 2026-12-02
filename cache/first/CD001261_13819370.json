@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "13819370",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c57b4d6fd43c135308c4db0871448accb0eff14c47c2a2462ab78a3dc0c69f95",
+ "abstract_chars": 1584,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-30T02:23:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory potency study in animals, not a randomized or quasi-randomized controlled trial of typhoid vaccines in humans.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 545,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory potency study in animals, not a randomized or quasi-randomized controlled trial of typhoid vaccines in humans."
+}

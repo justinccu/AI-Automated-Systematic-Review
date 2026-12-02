@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "21744761",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1aa6bdffc2ed84606661543a082fe282d6485a1ef912f0ea5fc74a5f8219840c",
+ "abstract_chars": 1785,
+ "latency_s": 4.15,
+ "timestamp": "2026-11-30T02:41:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized double-blind trial in adults undergoing major upper abdominal surgery comparing perioperative IV lidocaine infusion (bolus plus infusion started 30 minutes before skin incision and continued until 1 hour after surgery) versus saline placebo, which meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "This is a randomized double-blind trial in adults undergoing major upper abdominal surgery comparing perioperative IV lidocaine infusion (bolus plus infusion started 30 minutes before skin incision and continued until 1 hour after surgery) versus saline placebo, which meets the selection criteria."
+}

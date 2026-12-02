@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "21504240",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d38eab668c0789a60937ec553d353b3ab7c0cc6334b50d7fcca322bacfdcfd5",
+ "abstract_chars": 3102,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-30T02:50:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness analysis of budesonide/formoterol (an ICS/LABA) added to tiotropium versus placebo, not a randomised comparison of a once-daily LABA/LAMA fixed-dose combination versus placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1021,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness analysis of budesonide/formoterol (an ICS/LABA) added to tiotropium versus placebo, not a randomised comparison of a once-daily LABA/LAMA fixed-dose combination versus placebo."
+}

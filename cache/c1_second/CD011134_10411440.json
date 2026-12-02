@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011134",
+ "pmid": "10411440",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "343e2366c1b57596b25ceef0abc0f6fc8a0b85f3b9af9a007f8adaf32a8c9516",
+ "abstract_chars": 2708,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:46:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This retrospective cohort of post-resection colorectal cancer patients reports postoperative CEA sensitivity (77%) and specificity (98%) for recurrence, so it plausibly provides 2x2 accuracy data comparing CEA to a reference standard and cannot be excluded at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 783,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This retrospective cohort of post-resection colorectal cancer patients reports postoperative CEA sensitivity (77%) and specificity (98%) for recurrence, so it plausibly provides 2x2 accuracy data comparing CEA to a reference standard and cannot be excluded at title/abstract stage."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "25580592",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c1a4cffa03499c0f6575d4298c14f4c9e848fbd4d27d2596e82f128d3545969f",
+ "abstract_chars": 2531,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:42:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional biomarker characterization study in autosomal dominant AD mutation carriers, not a diagnostic test accuracy study of 18F-florbetapir for progression from MCI to dementia with a dementia reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 952,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional biomarker characterization study in autosomal dominant AD mutation carriers, not a diagnostic test accuracy study of 18F-florbetapir for progression from MCI to dementia with a dementia reference standard."
+}

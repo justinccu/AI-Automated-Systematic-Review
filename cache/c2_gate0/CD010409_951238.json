@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD010409",
+ "pmid": "951238",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "032ce8ee0a8245c5844352734a0b78915bb0befb420aa376ee1722a67e15a443",
+ "abstract_chars": 0,
+ "latency_s": 3.18,
+ "timestamp": "2026-11-30T01:55:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns Hodgkin's disease morphology and clinical course, not sentinel lymph node assessment in vulval cancer, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 317,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record concerns Hodgkin's disease morphology and clinical course, not sentinel lymph node assessment in vulval cancer, so it clearly does not meet the review's selection criteria."
+}

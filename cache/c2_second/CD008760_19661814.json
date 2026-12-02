@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008760",
+ "pmid": "19661814",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c675a5a6db0edba5346ee4c2b7694e5db61cdec740a652c13887cee05a73a7a8",
+ "abstract_chars": 1728,
+ "latency_s": 4.14,
+ "timestamp": "2026-11-30T02:34:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness decision analysis using Markov models with data derived from the literature, not a primary diagnostic accuracy study comparing capsule endoscopy against oesophago-gastro-duodenoscopy as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 681,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness decision analysis using Markov models with data derived from the literature, not a primary diagnostic accuracy study comparing capsule endoscopy against oesophago-gastro-duodenoscopy as the reference standard."
+}

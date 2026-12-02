@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "18226138",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "43cb0e2e54bb91a597b511b7d8289dfa147b0ee730e5555a1cb3885a6b984fe2",
+ "abstract_chars": 1004,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:37:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on intrapartum inferior vena cava filter placement for prevention of pulmonary embolism, not a consecutive series evaluating the diagnostic accuracy of CTPA, lung scintigraphy, or MRA against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 454,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on intrapartum inferior vena cava filter placement for prevention of pulmonary embolism, not a consecutive series evaluating the diagnostic accuracy of CTPA, lung scintigraphy, or MRA against a reference standard."
+}

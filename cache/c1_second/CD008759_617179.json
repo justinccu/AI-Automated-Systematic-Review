@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "617179",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9a733e5fc72bb38fae8eb92bdd03d89ab22c5aae617335bc424cad9d6c0b11b8",
+ "abstract_chars": 660,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:40:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates splenic volume and function after Warren's distal spleno-renal shunt, not the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio for diagnosing oesophageal varices against endoscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates splenic volume and function after Warren's distal spleno-renal shunt, not the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio for diagnosing oesophageal varices against endoscopy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "21846694",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bd6101e8274709df189a772ba2b5e3bf2363c1dea27ab4c0bca239c5cdfbedde",
+ "abstract_chars": 1150,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:37:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of aorto-arteritis/Takayasu's arteritis in a non-pregnant patient, not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 457,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of aorto-arteritis/Takayasu's arteritis in a non-pregnant patient, not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

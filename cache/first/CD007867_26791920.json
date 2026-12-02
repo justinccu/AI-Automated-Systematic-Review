@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007867",
+ "pmid": "26791920",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fb79ef5a3d3379caa3ba7f7b0a2c587f1686f81de2f3a5d60f252b5c4d8e04c5",
+ "abstract_chars": 3547,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:25:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational study in children (pediatric PICU), not a randomized/quasi-randomized trial of hypocaloric versus standard nutrition support in critically-ill adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1040,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an observational study in children (pediatric PICU), not a randomized/quasi-randomized trial of hypocaloric versus standard nutrition support in critically-ill adults."
+}

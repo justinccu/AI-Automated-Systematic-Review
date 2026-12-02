@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "20009681",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "91f3bbe3a7169cc299976b6ef14120679a6fa410515c5da6590d1ca8647075fc",
+ "abstract_chars": 2436,
+ "latency_s": 0.78,
+ "timestamp": "2026-11-13T22:37:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled blunt trauma patients older than 13 years, not a pediatric population, and evaluated clinical examination rather than the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 764,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled blunt trauma patients older than 13 years, not a pediatric population, and evaluated clinical examination rather than the NEXUS criteria or Canadian C-spine Rule."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011768",
+ "pmid": "25121816",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b2c339b053612212e90ce915abc5dcd9fea37829176f9faf00923fb51335c80",
+ "abstract_chars": 1389,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:47:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about radon testing participation, not educational interventions for complementary feeding practices of caregivers of infants aged 4-24 months, so it clearly does not meet the review's population or intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 676,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study is about radon testing participation, not educational interventions for complementary feeding practices of caregivers of infants aged 4-24 months, so it clearly does not meet the review's population or intervention criteria."
+}

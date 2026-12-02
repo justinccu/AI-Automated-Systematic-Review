@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010778",
+ "pmid": "11154009",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d7ebbe2743331ed20408e7d9ab0ed273522cabcb53f477dcfffdb607f38b637c",
+ "abstract_chars": 748,
+ "latency_s": 4.15,
+ "timestamp": "2026-11-30T02:52:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates Ollier's disease (enchondromatosis) treated with the Ilizarov external fixator, not central low-grade chondrosarcoma of the long bones treated by intralesional curettage versus wide resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 470,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates Ollier's disease (enchondromatosis) treated with the Ilizarov external fixator, not central low-grade chondrosarcoma of the long bones treated by intralesional curettage versus wide resection."
+}

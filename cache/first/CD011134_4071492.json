@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011134",
+ "pmid": "4071492",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3341d39b76ea94eeefb7ee396fa3e2d0adffa4dc87ccf04fc6e749eb11f10e06",
+ "abstract_chars": 0,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:32:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the record cannot be ruled out and may meet the criteria for a post-resection colorectal cancer follow-up study comparing serum CEA to a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 281,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the record cannot be ruled out and may meet the criteria for a post-resection colorectal cancer follow-up study comparing serum CEA to a reference standard."
+}

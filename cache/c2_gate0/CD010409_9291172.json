@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD010409",
+ "pmid": "9291172",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "90c04894144913419b32fbf1bf865e7f8f7accf42159b78e5642c03192b73627",
+ "abstract_chars": 1331,
+ "latency_s": 3.23,
+ "timestamp": "2026-11-30T01:55:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about IVIg treatment in an animal model of multiple sclerosis (EAE) and has no relation to sentinel lymph node assessment or vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study is about IVIg treatment in an animal model of multiple sclerosis (EAE) and has no relation to sentinel lymph node assessment or vulval cancer."
+}

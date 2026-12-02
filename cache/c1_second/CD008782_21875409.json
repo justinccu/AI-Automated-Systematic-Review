@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "21875409",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e937c52d00b5389c3f38d162fce518d817f6097f5624a34529c447ba51408d8a",
+ "abstract_chars": 1125,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:40:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study measures platelet EGF, MMP-2, and APP ratio, not plasma or CSF amyloid beta levels, so it does not meet the biomarker criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 556,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The study measures platelet EGF, MMP-2, and APP ratio, not plasma or CSF amyloid beta levels, so it does not meet the biomarker criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010502",
+ "pmid": "19116348",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "32570c1481398664a921b1a10f5f85b369ec2b0f17c036111db93d99796f1dda",
+ "abstract_chars": 844,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:31:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular epidemiology study of GAS isolates from glomerulonephritis outbreaks and does not evaluate RADT against throat culture in children with pharyngitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 461,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular epidemiology study of GAS isolates from glomerulonephritis outbreaks and does not evaluate RADT against throat culture in children with pharyngitis."
+}

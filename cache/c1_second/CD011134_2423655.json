@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011134",
+ "pmid": "2423655",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "100b866a18bac1391afe1e013832e909d923bf819fc761413c9253ea82ea2eb6",
+ "abstract_chars": 1205,
+ "latency_s": 1.5,
+ "timestamp": "2026-11-30T02:46:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This cohort study of post-resection colorectal cancer follow-up reports serial CEA trends predicting recurrence, and although 2x2 data are not shown in the abstract, the title/abstract do not allow ruling out extractable accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 555,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "This cohort study of post-resection colorectal cancer follow-up reports serial CEA trends predicting recurrence, and although 2x2 data are not shown in the abstract, the title/abstract do not allow ruling out extractable accuracy data."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "10707398",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1cd26bc9b213b648eef13d5b527fc67a1b76553d3f8b96a3ffbd383289432efc",
+ "abstract_chars": 2073,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-13T23:07:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates a functional electrical stimulation gait intervention in (thoracic) spinal cord-injured patients and does not assess the diagnostic accuracy of NEXUS or the Canadian C-spine Rule in children after blunt trauma, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 775,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates a functional electrical stimulation gait intervention in (thoracic) spinal cord-injured patients and does not assess the diagnostic accuracy of NEXUS or the Canadian C-spine Rule in children after blunt trauma, so it clearly fails the selection criteria."
+}

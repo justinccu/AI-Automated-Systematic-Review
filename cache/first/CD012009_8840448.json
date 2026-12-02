@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "8840448",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2cf00bfbeec0e58bed2b5104ca6d3bacaf2f4ad31545da0843d920bd4b968d19",
+ "abstract_chars": 1891,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:38:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates sequential endoscopic-laparoscopic treatment of cholecystocholedocholithiasis and does not assess amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 693,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates sequential endoscopic-laparoscopic treatment of cholecystocholedocholithiasis and does not assess amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

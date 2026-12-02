@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011134",
+ "pmid": "17203190",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "99522233b143481120b2e9d62bb70be71e9f9d622b1db2640fe67b4d859d834a",
+ "abstract_chars": 1565,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:46:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prognostic study of preoperative CEA and survival/recurrence-free survival after rectal cancer resection, not a diagnostic test accuracy study comparing CEA to a reference standard for detecting recurrence, and no 2x2 accuracy data are reported.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 629,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a prognostic study of preoperative CEA and survival/recurrence-free survival after rectal cancer resection, not a diagnostic test accuracy study comparing CEA to a reference standard for detecting recurrence, and no 2x2 accuracy data are reported."
+}

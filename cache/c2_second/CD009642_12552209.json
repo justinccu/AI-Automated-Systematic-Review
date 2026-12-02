@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "12552209",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "037e537f2637723432d89440d3826285632f72241734c44df65217b35a79921b",
+ "abstract_chars": 1655,
+ "latency_s": 2.95,
+ "timestamp": "2026-11-30T02:41:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is spinal (intrathecal) lidocaine for anesthesia, not continuous perioperative intravenous lidocaine infusion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 732,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The intervention is spinal (intrathecal) lidocaine for anesthesia, not continuous perioperative intravenous lidocaine infusion."
+}

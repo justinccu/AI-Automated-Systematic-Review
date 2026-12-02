@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "15947435",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e9b576c594300a1984d2b9514046797fd7ed20cdb96c1e098e50f6d68e284b80",
+ "abstract_chars": 430,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:38:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of autopsy-proven H. aspergillata infection, not a cross-sectional, case-control, or consecutive series study assessing diagnostic accuracy of galactomannan for invasive aspergillosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 359,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of autopsy-proven H. aspergillata infection, not a cross-sectional, case-control, or consecutive series study assessing diagnostic accuracy of galactomannan for invasive aspergillosis."
+}

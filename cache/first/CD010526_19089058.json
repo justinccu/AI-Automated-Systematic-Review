@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "19089058",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "592cce25ed6b6a209420d8bcba8ff84ab97d90d60130f002102ca7e9a5dc4977",
+ "abstract_chars": 4060,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:31:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (dog) endodontic study of intracanal calcium hydroxide dressings, not a randomized controlled trial of cavity liners under Class I/II resin-based composite restorations in permanent human teeth.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1353,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (dog) endodontic study of intracanal calcium hydroxide dressings, not a randomized controlled trial of cavity liners under Class I/II resin-based composite restorations in permanent human teeth."
+}

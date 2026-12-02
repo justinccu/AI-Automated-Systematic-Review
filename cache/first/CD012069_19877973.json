@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "19877973",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79e83cff2e30d5167b786822623427e092c79080c6db5bb31f572d5bffa201b7",
+ "abstract_chars": 1560,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-30T02:34:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses atomoxetine as a co-intervention with methylphenidate, and the review explicitly excludes studies that use another ADHD drug as a co-intervention.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 714,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study uses atomoxetine as a co-intervention with methylphenidate, and the review explicitly excludes studies that use another ADHD drug as a co-intervention."
+}

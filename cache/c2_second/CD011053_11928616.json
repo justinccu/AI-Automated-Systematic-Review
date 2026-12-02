@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "11928616",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "87c99ff5aa9a148e7fa850543e5fa0219227c863c613a28db57e84bcc3f684d3",
+ "abstract_chars": 2449,
+ "latency_s": 1.95,
+ "timestamp": "2026-11-13T22:41:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes treatment of primary myelofibrosis during pregnancy and does not involve diagnostic imaging for pulmonary embolism, thus failing to meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 897,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This record describes treatment of primary myelofibrosis during pregnancy and does not involve diagnostic imaging for pulmonary embolism, thus failing to meet the selection criteria."
+}

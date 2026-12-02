@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009519",
+ "pmid": "6845005",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1405e097474b8246077cc6775720d34a04f14e3e40696893fa196b1dd653b517",
+ "abstract_chars": 0,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-30T02:40:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns abdominal nuclear spin resonance (MRI) diagnosis, not PET-CT for mediastinal lymph node staging in non-small cell lung cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 285,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The record concerns abdominal nuclear spin resonance (MRI) diagnosis, not PET-CT for mediastinal lymph node staging in non-small cell lung cancer."
+}

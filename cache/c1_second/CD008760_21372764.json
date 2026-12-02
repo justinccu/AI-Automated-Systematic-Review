@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008760",
+ "pmid": "21372764",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6c3f46dfaede33370a2503fcd60ca2bbd30777731051839ab65fe4461a05d9d4",
+ "abstract_chars": 1150,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:40:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This meta-analysis evaluates diagnostic accuracy of capsule endoscopy against EGD for detecting oesophageal varices, which matches the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 521,
+  "completion": 39
+ },
+ "decision": "include",
+ "reason": "This meta-analysis evaluates diagnostic accuracy of capsule endoscopy against EGD for detecting oesophageal varices, which matches the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "21785095",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8468059b72e73586770a56709d7bf34ebb0f7a2b026eeb6fab923c41e595ad47",
+ "abstract_chars": 1798,
+ "latency_s": 2.14,
+ "timestamp": "2026-11-13T23:05:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is explicitly limited to adult trauma patients, so it does not meet the review's criterion of evaluating children following blunt trauma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 636,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study population is explicitly limited to adult trauma patients, so it does not meet the review's criterion of evaluating children following blunt trauma."
+}

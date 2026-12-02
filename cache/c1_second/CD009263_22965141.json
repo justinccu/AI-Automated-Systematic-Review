@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009263",
+ "pmid": "22965141",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "02b5703626ea539990d4a675f7c69b7eee2581ab339d86c505ea046ca6655290",
+ "abstract_chars": 2244,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:41:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal xenograft study of sorafenib and 18F-FMISO hypoxia imaging in renal cell carcinoma, not a diagnostic accuracy study of 123I-MIBG or 18F-FDG-PET in children with neuroblastoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1079,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is an animal xenograft study of sorafenib and 18F-FMISO hypoxia imaging in renal cell carcinoma, not a diagnostic accuracy study of 123I-MIBG or 18F-FDG-PET in children with neuroblastoma."
+}

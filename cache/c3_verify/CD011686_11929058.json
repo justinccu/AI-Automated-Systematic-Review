@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "11929058",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "82f3c2fe473a139d97f631990d2f6d54051d6a42281ea2df2f41214056d73222",
+ "abstract_chars": 1358,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T23:07:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule, and its population is adults (mean age 28.3 years) rather than children, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule, and its population is adults (mean age 28.3 years) rather than children, so it clearly fails the selection criteria."
+}

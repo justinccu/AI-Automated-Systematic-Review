@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24841414",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0e0bcd9b4a7c6b9af92ea027e78370650b27265de4e63e3780593d00f5d1b6fa",
+ "abstract_chars": 1873,
+ "latency_s": 5.02,
+ "timestamp": "2026-11-13T23:19:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is subjects with cardiac amyloidosis (not people with MCI) and the target condition is cardiac amyloidosis (not progression to Alzheimer's disease dementia or other dementias), so it clearly fails the review's population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1056,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study population is subjects with cardiac amyloidosis (not people with MCI) and the target condition is cardiac amyloidosis (not progression to Alzheimer's disease dementia or other dementias), so it clearly fails the review's population and target condition criteria."
+}

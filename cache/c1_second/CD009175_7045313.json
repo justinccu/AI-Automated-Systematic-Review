@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "7045313",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8d7cd0bf4d13e1bcc44f42dbd8c20d8f67d90565377b815e3b1e9c2e77e51e5c",
+ "abstract_chars": 1419,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-13T22:40:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized placebo-controlled trial of vidarabine therapy for varicella in immunocompromised patients, not a diagnostic accuracy study of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized placebo-controlled trial of vidarabine therapy for varicella in immunocompromised patients, not a diagnostic accuracy study of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

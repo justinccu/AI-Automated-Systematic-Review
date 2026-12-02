@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011436",
+ "pmid": "26865133",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "075d619d031c8547ab762e113dc5a66443531472e9f03364c802b5cd65bf687c",
+ "abstract_chars": 2098,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:46:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is adults undergoing shoulder surgery, not children, so it does not meet the criterion that regional blockade be performed in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 701,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "The study population is adults undergoing shoulder surgery, not children, so it does not meet the criterion that regional blockade be performed in children."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008760",
+ "pmid": "19396956",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "29ebd6030b53c38573c5f6de09c2eb9f963845fbe9ed4a2b40f43eb49a11156e",
+ "abstract_chars": 1528,
+ "latency_s": 3.76,
+ "timestamp": "2026-11-30T02:34:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of portal hypertension advances that only mentions capsule endoscopy in passing and does not present primary diagnostic accuracy data comparing capsule endoscopy to oesophago-gastro-duodenoscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of portal hypertension advances that only mentions capsule endoscopy in passing and does not present primary diagnostic accuracy data comparing capsule endoscopy to oesophago-gastro-duodenoscopy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "8885958",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abde44a6189eb7a7c8437de6f9ddb5c7e67f9b729250aac48a3c1eba3417b9b3",
+ "abstract_chars": 2768,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:48:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This retrospective chart-review cohort study of children with ADHD treated with methylphenidate reports an adverse event (weight loss) and meets the non-randomised design and population criteria, with no clear basis to exclude.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1002,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "This retrospective chart-review cohort study of children with ADHD treated with methylphenidate reports an adverse event (weight loss) and meets the non-randomised design and population criteria, with no clear basis to exclude."
+}

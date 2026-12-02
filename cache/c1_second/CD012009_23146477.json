@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "23146477",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bebde4c21dfcae446831d141f2109d97d148ffeb8fea11251880d6eda0d36cc9",
+ "abstract_chars": 1898,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:42:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates blood amylase after pancreas transplantation for vascular graft thrombosis, not drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 696,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates blood amylase after pancreas transplantation for vascular graft thrombosis, not drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection."
+}

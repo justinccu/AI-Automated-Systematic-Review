@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "4764890",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b604baf18976826df48ce3611a15a4b244c38303a59a6573704f1ebbdc6aebb6",
+ "abstract_chars": 0,
+ "latency_s": 37.18,
+ "timestamp": "2026-11-13T23:07:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record clearly does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients, as it concerns catecholamine responses in paraplegia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 282,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record clearly does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients, as it concerns catecholamine responses in paraplegia."
+}

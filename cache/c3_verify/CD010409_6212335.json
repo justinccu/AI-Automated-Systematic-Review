@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "6212335",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6f0a4a6906813629422707a175ceb7ed943f689bfceada0409cf49d6ced74864",
+ "abstract_chars": 0,
+ "latency_s": 4.09,
+ "timestamp": "2026-11-13T23:00:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns abdominal fine-needle biopsy guided by sonography, which is not a traceable-agent sentinel node assessment compared with histological examination after complete inguinofemoral lymphadenectomy in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 383,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record concerns abdominal fine-needle biopsy guided by sonography, which is not a traceable-agent sentinel node assessment compared with histological examination after complete inguinofemoral lymphadenectomy in women with vulval cancer."
+}

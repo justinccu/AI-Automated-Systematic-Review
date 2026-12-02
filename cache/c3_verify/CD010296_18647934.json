@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "18647934",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8da4aec29679f11a7862d9a5bfbab44d742a6a3df49f047e6347d3a0b670f2b1",
+ "abstract_chars": 468,
+ "latency_s": 3.16,
+ "timestamp": "2026-11-13T22:54:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates CTA follow-up after neoaortoiliac reconstruction with femoropopliteal veins for graft infection, not duplex ultrasound (with or without contrast) for endoleak detection after EVAR, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 471,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates CTA follow-up after neoaortoiliac reconstruction with femoropopliteal veins for graft infection, not duplex ultrasound (with or without contrast) for endoleak detection after EVAR, so it clearly fails the population and index test criteria."
+}

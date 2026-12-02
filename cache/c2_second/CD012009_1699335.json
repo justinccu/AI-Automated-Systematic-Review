@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "1699335",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ebe670c4547e627228cb8633be5ecfa4a5729dad9f2b5d38eb83c545037ffb99",
+ "abstract_chars": 420,
+ "latency_s": 2.48,
+ "timestamp": "2026-11-13T23:10:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates somatostatin therapy for complications after liver transplantation, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 399,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates somatostatin therapy for complications after liver transplantation, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

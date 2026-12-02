@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "18953256",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a4e0d17d11de9fb4749db0abb510ee2f9d886fd3cfb46072249bf69fc9f8e4a6",
+ "abstract_chars": 1609,
+ "latency_s": 2.96,
+ "timestamp": "2026-11-13T23:16:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain fluid amylase (days 3 and 7, i.e., \u226548 hours) for diagnosing pancreatic leak after pancreaticoduodenectomy, plausibly meeting the review's diagnostic accuracy criteria, so it should be included at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain fluid amylase (days 3 and 7, i.e., \u226548 hours) for diagnosing pancreatic leak after pancreaticoduodenectomy, plausibly meeting the review's diagnostic accuracy criteria, so it should be included at title/abstract screening."
+}

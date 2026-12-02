@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "1441113",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd317798d3a74be91b5c98e5b3be58df3602e2503cdc77464d1eebb18d1be72d",
+ "abstract_chars": 451,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:44:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a latex agglutination kit for identifying Salmonella enteritidis from bacterial isolates, not for diagnosing typhoid/paratyphoid (S. Typhi or S. Paratyphi A) in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 410,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a latex agglutination kit for identifying Salmonella enteritidis from bacterial isolates, not for diagnosing typhoid/paratyphoid (S. Typhi or S. Paratyphi A) in symptomatic patients."
+}

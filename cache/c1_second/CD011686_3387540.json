@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "3387540",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6aaf760cc51ec54374475c99b4652885bec877b14a41a1114a1af3a5a5795c27",
+ "abstract_chars": 0,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:41:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the record cannot be ruled out and may evaluate cervical spine imaging/clinical assessment in children following trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 261,
+  "completion": 37
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the record cannot be ruled out and may evaluate cervical spine imaging/clinical assessment in children following trauma."
+}

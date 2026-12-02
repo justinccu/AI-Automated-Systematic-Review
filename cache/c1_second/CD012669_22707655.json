@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012669",
+ "pmid": "22707655",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3e63a0485d53f308f8b938f0aa09690dfba040cab85afa15919c0dcb0e480cab",
+ "abstract_chars": 770,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:50:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report without a diagnostic cohort design or 2x2 accuracy data, so it does not meet the requirement for prospective/retrospective diagnostic cohort studies providing sufficient information to construct a 2x2 table.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 484,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report without a diagnostic cohort design or 2x2 accuracy data, so it does not meet the requirement for prospective/retrospective diagnostic cohort studies providing sufficient information to construct a 2x2 table."
+}

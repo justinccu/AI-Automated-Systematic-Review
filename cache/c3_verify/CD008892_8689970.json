@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "8689970",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dd206b571b4993407ef57da816141db1564127b3668202ecf8e58054b3ef8f40",
+ "abstract_chars": 1075,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-13T22:48:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates Widal agglutinin titre distributions in healthy individuals rather than the diagnostic accuracy of a rapid diagnostic test in symptomatic patients against a Grade 1 or Grade 2 reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 646,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates Widal agglutinin titre distributions in healthy individuals rather than the diagnostic accuracy of a rapid diagnostic test in symptomatic patients against a Grade 1 or Grade 2 reference standard, so it clearly does not meet the selection criteria."
+}

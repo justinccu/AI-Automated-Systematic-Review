@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "3404638",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7e1950f3b71e2a04b9fde0f72fed24712529abe705f949f3549580819b8af00a",
+ "abstract_chars": 1673,
+ "latency_s": 3.15,
+ "timestamp": "2026-11-13T23:10:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates heparin prophylaxis for thromboembolism in spinal cord injury patients and does not assess the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury, so it clearly fails the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 741,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates heparin prophylaxis for thromboembolism in spinal cord injury patients and does not assess the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury, so it clearly fails the index test criterion."
+}

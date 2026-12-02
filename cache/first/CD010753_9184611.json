@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "9184611",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "507dcb781b3a9e71847f40feadb67f60f9e5013405b8aa7177d3e61678b9fb4c",
+ "abstract_chars": 2350,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:32:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised double-blind trial of adults with major depression and insomnia comparing two antidepressants (nefazodone vs fluoxetine), which plausibly meets the criteria for RCTs in adults with insomnia and comorbidities comparing different antidepressants.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 759,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This is a randomised double-blind trial of adults with major depression and insomnia comparing two antidepressants (nefazodone vs fluoxetine), which plausibly meets the criteria for RCTs in adults with insomnia and comorbidities comparing different antidepressants."
+}

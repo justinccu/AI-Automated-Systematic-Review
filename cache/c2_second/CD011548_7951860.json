@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011548",
+ "pmid": "7951860",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abc9b99902b6c0d46f6db93fbaeedb60c0ccbacb18fd5a024e99b28a8145b363",
+ "abstract_chars": 1024,
+ "latency_s": 2.48,
+ "timestamp": "2026-11-30T02:48:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a therapeutic pilot study of gallstone dissolution with MTBE, not a diagnostic accuracy study of ultrasound or liver function tests for common bile duct stones.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 629,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a therapeutic pilot study of gallstone dissolution with MTBE, not a diagnostic accuracy study of ultrasound or liver function tests for common bile duct stones."
+}

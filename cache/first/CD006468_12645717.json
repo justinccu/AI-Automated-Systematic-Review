@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006468",
+ "pmid": "12645717",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "07be542b0598329b303b7e9719be03999971f463cbcd40939391aff56d108015",
+ "abstract_chars": 1556,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:24:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT compares cardiopulmonary bypass perfusion systems in pediatric heart surgery, not anticoagulation for thromboprophylaxis in people with cancer and central venous catheters.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This RCT compares cardiopulmonary bypass perfusion systems in pediatric heart surgery, not anticoagulation for thromboprophylaxis in people with cancer and central venous catheters."
+}

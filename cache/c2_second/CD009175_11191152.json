@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "11191152",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "43184e0c0da9873689c2bdccb0715d8dd04300f7bf687daa9bf03bb8268023cc",
+ "abstract_chars": 1693,
+ "latency_s": 2.21,
+ "timestamp": "2026-11-13T22:40:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study includes children with acute respiratory tract infections broadly rather than specifically community-acquired pneumonia, and does not report clinical symptoms and signs data sufficient to construct 2x2 tables for diagnostic accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 763,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study includes children with acute respiratory tract infections broadly rather than specifically community-acquired pneumonia, and does not report clinical symptoms and signs data sufficient to construct 2x2 tables for diagnostic accuracy."
+}

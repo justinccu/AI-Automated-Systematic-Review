@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009925",
+ "pmid": "8652486",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a7644695dcf7f0d2fc9f90b333c23806aaa0fba7f5fc81dfb8b584e625efe37c",
+ "abstract_chars": 1402,
+ "latency_s": 4.02,
+ "timestamp": "2026-11-30T02:44:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates first trimester (10-14 weeks) nuchal translucency ultrasound screening, not second trimester (14-24 weeks) maternal serum markers as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 605,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates first trimester (10-14 weeks) nuchal translucency ultrasound screening, not second trimester (14-24 weeks) maternal serum markers as required by the selection criteria."
+}

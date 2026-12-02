@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "1296206",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9a0a22259ddb642baec0106893256da0d61f3b0aa649b2a8873ddab0a1ec996a",
+ "abstract_chars": 739,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T23:01:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is an in vitro placental physiology experiment with no pregnant patients suspected of pulmonary embolism and no index test (CTPA, lung scintigraphy, or MRA), so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 542,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study is an in vitro placental physiology experiment with no pregnant patients suspected of pulmonary embolism and no index test (CTPA, lung scintigraphy, or MRA), so it clearly fails the population and index test criteria."
+}

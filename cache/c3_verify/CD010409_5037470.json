@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "5037470",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1d9e5778d3a470bee714719b543ce561f2e0a1c0de6a58437bc48b06d2fabfc1",
+ "abstract_chars": 0,
+ "latency_s": 8.35,
+ "timestamp": "2026-11-13T23:00:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates the record concerns malignant melanoma rather than vulval cancer, so it clearly fails the population criterion of women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 374,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The title indicates the record concerns malignant melanoma rather than vulval cancer, so it clearly fails the population criterion of women with vulval cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009372",
+ "pmid": "22532423",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f9d73bd0a8f2989bf20e5b10e96b72635ca24847c1e8185d7fb9908b68138d6a",
+ "abstract_chars": 1040,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:28:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a technical feasibility study of a noncontrast MRA method in healthy and diseased subjects without comparison to IADSA or focus on detecting vascular malformations after ICH, so it cannot provide the contingency table data required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 481,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a technical feasibility study of a noncontrast MRA method in healthy and diseased subjects without comparison to IADSA or focus on detecting vascular malformations after ICH, so it cannot provide the contingency table data required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010778",
+ "pmid": "23791243",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b0a1656dc9fdfa924891b906c47bd901b774f8052bcd457285d3769b276687a5",
+ "abstract_chars": 948,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:45:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns chondroid chordoma of the thoracic vertebrae/pleural cavity, not central low-grade chondrosarcoma of the long bones, so it clearly does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 458,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record concerns chondroid chordoma of the thoracic vertebrae/pleural cavity, not central low-grade chondrosarcoma of the long bones, so it clearly does not meet the population criterion."
+}

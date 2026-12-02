@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009263",
+ "pmid": "8259095",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd2c0287ef240d9281f5ff22f2be0f41ad86f72f6764cc9dcb53c54310b89030",
+ "abstract_chars": 1088,
+ "latency_s": 1.5,
+ "timestamp": "2026-11-30T02:41:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the prognostic value of MIBG osteomedullary uptake rather than reporting diagnostic accuracy (sensitivity/specificity) against a reference standard, so it does not meet the criterion of being a primary diagnostic accuracy study.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 773,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the prognostic value of MIBG osteomedullary uptake rather than reporting diagnostic accuracy (sensitivity/specificity) against a reference standard, so it does not meet the criterion of being a primary diagnostic accuracy study."
+}

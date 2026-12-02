@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "17252888",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "34a52e8aba464866d0a298edf0e4b798aa40bbd49dd25f2658e0cbe0496f6c22",
+ "abstract_chars": 1986,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:48:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This randomized crossover trial provides methylphenidate adverse event data (sleep effects, treatment-emergent events) in children with ADHD, and RCT methylphenidate arms are eligible under the criteria, with atomoxetine being a comparator rather than a co-intervention.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 772,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This randomized crossover trial provides methylphenidate adverse event data (sleep effects, treatment-emergent events) in children with ADHD, and RCT methylphenidate arms are eligible under the criteria, with atomoxetine being a comparator rather than a co-intervention."
+}

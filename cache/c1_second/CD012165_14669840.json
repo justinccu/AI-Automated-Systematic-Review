@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "14669840",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5e70bc066d4e5bfa0f1cad0ca61b0a07458503c81f979df5710ab505d9e958a",
+ "abstract_chars": 1926,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:47:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pharmacology review of estradiol valerate/dienogest for hormone replacement therapy, not a cross-sectional or randomised study assessing endometrial biomarker diagnostic accuracy for endometriosis against surgical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a pharmacology review of estradiol valerate/dienogest for hormone replacement therapy, not a cross-sectional or randomised study assessing endometrial biomarker diagnostic accuracy for endometriosis against surgical reference standard."
+}

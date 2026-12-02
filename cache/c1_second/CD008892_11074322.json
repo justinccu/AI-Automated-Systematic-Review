@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "11074322",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ff823839f4f01eda04ba8dd29f97e54f288f7cc71d135a771bf7a39cc2ea6c01",
+ "abstract_chars": 1234,
+ "latency_s": 1.73,
+ "timestamp": "2026-11-13T22:39:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective case series describing clinical presentations of typhoid fever without evaluating the diagnostic accuracy of any rapid diagnostic test against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective case series describing clinical presentations of typhoid fever without evaluating the diagnostic accuracy of any rapid diagnostic test against a reference standard."
+}

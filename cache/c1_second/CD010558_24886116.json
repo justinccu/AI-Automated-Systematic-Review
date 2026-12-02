@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "24886116",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ce8c0755a79353875eb3cf7c83bc18cc0f610a5ab087b286210b17a8a858ebca",
+ "abstract_chars": 2234,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:15:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pilot feasibility RCT of behavioral activation self-help in depressed adults without any indication that participants had treatment-resistant depression (non-response to at least four weeks of antidepressant treatment), so it clearly does not meet the TRD population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 798,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a pilot feasibility RCT of behavioral activation self-help in depressed adults without any indication that participants had treatment-resistant depression (non-response to at least four weeks of antidepressant treatment), so it clearly does not meet the TRD population criterion."
+}

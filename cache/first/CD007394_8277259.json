@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007394",
+ "pmid": "8277259",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8f93092e265c319c9a0e31da4f5a6c35bd5c44c4b3c146ac1e0223162ebe0da5",
+ "abstract_chars": 908,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:24:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic biochemistry study on enzyme purification in Aspergillus species, not a diagnostic accuracy study of galactomannan detection for invasive aspergillosis in immunocompromised patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 493,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a basic biochemistry study on enzyme purification in Aspergillus species, not a diagnostic accuracy study of galactomannan detection for invasive aspergillosis in immunocompromised patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009694",
+ "pmid": "17666719",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "81ad0da4f875d942acafbb125afe758a3c711ac337e1aba13820ffecad48429c",
+ "abstract_chars": 1536,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:29:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report discussing EEG versus angiography, not a large case series or cohort study comparing CT angiography with neurological criteria for brain death.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 529,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report discussing EEG versus angiography, not a large case series or cohort study comparing CT angiography with neurological criteria for brain death."
+}

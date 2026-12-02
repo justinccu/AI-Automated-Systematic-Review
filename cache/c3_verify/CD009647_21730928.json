@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009647",
+ "pmid": "21730928",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "72a8c3e1cdd69fa3db05a45684caa45e70bf636eee51bd114fd9a6c05fb2acc9",
+ "abstract_chars": 1808,
+ "latency_s": 4.92,
+ "timestamp": "2026-11-30T03:10:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses the accuracy of fluid balance charting against body weight changes in critically ill ICU patients of unspecified age, not the diagnostic accuracy of clinical symptoms, signs, or tests for water-loss dehydration (defined by serum osmolality) in people aged 65 years and over.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 849,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study assesses the accuracy of fluid balance charting against body weight changes in critically ill ICU patients of unspecified age, not the diagnostic accuracy of clinical symptoms, signs, or tests for water-loss dehydration (defined by serum osmolality) in people aged 65 years and over."
+}

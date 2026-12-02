@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "1117737",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d02dc9bb7b52a4798f0da5225a518d03a00594bc0ea7254dbf1a116da1dfc6f",
+ "abstract_chars": 885,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:36:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns extracorporeal membrane lung perfusion for acute respiratory failure, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 400,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This record concerns extracorporeal membrane lung perfusion for acute respiratory failure, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "13814975",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "21b722a1830d48320678701007ae45ed6ba5f6d0c2ec013b989e96ac6aa7d606",
+ "abstract_chars": 0,
+ "latency_s": 2.03,
+ "timestamp": "2026-11-13T22:45:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients with disseminated lupus erythematosus rather than febrile patients suspected of enteric fever in endemic areas, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 401,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients with disseminated lupus erythematosus rather than febrile patients suspected of enteric fever in endemic areas, so it clearly fails the selection criteria."
+}

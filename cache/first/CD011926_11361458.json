@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "11361458",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b0cf40d0bd41eb6e2a0f7b04b74b0376e6c43f4afa51d124ad4bf3dd84ca9a5",
+ "abstract_chars": 1532,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-13T22:37:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns HIV-1 infection in children born to infected mothers, not molecular diagnosis of bacterial or fungal sepsis in neonates compared with microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study concerns HIV-1 infection in children born to infected mothers, not molecular diagnosis of bacterial or fungal sepsis in neonates compared with microbial cultures."
+}

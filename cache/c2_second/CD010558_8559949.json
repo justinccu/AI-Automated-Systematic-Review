@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010558",
+ "pmid": "8559949",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "706f37469b8b4cfb96c12149d9dc2ed8b3dc191caa7253784cda1a0895cacd4c",
+ "abstract_chars": 869,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-30T02:15:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective observational study of light therapy (not a psychological therapy) for seasonal/winter depression, with no mention of treatment-resistant depression or antidepressant failure, and it is not an RCT.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective observational study of light therapy (not a psychological therapy) for seasonal/winter depression, with no mention of treatment-resistant depression or antidepressant failure, and it is not an RCT."
+}

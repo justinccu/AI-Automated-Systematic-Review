@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "20815856",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "07942d087344ce00db48ab568e081f8f4d8b67adbead05fba2be56f211d66bbf",
+ "abstract_chars": 1879,
+ "latency_s": 2.9,
+ "timestamp": "2026-11-13T23:16:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates the diagnostic accuracy of drain fluid amylase (including at 48 hours or more, i.e., POD 2-7) for pancreatic fistula in patients after pancreatic resection (Whipple procedure), which plausibly meets the review's inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 824,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "The study evaluates the diagnostic accuracy of drain fluid amylase (including at 48 hours or more, i.e., POD 2-7) for pancreatic fistula in patients after pancreatic resection (Whipple procedure), which plausibly meets the review's inclusion criteria."
+}

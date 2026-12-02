@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012165",
+ "pmid": "19094579",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "49b7fc7b68469f92fa48edc3450114b0bbe0ad6d555b70964114b0fbd85274dd",
+ "abstract_chars": 2279,
+ "latency_s": 3.83,
+ "timestamp": "2026-11-30T03:10:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective case-control comparison of ER isoform expression in archived tissue samples rather than a prospective diagnostic accuracy study of endometrial biomarkers in women suspected of endometriosis, failing the selection criteria for study design and population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 955,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective case-control comparison of ER isoform expression in archived tissue samples rather than a prospective diagnostic accuracy study of endometrial biomarkers in women suspected of endometriosis, failing the selection criteria for study design and population."
+}

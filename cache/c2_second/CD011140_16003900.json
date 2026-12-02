@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011140",
+ "pmid": "16003900",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e34a9b8ce429c30321ea7841bac3e580835e404ddbd535e2ac54548031926375",
+ "abstract_chars": 1126,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-30T01:55:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves retinal prostheses in retinitis pigmentosa patients, not the implantable miniature telescope (IMT) for age-related macular degeneration (AMD), so it does not meet the intervention or population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 464,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study involves retinal prostheses in retinitis pigmentosa patients, not the implantable miniature telescope (IMT) for age-related macular degeneration (AMD), so it does not meet the intervention or population criteria."
+}

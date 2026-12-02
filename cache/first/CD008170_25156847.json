@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "25156847",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ca97e1e2285ecaddd61f0ed7e23562c0443e6dc97fe41ef5d631e6774e485df1",
+ "abstract_chars": 1860,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:25:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational registry comparing GP versus cardiologist management of heart failure outpatients, not a randomized active-controlled double-blinded trial of first-line antihypertensive drugs in hypertension.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 789,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is an observational registry comparing GP versus cardiologist management of heart failure outpatients, not a randomized active-controlled double-blinded trial of first-line antihypertensive drugs in hypertension."
+}

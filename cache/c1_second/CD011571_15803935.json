@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011571",
+ "pmid": "15803935",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0fc2bcccee3ed32b2cc7d45b6417c1a7f564bed46e8963924f37f6bfb7c57f3c",
+ "abstract_chars": 500,
+ "latency_s": 0.77,
+ "timestamp": "2026-11-30T02:46:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Mycophenolate mofetil is an immunosuppressive agent, not a tonsillectomy or systemic antibiotic antistreptococcal intervention, so it clearly does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 326,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "Mycophenolate mofetil is an immunosuppressive agent, not a tonsillectomy or systemic antibiotic antistreptococcal intervention, so it clearly does not meet the intervention criterion."
+}

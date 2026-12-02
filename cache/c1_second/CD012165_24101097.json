@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "24101097",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eea1066ac66b270d47b59d4713c1c5e36c66661bf0eefd6690afc480cf17b287",
+ "abstract_chars": 1952,
+ "latency_s": 1.6,
+ "timestamp": "2026-11-30T02:47:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines BCCIP gene expression in ovarian, renal, and colorectal cancers, not endometrial biomarkers in reproductive-aged women with suspected endometriosis, so it clearly does not meet the review's population or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 689,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study examines BCCIP gene expression in ovarian, renal, and colorectal cancers, not endometrial biomarkers in reproductive-aged women with suspected endometriosis, so it clearly does not meet the review's population or target condition criteria."
+}

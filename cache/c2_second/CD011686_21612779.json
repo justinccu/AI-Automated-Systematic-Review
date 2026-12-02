@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "21612779",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5e8dd0c3b4eb75389654c1be265ff15ef2da7a1e1e6ee66dc255b1f5bcca45ea",
+ "abstract_chars": 1001,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T23:05:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves adult military personnel, not a pediatric population, and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 482,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study involves adult military personnel, not a pediatric population, and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule."
+}

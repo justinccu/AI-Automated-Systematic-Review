@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006468",
+ "pmid": "15767643",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cfceec0a258e9487f48186e628465df763bc95692fb71be9c388b19bf9c7f901",
+ "abstract_chars": 1715,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:24:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind, placebo-controlled RCT of enoxaparin (LMWH) for thromboprophylaxis in cancer patients with a CVC, directly meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 646,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This is a double-blind, placebo-controlled RCT of enoxaparin (LMWH) for thromboprophylaxis in cancer patients with a CVC, directly meeting the selection criteria."
+}

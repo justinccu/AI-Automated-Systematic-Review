@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012567",
+ "pmid": "26829685",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6be10a68d68efcaefa20902b2b65c3ce68698588fbd73553dccd9cbb85f4d23a",
+ "abstract_chars": 948,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:50:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns granular cell tumors of the head and neck, not FDG-PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 513,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This record concerns granular cell tumors of the head and neck, not FDG-PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer."
+}

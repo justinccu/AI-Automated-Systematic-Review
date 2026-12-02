@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "11191152",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "43184e0c0da9873689c2bdccb0715d8dd04300f7bf687daa9bf03bb8268023cc",
+ "abstract_chars": 1693,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:39:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled children under 5 with acute respiratory tract infections and diagnosed M. pneumoniae by serology/antigen detection, and the abstract does not rule out that clinical symptoms/signs data sufficient for 2x2 tables were reported, so it could plausibly meet the criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 690,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled children under 5 with acute respiratory tract infections and diagnosed M. pneumoniae by serology/antigen detection, and the abstract does not rule out that clinical symptoms/signs data sufficient for 2x2 tables were reported, so it could plausibly meet the criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008587",
+ "pmid": "20941740",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "684584be2e271931492b441d4c27af58718f2af8bc0dbe786162c4f4b2c89dd0",
+ "abstract_chars": 1494,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-30T02:39:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a primary screening study in which women received both HPV testing (AHPV and HC2) and liquid-based cytology with colposcopic verification of positives plus a random sample of negatives, comparing HPV test accuracy to cytology for CIN2+/CIN3+ detection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 690,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This is a primary screening study in which women received both HPV testing (AHPV and HC2) and liquid-based cytology with colposcopic verification of positives plus a random sample of negatives, comparing HPV test accuracy to cytology for CIN2+/CIN3+ detection."
+}

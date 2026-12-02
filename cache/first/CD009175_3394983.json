@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "3394983",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be0fecf1fc88d8a4411c54b4b9d24a04a3f3abadf5f5582c0b2424baf81a11b3",
+ "abstract_chars": 986,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:36:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns accidental hydrocarbon ingestion, not children with community-acquired pneumonia or Mycoplasma pneumoniae diagnosis, so it clearly does not meet the review's population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 462,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study concerns accidental hydrocarbon ingestion, not children with community-acquired pneumonia or Mycoplasma pneumoniae diagnosis, so it clearly does not meet the review's population and target condition criteria."
+}

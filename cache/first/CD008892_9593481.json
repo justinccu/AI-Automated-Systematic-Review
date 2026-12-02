@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "9593481",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a76a34e1f206e53577d92e9c7d65b86eccd5e32917c03cd50a2bd39fe304596b",
+ "abstract_chars": 1218,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:35:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case-control study of risk factors for typhoid fever, not a diagnostic accuracy study of enteric fever RDTs, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a case-control study of risk factors for typhoid fever, not a diagnostic accuracy study of enteric fever RDTs, so it clearly does not meet the selection criteria."
+}

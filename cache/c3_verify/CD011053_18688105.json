@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "18688105",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2cab5ace591fb8691962a08c8e8dee4294b128c8a53f4b6095a8b87ca6d65de2",
+ "abstract_chars": 5139,
+ "latency_s": 3.25,
+ "timestamp": "2026-11-13T23:02:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a clinical guideline on tumescent liposuction and does not involve pregnant patients suspected of pulmonary embolism or any of the index imaging tests (CTPA, lung scintigraphy, MRA), so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1351,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record is a clinical guideline on tumescent liposuction and does not involve pregnant patients suspected of pulmonary embolism or any of the index imaging tests (CTPA, lung scintigraphy, MRA), so it clearly fails the selection criteria."
+}

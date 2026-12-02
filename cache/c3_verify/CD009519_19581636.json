@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009519",
+ "pmid": "19581636",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1faa172246e053c23ce23e0b7536c6eb2e97149f34a9af08c6a15a638f571d57",
+ "abstract_chars": 2688,
+ "latency_s": 4.7,
+ "timestamp": "2026-11-30T03:10:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized trial comparing staging strategies using outcomes of correct/incorrect upstaging rather than a cross-sectional diagnostic accuracy study of PET-CT versus pathology for N2 disease, so it does not meet the required study design criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 958,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized trial comparing staging strategies using outcomes of correct/incorrect upstaging rather than a cross-sectional diagnostic accuracy study of PET-CT versus pathology for N2 disease, so it does not meet the required study design criterion."
+}

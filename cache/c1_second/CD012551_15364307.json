@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012551",
+ "pmid": "15364307",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dd55fb78c47c7cb3f25f12e0d4b1ec461f4b36148be91ed305683eaccc6edc1c",
+ "abstract_chars": 852,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:50:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative summary of network data and treatment guidelines for bacterial prostatitis, not a randomised controlled trial of non-pharmacological interventions in men with CP/CPPS.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 390,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative summary of network data and treatment guidelines for bacterial prostatitis, not a randomised controlled trial of non-pharmacological interventions in men with CP/CPPS."
+}

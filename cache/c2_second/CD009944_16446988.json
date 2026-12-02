@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009944",
+ "pmid": "16446988",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "08da8e1009ce4731bbe7a88d0391a5eb76149fa6dd03a7680981f3c53d700853",
+ "abstract_chars": 1822,
+ "latency_s": 2.5,
+ "timestamp": "2026-11-30T02:44:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes 109 patients with gastric cancer and directly compares EUS T and N staging against surgical specimen histopathology, meeting the index test vs reference standard criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 806,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study includes 109 patients with gastric cancer and directly compares EUS T and N staging against surgical specimen histopathology, meeting the index test vs reference standard criterion."
+}

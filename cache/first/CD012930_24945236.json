@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012930",
+ "pmid": "24945236",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "743044cc7ba4e6ea0ce3af004377a78f3632e82832dae37bbde2ec295f90c427",
+ "abstract_chars": 1925,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:36:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective cohort study of prescribing practices, not a randomised controlled trial comparing once-daily LABA/LAMA fixed-dose combination versus placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 695,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective cohort study of prescribing practices, not a randomised controlled trial comparing once-daily LABA/LAMA fixed-dose combination versus placebo."
+}

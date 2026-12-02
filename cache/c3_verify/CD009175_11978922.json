@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11978922",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a973a573c6f029ca7cd08b3c84118140a1257f1add62b993ac7a0cfbb023b7d3",
+ "abstract_chars": 1576,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T22:49:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates radiographic findings and laboratory markers (WBC, ESR, CRP) to differentiate bacterial from viral pneumonia, not clinical symptoms and signs for diagnosing M. pneumoniae specifically, so it does not meet the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 732,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates radiographic findings and laboratory markers (WBC, ESR, CRP) to differentiate bacterial from viral pneumonia, not clinical symptoms and signs for diagnosing M. pneumoniae specifically, so it does not meet the review's selection criteria."
+}

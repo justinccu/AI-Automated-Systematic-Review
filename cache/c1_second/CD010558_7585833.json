@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "7585833",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "59c449541953bbf070b3e8ca033184fb2804d7ce8572b4c76992c5df47aebf61",
+ "abstract_chars": 2063,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:15:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT of creatine supplementation in chronic heart failure does not involve adults with treatment-resistant unipolar depression or any psychological therapy, so it clearly fails the population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 781,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This RCT of creatine supplementation in chronic heart failure does not involve adults with treatment-resistant unipolar depression or any psychological therapy, so it clearly fails the population and intervention criteria."
+}

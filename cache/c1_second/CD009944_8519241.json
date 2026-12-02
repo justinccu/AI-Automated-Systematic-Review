@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "8519241",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0b8b16685df58c273d54e16fa7176faba13c0c84087cd4563882552fed3385fd",
+ "abstract_chars": 1006,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:43:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes 147 patients with histologically-proven gastric cancer and compares EUS T- and N-staging with histopathological reference standard, meeting the sample size and index/reference test criteria (gastric cancer data appear extractable despite mixed esophageal/gastric population).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 509,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study includes 147 patients with histologically-proven gastric cancer and compares EUS T- and N-staging with histopathological reference standard, meeting the sample size and index/reference test criteria (gastric cancer data appear extractable despite mixed esophageal/gastric population)."
+}

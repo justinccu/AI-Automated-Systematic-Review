@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "10772578",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4774b76d9e19d52f8b342f121a750d7ca65df8483f1adfb5ba1bdceba38e958c",
+ "abstract_chars": 1246,
+ "latency_s": 1.77,
+ "timestamp": "2026-11-13T22:35:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of an antibody-based assay for S. paratyphi A in febrile/endemic patients, which could plausibly meet the review's criteria for enteric fever RDTs, and the abstract does not clearly rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 554,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of an antibody-based assay for S. paratyphi A in febrile/endemic patients, which could plausibly meet the review's criteria for enteric fever RDTs, and the abstract does not clearly rule it out."
+}

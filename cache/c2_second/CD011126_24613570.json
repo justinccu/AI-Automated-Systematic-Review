@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "24613570",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d3d7495a017177d8d108e54fe2674b54461b5e82a0a408d82fa2cca2dd79072b",
+ "abstract_chars": 1576,
+ "latency_s": 18.88,
+ "timestamp": "2026-11-13T23:03:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates CT-based brachytherapy treatment outcomes in gynecologic malignancies, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 993,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates CT-based brachytherapy treatment outcomes in gynecologic malignancies, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy reference standard."
+}

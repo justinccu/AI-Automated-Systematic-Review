@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "10773927",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68c64afac2b43a17cc215aeb16aa33883c0c9c23d0d196bde72ba230c4935bf2",
+ "abstract_chars": 1054,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:39:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The abstract reports only prevalence/serology data and does not report clinical symptoms and signs in sufficient detail to construct 2x2 tables, so it clearly does not meet the criterion for diagnostic accuracy data on symptoms and signs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 509,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The abstract reports only prevalence/serology data and does not report clinical symptoms and signs in sufficient detail to construct 2x2 tables, so it clearly does not meet the criterion for diagnostic accuracy data on symptoms and signs."
+}

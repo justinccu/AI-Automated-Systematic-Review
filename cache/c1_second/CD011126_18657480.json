@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "18657480",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c0bad25b31d74a78ac5fc03dcf048a96fd764442a411c6de9c26270744c9748f",
+ "abstract_chars": 1639,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:41:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MR-guided focused ultrasound treatment of adenomyosis and does not assess the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 918,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MR-guided focused ultrasound treatment of adenomyosis and does not assess the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy."
+}

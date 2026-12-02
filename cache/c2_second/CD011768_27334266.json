@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011768",
+ "pmid": "27334266",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0b919c5537690a65f5817286d54fffb2dd0ce0cfc34845548fb715ef81235007",
+ "abstract_chars": 1369,
+ "latency_s": 4.34,
+ "timestamp": "2026-11-30T02:56:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about esophageal pressure monitoring in acute respiratory failure patients and does not involve educational interventions for complementary feeding practices in infants aged 4-24 months.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 563,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This record is about esophageal pressure monitoring in acute respiratory failure patients and does not involve educational interventions for complementary feeding practices in infants aged 4-24 months."
+}

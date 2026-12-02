@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "18488381",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1358d65bdf31e5971a38b42f5b936693c2b300023c4617f7197d36dbe52af392",
+ "abstract_chars": 1540,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:24:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective noncomparative, nonrandomized, uncontrolled case series, not a randomized controlled trial as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 862,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective noncomparative, nonrandomized, uncontrolled case series, not a randomized controlled trial as required by the selection criteria."
+}

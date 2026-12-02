@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "9231315",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "904c70bbe2447928fe8a60e479ef2efc40d358d8e97b65d4578d1316a7abff40",
+ "abstract_chars": 1434,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:48:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates methylphenidate response in children with ADHD using non-randomised comparative groups (double-blind protocol vs open community treatment), which fits the review's non-randomised design criteria and does not clearly violate age, diagnosis, or co-intervention requirements.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study evaluates methylphenidate response in children with ADHD using non-randomised comparative groups (double-blind protocol vs open community treatment), which fits the review's non-randomised design criteria and does not clearly violate age, diagnosis, or co-intervention requirements."
+}

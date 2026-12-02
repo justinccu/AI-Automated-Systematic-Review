@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "24370129",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "946bfaf956dc8a9bf267f8d77c4b7478c895422a31a830ea9e6cb56b4e762888",
+ "abstract_chars": 1379,
+ "latency_s": 15.6,
+ "timestamp": "2026-11-13T23:03:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates CT pulmonary angiography in pregnant patients with suspected pulmonary embolism, meeting the population and index test criteria, and the abstract does not provide enough information to rule out the reference test requirement.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study evaluates CT pulmonary angiography in pregnant patients with suspected pulmonary embolism, meeting the population and index test criteria, and the abstract does not provide enough information to rule out the reference test requirement."
+}

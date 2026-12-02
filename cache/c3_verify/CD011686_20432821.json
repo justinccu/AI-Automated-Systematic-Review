@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "20432821",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dcda6c1e8c9f5f90a4032ae64ae1f0524bad786ef1c739207593ee1683f91268",
+ "abstract_chars": 1006,
+ "latency_s": 2.9,
+ "timestamp": "2026-11-13T23:09:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report on glucocorticoid-induced osteoporosis in congenital adrenal hyperplasia and does not evaluate the diagnostic accuracy of NEXUS or Canadian C-spine Rule against a reference standard in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 611,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report on glucocorticoid-induced osteoporosis in congenital adrenal hyperplasia and does not evaluate the diagnostic accuracy of NEXUS or Canadian C-spine Rule against a reference standard in pediatric blunt trauma patients."
+}

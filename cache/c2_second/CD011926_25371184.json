@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "25371184",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be64ad823197438ff9785fbf5be1e60f2bfd4694ad835c476e9fcf2f0ff0d6c6",
+ "abstract_chars": 754,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-13T23:09:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of confirmed Bartonella bacilliformis infection rather than a cohort or cross-sectional diagnostic accuracy study evaluating a molecular assay against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 451,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of confirmed Bartonella bacilliformis infection rather than a cohort or cross-sectional diagnostic accuracy study evaluating a molecular assay against microbial culture in neonates with suspected sepsis."
+}

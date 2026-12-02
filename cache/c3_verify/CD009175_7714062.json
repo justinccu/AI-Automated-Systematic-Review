@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "7714062",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c8a80983809247738a04ab36ad91e14b4b16eb3c2481fe875a791ab659c99422",
+ "abstract_chars": 1189,
+ "latency_s": 2.79,
+ "timestamp": "2026-11-13T22:52:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a laboratory enzyme immunoassay for detecting respiratory pathogens and does not assess the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, failing the selection criterion requiring data on clinical symptoms and signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a laboratory enzyme immunoassay for detecting respiratory pathogens and does not assess the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, failing the selection criterion requiring data on clinical symptoms and signs."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "18925306",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b0bf7e54c467b087896ccf0ec0b2f05b3b3508e1eac1af9c79fb9cc199fb154c",
+ "abstract_chars": 3491,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:40:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Prospective study of 150 cirrhosis patients evaluating platelet count-to-spleen diameter ratio against upper GI endoscopy for diagnosing oesophageal varices, excluding those with active GI bleeding, matching the review's population, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1201,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "Prospective study of 150 cirrhosis patients evaluating platelet count-to-spleen diameter ratio against upper GI endoscopy for diagnosing oesophageal varices, excluding those with active GI bleeding, matching the review's population, index test, and reference standard criteria."
+}

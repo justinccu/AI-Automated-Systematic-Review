@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "20226408",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "deaec936f42e50760bde5b96e3e023a88fca47d84cfa35e0886ce6db43341bbd",
+ "abstract_chars": 1793,
+ "latency_s": 2.64,
+ "timestamp": "2026-11-13T23:01:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study directly compares 2D-SIS and 3D-SIS for diagnosing intracavitary lesions in women with abnormal uterine bleeding, using hysteroscopy as the reference standard, which matches the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1066,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This study directly compares 2D-SIS and 3D-SIS for diagnosing intracavitary lesions in women with abnormal uterine bleeding, using hysteroscopy as the reference standard, which matches the selection criteria."
+}

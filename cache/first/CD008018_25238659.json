@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008018",
+ "pmid": "25238659",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f15a67bb58b3e4cfd3fd5efd859fcff83343588c67925febeb490c1e3da124ed",
+ "abstract_chars": 2064,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:25:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT examines GnRH agonist added to luteal phase support in ICSI-ET cycles to improve implantation/pregnancy rates, not GnRH analogues given before or during chemotherapy to prevent chemotherapy-induced ovarian failure.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 742,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This RCT examines GnRH agonist added to luteal phase support in ICSI-ET cycles to improve implantation/pregnancy rates, not GnRH analogues given before or during chemotherapy to prevent chemotherapy-induced ovarian failure."
+}

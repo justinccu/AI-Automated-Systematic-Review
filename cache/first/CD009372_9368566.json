@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009372",
+ "pmid": "9368566",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "21c6dddb90dca38698c76949108a3c7c41661bc6179147feb1305b41b69d3b84",
+ "abstract_chars": 1772,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:28:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates xenon-enhanced CT for acute ischemic stroke, not CTA or MRA versus IADSA for detecting intracranial vascular malformations after intracerebral haemorrhage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 616,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates xenon-enhanced CT for acute ischemic stroke, not CTA or MRA versus IADSA for detecting intracranial vascular malformations after intracerebral haemorrhage."
+}

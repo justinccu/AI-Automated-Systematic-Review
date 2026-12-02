@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "1401030",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "48009be89516cab746daa9f84bf9c26b69ce25306096b72ce6b081ec8a978ae2",
+ "abstract_chars": 1108,
+ "latency_s": 125.57,
+ "timestamp": "2026-11-13T22:47:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of antigen-detection assays (ELISA/dot blot, potential prototype RDTs) for S. Typhi in patients with clinical typhoid fever in an endemic area (Jakarta, Indonesia), using culture-based reference standards, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 650,
+  "completion": 80
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of antigen-detection assays (ELISA/dot blot, potential prototype RDTs) for S. Typhi in patients with clinical typhoid fever in an endemic area (Jakarta, Indonesia), using culture-based reference standards, so it plausibly meets the selection criteria."
+}

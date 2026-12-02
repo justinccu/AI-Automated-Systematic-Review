@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010019",
+ "pmid": "28240823",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f4ab019958e5ea387b5b17574cf7937b8bd5bc17f2f1af232251da4810c62963",
+ "abstract_chars": 1636,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:43:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective cohort study predicting VTE risk in hospitalized cancer patients, not a randomized controlled trial comparing outpatient versus inpatient treatment of acute pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 656,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective cohort study predicting VTE risk in hospitalized cancer patients, not a randomized controlled trial comparing outpatient versus inpatient treatment of acute pulmonary embolism."
+}

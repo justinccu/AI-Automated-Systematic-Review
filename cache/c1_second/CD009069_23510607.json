@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009069",
+ "pmid": "23510607",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b131bc6342b251e0d98d71b4c715850d30958a7bb2cb7e64e5076f5bba7f3ea",
+ "abstract_chars": 1692,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:41:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates reminder/recall systems for improving immunization delivery, not prophylactic HPV vaccine efficacy or safety versus placebo, so it does not meet the criterion of a randomised controlled trial comparing HPV vaccines with placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates reminder/recall systems for improving immunization delivery, not prophylactic HPV vaccine efficacy or safety versus placebo, so it does not meet the criterion of a randomised controlled trial comparing HPV vaccines with placebo."
+}

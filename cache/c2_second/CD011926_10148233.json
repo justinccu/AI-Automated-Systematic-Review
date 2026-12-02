@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "10148233",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "416deee1918bca71bfcd9a73d4c8c281faf6bb4bc4dcdc4c531a2a3c9cb9bb1b",
+ "abstract_chars": 0,
+ "latency_s": 3.14,
+ "timestamp": "2026-11-13T22:42:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates an EIA test for chlamydia, not a molecular assay for neonatal sepsis, and provides no abstract to suggest relevance to the review's population or index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 288,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates an EIA test for chlamydia, not a molecular assay for neonatal sepsis, and provides no abstract to suggest relevance to the review's population or index test criteria."
+}

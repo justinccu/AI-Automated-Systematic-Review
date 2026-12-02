@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "22354484",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "520c7d39bca40cb986018687d58a4e660c76dc7c7bf0cbdb517d1b3d4bf8fee9",
+ "abstract_chars": 1734,
+ "latency_s": 3.5,
+ "timestamp": "2026-11-13T23:11:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is drain fluid amylase measured on the first postoperative day (24 hours), which does not meet the criterion of amylase measurement at 48 hours or more after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The index test is drain fluid amylase measured on the first postoperative day (24 hours), which does not meet the criterion of amylase measurement at 48 hours or more after pancreatic resection."
+}

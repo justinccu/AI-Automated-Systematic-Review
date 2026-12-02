@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009069",
+ "pmid": "24321987",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d8610843ef87ea77984eaabec5d9c28082108c3fd50be77bf86a74676afae43d",
+ "abstract_chars": 789,
+ "latency_s": 0.65,
+ "timestamp": "2026-11-30T02:41:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive programmatic report of a public health collaboration, not a randomised controlled trial comparing HPV vaccination with placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 384,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive programmatic report of a public health collaboration, not a randomised controlled trial comparing HPV vaccination with placebo."
+}

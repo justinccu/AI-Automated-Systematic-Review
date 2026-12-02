@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "10420124",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b08e1ab7cc9c0d0cff2c1340d02cf4c5e25876df97d3ed04c2f1c9e55f2fec7c",
+ "abstract_chars": 1158,
+ "latency_s": 20.36,
+ "timestamp": "2026-11-13T23:07:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a flexion-extension fluoroscopy/SSEP/MRI clearance protocol rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, so it fails the review's index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a flexion-extension fluoroscopy/SSEP/MRI clearance protocol rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, so it fails the review's index test criterion."
+}

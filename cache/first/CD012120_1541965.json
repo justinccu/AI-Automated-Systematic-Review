@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012120",
+ "pmid": "1541965",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ecdbd06dae17324a2639ef82048c3c2f6223d00e6a513d48f9dc3461bb037aa",
+ "abstract_chars": 1160,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T01:55:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational study of pregnancy outcomes in females with SMA, not an RCT or quasi-RCT of physical exercise training lasting at least 12 weeks.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is an observational study of pregnancy outcomes in females with SMA, not an RCT or quasi-RCT of physical exercise training lasting at least 12 weeks."
+}

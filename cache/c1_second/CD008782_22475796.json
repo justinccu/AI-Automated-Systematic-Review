@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "22475796",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ca04da031e34f665acfdc4e20f347154862403a739caa32892f5a3c66db41a99",
+ "abstract_chars": 1536,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:40:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective MCI cohort with baseline CSF A\u03b2 measurements and longitudinal follow-up to AD dementia diagnosis, potentially meeting the criteria for diagnostic accuracy data, and the abstract does not provide enough detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a prospective MCI cohort with baseline CSF A\u03b2 measurements and longitudinal follow-up to AD dementia diagnosis, potentially meeting the criteria for diagnostic accuracy data, and the abstract does not provide enough detail to rule it out."
+}

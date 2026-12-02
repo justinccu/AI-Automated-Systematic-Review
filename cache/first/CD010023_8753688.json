@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010023",
+ "pmid": "8753688",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ade6d7e818123c516c93724cb61a129205aa877dcab24f853adb2d0416363f94",
+ "abstract_chars": 1722,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:30:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates MRI versus bone scintigraphy in patients with suspected scaphoid fracture and negative initial radiographs, matching the review's population and index tests, though the reference standard (bone scan) and consecutive-series details are unclear from the abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This study evaluates MRI versus bone scintigraphy in patients with suspected scaphoid fracture and negative initial radiographs, matching the review's population and index tests, though the reference standard (bone scan) and consecutive-series details are unclear from the abstract."
+}

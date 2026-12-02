@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26259579",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee9057985f44f23e7e9c64ce2fc8eba9d284301d6420b4a5bd6a4b6f0d69a5c9",
+ "abstract_chars": 1796,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-13T23:14:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines 18F-florbetapir binding to cardiac amyloid deposits in autopsy myocardial specimens, not its diagnostic accuracy for predicting progression from MCI to Alzheimer's or other dementias.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 886,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study examines 18F-florbetapir binding to cardiac amyloid deposits in autopsy myocardial specimens, not its diagnostic accuracy for predicting progression from MCI to Alzheimer's or other dementias."
+}

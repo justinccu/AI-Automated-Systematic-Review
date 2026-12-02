@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "2499065",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5fe5fbfa8b4dc434cdd01f251a384e06b726be473d8790ae79c0935ad7b1023a",
+ "abstract_chars": 0,
+ "latency_s": 2.23,
+ "timestamp": "2026-11-13T22:46:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on the Widal test, which is not a commercially available rapid diagnostic test (RDT) or prototype as specified in the review objectives.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 316,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on the Widal test, which is not a commercially available rapid diagnostic test (RDT) or prototype as specified in the review objectives."
+}

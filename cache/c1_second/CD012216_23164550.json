@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "23164550",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a189422d3c47f4ba278d5627fc0cd0798181fe69e24efb165d6dd6fa42ad978f",
+ "abstract_chars": 1194,
+ "latency_s": 1.69,
+ "timestamp": "2026-11-13T21:55:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is nondemented oldest-old (normal or cognitively impaired), not a prospectively defined MCI cohort, and it does not evaluate progression from MCI to dementia using an accepted reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 610,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study population is nondemented oldest-old (normal or cognitively impaired), not a prospectively defined MCI cohort, and it does not evaluate progression from MCI to dementia using an accepted reference standard."
+}

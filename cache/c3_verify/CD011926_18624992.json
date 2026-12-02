@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "18624992",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fff800f29a5cdbee656226f28f3b3a66f59bc482148b4de366473c3fbbba7d2a",
+ "abstract_chars": 1428,
+ "latency_s": 20.05,
+ "timestamp": "2026-11-13T23:12:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates a molecular assay (real-time 16S-rRNA PCR) in neonates with suspected sepsis against blood culture as the reference standard, meeting all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates a molecular assay (real-time 16S-rRNA PCR) in neonates with suspected sepsis against blood culture as the reference standard, meeting all selection criteria."
+}

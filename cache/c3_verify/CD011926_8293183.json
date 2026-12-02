@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "8293183",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9e12749b0b861e9e57ecec64d01948b5ebf455be69a8f23d53308799882c54d6",
+ "abstract_chars": 1680,
+ "latency_s": 8.94,
+ "timestamp": "2026-11-13T23:15:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for detecting viral (HSV) DNA in autopsy tissues rather than molecular assays for bacterial or fungal sepsis in neonates with suspected sepsis compared against microbial cultures, so it clearly falls outside the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 719,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for detecting viral (HSV) DNA in autopsy tissues rather than molecular assays for bacterial or fungal sepsis in neonates with suspected sepsis compared against microbial cultures, so it clearly falls outside the selection criteria."
+}

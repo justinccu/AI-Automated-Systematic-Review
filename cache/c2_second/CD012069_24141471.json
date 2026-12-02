@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "24141471",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ab20669f07e116b5b31a19e3e1b3b4bb9ddd357e1af26ca80004540a27b82a6a",
+ "abstract_chars": 1166,
+ "latency_s": 4.76,
+ "timestamp": "2026-11-30T03:01:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report (non-randomised design) describing an adverse event (sudden hearing loss) associated with methylphenidate in an 8-year-old child with ADHD, meeting the inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 635,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is a patient report (non-randomised design) describing an adverse event (sudden hearing loss) associated with methylphenidate in an 8-year-old child with ADHD, meeting the inclusion criteria."
+}

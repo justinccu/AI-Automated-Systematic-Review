@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "3259859",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7140c4399fd0b82814d4908ccedf1971c9cc17584f35e32c782b1444d8e153e0",
+ "abstract_chars": 1776,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:40:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a management/treatment study of variceal bleeding in PVT patients, not a diagnostic accuracy study evaluating platelet count, spleen length, or their ratio against endoscopy for diagnosing oesophageal varices.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 770,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a management/treatment study of variceal bleeding in PVT patients, not a diagnostic accuracy study evaluating platelet count, spleen length, or their ratio against endoscopy for diagnosing oesophageal varices."
+}

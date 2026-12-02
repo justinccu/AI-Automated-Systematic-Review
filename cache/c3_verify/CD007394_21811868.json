@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD007394",
+ "pmid": "21811868",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "78c3c9a72bf55056b812d403e5b5bd3764b8f061e7478deaf617503f490e4726",
+ "abstract_chars": 1291,
+ "latency_s": 3.72,
+ "timestamp": "2026-11-30T03:09:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is explicitly non-neutropenic critically ill patients, which does not meet the criterion of patients with neutropenia or functionally compromised neutrophils.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 783,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study population is explicitly non-neutropenic critically ill patients, which does not meet the criterion of patients with neutropenia or functionally compromised neutrophils."
+}

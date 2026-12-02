@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008170",
+ "pmid": "19751458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "249bffad466358c1e3197f2f11f5d440091c4e615945fa1856d55e1b06417f3c",
+ "abstract_chars": 1493,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-30T03:09:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a post hoc case-only analysis of pre-enrollment medication effects within ALLHAT rather than a randomized, double-blinded, active-controlled comparison of first-line RAS inhibitors versus other antihypertensive drug classes.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 783,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a post hoc case-only analysis of pre-enrollment medication effects within ALLHAT rather than a randomized, double-blinded, active-controlled comparison of first-line RAS inhibitors versus other antihypertensive drug classes."
+}

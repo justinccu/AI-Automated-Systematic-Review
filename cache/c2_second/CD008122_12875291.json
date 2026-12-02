@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008122",
+ "pmid": "12875291",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "28c3e9161634ed23c7376f4d26e308a1cd5ae768e3d9495c7906b8ab3a06bee9",
+ "abstract_chars": 1059,
+ "latency_s": 3.02,
+ "timestamp": "2026-11-30T02:14:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ex vivo immune responses to a malaria vaccine antigen rather than the diagnostic accuracy of rapid diagnostic tests compared with microscopy or PCR in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 537,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ex vivo immune responses to a malaria vaccine antigen rather than the diagnostic accuracy of rapid diagnostic tests compared with microscopy or PCR in symptomatic patients."
+}

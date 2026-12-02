@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "8607486",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d0d35e990ca05639370d6c81002dd29da6f0d0ef13942013029132e3bf1b24ef",
+ "abstract_chars": 1715,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:35:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of the 14C-urea breath test (an eligible index test) compared against gastric biopsy examination for H pylori, which plausibly meets the reference standard criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 662,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of the 14C-urea breath test (an eligible index test) compared against gastric biopsy examination for H pylori, which plausibly meets the reference standard criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010632",
+ "pmid": "11558792",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f9b508c170ba9faa9ce1fa3e4adf548645cfbdd873f6bf29ef39d1eebbe29a6",
+ "abstract_chars": 1442,
+ "latency_s": 4.01,
+ "timestamp": "2026-11-30T02:51:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates 18F-FDG PET for distinguishing established AD dementia from DLB rather than predicting conversion from MCI to dementia, so it does not meet the review's population and delayed-verification criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates 18F-FDG PET for distinguishing established AD dementia from DLB rather than predicting conversion from MCI to dementia, so it does not meet the review's population and delayed-verification criteria."
+}

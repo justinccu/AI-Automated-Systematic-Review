@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "14678455",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "64c843cb83ccd0ac862de7c27456fe8655ad982750b73d11c601ed985962e722",
+ "abstract_chars": 1332,
+ "latency_s": 1.56,
+ "timestamp": "2026-11-30T02:48:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an open-label non-randomised comparison study of methylphenidate in children with ADHD, matching the review's non-randomised design and population criteria, with no clear exclusion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 623,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This is an open-label non-randomised comparison study of methylphenidate in children with ADHD, matching the review's non-randomised design and population criteria, with no clear exclusion."
+}

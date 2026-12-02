@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011977",
+ "pmid": "16338566",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f4fc25214bdbc9b83020dea2f4c18f959ef76324ebe7e0df226c26ea22793b1e",
+ "abstract_chars": 1786,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:33:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised clinical trial in adult bilateral cataract patients comparing a blue light-filtering IOL with a non-blue light-filtering IOL, matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "This is a randomised clinical trial in adult bilateral cataract patients comparing a blue light-filtering IOL with a non-blue light-filtering IOL, matching the review's selection criteria."
+}

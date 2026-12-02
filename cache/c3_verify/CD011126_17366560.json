@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "17366560",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0da2eb32c53226800cfeb54e6b120990f05fe3190dd0d84c6972bda82102f1b8",
+ "abstract_chars": 850,
+ "latency_s": 2.35,
+ "timestamp": "2026-11-13T23:04:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a ruptured ovarian cyst mimicking OHSS that does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 867,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a ruptured ovarian cyst mimicking OHSS that does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria."
+}

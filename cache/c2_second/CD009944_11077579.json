@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009944",
+ "pmid": "11077579",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5361237c161698eb45e9bb726d13c828eddd191f6b8e6c918f84de9ff172956f",
+ "abstract_chars": 2279,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-30T02:44:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on laparoscopic-endoscopic surgical treatment outcomes for early gastric cancer and does not compare EUS staging accuracy against pathology for T-stage and N-stage.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 833,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on laparoscopic-endoscopic surgical treatment outcomes for early gastric cancer and does not compare EUS staging accuracy against pathology for T-stage and N-stage."
+}

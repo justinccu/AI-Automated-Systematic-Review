@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "18620560",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7dff6e9a5317ff6e3441b1c2e24ac88a13233e9a28181ccaae5b562e94440916",
+ "abstract_chars": 1622,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:15:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates an RDT (First Response Malaria Combo) against microscopy in patients in a P. falciparum-endemic area of central India, plausibly meeting the comparison and population criteria, with insufficient detail to exclude.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 655,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The study evaluates an RDT (First Response Malaria Combo) against microscopy in patients in a P. falciparum-endemic area of central India, plausibly meeting the comparison and population criteria, with insufficient detail to exclude."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "2178545",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "478e38ab96b6f77e3ebfa8086e1a98b937445ca7a53d0e9ff3daaab97c152c63",
+ "abstract_chars": 894,
+ "latency_s": 20.29,
+ "timestamp": "2026-11-13T23:09:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates CT accuracy for localizing lumbar disk herniation in surgical patients, not the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates CT accuracy for localizing lumbar disk herniation in surgical patients, not the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients, so it clearly does not meet the selection criteria."
+}

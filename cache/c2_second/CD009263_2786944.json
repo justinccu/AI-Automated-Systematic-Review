@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009263",
+ "pmid": "2786944",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b89d77b218be0e214e1cffc7c582d1622bee35ead99418fbde36ec53ce4f0aa",
+ "abstract_chars": 1106,
+ "latency_s": 3.47,
+ "timestamp": "2026-11-30T02:38:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on cardiac SPECT imaging using 201Tl and phantom models, not on 123I-MIBG or 18F-FDG-PET for neuroblastoma diagnosis in children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 782,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on cardiac SPECT imaging using 201Tl and phantom models, not on 123I-MIBG or 18F-FDG-PET for neuroblastoma diagnosis in children."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010276",
+ "pmid": "9213409",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2882a0ee79d6274466fd461701969ad75b78d1e92d4682435eed912f9479cffc",
+ "abstract_chars": 1241,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:44:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates prognostic immunohistochemical markers (p53, PCNA, Ki-67) in confirmed SCC tissue, not the diagnostic accuracy of vital staining, cytology, light-based detection, spectroscopy, or blood/saliva biomarkers as adjuncts to clinical examination.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates prognostic immunohistochemical markers (p53, PCNA, Ki-67) in confirmed SCC tissue, not the diagnostic accuracy of vital staining, cytology, light-based detection, spectroscopy, or blood/saliva biomarkers as adjuncts to clinical examination."
+}

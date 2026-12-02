@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "19279393",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f81fde052f05c8391ad64314c22b98e90ee5c528fac2503685f1a88a9e7546af",
+ "abstract_chars": 1741,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:41:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates a multiplex PCR molecular assay in neonates with suspected infection against bacterial culture as the reference standard, matching the review's participants, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "This study evaluates a multiplex PCR molecular assay in neonates with suspected infection against bacterial culture as the reference standard, matching the review's participants, index test, and reference standard criteria."
+}

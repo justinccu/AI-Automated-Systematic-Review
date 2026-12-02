@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012455",
+ "pmid": "9620508",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3bd44454794a40f69eea471bca83790bdd1cb056825c516872f013aea3f21679",
+ "abstract_chars": 2201,
+ "latency_s": 4.17,
+ "timestamp": "2026-11-30T03:05:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares propofol versus midazolam for sedation in trauma patients and does not involve melatonin administration for sleep promotion, failing the intervention criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 779,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This trial compares propofol versus midazolam for sedation in trauma patients and does not involve melatonin administration for sleep promotion, failing the intervention criterion."
+}

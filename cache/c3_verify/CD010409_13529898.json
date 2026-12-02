@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "13529898",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bad45ac6d2d3719dda3f234740a12c988c9e56619097f1d58d505ce09516ee86",
+ "abstract_chars": 0,
+ "latency_s": 2.13,
+ "timestamp": "2026-11-13T22:57:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns bronchographic imaging of lymph node compression and fistula healing, which clearly does not involve sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 398,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record concerns bronchographic imaging of lymph node compression and fistula healing, which clearly does not involve sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer."
+}

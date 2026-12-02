@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "12237787",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "37f555ea5a7b7e03af9d04dccfb22fc0c584b98d7db0e611bd7a607cae139a53",
+ "abstract_chars": 1868,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-30T02:32:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind placebo- and lormetazepam-controlled RCT of trimipramine (an antidepressant) in adults with primary insomnia, meeting all selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 45
+ },
+ "decision": "include",
+ "reason": "This is a double-blind placebo- and lormetazepam-controlled RCT of trimipramine (an antidepressant) in adults with primary insomnia, meeting all selection criteria."
+}

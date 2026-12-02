@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010778",
+ "pmid": "9867912",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "80fb8062debd61937e50fef829002c3a49d6c2dd1f1adc9c19040ee9bb2791af",
+ "abstract_chars": 667,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:46:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates artificial humeral head replacement after tumor resection across mixed tumor types, not intralesional curettage versus wide resection for central low-grade chondrosarcoma of long bones.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 436,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates artificial humeral head replacement after tumor resection across mixed tumor types, not intralesional curettage versus wide resection for central low-grade chondrosarcoma of long bones."
+}

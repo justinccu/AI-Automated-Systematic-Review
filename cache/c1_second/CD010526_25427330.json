@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010526",
+ "pmid": "25427330",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f8b85daf30a618029bd287647b5a06d7c607caad4b8e4f6459bb30e22fc9c0d",
+ "abstract_chars": 1403,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:45:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized clinical trial comparing posterior resin composite restorations with versus without a resin-modified glass-ionomer cement liner, directly matching the review's population, intervention, and design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This is a randomized clinical trial comparing posterior resin composite restorations with versus without a resin-modified glass-ionomer cement liner, directly matching the review's population, intervention, and design criteria."
+}

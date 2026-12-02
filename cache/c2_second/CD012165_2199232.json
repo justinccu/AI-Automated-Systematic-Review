@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012165",
+ "pmid": "2199232",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "270b7c09def417e80d508b0a0605cc27c4c08c2d1b9cc5d2135c002fd92fc32b",
+ "abstract_chars": 0,
+ "latency_s": 3.57,
+ "timestamp": "2026-11-30T02:58:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates evaluation of CA-125 in menstrual discharge as a potential non-invasive biomarker test for endometriosis, and with no abstract available to rule out eligibility, it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 314,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The title indicates evaluation of CA-125 in menstrual discharge as a potential non-invasive biomarker test for endometriosis, and with no abstract available to rule out eligibility, it cannot be excluded at title/abstract screening."
+}

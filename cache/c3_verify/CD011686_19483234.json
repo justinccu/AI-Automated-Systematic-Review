@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "19483234",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0c8470f56ed068f9bf5434124d3c77b77a5ff63b229d396ddd850e18cfd0f571",
+ "abstract_chars": 1026,
+ "latency_s": 9.24,
+ "timestamp": "2026-11-13T23:09:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study classifies odontoid fractures and their management but does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, so it fails the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study classifies odontoid fractures and their management but does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, so it fails the index test criterion."
+}

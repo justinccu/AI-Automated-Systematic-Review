@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012010",
+ "pmid": "7029934",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e77cc1ac12faf48f4035c67e725bcadc97d4bbf1faab03956d9116196a391176",
+ "abstract_chars": 975,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:47:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of calcitonin's pharmacological effects, not a diagnostic accuracy study evaluating serum amylase, lipase, urinary trypsinogen-2, or urinary amylase against a reference standard for acute pancreatitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of calcitonin's pharmacological effects, not a diagnostic accuracy study evaluating serum amylase, lipase, urinary trypsinogen-2, or urinary amylase against a reference standard for acute pancreatitis."
+}

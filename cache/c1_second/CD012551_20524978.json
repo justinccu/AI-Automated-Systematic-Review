@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012551",
+ "pmid": "20524978",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d9ad48e475979f47470be04111819d3734b1ba2635a8b3a62cc06a21918de0b5",
+ "abstract_chars": 1032,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:50:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a pharmacological intervention (topiramate), not a randomised controlled trial of a non-pharmacological intervention in men with CP/CPPS.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 441,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a pharmacological intervention (topiramate), not a randomised controlled trial of a non-pharmacological intervention in men with CP/CPPS."
+}

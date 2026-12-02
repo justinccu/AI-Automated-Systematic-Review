@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "17901638",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fd28b9f736a8d715977dc6109f86d4253e860cbf797a791f9b893e2f82baacc4",
+ "abstract_chars": 937,
+ "latency_s": 3.73,
+ "timestamp": "2026-11-13T22:46:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates blood culture methodology and clinical impact in pediatric bacteraemia, not the diagnostic accuracy of rapid diagnostic tests for detecting Salmonella Typhi or Paratyphi A infection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 555,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates blood culture methodology and clinical impact in pediatric bacteraemia, not the diagnostic accuracy of rapid diagnostic tests for detecting Salmonella Typhi or Paratyphi A infection."
+}

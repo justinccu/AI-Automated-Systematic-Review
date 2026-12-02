@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "18978633",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3da22f424d8347e68ad6716bc0386c2ae0c99998b9ae4813d5dae4b0b6ee32ea",
+ "abstract_chars": 1718,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:34:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT with a methylphenidate group in children with DSM-IV ADHD, and the review includes methylphenidate groups from RCTs as well as follow-up data, so it plausibly meets the non-randomised/adverse-event selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 707,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is an RCT with a methylphenidate group in children with DSM-IV ADHD, and the review includes methylphenidate groups from RCTs as well as follow-up data, so it plausibly meets the non-randomised/adverse-event selection criteria."
+}

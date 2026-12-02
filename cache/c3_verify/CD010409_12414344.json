@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "12414344",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3a6bb15aeb9c20bdb2ddf67ebd5f1aae0316c8d2012e2b8c534f8956f0160979",
+ "abstract_chars": 1790,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-13T22:57:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates physical examination versus ultrasound for lymph node assessment in lymphoma patients, not sentinel node assessment with traceable agents compared to inguinofemoral lymphadenectomy in women with vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates physical examination versus ultrasound for lymph node assessment in lymphoma patients, not sentinel node assessment with traceable agents compared to inguinofemoral lymphadenectomy in women with vulval cancer, so it clearly fails the selection criteria."
+}

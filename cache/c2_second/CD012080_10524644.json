@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012080",
+ "pmid": "10524644",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1839de6e542b3fd3c6ea4c0ee699228d4213135f200480de4ae118fe0ff87277",
+ "abstract_chars": 1572,
+ "latency_s": 3.74,
+ "timestamp": "2026-11-30T03:01:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This diagnostic accuracy study evaluates a stool antigen test (index test) against histopathological examination (reference standard) in patients suspected of H. pylori infection, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This diagnostic accuracy study evaluates a stool antigen test (index test) against histopathological examination (reference standard) in patients suspected of H. pylori infection, meeting the selection criteria."
+}

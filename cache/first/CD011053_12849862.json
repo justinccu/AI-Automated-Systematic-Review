@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "12849862",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c37cd915ccc893d3fb1e918d610767f7e4e59a04cb0d363351ded116c8527e6e",
+ "abstract_chars": 1080,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-13T22:36:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of trophoblastic remodeling and cytokines in preeclampsia, with no evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 444,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of trophoblastic remodeling and cytokines in preeclampsia, with no evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy."
+}

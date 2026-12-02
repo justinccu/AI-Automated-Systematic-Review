@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010386",
+ "pmid": "21967036",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "626d686782d3611bf33bcb8fa0870650ed6cbf4fc29f8fcbefa46dc2b246e620",
+ "abstract_chars": 1030,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:31:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in Tg2576 mice, not a prospective cohort of people with MCI undergoing baseline 11C-PIB-PET with clinical dementia reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 481,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in Tg2576 mice, not a prospective cohort of people with MCI undergoing baseline 11C-PIB-PET with clinical dementia reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23545164",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "31556f126507d63d6b05940ca92f153b8f1f62a5ae969e36218f962d13966ce8",
+ "abstract_chars": 1868,
+ "latency_s": 2.83,
+ "timestamp": "2026-11-13T23:06:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness decision-model study of endometrial biopsy and transvaginal ultrasound (not 2D or 3D saline infusion sonography) for endometrial cancer screening before morcellation, so it clearly does not meet the index test or study design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1097,
+  "completion": 78
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness decision-model study of endometrial biopsy and transvaginal ultrasound (not 2D or 3D saline infusion sonography) for endometrial cancer screening before morcellation, so it clearly does not meet the index test or study design criteria."
+}

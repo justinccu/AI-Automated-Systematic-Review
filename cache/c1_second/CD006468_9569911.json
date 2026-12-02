@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "9569911",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c1948c52966caa4a610fc9c7ff1155ca79319aa07982cbeef1ce14cee6e4986d",
+ "abstract_chars": 0,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:37:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns prostacyclin in distal ischemia indicating cancer, not anticoagulation (UFH, LMWH, VKA, or fondaparinux) for thromboprophylaxis in people with cancer and a CVC, and no abstract is available to suggest otherwise.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 253,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The title concerns prostacyclin in distal ischemia indicating cancer, not anticoagulation (UFH, LMWH, VKA, or fondaparinux) for thromboprophylaxis in people with cancer and a CVC, and no abstract is available to suggest otherwise."
+}

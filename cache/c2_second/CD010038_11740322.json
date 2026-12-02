@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010038",
+ "pmid": "11740322",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "92823d2e85eef923545d1fb5e0154a48f58d9ac820c4f687760abe97cc03ab14",
+ "abstract_chars": 2015,
+ "latency_s": 3.61,
+ "timestamp": "2026-11-30T02:46:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates antibiotic treatment for pertussis disease rather than a face-to-face educational intervention for parents about childhood vaccination.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 802,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates antibiotic treatment for pertussis disease rather than a face-to-face educational intervention for parents about childhood vaccination."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "16877849",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c220d669bf8560de8d66240ffcbe7d6c26d1305cf690ef54f36262061f72130d",
+ "abstract_chars": 1323,
+ "latency_s": 3.8,
+ "timestamp": "2026-11-13T22:48:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates the etiology of acute respiratory infections using serology but does not report data on clinical symptoms and signs for diagnosing M. pneumoniae in sufficient detail to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 686,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study investigates the etiology of acute respiratory infections using serology but does not report data on clinical symptoms and signs for diagnosing M. pneumoniae in sufficient detail to construct 2x2 tables."
+}

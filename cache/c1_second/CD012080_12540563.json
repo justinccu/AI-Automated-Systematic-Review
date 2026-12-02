@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "12540563",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68b8ee5ebc3b04915ffe8dfd4570da09ac4b1e43b4ed7b49386b00a5d5d71c17",
+ "abstract_chars": 1563,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:48:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic science study of H pylori-induced signaling and apoptosis in AGS cells, not a diagnostic accuracy study evaluating urea breath test, serology, or stool antigen test against histopathology.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a basic science study of H pylori-induced signaling and apoptosis in AGS cells, not a diagnostic accuracy study evaluating urea breath test, serology, or stool antigen test against histopathology."
+}

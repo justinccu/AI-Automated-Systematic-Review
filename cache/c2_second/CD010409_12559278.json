@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "12559278",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7710fa386c796fafc0f45294c304f8bc715c0f37f261e3673ec52f0083efdc6b",
+ "abstract_chars": 1033,
+ "latency_s": 36.62,
+ "timestamp": "2026-11-13T22:55:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on bladder cancer and radical cystectomy outcomes rather than evaluating sentinel lymph node assessment accuracy in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 493,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on bladder cancer and radical cystectomy outcomes rather than evaluating sentinel lymph node assessment accuracy in women with vulval cancer."
+}

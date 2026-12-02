@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "21633509",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d6ec5b387a3a7d7a1be67d910e49b584b6a1311d314cb5acb37eb4cf11d3aa31",
+ "abstract_chars": 1873,
+ "latency_s": 2.4,
+ "timestamp": "2026-11-13T23:08:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes the genetic diversity of bacterial isolates rather than evaluating the diagnostic accuracy of a molecular assay against a reference standard in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 766,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes the genetic diversity of bacterial isolates rather than evaluating the diagnostic accuracy of a molecular assay against a reference standard in neonates with suspected sepsis."
+}

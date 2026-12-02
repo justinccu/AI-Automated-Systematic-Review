@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "18464226",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "34d2e53fd0aba50e554c2736a79571460932891715ef9eb5d9e68369cb08c4b4",
+ "abstract_chars": 1784,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:36:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of mycobacterial infection in a transplant recipient, not a randomised controlled trial comparing inhaled corticosteroids with placebo or no medication in patients with bronchiectasis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of mycobacterial infection in a transplant recipient, not a randomised controlled trial comparing inhaled corticosteroids with placebo or no medication in patients with bronchiectasis."
+}

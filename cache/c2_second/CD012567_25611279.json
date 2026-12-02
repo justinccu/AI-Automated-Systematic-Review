@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012567",
+ "pmid": "25611279",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14ef41d56e118dab98059e133b215264bb8f1a3eb0637b64a4f12767b85bf407",
+ "abstract_chars": 782,
+ "latency_s": 4.82,
+ "timestamp": "2026-11-30T03:07:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a benign/borderline ovarian cystadenoma, not a diagnostic accuracy study of PET/CT or MRI for assessing tumour resectability in advanced (stage III-IV) epithelial ovarian cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 503,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a benign/borderline ovarian cystadenoma, not a diagnostic accuracy study of PET/CT or MRI for assessing tumour resectability in advanced (stage III-IV) epithelial ovarian cancer."
+}

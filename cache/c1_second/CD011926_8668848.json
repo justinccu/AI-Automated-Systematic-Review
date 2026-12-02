@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "8668848",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c78cabe90c6d849dd86a4f5fa42a4011a8bbb7363ba9c50e47e6ec24bd062374",
+ "abstract_chars": 1018,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-13T22:42:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns CMV pneumonia in immunocompromised hosts, not molecular assays for bacterial/fungal sepsis in neonates, so it clearly does not meet the population or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 428,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The record concerns CMV pneumonia in immunocompromised hosts, not molecular assays for bacterial/fungal sepsis in neonates, so it clearly does not meet the population or target condition criteria."
+}

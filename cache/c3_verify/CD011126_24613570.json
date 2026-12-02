@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24613570",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9a640419e4e82ac7a66e912e411cafe8402264fce553f2a32801bb3c5de84c12",
+ "abstract_chars": 1576,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-13T23:06:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates CT-based brachytherapy treatment outcomes in gynecologic malignancies, not the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1068,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates CT-based brachytherapy treatment outcomes in gynecologic malignancies, not the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions in women with AUB or subfertility."
+}

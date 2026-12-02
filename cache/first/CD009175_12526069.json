@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "12526069",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5f9eb6256c988e0d4feba3f2b32b1b76a3134eb0dc771231744fbb6c6c4777e",
+ "abstract_chars": 2462,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:35:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized treatment trial comparing antibiotics, not a diagnostic accuracy study reporting clinical symptoms/signs data to construct 2x2 tables for M. pneumoniae detection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 847,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized treatment trial comparing antibiotics, not a diagnostic accuracy study reporting clinical symptoms/signs data to construct 2x2 tables for M. pneumoniae detection."
+}

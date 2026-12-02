@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "21452846",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f658dc3ac086b71ce63a85a41a91bca6e7c4f4cb6b70097223acc95b350e757e",
+ "abstract_chars": 1671,
+ "latency_s": 10.46,
+ "timestamp": "2026-11-13T23:18:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a radiochemistry synthesis/biodistribution study in mice of novel 18F prosthetic groups, not a diagnostic accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with clinical follow-up to dementia against an accepted reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 909,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "This is a radiochemistry synthesis/biodistribution study in mice of novel 18F prosthetic groups, not a diagnostic accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with clinical follow-up to dementia against an accepted reference standard."
+}

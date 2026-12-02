@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008170",
+ "pmid": "11393664",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "04d5d8221d07cd4c9d31f56e1474a438a2453488d399ed0c67176ace636e5ff6",
+ "abstract_chars": 1638,
+ "latency_s": 4.13,
+ "timestamp": "2026-11-30T02:30:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review discussing experimental animal evidence and pathophysiological mechanisms, not a randomized, active-controlled, double-blinded trial in people with hypertension.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review discussing experimental animal evidence and pathophysiological mechanisms, not a randomized, active-controlled, double-blinded trial in people with hypertension."
+}

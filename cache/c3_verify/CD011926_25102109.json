@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25102109",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6eb9315ee4c5b26ff889d02ad209b9ef0f9c4505b196d6800c03d5a3d45b4418",
+ "abstract_chars": 1401,
+ "latency_s": 2.53,
+ "timestamp": "2026-11-13T23:14:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (multiplex real-time PCR) in neonates (preterm infants) with suspected late onset sepsis against the reference standard of blood culture, plausibly meeting all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 659,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (multiplex real-time PCR) in neonates (preterm infants) with suspected late onset sepsis against the reference standard of blood culture, plausibly meeting all selection criteria."
+}

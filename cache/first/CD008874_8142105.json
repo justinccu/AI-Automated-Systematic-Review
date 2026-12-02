@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "8142105",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd21beb3a76de7ee07cc5a2b88ec6b7d2a3837a47727f6176bb2db3fb02163e6",
+ "abstract_chars": 874,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:27:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of anesthetic management for head and neck cancer surgery, not a diagnostic test accuracy study of airway examination tests in apparently normal adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of anesthetic management for head and neck cancer surgery, not a diagnostic test accuracy study of airway examination tests in apparently normal adults."
+}

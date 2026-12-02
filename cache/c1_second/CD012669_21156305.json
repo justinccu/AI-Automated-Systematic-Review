@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012669",
+ "pmid": "21156305",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "711ddad97b20bafc5999de23d1a3e8b29c6d551bd6de0f652ebf24685e15ea66",
+ "abstract_chars": 2410,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:50:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an intervention study of teamwork training evaluating team performance and clinical efficiency, not a diagnostic cohort study assessing POCS accuracy against a reference standard, so it does not meet the review's eligibility criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 860,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is an intervention study of teamwork training evaluating team performance and clinical efficiency, not a diagnostic cohort study assessing POCS accuracy against a reference standard, so it does not meet the review's eligibility criteria."
+}

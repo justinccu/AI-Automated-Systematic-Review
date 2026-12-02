@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012120",
+ "pmid": "7786629",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7c1af579e1d04dafd9a6aab87ac94a481a9d1201108a9b079ecbc7e104daaa65",
+ "abstract_chars": 2829,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T01:55:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a 21-year-old man with a different diagnosis (type III glycogen storage disease), not an RCT or quasi-RCT of physical exercise training in confirmed SMA type 3.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 880,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a 21-year-old man with a different diagnosis (type III glycogen storage disease), not an RCT or quasi-RCT of physical exercise training in confirmed SMA type 3."
+}

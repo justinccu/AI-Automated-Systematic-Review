@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "15581196",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "48d9457ecc522922e0fd98379805edc75962c78ee76c79ac1b50de3483f21796",
+ "abstract_chars": 1343,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:36:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised placebo-controlled trial of inhaled fluticasone in stable non-cystic fibrosis bronchiectasis patients, meeting the population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 44
+ },
+ "decision": "include",
+ "reason": "This is a randomised placebo-controlled trial of inhaled fluticasone in stable non-cystic fibrosis bronchiectasis patients, meeting the population and intervention criteria."
+}

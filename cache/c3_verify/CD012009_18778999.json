@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "18778999",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fd4a1f6a38bbb0ede2e4580ab27a1147ba9d4352b0849b11bfb618a33f7cdbfa",
+ "abstract_chars": 1864,
+ "latency_s": 2.1,
+ "timestamp": "2026-11-13T23:16:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children with blunt pancreatic trauma rather than people who have undergone pancreatic resection, so it clearly fails the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 764,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study population is children with blunt pancreatic trauma rather than people who have undergone pancreatic resection, so it clearly fails the population criterion."
+}

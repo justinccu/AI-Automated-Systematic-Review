@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "9408271",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "335f7939117a243addf776989b2a299f8fa7feb586af1b88d178efcb112b0951",
+ "abstract_chars": 750,
+ "latency_s": 3.53,
+ "timestamp": "2026-11-13T23:13:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates external drainage of pancreatic pseudocysts rather than the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 473,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates external drainage of pancreatic pseudocysts rather than the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "19761356",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a9657bd6a231f8fff8db06a76f419a6258810389f6d34aec79254e9b4719a690",
+ "abstract_chars": 1526,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:24:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a literature review of intraocular corticosteroids, not a randomized controlled trial evaluating anti-VEGF agents (pegaptanib, ranibizumab, or bevacizumab) versus control or each other in neovascular AMD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 780,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a literature review of intraocular corticosteroids, not a randomized controlled trial evaluating anti-VEGF agents (pegaptanib, ranibizumab, or bevacizumab) versus control or each other in neovascular AMD."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010657",
+ "pmid": "21446936",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e6c30d6357eaec4123e62d8d6af07fac13cbc53fbb904f737e4e538086837cd8",
+ "abstract_chars": 1463,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:28:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical technique outcome study in children with duplex ureteric anomalies, not a diagnostic accuracy study comparing DMSA or RBUS with VCUG in children with culture-confirmed UTI.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 618,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical technique outcome study in children with duplex ureteric anomalies, not a diagnostic accuracy study comparing DMSA or RBUS with VCUG in children with culture-confirmed UTI."
+}

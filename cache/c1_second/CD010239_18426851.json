@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010239",
+ "pmid": "18426851",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5284539e78b3c6fc7ef092914123009379977caff61a21ad3afde34450cad2ce",
+ "abstract_chars": 1930,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:44:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares budesonide versus surfactant instillation, not lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 678,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This trial compares budesonide versus surfactant instillation, not lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion."
+}

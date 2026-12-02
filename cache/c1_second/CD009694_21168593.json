@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009694",
+ "pmid": "21168593",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f4d875c409fadce69a9e70b8e1737714d86e090d29d0d9bd04a2075d00abf441",
+ "abstract_chars": 2104,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:42:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cohort/case series of 24 patients meeting clinical brain death criteria whose CTA results were compared against the neurological diagnosis (confirmed by conventional angiography), matching the review's selection criteria for CT angiography versus neurological brain death.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 656,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This is a cohort/case series of 24 patients meeting clinical brain death criteria whose CTA results were compared against the neurological diagnosis (confirmed by conventional angiography), matching the review's selection criteria for CT angiography versus neurological brain death."
+}

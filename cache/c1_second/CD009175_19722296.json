@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "19722296",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3422c9ed86e5bf99687a9c2975e9ceb1cce509c2de8b1f818626d18ef63583e",
+ "abstract_chars": 1655,
+ "latency_s": 1.61,
+ "timestamp": "2026-11-13T22:40:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is an epidemiological incidence/management survey of empyema and pneumonia using diagnostic coding data, not a prospective consecutive study of children with community-acquired pneumonia reporting clinical symptoms and signs with M. pneumoniae confirmation to construct 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 716,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study is an epidemiological incidence/management survey of empyema and pneumonia using diagnostic coding data, not a prospective consecutive study of children with community-acquired pneumonia reporting clinical symptoms and signs with M. pneumoniae confirmation to construct 2x2 tables."
+}

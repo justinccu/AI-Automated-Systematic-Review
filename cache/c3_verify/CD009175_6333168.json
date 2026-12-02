@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "6333168",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9c5fe8ec5d8b61225271ace26b1df1c39052dfd2c7f25675c4b8ba8a3043882d",
+ "abstract_chars": 0,
+ "latency_s": 2.9,
+ "timestamp": "2026-11-13T22:52:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title describes a case report of an unusual presentation (mediastinal mass), which clearly does not meet the criterion of prospectively and consecutively recruited children with community-acquired pneumonia reporting data sufficient for 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 398,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The title describes a case report of an unusual presentation (mediastinal mass), which clearly does not meet the criterion of prospectively and consecutively recruited children with community-acquired pneumonia reporting data sufficient for 2x2 tables."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "21425116",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "851c5dfe23a561280eee11645a2a0e82ce505fd5852429a9617b006f5d1f63b2",
+ "abstract_chars": 0,
+ "latency_s": 3.56,
+ "timestamp": "2026-11-30T03:00:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests a case report of an adverse event (psychosis) associated with methylphenidate in a child, which plausibly meets the criteria for patient reports/series of adverse events in children treated with methylphenidate, and no abstract is available to rule it out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 416,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "The title suggests a case report of an adverse event (psychosis) associated with methylphenidate in a child, which plausibly meets the criteria for patient reports/series of adverse events in children treated with methylphenidate, and no abstract is available to rule it out."
+}

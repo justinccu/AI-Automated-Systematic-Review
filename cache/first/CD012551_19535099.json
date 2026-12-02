@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012551",
+ "pmid": "19535099",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4e204c3d68cd5f291cd6f224f58fbb946549488d4631a2676c72e5bc5b75bbae",
+ "abstract_chars": 1661,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:36:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised trial of a non-pharmacological intervention (myofascial physical therapy) that enrolled men with CP/CPPS, so it plausibly meets the inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This is a randomised trial of a non-pharmacological intervention (myofascial physical therapy) that enrolled men with CP/CPPS, so it plausibly meets the inclusion criteria."
+}

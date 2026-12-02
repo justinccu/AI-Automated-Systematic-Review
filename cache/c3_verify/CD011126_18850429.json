@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "18850429",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "267cc3a5d3823db4f7bc5ff93c0b4deaa756f0c56f853586655fc4dd26da6ac3",
+ "abstract_chars": 951,
+ "latency_s": 35.7,
+ "timestamp": "2026-11-13T23:05:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates malignancy risk in endometrial polyps and does not assess the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy, so it fails the index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 903,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates malignancy risk in endometrial polyps and does not assess the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy, so it fails the index test criteria."
+}

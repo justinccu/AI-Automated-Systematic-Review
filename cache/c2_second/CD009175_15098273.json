@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "15098273",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c954854cf06024b13c5a581c7526984c5328856b682fa17429c4d79d0881ab3",
+ "abstract_chars": 0,
+ "latency_s": 4.64,
+ "timestamp": "2026-11-13T22:48:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not focus on the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia, but rather on pneumatoceles, a complication, and lacks an abstract to provide further information.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 331,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The record does not focus on the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia, but rather on pneumatoceles, a complication, and lacks an abstract to provide further information."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "22931256",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fb36b83c6b37e46c51a3af906d2db53fc75ec384a0ee029ac1d7eea3ca32d9b8",
+ "abstract_chars": 0,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:42:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates this is a commentary/news item about FDA approval of florbetapir F18 injection, not a diagnostic test accuracy study of progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 367,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The title indicates this is a commentary/news item about FDA approval of florbetapir F18 injection, not a diagnostic test accuracy study of progression from MCI to dementia."
+}

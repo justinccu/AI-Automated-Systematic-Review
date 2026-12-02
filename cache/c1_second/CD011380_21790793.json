@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "21790793",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee0c8527aa810bc8ff198f3131db72661c2c3489ae00678788797f13d6aa4ba4",
+ "abstract_chars": 1525,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:46:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized double-blind trial comparing two treatments for clinically diagnosed infantile seborrhoeic dermatitis in infants aged 2 weeks to 1 year, meeting the population, diagnosis, and RCT design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a randomized double-blind trial comparing two treatments for clinically diagnosed infantile seborrhoeic dermatitis in infants aged 2 weeks to 1 year, meeting the population, diagnosis, and RCT design criteria."
+}

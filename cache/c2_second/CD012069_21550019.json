@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "21550019",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3e1ff3fc438c2c3b2a23a5f9f078cdbf6f508cc61cef09bef54ce0de55701c73",
+ "abstract_chars": 1744,
+ "latency_s": 3.6,
+ "timestamp": "2026-11-30T03:00:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised cohort study of methylphenidate in children with ADHD that mentions adverse events as a criterion for dose adjustment, so it plausibly reports adverse event data relevant to the review.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 830,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised cohort study of methylphenidate in children with ADHD that mentions adverse events as a criterion for dose adjustment, so it plausibly reports adverse event data relevant to the review."
+}

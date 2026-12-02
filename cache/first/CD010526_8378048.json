@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "8378048",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79d7afebf1cbd629009c5293dd89d02b5162b216bbfdfc66365f5f56de51dcab",
+ "abstract_chars": 568,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:31:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro study on apical seal of amalgam retrofillings in extracted teeth, not a randomized controlled trial of cavity liners under Class I/Class II resin-based composite restorations in permanent teeth.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 374,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro study on apical seal of amalgam retrofillings in extracted teeth, not a randomized controlled trial of cavity liners under Class I/Class II resin-based composite restorations in permanent teeth."
+}

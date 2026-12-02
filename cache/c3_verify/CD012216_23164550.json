@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23164550",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "044511470735bdfd0d854997d9310a01e6dc7a58c8271461b43ba42f0e40f113",
+ "abstract_chars": 1194,
+ "latency_s": 10.64,
+ "timestamp": "2026-11-13T21:55:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study uses 18F-florbetapir PET in a cohort that includes cognitively impaired nondemented participants (plausibly MCI) with longitudinal follow-up, and the abstract does not rule out dementia progression outcomes or an accepted reference standard, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 733,
+  "completion": 83
+ },
+ "decision": "include",
+ "reason": "The study uses 18F-florbetapir PET in a cohort that includes cognitively impaired nondemented participants (plausibly MCI) with longitudinal follow-up, and the abstract does not rule out dementia progression outcomes or an accepted reference standard, so it cannot be excluded at title/abstract screening."
+}

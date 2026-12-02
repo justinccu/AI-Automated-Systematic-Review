@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "3231499",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "402eca02385cd37f5e9033222cec4345e8d06d9ad484c739afd73a41eda6b576",
+ "abstract_chars": 933,
+ "latency_s": 4.59,
+ "timestamp": "2026-11-30T02:50:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares an EIA rapid antigen detection test against throat culture in pediatric patients with sore throats, meeting the selection criteria for diagnostic accuracy studies in children with pharyngitis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 500,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "The study compares an EIA rapid antigen detection test against throat culture in pediatric patients with sore throats, meeting the selection criteria for diagnostic accuracy studies in children with pharyngitis."
+}

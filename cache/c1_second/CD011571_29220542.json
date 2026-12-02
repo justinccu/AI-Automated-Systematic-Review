@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011571",
+ "pmid": "29220542",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ded6c9efd9f5856a86053557292cd57d6c46fd021716451061b97499a85c30cd",
+ "abstract_chars": 2025,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:46:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates apremilast (a phosphodiesterase-4 inhibitor) versus placebo/etanercept, not an antistreptococcal intervention such as tonsillectomy or systemic antibiotics.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 803,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates apremilast (a phosphodiesterase-4 inhibitor) versus placebo/etanercept, not an antistreptococcal intervention such as tonsillectomy or systemic antibiotics."
+}

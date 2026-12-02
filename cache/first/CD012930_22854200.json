@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012930",
+ "pmid": "22854200",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c088c00f814e6def340a9b0600c1a9465061774fb08a24fb9514c36f96af3f6a",
+ "abstract_chars": 2040,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:36:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro receptor kinetics study, not a randomised controlled trial comparing once-daily LABA/LAMA fixed-dose combination versus placebo in adults with stable COPD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 760,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro receptor kinetics study, not a randomised controlled trial comparing once-daily LABA/LAMA fixed-dose combination versus placebo in adults with stable COPD."
+}

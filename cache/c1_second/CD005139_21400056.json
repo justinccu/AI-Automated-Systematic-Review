@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "21400056",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aa8ba607b9dc9dcbafa2298c12bbb0bed6bea2118431dd7eef0166c969e9767d",
+ "abstract_chars": 1258,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:37:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective chart review, not a randomized controlled trial, so it clearly fails the selection criterion requiring RCTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 785,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective chart review, not a randomized controlled trial, so it clearly fails the selection criterion requiring RCTs."
+}

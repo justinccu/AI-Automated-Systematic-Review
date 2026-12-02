@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "19238436",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "43eaea62b1cb9e1a2e3e611e39818c250fe98dc4e2980c2424bbfb3b017f6da3",
+ "abstract_chars": 1004,
+ "latency_s": 3.8,
+ "timestamp": "2026-11-13T22:51:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled children hospitalized with CAP and performed an extensive etiological workup that could include M. pneumoniae serology and clinical signs, so the abstract does not provide enough information to rule out eligibility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 615,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled children hospitalized with CAP and performed an extensive etiological workup that could include M. pneumoniae serology and clinical signs, so the abstract does not provide enough information to rule out eligibility."
+}

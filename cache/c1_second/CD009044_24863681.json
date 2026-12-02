@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009044",
+ "pmid": "24863681",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "348b40afd5c95f8fd975db450683f45f8448dc35b35360e2eae40b553cc4396f",
+ "abstract_chars": 1665,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:41:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This meta-analysis examines imitation deficits in ASD rather than reporting diagnostic test accuracy for any of the six included tools against a multi-disciplinary reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 878,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This meta-analysis examines imitation deficits in ASD rather than reporting diagnostic test accuracy for any of the six included tools against a multi-disciplinary reference standard."
+}

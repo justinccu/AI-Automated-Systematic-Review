@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008122",
+ "pmid": "10748901",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6910c00e0091fc2f9f0d5bfabea5a9368b98fd6bad24802a9073835f460672e5",
+ "abstract_chars": 0,
+ "latency_s": 3.53,
+ "timestamp": "2026-11-30T02:14:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on cerebral malaria patients, which represents complicated malaria rather than the uncomplicated malaria specified in the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 302,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on cerebral malaria patients, which represents complicated malaria rather than the uncomplicated malaria specified in the review's selection criteria."
+}

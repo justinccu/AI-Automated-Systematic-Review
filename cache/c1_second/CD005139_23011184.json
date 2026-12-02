@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "23011184",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "11b9e1a1d9cfcf8bcde071dda1849e6752326691e29025c0c0919d18abf95ec8",
+ "abstract_chars": 1411,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:37:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This record reports pooled safety outcomes from five randomized controlled trials of ranibizumab for neovascular AMD, which plausibly meets the criterion of RCTs evaluating ranibizumab versus control with follow-up of at least one year.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 883,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This record reports pooled safety outcomes from five randomized controlled trials of ranibizumab for neovascular AMD, which plausibly meets the criterion of RCTs evaluating ranibizumab versus control with follow-up of at least one year."
+}

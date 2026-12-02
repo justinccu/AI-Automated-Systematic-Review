@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "24389327",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "526e514aebb86b6adb2bcf943d8dd35760b38d6ac0aa3a0f70213dcef4f61eae",
+ "abstract_chars": 1854,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:41:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a preclinical murine ovarian cancer molecular imaging study, not a diagnostic accuracy study of 2D/3D saline infusion sonography in women with AUB or subfertility using hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 925,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a preclinical murine ovarian cancer molecular imaging study, not a diagnostic accuracy study of 2D/3D saline infusion sonography in women with AUB or subfertility using hysteroscopy as reference."
+}

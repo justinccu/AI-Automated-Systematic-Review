@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "8326516",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "83d8b43c0b309d76263f53cdd691a2f90fd53fb572b59860cca22ccf429a5b17",
+ "abstract_chars": 1288,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T22:48:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid co-agglutination test for S. Typhi in patients with suspected typhoid fever in an endemic area (India), using blood culture as the reference standard, which meets the review's inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid co-agglutination test for S. Typhi in patients with suspected typhoid fever in an endemic area (India), using blood culture as the reference standard, which meets the review's inclusion criteria."
+}

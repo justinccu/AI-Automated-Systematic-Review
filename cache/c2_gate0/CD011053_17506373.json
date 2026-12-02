@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011053",
+ "pmid": "17506373",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "84bdc201fcb298be90a081688fdf31a3a9ea5f949710f45120122d496b81d56a",
+ "abstract_chars": 872,
+ "latency_s": 3.02,
+ "timestamp": "2026-11-30T01:55:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a case report on congenital cytomegalovirus infection in a twin and does not involve diagnostic imaging for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 480,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This record is a case report on congenital cytomegalovirus infection in a twin and does not involve diagnostic imaging for pulmonary embolism in pregnant patients."
+}

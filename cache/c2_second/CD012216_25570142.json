@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "25570142",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cdb16db20455f8d050866ca1f5a0abd0d4b27d88e4e369feb628bf5e7d1b2249",
+ "abstract_chars": 1539,
+ "latency_s": 36.08,
+ "timestamp": "2026-11-13T23:14:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional discrimination study between diagnostic groups (CN, EMCI, LMCI, AD) rather than a prospective longitudinal study evaluating progression from MCI to dementia, which the review requires.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 786,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional discrimination study between diagnostic groups (CN, EMCI, LMCI, AD) rather than a prospective longitudinal study evaluating progression from MCI to dementia, which the review requires."
+}

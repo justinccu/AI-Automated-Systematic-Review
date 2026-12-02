@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012165",
+ "pmid": "18402941",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "02b5ec40c002b8d977ed10d8bf6127344c82de991b027a66db40bd5bd2af6d81",
+ "abstract_chars": 1131,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:34:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective cross-sectional laboratory study measures an endometrial biomarker (glycodelin expression) in women with and without endometriosis, which could plausibly inform diagnostic accuracy and cannot be ruled out from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 508,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This prospective cross-sectional laboratory study measures an endometrial biomarker (glycodelin expression) in women with and without endometriosis, which could plausibly inform diagnostic accuracy and cannot be ruled out from the title/abstract."
+}

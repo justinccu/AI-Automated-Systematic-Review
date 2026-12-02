@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "4509817",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "21d18ba803d0fb8378b4557cde13fb8463ac60149a29d5a3b4fb20f4ed3bfd33",
+ "abstract_chars": 0,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:52:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title describes a therapeutic trial of trimethoprim-sulfamethoxazole treatment in childhood infections, which clearly does not meet the criterion of a diagnostic accuracy study of symptoms and signs for M. pneumoniae in community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 419,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The title describes a therapeutic trial of trimethoprim-sulfamethoxazole treatment in childhood infections, which clearly does not meet the criterion of a diagnostic accuracy study of symptoms and signs for M. pneumoniae in community-acquired pneumonia."
+}

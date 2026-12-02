@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009642",
+ "pmid": "3898920",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79710444896e701cbf0b291bba7e074cf2ca7c1c21d13064eb2507d40559b0bb",
+ "abstract_chars": 1147,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:29:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind randomized trial of continuous IV lidocaine infusion started 30 min before surgery and continued postoperatively versus saline placebo in adults undergoing cholecystectomy, meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 506,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a double-blind randomized trial of continuous IV lidocaine infusion started 30 min before surgery and continued postoperatively versus saline placebo in adults undergoing cholecystectomy, meeting the selection criteria."
+}

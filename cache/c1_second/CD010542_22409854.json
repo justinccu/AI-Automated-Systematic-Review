@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010542",
+ "pmid": "22409854",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "04572b93139339035091ff4552cad0175be651f55ae13168c987b078d0b7a1ef",
+ "abstract_chars": 1032,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:45:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population has autoimmune hepatitis, which is explicitly excluded by the selection criteria (participants with autoimmunity are excluded).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "The study population has autoimmune hepatitis, which is explicitly excluded by the selection criteria (participants with autoimmunity are excluded)."
+}

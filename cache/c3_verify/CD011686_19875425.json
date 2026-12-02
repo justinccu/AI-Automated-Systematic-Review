@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "19875425",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cd72103e5f0d43cd2823ec30234ebe27a0ed22e7e7921832609c83516eec07b6",
+ "abstract_chars": 1804,
+ "latency_s": 4.05,
+ "timestamp": "2026-11-13T23:09:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled only alert and stable adults, so it clearly fails the pediatric population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 717,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled only alert and stable adults, so it clearly fails the pediatric population criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012669",
+ "pmid": "18503121",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ed69482f88ed9f66371898ea3f32145f003fcbcae800e60f3e3baa50d3d5e3cc",
+ "abstract_chars": 2041,
+ "latency_s": 5.52,
+ "timestamp": "2026-11-30T03:10:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is contrast-enhanced ultrasound (CEUS), a specialized technique requiring intravenous contrast agents and specific equipment, which is distinct from the point-of-care ultrasonography (POCS) specified in the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 890,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The index test is contrast-enhanced ultrasound (CEUS), a specialized technique requiring intravenous contrast agents and specific equipment, which is distinct from the point-of-care ultrasonography (POCS) specified in the review's selection criteria."
+}

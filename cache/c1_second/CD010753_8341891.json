@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "8341891",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "af1151d115e6a5f3add3898b39591cb10902e2954eed52d5f0657fa9b9de9fb4",
+ "abstract_chars": 1894,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:45:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized trial of methamphetamine (not an antidepressant) in narcolepsy (not a primary diagnosis of insomnia), so it clearly does not meet the intervention or population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 656,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized trial of methamphetamine (not an antidepressant) in narcolepsy (not a primary diagnosis of insomnia), so it clearly does not meet the intervention or population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010526",
+ "pmid": "23355492",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5860bb919bfd32b90e26f275f4c450d63d58d5d7ed8eb3e8c83d95fa37b7290",
+ "abstract_chars": 1304,
+ "latency_s": 1.6,
+ "timestamp": "2026-11-30T02:45:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This appears to be a clinical study comparing resin composite restorations with versus without glass-ionomer lining in occlusal cavities, which could plausibly be a randomized controlled trial meeting the review's criteria for liners under Class I/II posterior resin-based composite restorations, and the abstract does not specify randomization or design details sufficient to exclude it.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 82
+ },
+ "decision": "include",
+ "reason": "This appears to be a clinical study comparing resin composite restorations with versus without glass-ionomer lining in occlusal cavities, which could plausibly be a randomized controlled trial meeting the review's criteria for liners under Class I/II posterior resin-based composite restorations, and the abstract does not specify randomization or design details sufficient to exclude it."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "11414416",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4c5631b6b6e9d979611386e32a705cf49a3f8d3c6ab69ca931eb86e41c5741f4",
+ "abstract_chars": 1918,
+ "latency_s": 5.96,
+ "timestamp": "2026-11-13T22:44:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The ELISA-Ty test is a laboratory-based enzyme-linked immunosorbent assay requiring a micro ELISA reader, not a rapid diagnostic test (RDT), so it does not meet the review's index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 860,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The ELISA-Ty test is a laboratory-based enzyme-linked immunosorbent assay requiring a micro ELISA reader, not a rapid diagnostic test (RDT), so it does not meet the review's index test criteria."
+}

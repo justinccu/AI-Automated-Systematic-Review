@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008587",
+ "pmid": "23867024",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "622178171547233587f7e30a451433bc78d517556d07ec51663e6227d4140677",
+ "abstract_chars": 1949,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:26:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey of physician attitudes and practice patterns, not a comparative diagnostic test accuracy study with women receiving both HPV testing and cytology verified against histology.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a survey of physician attitudes and practice patterns, not a comparative diagnostic test accuracy study with women receiving both HPV testing and cytology verified against histology."
+}

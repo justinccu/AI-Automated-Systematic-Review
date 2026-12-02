@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "17949673",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6be13a0dca57698ce71ce0ee92a1677db79f29d6f743defc61f304f0360cc7eb",
+ "abstract_chars": 1716,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:37:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a 12-month subgroup analysis of the ANCHOR RCT comparing ranibizumab versus photodynamic therapy in neovascular AMD, matching the review's eligible interventions, comparator, population, and one-year follow-up.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 866,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This is a 12-month subgroup analysis of the ANCHOR RCT comparing ranibizumab versus photodynamic therapy in neovascular AMD, matching the review's eligible interventions, comparator, population, and one-year follow-up."
+}

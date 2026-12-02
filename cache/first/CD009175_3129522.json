@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "3129522",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "77e876f49dd3f0b54d5962448518ee15254b2ad6a43d51780cb1167e9990a0e2",
+ "abstract_chars": 759,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:36:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports clinical symptoms and signs in children with lower-respiratory-tract infections and confirms M. pneumoniae by culture and serology, so it could plausibly meet the selection criteria and cannot be clearly excluded from the title/abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 462,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study reports clinical symptoms and signs in children with lower-respiratory-tract infections and confirms M. pneumoniae by culture and serology, so it could plausibly meet the selection criteria and cannot be clearly excluded from the title/abstract alone."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010526",
+ "pmid": "19492715",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d660e613525e439987653384d512382300b245fbc72e7657b865d37fcaf1d7a4",
+ "abstract_chars": 1409,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:45:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record assesses calcium hydroxide cavity lining under composite restorations in a randomized (coin-toss allocation) design, which could plausibly meet the RCT criterion for liners under Class I/Class II resin-based composite restorations.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 516,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The record assesses calcium hydroxide cavity lining under composite restorations in a randomized (coin-toss allocation) design, which could plausibly meet the RCT criterion for liners under Class I/Class II resin-based composite restorations."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012120",
+ "pmid": "21754985",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "47ea64c595911a5340941b74acd5d36f0a8f8f332c5ab440bd39146cf851c348",
+ "abstract_chars": 1958,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T01:55:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-armed open-label trial of pharmacological agents (valproic acid and L-carnitine), not a randomized or quasi-randomized controlled trial of physical exercise training.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a single-armed open-label trial of pharmacological agents (valproic acid and L-carnitine), not a randomized or quasi-randomized controlled trial of physical exercise training."
+}

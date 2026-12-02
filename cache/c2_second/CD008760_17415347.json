@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008760",
+ "pmid": "17415347",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6c1c2bbf5d76900f8c6a2d0df0119f32beb58e18610c2c4712174013d1bf6002",
+ "abstract_chars": 2370,
+ "latency_s": 3.67,
+ "timestamp": "2026-11-30T02:34:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review/editorial about future endoscopic frontiers in hepatology, not a diagnostic accuracy study evaluating capsule endoscopy against oesophago-gastro-duodenoscopy as a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 768,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review/editorial about future endoscopic frontiers in hepatology, not a diagnostic accuracy study evaluating capsule endoscopy against oesophago-gastro-duodenoscopy as a reference standard."
+}

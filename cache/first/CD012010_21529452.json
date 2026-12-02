@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012010",
+ "pmid": "21529452",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c0807ed178f74d09e8ad36a94eabdf222a9644a17797d3eea9c54a99d9ec4d66",
+ "abstract_chars": 1844,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T02:34:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (rat) study evaluating TAP and IL-6 for predicting pancreatitis severity, not a diagnostic test accuracy study of the review's index tests in patients with suspected acute pancreatitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 763,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (rat) study evaluating TAP and IL-6 for predicting pancreatitis severity, not a diagnostic test accuracy study of the review's index tests in patients with suspected acute pancreatitis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "22952551",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1082f8ec9c04eb32bbe8a358e7246a40582f3328df193e0a98da8b55d9a724d4",
+ "abstract_chars": 1212,
+ "latency_s": 3.97,
+ "timestamp": "2026-11-30T03:01:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Both study arms receive methylphenidate, and the selection criteria permit inclusion of methylphenidate groups from RCTs assessing methylphenidate versus other interventions (melatonin is not an ADHD drug co-intervention), so adverse event data from methylphenidate-treated children could plausibly be extracted.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 676,
+  "completion": 85
+ },
+ "decision": "include",
+ "reason": "Both study arms receive methylphenidate, and the selection criteria permit inclusion of methylphenidate groups from RCTs assessing methylphenidate versus other interventions (melatonin is not an ADHD drug co-intervention), so adverse event data from methylphenidate-treated children could plausibly be extracted."
+}

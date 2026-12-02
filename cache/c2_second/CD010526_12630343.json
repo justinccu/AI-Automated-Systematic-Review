@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010526",
+ "pmid": "12630343",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f193c5655158582d8ee08dc25c8e709011e8ad63265806bb240790e4d3d8c442",
+ "abstract_chars": 3248,
+ "latency_s": 2.88,
+ "timestamp": "2026-11-30T02:50:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes surgical treatment of mesenteric cysts, which is unrelated to dental cavity liners or resin-based composite restorations.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 966,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The record describes surgical treatment of mesenteric cysts, which is unrelated to dental cavity liners or resin-based composite restorations."
+}

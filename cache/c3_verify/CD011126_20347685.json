@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "20347685",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "95893a1799fc4b3c36215f728678702156738cd6002877c21f308bdb7350f359",
+ "abstract_chars": 2303,
+ "latency_s": 6.15,
+ "timestamp": "2026-11-13T23:05:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates 3D CT venography for varicose vein surgery in a vascular population, which clearly does not meet the population (women with AUB or subfertility) or index test (2D/3D saline infusion sonography) criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1212,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates 3D CT venography for varicose vein surgery in a vascular population, which clearly does not meet the population (women with AUB or subfertility) or index test (2D/3D saline infusion sonography) criteria."
+}

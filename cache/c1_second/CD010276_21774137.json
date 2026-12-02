@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010276",
+ "pmid": "21774137",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "57103c97cb7cb36aae9bc9f3e66e1d2c2ea3e712e73010264a57396b6e983e2e",
+ "abstract_chars": 1506,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:44:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This qualitative focus-group study on provider awareness and attitudes does not report diagnostic test accuracy for any index test (vital staining, cytology, light-based detection, spectroscopy, or blood/saliva biomarkers) in patients with clinically evident lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 587,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This qualitative focus-group study on provider awareness and attitudes does not report diagnostic test accuracy for any index test (vital staining, cytology, light-based detection, spectroscopy, or blood/saliva biomarkers) in patients with clinically evident lesions."
+}

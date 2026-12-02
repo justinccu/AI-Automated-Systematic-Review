@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "8773033",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "98dbe332b51c5f966f9200ad4e17545d57851a46008924241eccb8fb5da5aba2",
+ "abstract_chars": 737,
+ "latency_s": 2.95,
+ "timestamp": "2026-11-13T22:48:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the modified Widal test (a serological agglutination assay, not an RDT) in malaria patients rather than suspected enteric fever cases, and uses no blood or bone marrow culture reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 569,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the modified Widal test (a serological agglutination assay, not an RDT) in malaria patients rather than suspected enteric fever cases, and uses no blood or bone marrow culture reference standard, so it clearly fails the selection criteria."
+}

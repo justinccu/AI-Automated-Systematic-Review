@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "22084131",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ff4529f8b321b9a0097ccba88872681f6f8c06646922a32f5efc45ea0ef93fb",
+ "abstract_chars": 2388,
+ "latency_s": 19.25,
+ "timestamp": "2026-11-13T22:43:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves a single patient with Down syndrome and existing Alzheimer's disease, not a prospective cohort of people with MCI evaluated for progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 890,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study involves a single patient with Down syndrome and existing Alzheimer's disease, not a prospective cohort of people with MCI evaluated for progression to dementia."
+}

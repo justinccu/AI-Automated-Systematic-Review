@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "18975514",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8243b0c483e7eccd89547d76965f9edfdfa600b0d4645289bac929d3cd61f80f",
+ "abstract_chars": 1335,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T22:46:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates antibiotic sensitivity patterns and clinical treatment response in blood culture-proved enteric fever cases and does not assess the diagnostic accuracy of any rapid diagnostic test for Salmonella Typhi or Paratyphi A.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 731,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates antibiotic sensitivity patterns and clinical treatment response in blood culture-proved enteric fever cases and does not assess the diagnostic accuracy of any rapid diagnostic test for Salmonella Typhi or Paratyphi A."
+}

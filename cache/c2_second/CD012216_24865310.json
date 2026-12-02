@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "24865310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f85033c44859a6d6397ddfdc097a239bb4e7cf06cbf0ebae267927d969ef164e",
+ "abstract_chars": 2685,
+ "latency_s": 3.94,
+ "timestamp": "2026-11-13T23:13:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses florbetapir PET only to measure amyloid burden as a correlate of structural connectome changes, not as an index test to predict progression from MCI to dementia at follow-up, so it does not assess diagnostic test accuracy for the review's target condition.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 964,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study uses florbetapir PET only to measure amyloid burden as a correlate of structural connectome changes, not as an index test to predict progression from MCI to dementia at follow-up, so it does not assess diagnostic test accuracy for the review's target condition."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23038710",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ce119566e03ba0d55d76c18e6482d4c2c231ac7799b933417099cf183732bf62",
+ "abstract_chars": 1622,
+ "latency_s": 6.09,
+ "timestamp": "2026-11-13T23:14:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pregnant women with syphilis, not neonates with suspected sepsis, so it clearly fails the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 709,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study population is pregnant women with syphilis, not neonates with suspected sepsis, so it clearly fails the participants and target condition criteria."
+}

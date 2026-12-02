@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "26221559",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "21ef43de503a4cdc856c7e6945cd9d95aa2f4334bf89945091b2673e05379f5c",
+ "abstract_chars": 773,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:48:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient case report of an 11-year-old child with ADHD treated with methylphenidate experiencing a serious adverse cardiac event, meeting the non-randomised design (patient report) and participant criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 525,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "This is a patient case report of an 11-year-old child with ADHD treated with methylphenidate experiencing a serious adverse cardiac event, meeting the non-randomised design (patient report) and participant criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "25331147",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c5628115ab33738f3c30d3dc0f1a21756ccac3294a2d024371c7b9162b078fb9",
+ "abstract_chars": 0,
+ "latency_s": 2.88,
+ "timestamp": "2026-11-13T23:06:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of a rare uterine tumour (lipoleiomyoma) and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or 2D+3D SIS against hysteroscopy as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of a rare uterine tumour (lipoleiomyoma) and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or 2D+3D SIS against hysteroscopy as required by the selection criteria."
+}

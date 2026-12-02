@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "17437761",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f3dadc4c84107a128eb41eb14303d29245b66e9463ac5e4edd7a305d2bc429b7",
+ "abstract_chars": 0,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:37:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title is broad and there is no abstract, so it cannot be determined whether this is an RCT of anticoagulation in people with cancer and a CVC; insufficient information to exclude.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 248,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "The title is broad and there is no abstract, so it cannot be determined whether this is an RCT of anticoagulation in people with cancer and a CVC; insufficient information to exclude."
+}

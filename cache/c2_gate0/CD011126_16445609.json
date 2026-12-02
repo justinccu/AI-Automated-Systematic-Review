@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011126",
+ "pmid": "16445609",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1934d810f0d7b369977b519fb3e31840d10448547ed388bfe5d7ce7d535b82c0",
+ "abstract_chars": 1492,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-30T01:55:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on predicting malignancy in adnexal masses using clinical and ultrasonographic data, not on diagnosing focal intracavitary lesions with 2D or 3D saline infusion sonography.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 888,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on predicting malignancy in adnexal masses using clinical and ultrasonographic data, not on diagnosing focal intracavitary lesions with 2D or 3D saline infusion sonography."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "27031472",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "984dc48943e46dbc5160c05ed39b72077ac6f5907b17109dc836d1d0b374542a",
+ "abstract_chars": 1812,
+ "latency_s": 9.37,
+ "timestamp": "2026-11-13T23:20:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is cross-sectional and does not assess progression from MCI to dementia at follow-up, so it cannot evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression to Alzheimer's disease dementia or other dementias as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 905,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study is cross-sectional and does not assess progression from MCI to dementia at follow-up, so it cannot evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression to Alzheimer's disease dementia or other dementias as required by the selection criteria."
+}

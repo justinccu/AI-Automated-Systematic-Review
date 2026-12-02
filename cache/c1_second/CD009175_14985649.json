@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "14985649",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0fa95e6910413264de6a8c2827f6a9738c1ad92b457b7661be91ddde64f77572",
+ "abstract_chars": 361,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:39:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns Chlamydia pneumoniae in a family outbreak, not Mycoplasma pneumoniae in children with community-acquired pneumonia, so it clearly does not meet the review's population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 365,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record concerns Chlamydia pneumoniae in a family outbreak, not Mycoplasma pneumoniae in children with community-acquired pneumonia, so it clearly does not meet the review's population and target condition criteria."
+}

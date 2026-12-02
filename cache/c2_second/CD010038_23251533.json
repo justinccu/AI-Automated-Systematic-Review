@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010038",
+ "pmid": "23251533",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2f5748df4ff8d4139cbd49b4e25812ec31389c810a57034843e3c931f36dfd5d",
+ "abstract_chars": 2106,
+ "latency_s": 3.38,
+ "timestamp": "2026-11-30T02:46:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in newborn rats examining immunological mechanisms of mucosal tolerance, not a randomized controlled trial of face-to-face educational interventions delivered to parents about early childhood vaccination.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 742,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in newborn rats examining immunological mechanisms of mucosal tolerance, not a randomized controlled trial of face-to-face educational interventions delivered to parents about early childhood vaccination."
+}

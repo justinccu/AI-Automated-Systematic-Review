@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "3992340",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "25818d92a57f44cc35d54da7755bc1fc10c0d2b805665606f7d1b37beacf8b94",
+ "abstract_chars": 889,
+ "latency_s": 7.44,
+ "timestamp": "2026-11-13T23:10:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a surgical decompression/fusion technique for thoracolumbar burst fractures, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a surgical decompression/fusion technique for thoracolumbar burst fractures, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

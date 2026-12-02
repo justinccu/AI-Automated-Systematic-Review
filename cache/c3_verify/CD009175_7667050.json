@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "7667050",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "071eedde9345175b7eacecb17f954332a9a77c55db17416ce21110fe2ae1f687",
+ "abstract_chars": 1612,
+ "latency_s": 3.21,
+ "timestamp": "2026-11-13T22:52:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized treatment trial comparing antibiotic efficacy, and the abstract gives no indication that it reports clinical symptoms/signs against a serology reference standard in sufficient detail to construct 2x2 diagnostic accuracy tables, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 861,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized treatment trial comparing antibiotic efficacy, and the abstract gives no indication that it reports clinical symptoms/signs against a serology reference standard in sufficient detail to construct 2x2 diagnostic accuracy tables, so it clearly fails the selection criteria."
+}

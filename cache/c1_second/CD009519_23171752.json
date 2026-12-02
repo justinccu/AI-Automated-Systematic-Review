@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "23171752",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "249cac5787a91fa9d28df5e89743b153ed39eb3b8448c3aeaa26c261b047a0db",
+ "abstract_chars": 3625,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-30T02:42:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The fourth study examined 114 NSCLC patients with CT and additional F-18-FDG PET/CT for mediastinal staging, which could plausibly meet the criteria for assessing PET-CT diagnostic accuracy for N2 disease, and the abstract lacks detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 924,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The fourth study examined 114 NSCLC patients with CT and additional F-18-FDG PET/CT for mediastinal staging, which could plausibly meet the criteria for assessing PET-CT diagnostic accuracy for N2 disease, and the abstract lacks detail to rule it out."
+}

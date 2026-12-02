@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "3484422",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "da12d7a11c41b4938b929f71b37b133ac007c65765149f138d9588fd22f8848e",
+ "abstract_chars": 937,
+ "latency_s": 6.53,
+ "timestamp": "2026-11-13T22:52:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns prognosis and survival in relapsing polychondritis, not diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study concerns prognosis and survival in relapsing polychondritis, not diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia, so it clearly fails the selection criteria."
+}

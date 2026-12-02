@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "3514300",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "45ed48d5b642b34ffba15a8f36b8821faa9e03574b80c2895d98b4030ae22c07",
+ "abstract_chars": 199,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-13T23:03:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a fetal case of hydrops fetalis with inferior vena cava thrombosis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 401,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record describes a fetal case of hydrops fetalis with inferior vena cava thrombosis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

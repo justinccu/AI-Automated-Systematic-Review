@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD005139",
+ "pmid": "26681392",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6b391cf4d1702bbfa4edf2cd1397fd46eec3059b296593f4372b2a43672fa97e",
+ "abstract_chars": 2301,
+ "latency_s": 3.58,
+ "timestamp": "2026-11-30T03:09:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective cohort subgroup analysis within CATT comparing eyes with versus without retinal angiomatous proliferation, not an RCT comparing anti-VEGF agents versus each other or a control, so it does not meet the RCT selection criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1322,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective cohort subgroup analysis within CATT comparing eyes with versus without retinal angiomatous proliferation, not an RCT comparing anti-VEGF agents versus each other or a control, so it does not meet the RCT selection criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "12666454",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "544b9bf8b4e47d06a7d7123d2f3708a32f3319f12f7aafa91130f7c9b4729685",
+ "abstract_chars": 1668,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:35:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of imported typhoid in travellers returning from the tropics, not a diagnostic accuracy study of RDTs in symptomatic persons living in endemic areas.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 633,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of imported typhoid in travellers returning from the tropics, not a diagnostic accuracy study of RDTs in symptomatic persons living in endemic areas."
+}

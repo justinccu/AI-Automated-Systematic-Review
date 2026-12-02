@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "12944893",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "330f5a9cffd4889efc1966d3533ff9c7ff5f3150188b4123544e40fc1d8ab984",
+ "abstract_chars": 2110,
+ "latency_s": 34.19,
+ "timestamp": "2026-11-13T23:08:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled only adult patients (mean age 36.6 years, range 16-97), failing the criterion requiring a pediatric population following blunt trauma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 824,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled only adult patients (mean age 36.6 years, range 16-97), failing the criterion requiring a pediatric population following blunt trauma."
+}

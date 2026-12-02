@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008686",
+ "pmid": "8876714",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e7b3406373c91293e924924171912ad3c94977c2e09c392da3bba9929a13d864",
+ "abstract_chars": 1269,
+ "latency_s": 5.5,
+ "timestamp": "2026-11-30T02:32:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prognostic study of patients with already-diagnosed spinal epidural lymphoma focusing on treatment outcomes, not a diagnostic accuracy study comparing red flags (history/physical examination) against imaging in patients presenting with low-back pain.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 542,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a prognostic study of patients with already-diagnosed spinal epidural lymphoma focusing on treatment outcomes, not a diagnostic accuracy study comparing red flags (history/physical examination) against imaging in patients presenting with low-back pain."
+}

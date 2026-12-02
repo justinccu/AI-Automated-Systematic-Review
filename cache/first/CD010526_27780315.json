@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "27780315",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b51783b6546fa7c22003eaa8ad64af1a606a412fa683e186eefa01b8fdaba7e",
+ "abstract_chars": 3845,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:31:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is the systematic review itself (its title and abstract match the review), not a primary randomized controlled trial eligible for inclusion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 976,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This record is the systematic review itself (its title and abstract match the review), not a primary randomized controlled trial eligible for inclusion."
+}

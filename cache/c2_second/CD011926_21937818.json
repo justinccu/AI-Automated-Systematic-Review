@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "21937818",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69624f257309f8542386488509e80dc2de4136704297c56784338a235bc6fb3c",
+ "abstract_chars": 1460,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T23:08:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates influenza A (H1N1) surveillance in medical personnel and patients with respiratory disease, not molecular assays for bacterial/fungal sepsis in neonates.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates influenza A (H1N1) surveillance in medical personnel and patients with respiratory disease, not molecular assays for bacterial/fungal sepsis in neonates."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "18491679",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a9ea259443d4f733497e7a2c0aac2c30b2dfcc630fde40f6558f41e2da22d0ed",
+ "abstract_chars": 787,
+ "latency_s": 2.35,
+ "timestamp": "2026-11-13T23:04:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a pediatric gallbladder polyp case report and does not involve 2D/3D saline infusion sonography or intracavitary uterine lesions in women with AUB or subfertility, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 838,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The record is a pediatric gallbladder polyp case report and does not involve 2D/3D saline infusion sonography or intracavitary uterine lesions in women with AUB or subfertility, so it clearly fails the population and index test criteria."
+}

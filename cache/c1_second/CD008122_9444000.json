@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "9444000",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a4afdc4bc58340807199bfcbd003fe14fe4894c112ee1fb28a039c968f4ef279",
+ "abstract_chars": 934,
+ "latency_s": 1.61,
+ "timestamp": "2026-11-30T02:15:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares ParaSight-F RDT with microscopy in patients at health centers using symptom screening criteria, which plausibly meets the criteria for RDT accuracy in symptomatic ambulatory patients in an endemic area.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 463,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study compares ParaSight-F RDT with microscopy in patients at health centers using symptom screening criteria, which plausibly meets the criteria for RDT accuracy in symptomatic ambulatory patients in an endemic area."
+}

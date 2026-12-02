@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "15751920",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1c4dde8bca854bce256063f301149e018bc0730dd86db6c75c0b6ca3ddb60193",
+ "abstract_chars": 852,
+ "latency_s": 7.0,
+ "timestamp": "2026-11-13T22:50:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population spans ages 10-60 years with lower respiratory tract infections rather than prospectively recruited children and adolescents with community-acquired pneumonia, and the abstract does not report symptom/sign data sufficient to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study population spans ages 10-60 years with lower respiratory tract infections rather than prospectively recruited children and adolescents with community-acquired pneumonia, and the abstract does not report symptom/sign data sufficient to construct 2x2 tables."
+}

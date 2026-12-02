@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "19936352",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "810dfedb0a33b56c44baaec8b425c14f5edcda1a16ec50d86ce69a3a2cf15911",
+ "abstract_chars": 1409,
+ "latency_s": 3.5,
+ "timestamp": "2026-11-13T22:59:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates sentinel node assessment in cutaneous malignant melanoma, not in women with vulval cancer, so it clearly fails the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 646,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates sentinel node assessment in cutaneous malignant melanoma, not in women with vulval cancer, so it clearly fails the population criterion."
+}

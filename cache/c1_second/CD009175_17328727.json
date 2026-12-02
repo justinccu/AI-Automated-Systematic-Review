@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17328727",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3c7e2f4e2a184a3e3ad7a303ccd25d2dc2cff6e64b4d2c3ea217fc5838cd79d",
+ "abstract_chars": 1534,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-13T22:39:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is adults (patients aged <65 years in a population-based CAP cohort), not children and adolescents as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 570,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "The study population is adults (patients aged <65 years in a population-based CAP cohort), not children and adolescents as required by the selection criteria."
+}

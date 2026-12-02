@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "22545878",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "27310ee18ebe38e88bfa1d03546e00e643dcd943fdcd58f9db274470e6e62cee",
+ "abstract_chars": 1918,
+ "latency_s": 4.68,
+ "timestamp": "2026-11-13T22:53:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study in EVAR patients comparing duplex ultrasonography against CTA for endoleak detection, reporting sensitivity and specificity, which fits the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study in EVAR patients comparing duplex ultrasonography against CTA for endoleak detection, reporting sensitivity and specificity, which fits the selection criteria."
+}

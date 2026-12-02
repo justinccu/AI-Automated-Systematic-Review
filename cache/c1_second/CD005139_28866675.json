@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "28866675",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fddf8b50aa9d7dfef0614373be1d0151fb65920337c89e2764161614ea498e69",
+ "abstract_chars": 1389,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:37:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This randomized controlled trial compares ranibizumab and bevacizumab in neovascular AMD patients with one-year follow-up, plausibly meeting the review's criteria for RCTs of anti-VEGF agents versus each other or control followed for at least one year.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 827,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "This randomized controlled trial compares ranibizumab and bevacizumab in neovascular AMD patients with one-year follow-up, plausibly meeting the review's criteria for RCTs of anti-VEGF agents versus each other or control followed for at least one year."
+}

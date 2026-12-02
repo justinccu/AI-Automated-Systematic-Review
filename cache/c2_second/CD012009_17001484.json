@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "17001484",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b39197ea77b66062c0e0d6dcf423c8ada45203fea32706517f274bf4aa3a2256",
+ "abstract_chars": 932,
+ "latency_s": 2.67,
+ "timestamp": "2026-11-13T23:10:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves children with chronic pancreatitis and leaking pancreatic ducts, not patients who underwent pancreatic resection, and measures amylase in aspirated ascitic/pleural fluid rather than drain fluid at 48 hours or more post-resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 492,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This study involves children with chronic pancreatitis and leaking pancreatic ducts, not patients who underwent pancreatic resection, and measures amylase in aspirated ascitic/pleural fluid rather than drain fluid at 48 hours or more post-resection."
+}

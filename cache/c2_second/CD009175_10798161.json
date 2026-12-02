@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "10798161",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cba1a876409b2c0188654f879b4a3e9b21800c0863f1677043ab9c79261e7c7a",
+ "abstract_chars": 1376,
+ "latency_s": 3.2,
+ "timestamp": "2026-11-13T22:40:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review article about unusual organisms causing pneumonia in children, not a primary study prospectively recruiting children with community-acquired pneumonia and reporting diagnostic accuracy data for clinical symptoms and signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 611,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review article about unusual organisms causing pneumonia in children, not a primary study prospectively recruiting children with community-acquired pneumonia and reporting diagnostic accuracy data for clinical symptoms and signs."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011768",
+ "pmid": "23460688",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8c2e9b203c216b9c2b093651359b21e227bba03eb66ebb1b3b136c2498c6afd4",
+ "abstract_chars": 1807,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:47:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cluster RCT of a parent-focused educational intervention on infant feeding/diet behaviors in caregivers of infants under 24 months, which could plausibly meet the criteria for educational interventions targeting complementary feeding practices.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This is a cluster RCT of a parent-focused educational intervention on infant feeding/diet behaviors in caregivers of infants under 24 months, which could plausibly meet the criteria for educational interventions targeting complementary feeding practices."
+}

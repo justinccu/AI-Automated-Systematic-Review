@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "3882976",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bfdb2cb0ad979a3b9f80aa60279c408e38fcfe659660858034908cd72e52424f",
+ "abstract_chars": 650,
+ "latency_s": 37.62,
+ "timestamp": "2026-11-13T22:54:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of patients with traumatic pseudoaneurysms rather than participants who received EVAR for abdominal aortic aneurysm repair, and the study does not evaluate endoleak detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 412,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of patients with traumatic pseudoaneurysms rather than participants who received EVAR for abdominal aortic aneurysm repair, and the study does not evaluate endoleak detection."
+}

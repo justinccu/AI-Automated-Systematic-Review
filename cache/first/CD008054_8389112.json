@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "8389112",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "646cc686f692ca2d99a45a1e5dcb563bc24460774beaec946bf8be04a9e8ea48",
+ "abstract_chars": 1471,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:25:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines HPV DNA typing by in situ hybridization in cervical punch biopsies with follow-up, not HC2 testing or repeat cytology in women with ASCUS/LSIL undergoing colposcopy/biopsy verification, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 843,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study examines HPV DNA typing by in situ hybridization in cervical punch biopsies with follow-up, not HC2 testing or repeat cytology in women with ASCUS/LSIL undergoing colposcopy/biopsy verification, so it clearly does not meet the selection criteria."
+}

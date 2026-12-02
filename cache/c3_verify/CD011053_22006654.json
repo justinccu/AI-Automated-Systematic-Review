@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "22006654",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ddc3045a463e1f5238472033aee70e6d63e2eb333363fc04b3da25a6d09f282b",
+ "abstract_chars": 1586,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-13T23:02:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a consecutive series of pregnant patients suspected of PE who underwent CTPA (MDCT-PA) with clinical follow-up (3 months or 6 weeks postpartum) as the reference standard, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 717,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is a consecutive series of pregnant patients suspected of PE who underwent CTPA (MDCT-PA) with clinical follow-up (3 months or 6 weeks postpartum) as the reference standard, meeting the selection criteria."
+}

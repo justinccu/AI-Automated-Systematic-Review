@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "19185144",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8767d23216a5bdde05d5b4ff5a37efc8348bdaa69625463e4b44be4f08586b2a",
+ "abstract_chars": 1895,
+ "latency_s": 2.35,
+ "timestamp": "2026-11-13T22:52:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates aortic valve regurgitation after valve-sparing aortic root surgery, not endoleak detection after EVAR, and does not compare ultrasound with CT for diagnostic accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 712,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates aortic valve regurgitation after valve-sparing aortic root surgery, not endoleak detection after EVAR, and does not compare ultrasound with CT for diagnostic accuracy."
+}

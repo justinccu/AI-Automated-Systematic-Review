@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "4575869",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d0fbb08a998dd8b08cd6a4d5129087d6b76736b23f14fd6d960e345326719a6",
+ "abstract_chars": 0,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:42:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns experimental allogenic pancreas transplantation, not diagnostic accuracy of drain fluid amylase after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 281,
+  "completion": 33
+ },
+ "decision": "exclude",
+ "reason": "The record concerns experimental allogenic pancreas transplantation, not diagnostic accuracy of drain fluid amylase after pancreatic resection."
+}

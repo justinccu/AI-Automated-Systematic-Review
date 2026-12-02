@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "8879774",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c1d186cab866f7287629cff44db749e9a3aaab09534bd571199755d0ced28dbc",
+ "abstract_chars": 842,
+ "latency_s": 45.03,
+ "timestamp": "2026-11-13T22:53:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not prospectively and consecutively recruit children with community-acquired pneumonia to assess diagnostic accuracy of clinical symptoms and signs, as it focuses on PCR detection of M. pneumoniae bacteremia and includes patients without pneumonia, failing to provide data for 2x2 tables on clinical symptoms and signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 81
+ },
+ "decision": "exclude",
+ "reason": "The study does not prospectively and consecutively recruit children with community-acquired pneumonia to assess diagnostic accuracy of clinical symptoms and signs, as it focuses on PCR detection of M. pneumoniae bacteremia and includes patients without pneumonia, failing to provide data for 2x2 tables on clinical symptoms and signs."
+}

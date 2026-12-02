@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "23792603",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7709cd9060961f3e448d4e6779be52ef46a0e54d64417ed44a3263c58ccb24de",
+ "abstract_chars": 2012,
+ "latency_s": 2.12,
+ "timestamp": "2026-11-13T23:02:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates radiation dose delivery in gynecologic brachytherapy for cervical cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1064,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates radiation dose delivery in gynecologic brachytherapy for cervical cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions."
+}

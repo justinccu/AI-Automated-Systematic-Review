@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "7675553",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b0c13d3cb660478d9811da0b93c11314f38d253ee4e33eba7ee7e280c81b99fc",
+ "abstract_chars": 1684,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-13T22:40:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is a randomized cross-over trial of chest physiotherapy in cystic fibrosis patients, not a study of children with community-acquired pneumonia assessing diagnostic accuracy of symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 708,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study is a randomized cross-over trial of chest physiotherapy in cystic fibrosis patients, not a study of children with community-acquired pneumonia assessing diagnostic accuracy of symptoms/signs for M. pneumoniae."
+}

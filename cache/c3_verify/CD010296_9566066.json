@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "9566066",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5ecdff4e8f370569214cc4829d74a0a6d43dee929c887f09b4d664faf734e487",
+ "abstract_chars": 1134,
+ "latency_s": 25.91,
+ "timestamp": "2026-11-13T22:57:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical case report on type A aortic dissection repair, not a cross-sectional diagnostic accuracy study evaluating ultrasound against CT for endoleak detection after EVAR.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical case report on type A aortic dissection repair, not a cross-sectional diagnostic accuracy study evaluating ultrasound against CT for endoleak detection after EVAR."
+}

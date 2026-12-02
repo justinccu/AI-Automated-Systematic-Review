@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008170",
+ "pmid": "11565517",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d2e22982a0f33da51674366c84af3dc2f65b49a345b7b01620cc99f49f5cfd80",
+ "abstract_chars": 2141,
+ "latency_s": 3.28,
+ "timestamp": "2026-11-30T03:09:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial enrolled patients with nephropathy due to type 2 diabetes, which constitutes proven secondary hypertension explicitly excluded by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 892,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The trial enrolled patients with nephropathy due to type 2 diabetes, which constitutes proven secondary hypertension explicitly excluded by the selection criteria."
+}

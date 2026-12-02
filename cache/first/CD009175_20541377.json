@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "20541377",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b37d0e2dcf7b9956d0abd7dd588ad0d9d211c46cf5dc4c78f0ed9c9a6003b92f",
+ "abstract_chars": 1211,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:36:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Chlamydia pneumoniae pneumonia with renal failure, not a study of Mycoplasma pneumoniae diagnostic accuracy with prospectively/consecutively recruited children and 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 532,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Chlamydia pneumoniae pneumonia with renal failure, not a study of Mycoplasma pneumoniae diagnostic accuracy with prospectively/consecutively recruited children and 2x2 data."
+}

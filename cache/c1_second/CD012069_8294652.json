@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "8294652",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "840b653fdc9f35198aeb9b388fe8a8cb64e3fe2642a151c0b105567e6304c468",
+ "abstract_chars": 1164,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:48:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study examines methylphenidate effects in hyperactive children, which plausibly involves ADHD-diagnosed participants under 20 years, and the abstract lacks enough detail on diagnosis, intellectual capacity, and study design to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study examines methylphenidate effects in hyperactive children, which plausibly involves ADHD-diagnosed participants under 20 years, and the abstract lacks enough detail on diagnosis, intellectual capacity, and study design to rule it out."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "1267877",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5fde6bdb7ea50ea8a495d356c552672253c06f4e44da823c3744ffde00e6bab",
+ "abstract_chars": 645,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:38:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns pancreatic pseudocysts and their surgical treatment, not the diagnostic accuracy of drain fluid amylase after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 406,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This record concerns pancreatic pseudocysts and their surgical treatment, not the diagnostic accuracy of drain fluid amylase after pancreatic resection."
+}

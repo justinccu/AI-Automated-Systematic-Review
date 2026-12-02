@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "16244029",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "203f19072d23ff19368200a1ac04839aa16de5cf8bbac8d3a3134a0ae0c3579b",
+ "abstract_chars": 1457,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-30T02:40:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study in adults undergoing endotracheal intubation that evaluates thyromental distance and modified Mallampati (both listed index tests) against difficult laryngoscopy (a listed reference standard), so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study in adults undergoing endotracheal intubation that evaluates thyromental distance and modified Mallampati (both listed index tests) against difficult laryngoscopy (a listed reference standard), so it plausibly meets the selection criteria."
+}

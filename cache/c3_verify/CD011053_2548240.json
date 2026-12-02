@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "2548240",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3b95f56269f99e7a67a9089d74e7511f15baabc260521bd12633e6603ef85d25",
+ "abstract_chars": 224,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T23:03:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses CT/MR diagnosis of postpartum complications (puerperal infections, iliac/ovarian vein thrombosis), not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients suspected of PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 413,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The record addresses CT/MR diagnosis of postpartum complications (puerperal infections, iliac/ovarian vein thrombosis), not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients suspected of PE."
+}

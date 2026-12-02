@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "19922838",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "455c2cae0ba1a7d6a72e54363269283b2a8e4d0d17ff078b6b2923f2c0448799",
+ "abstract_chars": 1930,
+ "latency_s": 6.05,
+ "timestamp": "2026-11-13T22:59:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node assessment using a traceable agent (99mTc-nanocolloid lymphoscintigraphy with or without blue dye) plus histological examination in vulvar cancer patients, with complete lymphadenectomy performed in the first 35 vulvar patients providing a reference standard, and reports false negative rates suggesting sufficient data for two-by-two table construction.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 833,
+  "completion": 91
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node assessment using a traceable agent (99mTc-nanocolloid lymphoscintigraphy with or without blue dye) plus histological examination in vulvar cancer patients, with complete lymphadenectomy performed in the first 35 vulvar patients providing a reference standard, and reports false negative rates suggesting sufficient data for two-by-two table construction."
+}

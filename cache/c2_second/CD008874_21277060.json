@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "21277060",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c8f92c78794858930cbeaed36c80bad351eb86362cc78434405cf0921fc270d0",
+ "abstract_chars": 1636,
+ "latency_s": 3.92,
+ "timestamp": "2026-11-30T02:35:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines craniofacial and respiratory changes after bariatric surgery and does not assess the diagnostic accuracy of airway examination tests against a reference standard of difficult airway management.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 773,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study examines craniofacial and respiratory changes after bariatric surgery and does not assess the diagnostic accuracy of airway examination tests against a reference standard of difficult airway management."
+}

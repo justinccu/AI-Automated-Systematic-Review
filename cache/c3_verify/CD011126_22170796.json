@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "22170796",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "31d645e16da9d7d8f33c8e6aa238b8691e06bbe66e2f33b4285ccd24cf40b47f",
+ "abstract_chars": 1532,
+ "latency_s": 34.99,
+ "timestamp": "2026-11-13T23:06:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of Van Wyk-Grumbach syndrome in a child and does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 998,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of Van Wyk-Grumbach syndrome in a child and does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy in women with AUB or subfertility."
+}

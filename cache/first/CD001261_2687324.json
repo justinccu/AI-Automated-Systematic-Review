@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "2687324",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ed4b0ba05e884837cb4dfcdf7ed61760e4abd9b0ce8766a8f992948fbaae08da",
+ "abstract_chars": 1367,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:23:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory isoenzyme characterization study of vaccine strains, not a randomized or quasi-randomized controlled trial of typhoid vaccines in humans.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory isoenzyme characterization study of vaccine strains, not a randomized or quasi-randomized controlled trial of typhoid vaccines in humans."
+}

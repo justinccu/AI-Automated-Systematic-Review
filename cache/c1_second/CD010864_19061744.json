@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010864",
+ "pmid": "19061744",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb3b61ae912b769909d729282305a39ab110e0c9a5f26fc5e2ff249cb0585e2f",
+ "abstract_chars": 2050,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:46:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates D-dimer for detecting asymptomatic DVT in neurorehabilitation patients, not for excluding pulmonary embolism, and does not use PE reference standards or pre-test probability rules.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 754,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates D-dimer for detecting asymptomatic DVT in neurorehabilitation patients, not for excluding pulmonary embolism, and does not use PE reference standards or pre-test probability rules."
+}

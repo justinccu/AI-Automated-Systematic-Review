@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012233",
+ "pmid": "1555088",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69fa5a32aab66cf9638033fabc5999c7b702582c5f36d2b05937975416de5bef",
+ "abstract_chars": 1461,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:15:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports diagnostic accuracy data (sensitivity and specificity) of transabdominal ultrasound for polypoid lesions of the gallbladder with histopathology as reference standard, plausibly meeting the index test and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study reports diagnostic accuracy data (sensitivity and specificity) of transabdominal ultrasound for polypoid lesions of the gallbladder with histopathology as reference standard, plausibly meeting the index test and reference standard criteria."
+}

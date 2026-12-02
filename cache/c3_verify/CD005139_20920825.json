@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD005139",
+ "pmid": "20920825",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "494d7f8413e57746f4868ced2e42aacfb882fb003cb8626911a6fde9ccf3cdbb",
+ "abstract_chars": 2436,
+ "latency_s": 3.84,
+ "timestamp": "2026-11-30T03:09:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective analysis of existing trial data rather than a randomized controlled trial evaluating pegaptanib, ranibizumab, or bevacizumab versus each other or a control treatment, so it does not meet the RCT design criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1210,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective analysis of existing trial data rather than a randomized controlled trial evaluating pegaptanib, ranibizumab, or bevacizumab versus each other or a control treatment, so it does not meet the RCT design criterion."
+}

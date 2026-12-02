@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "2667407",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c707465b2d125c73b7f5ed8bdaee03ab8d496ffadbe46cdebc3b0069c1ee4606",
+ "abstract_chars": 765,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:41:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the accuracy of directed CT itself rather than the NEXUS criteria or Canadian C-spine Rule, and it does not appear to involve a pediatric population, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 403,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the accuracy of directed CT itself rather than the NEXUS criteria or Canadian C-spine Rule, and it does not appear to involve a pediatric population, so it clearly does not meet the review's selection criteria."
+}

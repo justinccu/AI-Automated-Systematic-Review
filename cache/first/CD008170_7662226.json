@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "7662226",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd1f4df40091bd7b33137a4f22b77d031f0c82c50ba029d40d479c1fe2ad8a36",
+ "abstract_chars": 1476,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:25:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a placebo-controlled factorial trial with only 4 weeks of active treatment, so it fails the criteria for active-controlled comparison and at least six months follow-up.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 588,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a placebo-controlled factorial trial with only 4 weeks of active treatment, so it fails the criteria for active-controlled comparison and at least six months follow-up."
+}

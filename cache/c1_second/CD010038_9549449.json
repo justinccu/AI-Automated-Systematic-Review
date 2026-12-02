@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010038",
+ "pmid": "9549449",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c10f0614081fff122661874046b220405baf009c736582c1233a0334fdaeb50f",
+ "abstract_chars": 1730,
+ "latency_s": 1.56,
+ "timestamp": "2026-11-30T02:43:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT of a face-to-face health education intervention for mothers that reports infant immunisation as an outcome, so it plausibly meets the criteria and cannot be clearly excluded from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 632,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This is an RCT of a face-to-face health education intervention for mothers that reports infant immunisation as an outcome, so it plausibly meets the criteria and cannot be clearly excluded from the title/abstract."
+}

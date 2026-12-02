@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "21889362",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bd7f08604f2db416d821d6fdcb7a64916f1f5695ecb68246af13eebf5c3e951f",
+ "abstract_chars": 1557,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:37:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines serratus anterior muscle activity in neck pain patients and does not evaluate the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 556,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study examines serratus anterior muscle activity in neck pain patients and does not evaluate the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma."
+}

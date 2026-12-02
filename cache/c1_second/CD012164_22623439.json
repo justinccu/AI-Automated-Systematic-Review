@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012164",
+ "pmid": "22623439",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "06d2eeadb026402ccb9b3ff92205dbc78a0c2fb324879f160fbf97caaf135b5e",
+ "abstract_chars": 1251,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:49:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative reflection on critical limb ischaemia, not a randomised controlled trial of SEPS for venous leg ulcers.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 449,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative reflection on critical limb ischaemia, not a randomised controlled trial of SEPS for venous leg ulcers."
+}

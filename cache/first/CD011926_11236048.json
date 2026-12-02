@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "11236048",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f588d5327ac8063cf14fd39189332f38fdd2c04a182e445e76457ce97972e7e7",
+ "abstract_chars": 1440,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:37:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a PCR/reverse hybridization molecular assay against culture in clinical samples including neonatal septicemia, plausibly meeting the criteria for molecular assay versus microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 526,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "The study evaluates a PCR/reverse hybridization molecular assay against culture in clinical samples including neonatal septicemia, plausibly meeting the criteria for molecular assay versus microbial culture in neonates with suspected sepsis."
+}

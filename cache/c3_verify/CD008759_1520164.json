@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008759",
+ "pmid": "1520164",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "21815d9536ef69de90a1443734afd90000fd5e738d26f8b9833975611ced248a",
+ "abstract_chars": 1340,
+ "latency_s": 3.4,
+ "timestamp": "2026-11-30T03:09:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index tests evaluated are Doppler ultrasound signs of portal hypertension (paraumbilical vein patency, portal vein diameter/flow, splenomegaly), not platelet count, spleen length, or platelet count-to-spleen length ratio as specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 866,
+  "completion": 78
+ },
+ "decision": "exclude",
+ "reason": "The index tests evaluated are Doppler ultrasound signs of portal hypertension (paraumbilical vein patency, portal vein diameter/flow, splenomegaly), not platelet count, spleen length, or platelet count-to-spleen length ratio as specified in the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "5503646",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d4b64c574367ea3ced04e8e0935abc16d5a3ba783b25d321459a5b085ac1517",
+ "abstract_chars": 0,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:41:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a dynamic radiologic study of atlas-axis relations, not an evaluation of NEXUS criteria or the Canadian C-spine Rule, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 263,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a dynamic radiologic study of atlas-axis relations, not an evaluation of NEXUS criteria or the Canadian C-spine Rule, so it clearly does not meet the review's selection criteria."
+}

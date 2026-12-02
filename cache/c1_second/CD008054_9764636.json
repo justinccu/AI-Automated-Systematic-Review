@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "9764636",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7653b41677645b0f99c556fdaf862559d4d76486efa8886032fa2abc1897c4ba",
+ "abstract_chars": 2129,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:38:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates HPV testing and colposcopy with biopsy in women with ASCUS/LSIL/AGCUS cytology, and the abstract does not clearly rule out eligibility (population and reference standard appear consistent, and it may provide HC2 accuracy data).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 976,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The study evaluates HPV testing and colposcopy with biopsy in women with ASCUS/LSIL/AGCUS cytology, and the abstract does not clearly rule out eligibility (population and reference standard appear consistent, and it may provide HC2 accuracy data)."
+}

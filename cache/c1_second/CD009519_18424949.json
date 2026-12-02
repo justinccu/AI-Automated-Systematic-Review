@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "18424949",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b2bcc11631852088b02bc88bdb23ac3ff33b05ab6e709b3b377d01f83cf2b4de",
+ "abstract_chars": 1630,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:42:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled patients with advanced stage IIIa/IIIb NSCLC referred for restaging (not suspected resectable disease) and used follow-up rather than pathology as reference standard in 30 of 52 patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled patients with advanced stage IIIa/IIIb NSCLC referred for restaging (not suspected resectable disease) and used follow-up rather than pathology as reference standard in 30 of 52 patients."
+}

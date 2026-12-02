@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009069",
+ "pmid": "24321987",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d8610843ef87ea77984eaabec5d9c28082108c3fd50be77bf86a74676afae43d",
+ "abstract_chars": 789,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-30T02:37:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive account of a public health collaboration, not a randomised controlled trial comparing HPV vaccine with placebo or control vaccine.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 430,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive account of a public health collaboration, not a randomised controlled trial comparing HPV vaccine with placebo or control vaccine."
+}

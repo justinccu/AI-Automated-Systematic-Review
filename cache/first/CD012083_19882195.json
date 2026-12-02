@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012083",
+ "pmid": "19882195",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "33ade28cd4b82ffc6da2466b06ba0c696bf30a69981d6da433998194320b6b00",
+ "abstract_chars": 465,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:35:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns gastrostomy tube placement, which is explicitly excluded by the criterion excluding gastrostomy or enteric tubes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 334,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "The study concerns gastrostomy tube placement, which is explicitly excluded by the criterion excluding gastrostomy or enteric tubes."
+}

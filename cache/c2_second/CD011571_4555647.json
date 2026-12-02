@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011571",
+ "pmid": "4555647",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8b271ec452095ec7f34e1a5f518369ba4a3cb0cfb11ed687d29c1caaedf402b1",
+ "abstract_chars": 0,
+ "latency_s": 5.15,
+ "timestamp": "2026-11-30T02:55:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention evaluated is topical steroids, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics) as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 273,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The intervention evaluated is topical steroids, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics) as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "14840662",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ac6b09165a77b1fe93055f906a3b7e5e110c5183c76a3a66e9a7a9db89b40c59",
+ "abstract_chars": 0,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-13T22:39:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title concerns serological diagnosis of Salmonella typhi, so it cannot be ruled out as a diagnostic accuracy study of an enteric fever test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 295,
+  "completion": 45
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title concerns serological diagnosis of Salmonella typhi, so it cannot be ruled out as a diagnostic accuracy study of an enteric fever test."
+}

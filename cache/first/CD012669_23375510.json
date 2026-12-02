@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012669",
+ "pmid": "23375510",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c4f842fce8a590861e37cde80cda6bd0e4e39ebc755fd189f6c0c76b8b93ad3b",
+ "abstract_chars": 1885,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-30T02:36:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study derives a clinical prediction rule from history and physical examination findings without evaluating point-of-care ultrasonography, so it does not assess the diagnostic accuracy of POCS against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 746,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study derives a clinical prediction rule from history and physical examination findings without evaluating point-of-care ultrasonography, so it does not assess the diagnostic accuracy of POCS against a reference standard."
+}

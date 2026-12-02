@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "16095435",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e5924ff274629785f84bfa747f723c7093132c900b493889bd7e8addf1e4f84",
+ "abstract_chars": 1734,
+ "latency_s": 3.14,
+ "timestamp": "2026-11-13T22:48:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment/management trial of antibiotic therapy and discharge strategy for CAP, not a diagnostic accuracy study of clinical symptoms and signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment/management trial of antibiotic therapy and discharge strategy for CAP, not a diagnostic accuracy study of clinical symptoms and signs for M. pneumoniae."
+}

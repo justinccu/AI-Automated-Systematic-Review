@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "16015408",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "925c273e59aacb1251f59607381bfb613076ebd19b76d86c8e3c7ff0fa2da7a6",
+ "abstract_chars": 2221,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:36:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns amaurosis fugax and thrombophilia, not pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 755,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study concerns amaurosis fugax and thrombophilia, not pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly does not meet the review's population or index test criteria."
+}

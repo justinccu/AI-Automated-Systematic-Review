@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "1914055",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ac4d97e5fd896738d261e7134a4ab817360c65e68e2056e06c36078b07d6c40",
+ "abstract_chars": 1721,
+ "latency_s": 2.89,
+ "timestamp": "2026-11-30T02:41:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines epidural nalbuphine (an opioid) for postoperative analgesia, not continuous perioperative intravenous lidocaine infusion as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 775,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study examines epidural nalbuphine (an opioid) for postoperative analgesia, not continuous perioperative intravenous lidocaine infusion as required by the selection criteria."
+}

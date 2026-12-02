@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010019",
+ "pmid": "27892890",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9ea772c9233d17346e7a767b73462ca06e4012caedfc318b4ba1e659bed273ba",
+ "abstract_chars": 1773,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:43:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a trial of antithrombotic strategies after TAVR, not a comparison of outpatient versus inpatient treatment for acute pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a trial of antithrombotic strategies after TAVR, not a comparison of outpatient versus inpatient treatment for acute pulmonary embolism."
+}

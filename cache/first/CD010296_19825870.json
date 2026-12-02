@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010296",
+ "pmid": "19825870",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2c7c24c0b5958e1ef702ab56b989385aaa1806a4113019a951866a71f0ed6b65",
+ "abstract_chars": 998,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:36:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cross-sectional diagnostic study comparing DUS with CTA for endoleak detection in EVAR patients, directly matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 489,
+  "completion": 42
+ },
+ "decision": "include",
+ "reason": "This is a cross-sectional diagnostic study comparing DUS with CTA for endoleak detection in EVAR patients, directly matching the review's selection criteria."
+}

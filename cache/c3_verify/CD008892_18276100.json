@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "18276100",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2ceb941cbae99f3d4331b3afaabb8f4779e69832a28a4d3f873e9c5e1fc5c59f",
+ "abstract_chars": 1128,
+ "latency_s": 2.44,
+ "timestamp": "2026-11-13T22:46:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid point-of-care test for typhoid fever evaluated in symptomatic patients in an endemic area (Indonesia) against culture, which meets the review's inclusion criteria for enteric fever RDT studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid point-of-care test for typhoid fever evaluated in symptomatic patients in an endemic area (Indonesia) against culture, which meets the review's inclusion criteria for enteric fever RDT studies."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "7223058",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "25d15c611492a1219a0f5b35197190a7c32be498713d5e54bd0da4c236b89547",
+ "abstract_chars": 0,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:42:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cutaneous endometriosis, which is not among the target conditions (endometrioma, pelvic endometriosis, DIE, or intrapelvic lesions) and no abstract is available to suggest surgical-reference imaging accuracy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 343,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cutaneous endometriosis, which is not among the target conditions (endometrioma, pelvic endometriosis, DIE, or intrapelvic lesions) and no abstract is available to suggest surgical-reference imaging accuracy."
+}

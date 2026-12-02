@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "537489",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f673996871e3c04902d04848cac2df8a6d4fedc8d1b1bacadf368d4b9d5906dc",
+ "abstract_chars": 0,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:35:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a clinical and therapeutic study of isolated Salmonella strains, not a diagnostic accuracy study of rapid diagnostic tests, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 305,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a clinical and therapeutic study of isolated Salmonella strains, not a diagnostic accuracy study of rapid diagnostic tests, so it clearly does not meet the review's selection criteria."
+}

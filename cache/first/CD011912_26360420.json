@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011912",
+ "pmid": "26360420",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1d325e13124a0220bebd371116a506072ddfe83802c27e105191d358148355c0",
+ "abstract_chars": 2530,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:33:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective screening study of apparently healthy term newborns reports pulse oximetry accuracy for CCHD against echocardiography, matching the review's population, test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 986,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "This prospective screening study of apparently healthy term newborns reports pulse oximetry accuracy for CCHD against echocardiography, matching the review's population, test, and reference standard criteria."
+}

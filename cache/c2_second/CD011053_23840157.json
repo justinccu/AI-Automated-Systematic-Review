@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "23840157",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a2d9c0ca4ca7744fed613d6140a8d0082c2c86fc8e9f07c2330f2b888fbcb5dc",
+ "abstract_chars": 1130,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T22:59:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of a rectal arterio-portal fistula causing gastrointestinal bleeding and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of a rectal arterio-portal fistula causing gastrointestinal bleeding and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

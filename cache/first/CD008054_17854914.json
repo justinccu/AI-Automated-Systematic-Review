@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "17854914",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c91912443d4ae5bc60571be6394d806e55deff6e4278b28f302edb924e9a8269",
+ "abstract_chars": 1475,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:25:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates HC2 testing in women with abnormal Pap smears referred to colposcopy and histologic diagnosis, which could plausibly include ASCUS/LSIL women with reference standard verification, and the abstract does not provide enough detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 782,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study evaluates HC2 testing in women with abnormal Pap smears referred to colposcopy and histologic diagnosis, which could plausibly include ASCUS/LSIL women with reference standard verification, and the abstract does not provide enough detail to rule it out."
+}

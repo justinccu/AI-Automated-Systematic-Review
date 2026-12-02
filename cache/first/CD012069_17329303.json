@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "17329303",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ea864f1258372f4d590d3e602fc186fb180a53452e180ffdf72dfd13b87c35e6",
+ "abstract_chars": 1607,
+ "latency_s": 1.68,
+ "timestamp": "2026-11-30T02:34:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a case series of children with ADHD receiving methylphenidate, a non-randomised design meeting the criteria, and the abstract does not clearly indicate that risperidone (another ADHD drug) was used as a co-intervention during methylphenidate treatment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a case series of children with ADHD receiving methylphenidate, a non-randomised design meeting the criteria, and the abstract does not clearly indicate that risperidone (another ADHD drug) was used as a co-intervention during methylphenidate treatment."
+}

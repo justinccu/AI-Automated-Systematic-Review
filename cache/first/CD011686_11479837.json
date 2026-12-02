@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "11479837",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "67c14f9a885119a6696c5fbaa238910bb9bd129e708fed9bdf3f540b8a0245ee",
+ "abstract_chars": 3129,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:37:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive epidemiology review of 103 cervical spine injuries that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 935,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive epidemiology review of 103 cervical spine injuries that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

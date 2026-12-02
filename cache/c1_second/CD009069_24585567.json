@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009069",
+ "pmid": "24585567",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d1b6075757655b80a2fbdbd8f104021f5a9993f1865b7ffd5f1430d219df8b4d",
+ "abstract_chars": 1033,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:41:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical practice guideline, not a randomised controlled trial comparing HPV vaccines with placebo in females.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 438,
+  "completion": 32
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical practice guideline, not a randomised controlled trial comparing HPV vaccines with placebo in females."
+}

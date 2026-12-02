@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012223",
+ "pmid": "7804105",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2f54be70310c4dc19be72a274971eba67dad2ff1b633235443be8355d190149f",
+ "abstract_chars": 1086,
+ "latency_s": 3.76,
+ "timestamp": "2026-11-30T03:04:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-arm pilot study of 12 patients with no randomized or quasi-randomized comparison group, so it clearly does not meet the criterion of being a randomized or quasi-randomized controlled trial.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 555,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a single-arm pilot study of 12 patients with no randomized or quasi-randomized comparison group, so it clearly does not meet the criterion of being a randomized or quasi-randomized controlled trial."
+}

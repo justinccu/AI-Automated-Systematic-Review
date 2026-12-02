@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "12008828",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8cf5c1d31ad57087166dd3047c90f592c4e0956c423d43c4afec7c47b593e990",
+ "abstract_chars": 0,
+ "latency_s": 6.44,
+ "timestamp": "2026-11-13T22:41:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a venous malformation with subdural hematoma, which is unrelated to pulmonary embolism diagnosis in pregnancy using CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 298,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record describes a venous malformation with subdural hematoma, which is unrelated to pulmonary embolism diagnosis in pregnancy using CTPA, lung scintigraphy, or MRA."
+}

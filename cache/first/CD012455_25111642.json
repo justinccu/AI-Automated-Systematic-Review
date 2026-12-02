@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012455",
+ "pmid": "25111642",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9f51dd25180b78877f5567da1d7f4327917b316def095ab11a0d682bc4d48e57",
+ "abstract_chars": 1353,
+ "latency_s": 1.71,
+ "timestamp": "2026-11-30T02:35:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of sedation and analgesia strategies in mechanical ventilation with no mention of melatonin or sleep promotion, so it clearly does not meet the criterion of a trial of melatonin versus a comparator for sleep promotion in ICU adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 519,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a review of sedation and analgesia strategies in mechanical ventilation with no mention of melatonin or sleep promotion, so it clearly does not meet the criterion of a trial of melatonin versus a comparator for sleep promotion in ICU adults."
+}

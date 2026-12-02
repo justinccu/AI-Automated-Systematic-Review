@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006715",
+ "pmid": "20980159",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "01b857e1df1d37e6e9677e6754391a2cfa1c1704fe4e455f54bf90cc513b3acc",
+ "abstract_chars": 1903,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:37:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a nonrandomized trial of awake thoracoscopic bullaplasty for bullous emphysema, not a randomized controlled trial of epidural analgesia in adults undergoing cardiac surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a nonrandomized trial of awake thoracoscopic bullaplasty for bullous emphysema, not a randomized controlled trial of epidural analgesia in adults undergoing cardiac surgery."
+}

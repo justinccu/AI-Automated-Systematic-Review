@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24094712",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0547cfc3a493fee5862b7224ebc65a2c040a64e17466a927fc70b72dca774273",
+ "abstract_chars": 2102,
+ "latency_s": 5.02,
+ "timestamp": "2026-11-13T23:19:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative overview of PET neuroimaging with no prospectively defined MCI cohort and no diagnostic test accuracy data on progression from MCI to dementia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 821,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative overview of PET neuroimaging with no prospectively defined MCI cohort and no diagnostic test accuracy data on progression from MCI to dementia, so it clearly fails the selection criteria."
+}

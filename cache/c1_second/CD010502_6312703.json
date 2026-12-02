@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "6312703",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bca278025d8ee0e9e33d4507b2689ee51977cf97c715f2997c032f3bebdd25a8",
+ "abstract_chars": 1816,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:45:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns viral and other infections in pregnancy, not RADT for GAS pharyngitis in children compared with throat culture, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record concerns viral and other infections in pregnancy, not RADT for GAS pharyngitis in children compared with throat culture, so it clearly does not meet the selection criteria."
+}

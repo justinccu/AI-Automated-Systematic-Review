@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "11702099",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c0f8957b9745de78ff7f700c7e14229bec2a2dcd22d34f926d8fc1d4fe80c4a5",
+ "abstract_chars": 2273,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:40:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes 18 vulvar carcinoma patients evaluated with 99mTc-phytate sentinel node mapping with histopathological correlation to the rest of the lymph node chain, which could plausibly provide diagnostic accuracy data against lymphadenectomy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 818,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The study includes 18 vulvar carcinoma patients evaluated with 99mTc-phytate sentinel node mapping with histopathological correlation to the rest of the lymph node chain, which could plausibly provide diagnostic accuracy data against lymphadenectomy."
+}

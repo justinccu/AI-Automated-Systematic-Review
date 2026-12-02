@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "9294378",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9ff2f7ff988dcb847c6658482d8538fe779f3568be3d474d4b576125f3e9631c",
+ "abstract_chars": 1301,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:35:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized trial of methylphenidate versus behavioral treatment in children with ADHD, and its methylphenidate arm and follow-up data are eligible under the criteria allowing methylphenidate groups from RCTs and follow-up periods.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 628,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a randomized trial of methylphenidate versus behavioral treatment in children with ADHD, and its methylphenidate arm and follow-up data are eligible under the criteria allowing methylphenidate groups from RCTs and follow-up periods."
+}

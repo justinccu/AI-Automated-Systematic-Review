@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD000996",
+ "pmid": "28050004",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "440418af9dbc4a04eed334921bf1908950ec2d9ac2f575fccfa3d4adf4ccad94",
+ "abstract_chars": 823,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-30T02:23:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of drug-induced interstitial lung disease, not an RCT of inhaled corticosteroids in patients with bronchiectasis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 418,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of drug-induced interstitial lung disease, not an RCT of inhaled corticosteroids in patients with bronchiectasis."
+}

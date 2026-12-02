@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "2155570",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9cf0fd32ac9eb89dab52deed30517776a4ed00b6c953d702bf458fe4caad7ea",
+ "abstract_chars": 1459,
+ "latency_s": 2.03,
+ "timestamp": "2026-11-13T23:08:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates antiviral susceptibility of herpes simplex virus isolates rather than the diagnostic accuracy of molecular assays for bacterial or fungal sepsis in neonates, so it does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates antiviral susceptibility of herpes simplex virus isolates rather than the diagnostic accuracy of molecular assays for bacterial or fungal sepsis in neonates, so it does not meet the selection criteria."
+}

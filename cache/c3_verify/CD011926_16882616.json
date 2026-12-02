@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "16882616",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9525162bfca485dcb59f11f6158cebd92a2066623cf86be2a3026376af5ab36e",
+ "abstract_chars": 1058,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T23:12:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of two neonates with fungemia that does not evaluate the diagnostic accuracy of a molecular assay against microbial culture as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of two neonates with fungemia that does not evaluate the diagnostic accuracy of a molecular assay against microbial culture as the reference standard."
+}

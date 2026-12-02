@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "93774",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3f9d5fb16c550b222795316bc3b70e775d813abcd4a739f9a8c4d4a2d9c3963f",
+ "abstract_chars": 738,
+ "latency_s": 14.25,
+ "timestamp": "2026-11-13T23:18:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal physiology study of intestinal feedback mechanisms in pigs and does not evaluate the diagnostic accuracy of drain fluid amylase for pancreatic leak in humans after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is an animal physiology study of intestinal feedback mechanisms in pigs and does not evaluate the diagnostic accuracy of drain fluid amylase for pancreatic leak in humans after pancreatic resection."
+}

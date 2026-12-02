@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "27075841",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3556f7534decdf31475655af4b0c33b108bf1312eb840dbd5b669d527f1b0553",
+ "abstract_chars": 2340,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:50:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised placebo-controlled trial of a once-daily LABA/LAMA fixed-dose combination (tiotropium+olodaterol) versus placebo in adults with COPD lasting 8 weeks, so it plausibly meets the design, intervention, population, and duration criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 743,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a randomised placebo-controlled trial of a once-daily LABA/LAMA fixed-dose combination (tiotropium+olodaterol) versus placebo in adults with COPD lasting 8 weeks, so it plausibly meets the design, intervention, population, and duration criteria."
+}

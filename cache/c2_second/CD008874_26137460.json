@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "26137460",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95310516458b1f75ca87dbc70438d9cff33b22cdda65cfd9a5a96ba431916ae4",
+ "abstract_chars": 1727,
+ "latency_s": 6.65,
+ "timestamp": "2026-11-30T02:36:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This diagnostic accuracy study evaluates BMI and Mallampati score as predictors of difficult tracheal intubation in adult surgical patients, which plausibly meets the criteria for index tests and reference standards, though it requires full-text review to confirm the patient population lacks obvious airway abnormalities.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 825,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "This diagnostic accuracy study evaluates BMI and Mallampati score as predictors of difficult tracheal intubation in adult surgical patients, which plausibly meets the criteria for index tests and reference standards, though it requires full-text review to confirm the patient population lacks obvious airway abnormalities."
+}

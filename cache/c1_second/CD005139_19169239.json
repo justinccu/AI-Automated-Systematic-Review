@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "19169239",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ea0278b517ed517b9d4d7ca242feb564ef1f0673ed3e8a0c2db4f06c054e2c7d",
+ "abstract_chars": 1352,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:37:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial comparing intravitreal bevacizumab versus photodynamic therapy (a control treatment) in neovascular AMD with 12-month follow-up, meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 857,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial comparing intravitreal bevacizumab versus photodynamic therapy (a control treatment) in neovascular AMD with 12-month follow-up, meeting the review's selection criteria."
+}

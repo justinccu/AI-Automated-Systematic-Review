@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "10221877",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4a67143d78548367ce9a5c339d09fcfcfece7b16c921d83858dd99107701ee2a",
+ "abstract_chars": 740,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:44:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns emm/M typing methodology for group A streptococci, not a study comparing RADT with throat culture in children with pharyngitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 402,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The record concerns emm/M typing methodology for group A streptococci, not a study comparing RADT with throat culture in children with pharyngitis."
+}

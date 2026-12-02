@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23091252",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "10083df158fdd23133b750df6f5bbcfc08e4cf9071203fed69e1b7b4b0406ffc",
+ "abstract_chars": 465,
+ "latency_s": 3.35,
+ "timestamp": "2026-11-13T23:06:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates a sonographic sign for ovarian torsion, which does not involve the required index tests (2D SIS and/or 3D SIS) or the target condition of focal intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 771,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates a sonographic sign for ovarian torsion, which does not involve the required index tests (2D SIS and/or 3D SIS) or the target condition of focal intracavitary lesions in women with AUB or subfertility."
+}

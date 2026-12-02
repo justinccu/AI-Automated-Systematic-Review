@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010276",
+ "pmid": "16707866",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "70e07fba9bd0c98039f8684e6531572af7c6227f08dd412e5d67d8ea298e3cc2",
+ "abstract_chars": 1809,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:44:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates occlusal caries detection methods, not index tests for oral cancer or potentially malignant disorders in clinically evident lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates occlusal caries detection methods, not index tests for oral cancer or potentially malignant disorders in clinically evident lesions."
+}

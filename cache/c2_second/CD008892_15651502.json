@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "15651502",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9076e3ddc0d10a8ee102d71e505ec73c976bd165c37fc61e2b7dcc1b0dea7736",
+ "abstract_chars": 776,
+ "latency_s": 2.56,
+ "timestamp": "2026-11-13T22:45:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Salmonella Typhimurium (non-typhoidal) infection, not a diagnostic accuracy study of a rapid diagnostic test for Salmonella Typhi or Paratyphi A.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Salmonella Typhimurium (non-typhoidal) infection, not a diagnostic accuracy study of a rapid diagnostic test for Salmonella Typhi or Paratyphi A."
+}

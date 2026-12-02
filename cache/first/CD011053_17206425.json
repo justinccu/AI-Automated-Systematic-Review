@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "17206425",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb8b5371ebae30b800ab61452056edea3b14a8b1e535f8ede2737170c155d827",
+ "abstract_chars": 711,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:36:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of imaging for Budd-Chiari syndrome, not a study of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 370,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a review of imaging for Budd-Chiari syndrome, not a study of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients."
+}

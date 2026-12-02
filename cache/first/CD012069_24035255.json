@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "24035255",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1637bcf879baaac511e1b3e81d88511b7df5d38c8954a9c7dbbc13a0093b05a1",
+ "abstract_chars": 1387,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:34:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports methylphenidate adverse effects in children with ADHD, matching the review's population and intervention, and the title/abstract do not clearly rule out eligibility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 45
+ },
+ "decision": "include",
+ "reason": "The study reports methylphenidate adverse effects in children with ADHD, matching the review's population and intervention, and the title/abstract do not clearly rule out eligibility."
+}

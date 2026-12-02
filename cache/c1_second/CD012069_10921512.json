@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "10921512",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f41790ccd9a8b7e8acdcdc6a32cffb80b59a8ac52469eb3a0b06dec11abbde76",
+ "abstract_chars": 1492,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:48:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a comparative cohort study of children with ADHD receiving methylphenidate for 1-2 years versus controls assessing an adverse event (bone mineral density/turnover), which plausibly meets the non-randomised design and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 717,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a comparative cohort study of children with ADHD receiving methylphenidate for 1-2 years versus controls assessing an adverse event (bone mineral density/turnover), which plausibly meets the non-randomised design and population criteria."
+}

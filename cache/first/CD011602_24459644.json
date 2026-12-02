@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011602",
+ "pmid": "24459644",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4624a143976ee915de9399acc666d6fcae935d9dbe33a2bb20c049721ad669be",
+ "abstract_chars": 1589,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:33:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates an ultrasonographic scoring system against liver biopsy for predicting cirrhosis, which plausibly meets the criteria, though the population is chronic liver disease rather than specifically alcoholic liver disease and this cannot be ruled out from the abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 754,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The study evaluates an ultrasonographic scoring system against liver biopsy for predicting cirrhosis, which plausibly meets the criteria, though the population is chronic liver disease rather than specifically alcoholic liver disease and this cannot be ruled out from the abstract alone."
+}

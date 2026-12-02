@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "19576092",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec6b101b6d38c99b4b21eca9430172d1550afff75710ca5796dbcfc56d08c89c",
+ "abstract_chars": 2096,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-30T02:38:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates serum galactomannan diagnostic accuracy for invasive aspergillosis in ICU patients including neutropenic and immunosuppressed (functionally neutropenic) subgroups, so it plausibly meets the population and target test criteria pending full-text confirmation of design and reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 802,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study evaluates serum galactomannan diagnostic accuracy for invasive aspergillosis in ICU patients including neutropenic and immunosuppressed (functionally neutropenic) subgroups, so it plausibly meets the population and target test criteria pending full-text confirmation of design and reference standard."
+}

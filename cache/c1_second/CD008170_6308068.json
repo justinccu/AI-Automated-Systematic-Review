@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "6308068",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb7d95d509ee0e2de7cd8e1f2573d2b46ca078ccf238a797df0a89f8054157f8",
+ "abstract_chars": 1474,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:39:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a short-term crossover study (two weeks per treatment) without at least six months follow-up, so it fails the minimum follow-up criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 567,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a short-term crossover study (two weeks per treatment) without at least six months follow-up, so it fails the minimum follow-up criterion."
+}

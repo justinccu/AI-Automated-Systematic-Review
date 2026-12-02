@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "9812477",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e2a51c94f979072532bf28b1e112e1d9d7950fa501b23f4a3cdf634c28a87338",
+ "abstract_chars": 1206,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:23:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract describes a controlled trial of Vi polysaccharide vaccine versus a diluted-solution placebo in children and adults reporting efficacy and side effects, which plausibly meets the RCT/comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 493,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "The abstract describes a controlled trial of Vi polysaccharide vaccine versus a diluted-solution placebo in children and adults reporting efficacy and side effects, which plausibly meets the RCT/comparison criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010023",
+ "pmid": "15577596",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9bdca0c970805ffdcb522228976fe598fac2be00a34345a8e3655d7540b2a6b",
+ "abstract_chars": 1675,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-30T02:45:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a technical feasibility study of an image co-registration technique in only three patients, not a diagnostic accuracy study of BS, CT, or MRI against a reference standard in a consecutive series of patients with suspected scaphoid fractures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 658,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a technical feasibility study of an image co-registration technique in only three patients, not a diagnostic accuracy study of BS, CT, or MRI against a reference standard in a consecutive series of patients with suspected scaphoid fractures."
+}

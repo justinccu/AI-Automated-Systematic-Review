@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD012009",
+ "pmid": "19696255",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bdbeffc9d446a2bf7413e5936cc28b0a04d3dd7a5d205ae2226eabd7317d59c3",
+ "abstract_chars": 1838,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-30T01:55:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates CT as the index test for pancreatic fistula diagnosis, not amylase in drain fluid, which is the index test specified in the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 718,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates CT as the index test for pancreatic fistula diagnosis, not amylase in drain fluid, which is the index test specified in the review's selection criteria."
+}

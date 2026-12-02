@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD000996",
+ "pmid": "18023137",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e11387009fcbf01d9950a1c13564ebe89582bbee61712634e25403c9246d4cf0",
+ "abstract_chars": 1385,
+ "latency_s": 0.79,
+ "timestamp": "2026-11-30T02:23:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on diagnosing allergic bronchopulmonary aspergillosis in refractory asthma, not a randomised controlled trial of inhaled corticosteroids in patients with bronchiectasis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on diagnosing allergic bronchopulmonary aspergillosis in refractory asthma, not a randomised controlled trial of inhaled corticosteroids in patients with bronchiectasis."
+}

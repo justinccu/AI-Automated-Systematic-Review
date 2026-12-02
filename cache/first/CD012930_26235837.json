@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012930",
+ "pmid": "26235837",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3c7debc0ff1f07a50668c72deb5c75357573712b6c02b5924d32ef0e43004ef0",
+ "abstract_chars": 1629,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:36:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a systematic review/meta-analysis comparing LAMA+LABA versus LABA+ICS, not a randomised controlled trial comparing once-daily LABA/LAMA fixed-dose combination versus placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a systematic review/meta-analysis comparing LAMA+LABA versus LABA+ICS, not a randomised controlled trial comparing once-daily LABA/LAMA fixed-dose combination versus placebo."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD000996",
+ "pmid": "18059153",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8728ca417d4a80fe591a22134bf141aebd4ee791d14265dd4123b84ba7c98bb9",
+ "abstract_chars": 1356,
+ "latency_s": 4.16,
+ "timestamp": "2026-11-30T02:23:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report of allergic bronchopulmonary aspergillosis treated with itraconazole plus ICS, not a randomised controlled trial comparing ICS with placebo or no medication in bronchiectasis patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 589,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report of allergic bronchopulmonary aspergillosis treated with itraconazole plus ICS, not a randomised controlled trial comparing ICS with placebo or no medication in bronchiectasis patients."
+}

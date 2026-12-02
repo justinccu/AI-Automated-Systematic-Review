@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010526",
+ "pmid": "16683683",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a956566061e3978cb6b79751b5722fb11e58ac1fcfb6f9fd266a5de99a547277",
+ "abstract_chars": 1606,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:45:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This randomized clinical trial compares packable composites placed with a flowable composite liner in Class I/Class II posterior restorations, so it could plausibly assess liner effects and cannot be ruled out at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This randomized clinical trial compares packable composites placed with a flowable composite liner in Class I/Class II posterior restorations, so it could plausibly assess liner effects and cannot be ruled out at title/abstract stage."
+}

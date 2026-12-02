@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "26968515",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "180355ba9b4193ecee161edefec64b5cdb5a88df8cdb85e2fa67b3b9277efc6e",
+ "abstract_chars": 1700,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:38:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study uses florbetapir-PET in a prospectively defined ADNI cohort with MCI and examines progression-related outcomes, so it could plausibly meet the DTA selection criteria and cannot be clearly excluded from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 756,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study uses florbetapir-PET in a prospectively defined ADNI cohort with MCI and examines progression-related outcomes, so it could plausibly meet the DTA selection criteria and cannot be clearly excluded from the title/abstract."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "18205220",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4bc91f56901a0781148097bafcc228b2e165b9e68648cdcc446f8135018acf59",
+ "abstract_chars": 1184,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T23:12:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates molecular assays for congenital rubella syndrome in infants with ocular anomalies, not for bacterial or fungal sepsis in neonates with suspected sepsis, so it fails the target condition and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 624,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates molecular assays for congenital rubella syndrome in infants with ocular anomalies, not for bacterial or fungal sepsis in neonates with suspected sepsis, so it fails the target condition and population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008587",
+ "pmid": "18459542",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6a6e40cac17dafe8d5dd7db612bb639d3bca76042396ea08892d7b6116ce0210",
+ "abstract_chars": 1750,
+ "latency_s": 3.99,
+ "timestamp": "2026-11-30T02:32:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological study of HPV prevalence determinants and does not evaluate the diagnostic accuracy of HPV testing versus cytology against a histological reference standard in a screening population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 799,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological study of HPV prevalence determinants and does not evaluate the diagnostic accuracy of HPV testing versus cytology against a histological reference standard in a screening population."
+}

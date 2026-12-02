@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012455",
+ "pmid": "9620508",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3bd44454794a40f69eea471bca83790bdd1cb056825c516872f013aea3f21679",
+ "abstract_chars": 2201,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:49:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares propofol versus midazolam for sedation and does not involve melatonin, so it clearly does not meet the criterion of melatonin versus a comparator to promote sleep.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 724,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This trial compares propofol versus midazolam for sedation and does not involve melatonin, so it clearly does not meet the criterion of melatonin versus a comparator to promote sleep."
+}

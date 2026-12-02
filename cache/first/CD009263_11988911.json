@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009263",
+ "pmid": "11988911",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ec18d714fa684a72b92c888425a21ff21fe666b72b23ee96fca02a81475cf7d",
+ "abstract_chars": 1398,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:28:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns alternating hemiplegia of childhood, a neurologic disorder, and does not evaluate 123I-MIBG scintigraphy or 18F-FDG-PET for diagnosing neuroblastoma in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 817,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This record concerns alternating hemiplegia of childhood, a neurologic disorder, and does not evaluate 123I-MIBG scintigraphy or 18F-FDG-PET for diagnosing neuroblastoma in children."
+}

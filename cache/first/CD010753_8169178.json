@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "8169178",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ff66ce13912bc125d2bd861e5218e00f0ddd8163ea21a7333199a6d746438047",
+ "abstract_chars": 1775,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:32:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an open-label study in adolescents (ages 13-18) with OCD or depression, not an RCT of adults with a primary diagnosis of insomnia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is an open-label study in adolescents (ages 13-18) with OCD or depression, not an RCT of adults with a primary diagnosis of insomnia."
+}

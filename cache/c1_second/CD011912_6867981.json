@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011912",
+ "pmid": "6867981",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cf11cec607ae0ae9ad2b3df9a09609959b70d0721c035c03cfca246eac27249f",
+ "abstract_chars": 1198,
+ "latency_s": 0.73,
+ "timestamp": "2026-11-30T02:47:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical treatment outcome study of ventricular septal defects, not a diagnostic accuracy study of pulse oximetry screening for critical congenital heart defects in asymptomatic newborns.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical treatment outcome study of ventricular septal defects, not a diagnostic accuracy study of pulse oximetry screening for critical congenital heart defects in asymptomatic newborns."
+}

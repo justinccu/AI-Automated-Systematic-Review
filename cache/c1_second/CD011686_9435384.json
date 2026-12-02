@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "9435384",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "10be9223295bbab4a080e656deeaf9d261f2268bb2031445c1b8daee651ab69d",
+ "abstract_chars": 445,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-13T22:41:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series on osteoblastoma treatment, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 352,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a case series on osteoblastoma treatment, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma."
+}

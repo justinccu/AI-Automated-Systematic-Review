@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "15476904",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c003aab380225e15e435a611c984e15767dffc8a5dc283cc9ceb74b0a90e94a4",
+ "abstract_chars": 2474,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:25:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a 12-month randomized double-blind active-controlled trial comparing an ARB (telmisartan) with a calcium channel blocker (nifedipine GITS) in patients with mild hypertension, reporting blood pressure outcomes, thus plausibly meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 853,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a 12-month randomized double-blind active-controlled trial comparing an ARB (telmisartan) with a calcium channel blocker (nifedipine GITS) in patients with mild hypertension, reporting blood pressure outcomes, thus plausibly meeting the selection criteria."
+}

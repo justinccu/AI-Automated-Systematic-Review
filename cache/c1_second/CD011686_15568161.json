@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "15568161",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "28629018879bd5326a11d1ce5dcc9f57da8251288fa8e75cb8ea64383ad3f0de",
+ "abstract_chars": 1404,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:41:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the accuracy of plain radiography versus CT for cervical spine injury and does not assess the NEXUS criteria or Canadian C-spine Rule, which are the required index tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 542,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the accuracy of plain radiography versus CT for cervical spine injury and does not assess the NEXUS criteria or Canadian C-spine Rule, which are the required index tests."
+}

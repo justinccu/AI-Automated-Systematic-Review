@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "19639442",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3615c904d66cb398632a4f3e84a2272b598021f1631575d26987264f8f8f7a2b",
+ "abstract_chars": 1066,
+ "latency_s": 3.16,
+ "timestamp": "2026-11-13T23:02:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes mitral valve reoperation in women planning pregnancy and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record describes mitral valve reoperation in women planning pregnancy and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "16938749",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eab5eb2b79c029337127e672ee3f931c2bb6a1484dc026dbd1a233274eb2cb6e",
+ "abstract_chars": 1572,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:37:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial of low-dose warfarin (a vitamin K antagonist) for thromboprophylaxis in children with cancer and central venous lines, directly matching the review's population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial of low-dose warfarin (a vitamin K antagonist) for thromboprophylaxis in children with cancer and central venous lines, directly matching the review's population and intervention criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009372",
+ "pmid": "8650718",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cedb994cea36ee0f856501637effb0ebac974ee90d2da05098fdd986f82b938f",
+ "abstract_chars": 1771,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:41:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses interobserver/intraobserver variability of MRA and CTA for grading middle cerebral artery stenosis in ischemic stroke patients, not diagnostic accuracy against IADSA for intracranial vascular malformations after ICH.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study assesses interobserver/intraobserver variability of MRA and CTA for grading middle cerebral artery stenosis in ischemic stroke patients, not diagnostic accuracy against IADSA for intracranial vascular malformations after ICH."
+}

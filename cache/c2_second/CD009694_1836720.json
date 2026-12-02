@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009694",
+ "pmid": "1836720",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "139a6d08c22dfa990d2c335b75cd7704ce078206007ec487e40b2f2eee1798dc",
+ "abstract_chars": 1366,
+ "latency_s": 2.79,
+ "timestamp": "2026-11-30T02:42:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of 2 patients that does not evaluate CT angiography as a confirmatory test for brain death diagnosis against neurological criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of 2 patients that does not evaluate CT angiography as a confirmatory test for brain death diagnosis against neurological criteria."
+}

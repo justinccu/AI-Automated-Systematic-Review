@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "22041518",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d24fc68346d71ce24a26f81112981a88f5532955a4d858781157dd81376fc3ff",
+ "abstract_chars": 989,
+ "latency_s": 2.16,
+ "timestamp": "2026-11-13T23:09:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes a spinal cord tumor (ganglioglioma) in a child with NF1, not blunt trauma, and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This case report describes a spinal cord tumor (ganglioglioma) in a child with NF1, not blunt trauma, and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

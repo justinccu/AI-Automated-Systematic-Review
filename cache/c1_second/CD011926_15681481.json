@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "15681481",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ba1c092da74c64f69b7afe36e7403a0e827b4780e03b58097ff0a21c3b22168",
+ "abstract_chars": 1790,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:41:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (16S rRNA PCR with pyrosequencing) against culture identification in neonatal whole blood samples, which could plausibly meet the criteria for assessing molecular methods for neonatal sepsis diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 577,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (16S rRNA PCR with pyrosequencing) against culture identification in neonatal whole blood samples, which could plausibly meet the criteria for assessing molecular methods for neonatal sepsis diagnosis."
+}

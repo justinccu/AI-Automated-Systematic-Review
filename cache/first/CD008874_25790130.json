@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "25790130",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a9b5b4f7ffac3cff2d17164793fb29bed007c0c74791e2be680abcfdbc5c8b10",
+ "abstract_chars": 2405,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:27:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pediatric study of chronic cough causes and treatment, not a diagnostic accuracy study of airway physical examination tests for difficult airway in adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 902,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a pediatric study of chronic cough causes and treatment, not a diagnostic accuracy study of airway physical examination tests for difficult airway in adults."
+}

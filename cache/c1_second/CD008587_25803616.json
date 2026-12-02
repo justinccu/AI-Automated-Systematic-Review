@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008587",
+ "pmid": "25803616",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "043d6fc2ba3343c1bee6d68b68c2862680badfa876077b93f05b353df9d6aaea",
+ "abstract_chars": 1340,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:39:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (murine) model study of papillomavirus infection, not a diagnostic test accuracy study of HPV testing versus cytology in women undergoing cervical cancer screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 588,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (murine) model study of papillomavirus infection, not a diagnostic test accuracy study of HPV testing versus cytology in women undergoing cervical cancer screening."
+}

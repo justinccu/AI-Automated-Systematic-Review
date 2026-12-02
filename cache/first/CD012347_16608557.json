@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012347",
+ "pmid": "16608557",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e41607e6486559d9e954dbc14449254e799787be071ff3ad923d3ae2ca02afd4",
+ "abstract_chars": 1803,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:35:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional population survey, not a randomised controlled trial of psychological therapy, so it clearly fails the study design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional population survey, not a randomised controlled trial of psychological therapy, so it clearly fails the study design criterion."
+}

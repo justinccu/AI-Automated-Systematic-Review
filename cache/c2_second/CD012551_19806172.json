@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012551",
+ "pmid": "19806172",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aea0188650ca8eb6a481c49c5dc621ca92e30186f4905ccfc1c0e25e726bd6d4",
+ "abstract_chars": 0,
+ "latency_s": 11.42,
+ "timestamp": "2026-11-30T03:06:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a clinical phenotyping/classification study rather than a randomised controlled trial of a non-pharmacological intervention, and with no abstract available there is no indication it meets the RCT intervention criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 251,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a clinical phenotyping/classification study rather than a randomised controlled trial of a non-pharmacological intervention, and with no abstract available there is no indication it meets the RCT intervention criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "3561112",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ff73381924c02bcc012b83017c0249edeed1790ed9e1197eea051458a97e4105",
+ "abstract_chars": 0,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-13T23:10:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses surgical fixation and rehabilitation of established cervical spinal injuries, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 366,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record addresses surgical fixation and rehabilitation of established cervical spinal injuries, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma, so it clearly fails the selection criteria."
+}

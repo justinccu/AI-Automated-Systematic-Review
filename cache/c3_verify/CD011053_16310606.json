@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "16310606",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ddf80cff488659f1639eb28b38e2b1d01b29d308c6c1e20253e2f821b4581161",
+ "abstract_chars": 2477,
+ "latency_s": 3.0,
+ "timestamp": "2026-11-13T23:01:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is critically ill ICU patients with pregnancy explicitly excluded, and it examines thrombocytopenia rather than the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 950,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study population is critically ill ICU patients with pregnancy explicitly excluded, and it examines thrombocytopenia rather than the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy."
+}

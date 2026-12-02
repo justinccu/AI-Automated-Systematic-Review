@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "2015711",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d5430ec684adea0c41a8e022927f96c01cfd4c85a00bb361ddbb9489ae1d95c1",
+ "abstract_chars": 1767,
+ "latency_s": 8.46,
+ "timestamp": "2026-11-13T22:59:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates thyroid autoantibody synthesis in SCID mice using lymphocytes from autoimmune thyroid disease patients, which does not involve sentinel node assessment, traceable agents, or vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study investigates thyroid autoantibody synthesis in SCID mice using lymphocytes from autoimmune thyroid disease patients, which does not involve sentinel node assessment, traceable agents, or vulval cancer as required by the selection criteria."
+}

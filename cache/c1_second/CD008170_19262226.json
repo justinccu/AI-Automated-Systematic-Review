@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "19262226",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "09ebeb511e65618569b240d9c3b7ffe4b81a405cae479ccc489b36fcd61dff47",
+ "abstract_chars": 2055,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:39:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized comparison of losartan (a RAS inhibitor) versus atenolol (another first-line class) in hypertensive patients with 4.8 years follow-up and cardiovascular morbidity outcomes, plausibly meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 849,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This is a randomized comparison of losartan (a RAS inhibitor) versus atenolol (another first-line class) in hypertensive patients with 4.8 years follow-up and cardiovascular morbidity outcomes, plausibly meeting the selection criteria."
+}

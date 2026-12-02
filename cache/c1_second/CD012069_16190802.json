@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "16190802",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "85ddda45a0d6f15fe72a716deab0e41591c17e538a9d9f9f071dfb1fcd7fb69d",
+ "abstract_chars": 788,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:48:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report/series of methylphenidate in a child with ADHD describing an adverse event (rash) and desensitization, which fits the non-randomised design and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 532,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "This is a patient report/series of methylphenidate in a child with ADHD describing an adverse event (rash) and desensitization, which fits the non-randomised design and population criteria."
+}

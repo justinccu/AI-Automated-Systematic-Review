@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "24268732",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "57b39f3a7dae03520c2ffbee7bfaf4eeed9937b16bef257d8549c01b6403e5f9",
+ "abstract_chars": 1255,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:42:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-of-illness study of endometriosis burden, not a diagnostic test accuracy study comparing an imaging modality against surgical visualization.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-of-illness study of endometriosis burden, not a diagnostic test accuracy study comparing an imaging modality against surgical visualization."
+}

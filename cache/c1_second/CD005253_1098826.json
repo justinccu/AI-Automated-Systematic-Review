@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005253",
+ "pmid": "1098826",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "884ee2ce8f7bfa269a1e473e0ca0727b319b0d082fb98f54d502b05916d5e220",
+ "abstract_chars": 1576,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:37:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns thyrocalcitonin diagnostics and therapeutics, not a randomised or quasi-randomised trial of iodine supplementation in preterm infants.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This record concerns thyrocalcitonin diagnostics and therapeutics, not a randomised or quasi-randomised trial of iodine supplementation in preterm infants."
+}

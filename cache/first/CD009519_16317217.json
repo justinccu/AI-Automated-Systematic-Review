@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009519",
+ "pmid": "16317217",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e3426556adf5509d94d5af76fda838972b9ac922738a85df0b2e417c0423b36e",
+ "abstract_chars": 2173,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:28:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses tumor density by CT based on histologic type, not the diagnostic accuracy of integrated PET-CT for mediastinal N2 staging, so it clearly does not meet the review's index test and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 796,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study assesses tumor density by CT based on histologic type, not the diagnostic accuracy of integrated PET-CT for mediastinal N2 staging, so it clearly does not meet the review's index test and target condition criteria."
+}

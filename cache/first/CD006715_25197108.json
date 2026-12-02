@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006715",
+ "pmid": "25197108",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ddb8abc8d0d9496ce351fb5fb768bd073fb5335bcac9a39c0f2c9dda63f6bbc",
+ "abstract_chars": 1537,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:24:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT compares epidural versus general anaesthesia for renal surgeries, not cardiac surgery, so it clearly does not meet the population criterion of adults undergoing cardiac surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This RCT compares epidural versus general anaesthesia for renal surgeries, not cardiac surgery, so it clearly does not meet the population criterion of adults undergoing cardiac surgery."
+}

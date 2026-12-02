@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "20959074",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fe137ba8d8c843d19a7e2c1be023b803d99280c6477a1a2727361d170fd0c530",
+ "abstract_chars": 537,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:42:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review comparing imaging methods for lung cancer screening, not a cross-sectional diagnostic accuracy study of integrated PET-CT for N2 staging with pathology reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 385,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review comparing imaging methods for lung cancer screening, not a cross-sectional diagnostic accuracy study of integrated PET-CT for N2 staging with pathology reference standard."
+}

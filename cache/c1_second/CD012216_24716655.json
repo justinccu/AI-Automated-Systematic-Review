@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "24716655",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d0b2b424cd1e29f8ebeae496e7a73ccdca9b800d807a9f774b56f92d382ba434",
+ "abstract_chars": 1957,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-13T22:42:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares florbetapir and florbenazine imaging across AD, DLB, PD, and healthy controls without a prospectively defined MCI cohort or assessment of progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 876,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study compares florbetapir and florbenazine imaging across AD, DLB, PD, and healthy controls without a prospectively defined MCI cohort or assessment of progression from MCI to dementia."
+}

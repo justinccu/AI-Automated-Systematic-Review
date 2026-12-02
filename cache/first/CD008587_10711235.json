@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008587",
+ "pmid": "10711235",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4c375504be763b527e1b0d8a8fa24453331e9efa608e82ac14599472ee061c74",
+ "abstract_chars": 1146,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:26:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general narrative review of cancer screening with no primary comparative test accuracy data on HPV testing versus cytology, so it clearly does not meet the inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 494,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a general narrative review of cancer screening with no primary comparative test accuracy data on HPV testing versus cytology, so it clearly does not meet the inclusion criteria."
+}

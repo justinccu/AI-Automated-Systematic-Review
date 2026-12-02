@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "4741296",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b121232f346ad857ed300fe25a212d4407ee8677efbd6633a7b2730ba9fab127",
+ "abstract_chars": 0,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T23:00:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a cytotoxin produced by lymphoid tissue and does not evaluate sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 397,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a cytotoxin produced by lymphoid tissue and does not evaluate sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the selection criteria."
+}

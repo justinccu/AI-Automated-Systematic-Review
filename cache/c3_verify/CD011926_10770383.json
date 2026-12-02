@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "10770383",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d918924eca310de225f4cf4c32e701ea2bedfe313c1bc602c24d3e9908fa8d65",
+ "abstract_chars": 1325,
+ "latency_s": 2.41,
+ "timestamp": "2026-11-13T23:11:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates renal gene expression in children with ureteropelvic junction obstruction, not molecular assays for diagnosing sepsis in neonates compared with microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates renal gene expression in children with ureteropelvic junction obstruction, not molecular assays for diagnosing sepsis in neonates compared with microbial cultures."
+}

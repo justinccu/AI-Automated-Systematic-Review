@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008170",
+ "pmid": "15516697",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "34f5d4b7ccba8da22fd012db23a148dadc601b182a009995dbe0f083af6f3ea0",
+ "abstract_chars": 2067,
+ "latency_s": 6.13,
+ "timestamp": "2026-11-30T03:09:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This double-blind RCT with \u22653 years follow-up in hypertensive subjects includes a trandolapril (ACE inhibitor) versus verapamil (calcium-channel blocker) comparison, which is a first-line RAS inhibitor versus another first-line antihypertensive class, and the abstract does not provide enough information to rule out reporting of blood pressure outcomes.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 902,
+  "completion": 92
+ },
+ "decision": "include",
+ "reason": "This double-blind RCT with \u22653 years follow-up in hypertensive subjects includes a trandolapril (ACE inhibitor) versus verapamil (calcium-channel blocker) comparison, which is a first-line RAS inhibitor versus another first-line antihypertensive class, and the abstract does not provide enough information to rule out reporting of blood pressure outcomes."
+}

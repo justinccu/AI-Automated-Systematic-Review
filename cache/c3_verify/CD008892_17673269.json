@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "17673269",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ac1921bee5bd396e142720c40c0f0213c3981958cf3993ebe6a3d6d55b1711d4",
+ "abstract_chars": 866,
+ "latency_s": 9.12,
+ "timestamp": "2026-11-13T22:46:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid latex agglutination assay for typhoid fever in patients with clinical suspicion of typhoid fever in an endemic area (Indonesia), meeting the review's criteria for enteric fever RDTs in symptomatic persons in endemic settings.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 77
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid latex agglutination assay for typhoid fever in patients with clinical suspicion of typhoid fever in an endemic area (Indonesia), meeting the review's criteria for enteric fever RDTs in symptomatic persons in endemic settings."
+}

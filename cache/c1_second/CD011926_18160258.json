@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "18160258",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "302a66fbdd27ec9d5f57f19a67f6f8e497d65d6f9eb2ef2f12610b819a7b9f80",
+ "abstract_chars": 1694,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:41:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized trial of infant formula on growth and metabolism, not a diagnostic accuracy study evaluating molecular assays against microbial cultures for neonatal sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized trial of infant formula on growth and metabolism, not a diagnostic accuracy study evaluating molecular assays against microbial cultures for neonatal sepsis."
+}

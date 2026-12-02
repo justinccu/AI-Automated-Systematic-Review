@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012521",
+ "pmid": "12294636",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ab606c49867a28a04c4df77ef078daea69f93bf8a62b884a81532159be82fa4e",
+ "abstract_chars": 1611,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-30T02:49:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive report of advocacy networks without a randomised or non-randomised intervention study design, social networking site use, or a three-month follow-up outcome assessment of contraception.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive report of advocacy networks without a randomised or non-randomised intervention study design, social networking site use, or a three-month follow-up outcome assessment of contraception."
+}

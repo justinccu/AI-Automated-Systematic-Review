@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "19722296",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3422c9ed86e5bf99687a9c2975e9ceb1cce509c2de8b1f818626d18ef63583e",
+ "abstract_chars": 1655,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:36:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological burden/incidence study of empyema and pneumonia without prospective consecutive recruitment of children with CAP or assessment of symptoms/signs against M. pneumoniae reference testing, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 716,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological burden/incidence study of empyema and pneumonia without prospective consecutive recruitment of children with CAP or assessment of symptoms/signs against M. pneumoniae reference testing, so it clearly does not meet the selection criteria."
+}

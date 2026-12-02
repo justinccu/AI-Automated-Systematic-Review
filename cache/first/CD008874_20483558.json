@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "20483558",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79a4738bf67180161785a2d86f4128c4c712565fe815bfdbbf560c595b5d7808",
+ "abstract_chars": 1158,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:27:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a practice survey on lumbar tattoos and neuraxial anesthesia, not a diagnostic test accuracy study of airway examination tests against a difficult airway reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a practice survey on lumbar tattoos and neuraxial anesthesia, not a diagnostic test accuracy study of airway examination tests against a difficult airway reference standard."
+}

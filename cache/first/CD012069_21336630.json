@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "21336630",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1ad434cad0a5562b8f75da8eced556665fd2d1cb19810edfe93423b9863d3d4e",
+ "abstract_chars": 1358,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:34:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This RCT provides a methylphenidate group (methylphenidate plus placebo) with adverse event data in children with ADHD, which meets the criterion for including methylphenidate groups from RCTs assessing methylphenidate versus other interventions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This RCT provides a methylphenidate group (methylphenidate plus placebo) with adverse event data in children with ADHD, which meets the criterion for including methylphenidate groups from RCTs assessing methylphenidate versus other interventions."
+}

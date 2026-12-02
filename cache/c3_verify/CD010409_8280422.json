@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "8280422",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fdc20353b7566b5caa784ceeebc66101b0fdf0a6e8c1056460a8fe3adf14e8e7",
+ "abstract_chars": 0,
+ "latency_s": 2.38,
+ "timestamp": "2026-11-13T23:00:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns HIV-1 viral burden in lymph nodes, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 392,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record concerns HIV-1 viral burden in lymph nodes, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

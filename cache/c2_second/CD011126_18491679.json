@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "18491679",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b75d380712e3b4bfe21e4e6a9a97209f0f72b63e82c373cde551da1c41212f30",
+ "abstract_chars": 787,
+ "latency_s": 7.99,
+ "timestamp": "2026-11-13T23:01:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves a pediatric patient with a gallbladder polypoid lesion, which is outside the specified population of premenopausal women with AUB or subfertility and postmenopausal women with AUB, and does not evaluate 2D SIS or 3D SIS for intracavitary abnormalities.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 761,
+  "completion": 85
+ },
+ "decision": "exclude",
+ "reason": "This study involves a pediatric patient with a gallbladder polypoid lesion, which is outside the specified population of premenopausal women with AUB or subfertility and postmenopausal women with AUB, and does not evaluate 2D SIS or 3D SIS for intracavitary abnormalities."
+}

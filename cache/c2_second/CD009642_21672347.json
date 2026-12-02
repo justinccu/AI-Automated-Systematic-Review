@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "21672347",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0257ed6e1d60f9fb05bff76ba34816518daa8f2969a25663b854e65307e38fdc",
+ "abstract_chars": 1204,
+ "latency_s": 3.66,
+ "timestamp": "2026-11-30T02:41:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blind, placebo-controlled trial of IV lidocaine bolus plus continuous infusion in adults undergoing inguinal herniorrhaphy, and the abstract does not provide enough detail about the timing of infusion initiation (intraoperative, pre-incision) to rule it out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 87
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blind, placebo-controlled trial of IV lidocaine bolus plus continuous infusion in adults undergoing inguinal herniorrhaphy, and the abstract does not provide enough detail about the timing of infusion initiation (intraoperative, pre-incision) to rule it out at title/abstract screening."
+}

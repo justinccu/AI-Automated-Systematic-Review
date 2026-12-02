@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "23624169",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1c434a78321ddd47c7cba5cb199ebd33d08bdf9816c0d79bbee1c5909c6a01b4",
+ "abstract_chars": 1871,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-13T22:38:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional analysis of factors affecting amyloid density across diagnostic groups, not a diagnostic test accuracy study of 18F-florbetapir for predicting progression from MCI to dementia with a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 818,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional analysis of factors affecting amyloid density across diagnostic groups, not a diagnostic test accuracy study of 18F-florbetapir for predicting progression from MCI to dementia with a reference standard."
+}

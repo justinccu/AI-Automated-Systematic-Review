@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "12006897",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4dc2da946d3c83202d379e7029f55adc4439de7784eb2ff24696c9ebf8bdcd64",
+ "abstract_chars": 1369,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:34:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record is an RCT of methylphenidate in children with ADHD, and the review includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD, so it could plausibly contribute adverse event data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The record is an RCT of methylphenidate in children with ADHD, and the review includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD, so it could plausibly contribute adverse event data."
+}

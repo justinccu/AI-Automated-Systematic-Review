@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "24285374",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e65a55b591246a5d6590b5b3c3be04797dbc0460df17574201337314d7e887ec",
+ "abstract_chars": 1150,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:42:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a radiochemistry formulation/stability study of [18F]florbetapir with no MCI cohort, no diagnostic accuracy data, and no reference standard for dementia diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a radiochemistry formulation/stability study of [18F]florbetapir with no MCI cohort, no diagnostic accuracy data, and no reference standard for dementia diagnosis."
+}

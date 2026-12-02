@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008691",
+ "pmid": "15761631",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6eb4305a06e0b7518471ea11859ed9d7feab15ad289628ca5f156511cc1c3219",
+ "abstract_chars": 1395,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:26:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study reports only the prevalence of CAD on coronary angiography in transplant candidates and does not evaluate the accuracy of any non-invasive cardiac screening test against angiography.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 563,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study reports only the prevalence of CAD on coronary angiography in transplant candidates and does not evaluate the accuracy of any non-invasive cardiac screening test against angiography."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "21600558",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f1fd1ebb7263b715100daceac771e9b80c0b6d19e50b50fbf63866eaf8b094d4",
+ "abstract_chars": 1155,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-13T22:42:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-arm surgical technique study without evaluation of drain fluid amylase as a diagnostic test, so it does not assess the diagnostic accuracy of drain amylase at 48 hours or more for pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a single-arm surgical technique study without evaluation of drain fluid amylase as a diagnostic test, so it does not assess the diagnostic accuracy of drain amylase at 48 hours or more for pancreatic leak."
+}

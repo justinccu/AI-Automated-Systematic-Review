@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "22902396",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "49ed7293ce2c0259f5e946ce6b244305cf35c5e817dc4ed18c8f5cf8dbc7d5a0",
+ "abstract_chars": 1605,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:47:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a genetic association study of a germline NFKB1 polymorphism, not an evaluation of an endometrial biomarker's diagnostic accuracy against surgical diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 599,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a genetic association study of a germline NFKB1 polymorphism, not an evaluation of an endometrial biomarker's diagnostic accuracy against surgical diagnosis."
+}

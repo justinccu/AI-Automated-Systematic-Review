@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "2584844",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6231c305fa2dc79a7f8c5a8ab7ded163a46859ca11fd67e71d49f7444bd0eba3",
+ "abstract_chars": 458,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:41:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review/discussion of diagnosis and treatment without reporting a consecutive series of pregnant patients undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 317,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review/discussion of diagnosis and treatment without reporting a consecutive series of pregnant patients undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly does not meet the selection criteria."
+}

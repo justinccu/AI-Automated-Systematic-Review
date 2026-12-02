@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "17001484",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b39197ea77b66062c0e0d6dcf423c8ada45203fea32706517f274bf4aa3a2256",
+ "abstract_chars": 932,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:42:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns childhood chronic pancreatitis with pancreatic duct leak and ascites/pleural effusion, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 454,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study concerns childhood chronic pancreatitis with pancreatic duct leak and ascites/pleural effusion, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

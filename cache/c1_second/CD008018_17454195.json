@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008018",
+ "pmid": "17454195",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2d7be626ce1e92c497bf26c96a8b6812f27d0a5da78d1fb2632128b44b1b6182",
+ "abstract_chars": 1328,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:38:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract describes a randomised comparison of GnRH-analog versus no GnRH-a in premenopausal women receiving chemotherapy for Hodgkin's disease, which plausibly meets the RCT and population/intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The abstract describes a randomised comparison of GnRH-analog versus no GnRH-a in premenopausal women receiving chemotherapy for Hodgkin's disease, which plausibly meets the RCT and population/intervention criteria."
+}

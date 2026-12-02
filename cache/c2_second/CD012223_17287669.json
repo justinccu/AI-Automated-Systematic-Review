@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012223",
+ "pmid": "17287669",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b5663cf46f5955d3c59ac938c53e237598492a7f4576c19eb85cc38187cc3c46",
+ "abstract_chars": 2066,
+ "latency_s": 4.75,
+ "timestamp": "2026-11-30T03:04:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record studies intravitreal triamcinolone for diabetic macular edema, not cyclodestructive procedures for refractory glaucoma, and is not an RCT of glaucoma treatment.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 837,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record studies intravitreal triamcinolone for diabetic macular edema, not cyclodestructive procedures for refractory glaucoma, and is not an RCT of glaucoma treatment."
+}

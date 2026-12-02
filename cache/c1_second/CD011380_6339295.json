@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "6339295",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bea32f42535cb96982f360171a3c637ca0fee6eda84d08023394f65fb0b4f1be",
+ "abstract_chars": 950,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:46:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not a randomized controlled trial of an ISD-specific intervention and the population includes children up to 10 years with mixed eczematous dermatoses, so it clearly does not meet the criteria of an RCT in children 0-24 months with clinically diagnosed ISD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 463,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is not a randomized controlled trial of an ISD-specific intervention and the population includes children up to 10 years with mixed eczematous dermatoses, so it clearly does not meet the criteria of an RCT in children 0-24 months with clinically diagnosed ISD."
+}

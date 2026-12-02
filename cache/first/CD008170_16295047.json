@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "16295047",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abf09acf83ad95f12f83e3bf042e263a9971f1ad9ab543d0b013f9cd281be784",
+ "abstract_chars": 1572,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:25:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blind, active-controlled trial of at least 9-12 months comparing a RAS inhibitor (ramipril) with another first-line antihypertensive class (lercanidipine) in hypertensive patients and reports blood pressure outcomes, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blind, active-controlled trial of at least 9-12 months comparing a RAS inhibitor (ramipril) with another first-line antihypertensive class (lercanidipine) in hypertensive patients and reports blood pressure outcomes, so it plausibly meets the selection criteria."
+}

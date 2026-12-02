@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010239",
+ "pmid": "26500107",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "059808f648438f564fa8db64a1cdfbeae4c641a83fd9c1f823e26f710fba00ea",
+ "abstract_chars": 1785,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:44:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates late surfactant treatment in ventilated preterm infants at 7-14 days, not lower versus higher initial oxygen concentrations titrated to target saturations during birth resuscitation.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 721,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates late surfactant treatment in ventilated preterm infants at 7-14 days, not lower versus higher initial oxygen concentrations titrated to target saturations during birth resuscitation."
+}

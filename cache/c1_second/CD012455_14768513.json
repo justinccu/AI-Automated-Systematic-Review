@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012455",
+ "pmid": "14768513",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aabbb27c1ba1d111130aeeb42f4a20b5f7e0d127eb6c37516670ac5beebf1a0b",
+ "abstract_chars": 1734,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:49:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares isoflurane versus fentanyl anesthesia for coronary revascularization and does not involve melatonin or any sleep-promoting intervention in ICU adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This trial compares isoflurane versus fentanyl anesthesia for coronary revascularization and does not involve melatonin or any sleep-promoting intervention in ICU adults."
+}

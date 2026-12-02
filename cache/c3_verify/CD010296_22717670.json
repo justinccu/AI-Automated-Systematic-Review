@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "22717670",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "275dba06d209f4cef3f2488e13234a4bc26b36403aa681e6eb48f5fbd5a21dbd",
+ "abstract_chars": 1592,
+ "latency_s": 2.59,
+ "timestamp": "2026-11-13T22:55:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares CDUS against CT for endoleak detection in EVAR patients and reports sensitivity/specificity, meeting the cross-sectional diagnostic accuracy criteria with the correct population, index test, and reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 708,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The study compares CDUS against CT for endoleak detection in EVAR patients and reports sensitivity/specificity, meeting the cross-sectional diagnostic accuracy criteria with the correct population, index test, and reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009694",
+ "pmid": "20232671",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c0018c70b0089b090ba0149102a3adf1ca041f870105beb0b2db537095e969b",
+ "abstract_chars": 1506,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-30T02:42:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This cohort study of 44 brain death patients includes MSCTA (CT angiography) as a confirmatory test compared against clinical neurological criteria, plausibly meeting the selection criteria despite the title's focus on TCD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This cohort study of 44 brain death patients includes MSCTA (CT angiography) as a confirmatory test compared against clinical neurological criteria, plausibly meeting the selection criteria despite the title's focus on TCD."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "17669579",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a1e5f22e2126885f9241a447c9ed36c7b9103d0a05b0d7287c63dfd34460b5df",
+ "abstract_chars": 1087,
+ "latency_s": 9.37,
+ "timestamp": "2026-11-13T23:02:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates a nomogram for predicting preeclampsia, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients suspected of PE, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates a nomogram for predicting preeclampsia, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients suspected of PE, so it clearly does not meet the selection criteria."
+}

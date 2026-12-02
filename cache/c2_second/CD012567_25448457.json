@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012567",
+ "pmid": "25448457",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "388072d800999c679b00381d38a87e658bd1c20f21ff261f46e3cda2db6b4aca",
+ "abstract_chars": 2092,
+ "latency_s": 5.48,
+ "timestamp": "2026-11-30T03:07:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates PET/CT for predicting incomplete cytoreduction (tumour resectability) in advanced ovarian cancer patients undergoing primary cytoreduction, which plausibly meets the diagnostic accuracy criteria for assessing resectability.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 757,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This study evaluates PET/CT for predicting incomplete cytoreduction (tumour resectability) in advanced ovarian cancer patients undergoing primary cytoreduction, which plausibly meets the diagnostic accuracy criteria for assessing resectability."
+}

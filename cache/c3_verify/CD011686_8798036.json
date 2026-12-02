@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "8798036",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5625cc76d012b1f67ef4a720da76a582a606d80bd2164373e2fa2f2b0cf07e60",
+ "abstract_chars": 188,
+ "latency_s": 8.5,
+ "timestamp": "2026-11-13T23:11:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a thoracic (not cervical) spine complication and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 394,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a thoracic (not cervical) spine complication and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma."
+}

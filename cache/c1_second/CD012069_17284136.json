@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "17284136",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5f1b2cbf36f71e670f14d40709d414f7df659eacddcd1134b739ec9f0ddece0e",
+ "abstract_chars": 1851,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:48:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled adults with ADHD, whereas the review requires participants aged below 20 years.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 812,
+  "completion": 30
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled adults with ADHD, whereas the review requires participants aged below 20 years."
+}

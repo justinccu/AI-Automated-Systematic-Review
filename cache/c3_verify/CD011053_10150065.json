@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "10150065",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6642e04a8de926da15a4f66f0ace795bb231fa374a5c52d669e34d5fa5a0a4f3",
+ "abstract_chars": 1245,
+ "latency_s": 6.17,
+ "timestamp": "2026-11-13T23:01:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of venous thromboembolism advances, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an adequate reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of venous thromboembolism advances, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an adequate reference standard, so it clearly fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "10221877",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4a67143d78548367ce9a5c339d09fcfcfece7b16c921d83858dd99107701ee2a",
+ "abstract_chars": 740,
+ "latency_s": 5.06,
+ "timestamp": "2026-11-30T02:49:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study addresses emm typing and serologic classification of group A streptococci, not the diagnostic accuracy of rapid antigen detection tests compared to throat culture in children with pharyngitis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 448,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study addresses emm typing and serologic classification of group A streptococci, not the diagnostic accuracy of rapid antigen detection tests compared to throat culture in children with pharyngitis."
+}

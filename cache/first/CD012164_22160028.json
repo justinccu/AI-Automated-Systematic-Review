@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012164",
+ "pmid": "22160028",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3283e95c29b465791b4e00db0e86996655453bad82a72d5953b456d28e692a4",
+ "abstract_chars": 733,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:35:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns endovascular procedures for DVT/post-thrombotic syndrome, not subfascial endoscopic perforator surgery (SEPS) for venous leg ulcers.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 364,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This record concerns endovascular procedures for DVT/post-thrombotic syndrome, not subfascial endoscopic perforator surgery (SEPS) for venous leg ulcers."
+}

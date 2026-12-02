@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007867",
+ "pmid": "10867727",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2c2e6d058da14bb6b813b7e455f6787aa361b2e59e5dafee861e23992f069c1f",
+ "abstract_chars": 1370,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:25:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational comparison of nutritional status across enteral, parenteral, and combined feeding groups, not a randomized or quasi-randomized trial comparing hypocaloric to normo-/hypercaloric or no nutrition support.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 566,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is an observational comparison of nutritional status across enteral, parenteral, and combined feeding groups, not a randomized or quasi-randomized trial comparing hypocaloric to normo-/hypercaloric or no nutrition support."
+}

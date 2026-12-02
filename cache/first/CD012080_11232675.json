@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "11232675",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8a82fa0472d9aa294d1765e7973c997332c6acb971d8244e7574d9ba2fb0da75",
+ "abstract_chars": 1682,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:35:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates noninvasive index tests (13C urea breath test, ELISA serology, stool antigen test) against a biopsy-based reference standard in patients with suspected H pylori infection, matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study evaluates noninvasive index tests (13C urea breath test, ELISA serology, stool antigen test) against a biopsy-based reference standard in patients with suspected H pylori infection, matching the review's selection criteria."
+}

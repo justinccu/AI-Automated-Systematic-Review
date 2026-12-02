@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "25024608",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f966609e2e53d0f8cb7c35763448282bc95f773b411b7d301fe2fdba261103cc",
+ "abstract_chars": 2357,
+ "latency_s": 17.41,
+ "timestamp": "2026-11-13T23:17:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates amylase in drain fluid at PODs 3 and 5 (48 hours or more) for diagnosing/predicting clinically relevant pancreatic fistula after pancreatic resection (pancreatoduodenectomy or distal pancreatectomy), which plausibly meets the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 943,
+  "completion": 81
+ },
+ "decision": "include",
+ "reason": "The study evaluates amylase in drain fluid at PODs 3 and 5 (48 hours or more) for diagnosing/predicting clinically relevant pancreatic fistula after pancreatic resection (pancreatoduodenectomy or distal pancreatectomy), which plausibly meets the review's selection criteria."
+}

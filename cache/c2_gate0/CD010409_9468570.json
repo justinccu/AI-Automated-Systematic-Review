@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD010409",
+ "pmid": "9468570",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "57ec84739ec1cec7c728b9365ced75c948ec20e033e154218a3a3c5ee821903b",
+ "abstract_chars": 584,
+ "latency_s": 2.56,
+ "timestamp": "2026-11-30T01:55:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about breast carcinoma in ectopic breast tissue, not vulval cancer, and therefore does not meet the review's population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 426,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This record is about breast carcinoma in ectopic breast tissue, not vulval cancer, and therefore does not meet the review's population criteria."
+}

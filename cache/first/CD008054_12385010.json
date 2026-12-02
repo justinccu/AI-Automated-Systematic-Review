@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "12385010",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ae30d38c97c6bac0893d4f96ce8b7f6d81e70fe9a01e1f3cb6cd3d5c9d30c24c",
+ "abstract_chars": 1793,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:25:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is women treated for high-grade CIN with LLETZ undergoing follow-up, not women presenting with ASCUS or LSIL cytology, and it uses SPF10-LiPA-PCR rather than HC2.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 845,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study population is women treated for high-grade CIN with LLETZ undergoing follow-up, not women presenting with ASCUS or LSIL cytology, and it uses SPF10-LiPA-PCR rather than HC2."
+}

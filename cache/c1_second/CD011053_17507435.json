@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "17507435",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4a3bd7379efdd26a0a7d389353e1666fcddbafe965fce71d46238d0842be78da",
+ "abstract_chars": 1855,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:40:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a placental biology study of HIF/VEGF proteins in IUGR and preeclampsia with no evaluation of imaging tests (CTPA, lung scintigraphy, or MRA) for pulmonary embolism diagnosis, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a placental biology study of HIF/VEGF proteins in IUGR and preeclampsia with no evaluation of imaging tests (CTPA, lung scintigraphy, or MRA) for pulmonary embolism diagnosis, so it clearly does not meet the selection criteria."
+}

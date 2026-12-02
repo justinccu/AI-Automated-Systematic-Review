@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "21683932",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8afa6377e2c9d33303118c3ea5ffc2718e50ff35d9562bcecf3d7ba3e989e6fc",
+ "abstract_chars": 2397,
+ "latency_s": 17.7,
+ "timestamp": "2026-11-13T23:18:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of amyloid imaging tracers, not a primary study evaluating the diagnostic test accuracy of 18F-florbetapir PET in a prospectively defined MCI cohort with a reference standard for progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 910,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of amyloid imaging tracers, not a primary study evaluating the diagnostic test accuracy of 18F-florbetapir PET in a prospectively defined MCI cohort with a reference standard for progression to dementia."
+}

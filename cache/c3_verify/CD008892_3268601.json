@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "3268601",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "05595e0fe15e79e11441b9384a8174da8754604904abff8dfe866ccccb51f7dd",
+ "abstract_chars": 0,
+ "latency_s": 17.65,
+ "timestamp": "2026-11-13T22:48:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a comparative evaluation of rapid diagnostic tests (latex agglutination and coagglutination) for typhoid fever, and with no abstract available the record cannot be ruled out as a diagnostic accuracy study of enteric fever RDTs in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 389,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The title indicates a comparative evaluation of rapid diagnostic tests (latex agglutination and coagglutination) for typhoid fever, and with no abstract available the record cannot be ruled out as a diagnostic accuracy study of enteric fever RDTs in endemic areas."
+}

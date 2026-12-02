@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "21376801",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "806ca990f4b37417cc78b9899cffc987b448bfededefdaf7ee01a2ac4fb39af3",
+ "abstract_chars": 452,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:40:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of Nocardia transvalensis infection, not a prospective consecutive study of children with community-acquired pneumonia assessing symptoms/signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 395,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of Nocardia transvalensis infection, not a prospective consecutive study of children with community-acquired pneumonia assessing symptoms/signs for M. pneumoniae diagnosis."
+}

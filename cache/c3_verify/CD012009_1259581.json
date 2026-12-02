@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "1259581",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1526f02990b3697da25eb4bd33526e9dbf484ae68c1e2ff0929174bdf1538530",
+ "abstract_chars": 1202,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-13T23:15:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates ascitic fluid amylase for diagnosing pancreatic ascites in patients with chronic ascites, not amylase in drain fluid at 48 hours or more for pancreatic leak in people who have undergone pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates ascitic fluid amylase for diagnosing pancreatic ascites in patients with chronic ascites, not amylase in drain fluid at 48 hours or more for pancreatic leak in people who have undergone pancreatic resection."
+}

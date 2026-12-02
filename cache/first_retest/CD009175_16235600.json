@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD009175",
+ "pmid": "16235600",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "92d058fbf7278422068935b3b315fcc42257af7444b1cd91b6e78a9e396023f5",
+ "abstract_chars": 908,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-13T22:38:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns clinical and immunological profiles of HIV-infected adults, not children with community-acquired pneumonia evaluated for Mycoplasma pneumoniae diagnostic accuracy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 534,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This study concerns clinical and immunological profiles of HIV-infected adults, not children with community-acquired pneumonia evaluated for Mycoplasma pneumoniae diagnostic accuracy."
+}

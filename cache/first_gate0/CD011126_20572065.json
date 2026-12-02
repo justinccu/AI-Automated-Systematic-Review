@@ -1,0 +1,24 @@
+{
+ "agent": "first_gate0",
+ "topic": "CD011126",
+ "pmid": "20572065",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b1c0302e29fc0cc8bec1e4c60cfb097fbdc5913a6456412af7460a0ebfe7ef4",
+ "abstract_chars": 1859,
+ "latency_s": 1.74,
+ "timestamp": "2026-11-30T01:55:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey of ultrasound training needs among students and residents, not a diagnostic test accuracy study evaluating 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 880,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a survey of ultrasound training needs among students and residents, not a diagnostic test accuracy study evaluating 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010438",
+ "pmid": "4460739",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9b4d0bc0f46ede42b9bc880cb1a02ff3b8dea139a59910b9ad6523fe327149ae",
+ "abstract_chars": 0,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:44:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns blood pH and coagulation potential, not TEG/ROTEM diagnostic accuracy in adult trauma patients with bleeding, and no abstract is available to suggest it meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 321,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The title concerns blood pH and coagulation potential, not TEG/ROTEM diagnostic accuracy in adult trauma patients with bleeding, and no abstract is available to suggest it meets the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010038",
+ "pmid": "24373076",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1aeb18141b40ecf9e28f7c9ad26b1fa39b7b2e4c3349b8d53428bd17a97d5a7e",
+ "abstract_chars": 2006,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:43:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a historical review of hepatitis discoveries and treatments, not an RCT or cluster-RCT of a face-to-face intervention informing parents about early childhood vaccination.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 656,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a historical review of hepatitis discoveries and treatments, not an RCT or cluster-RCT of a face-to-face intervention informing parents about early childhood vaccination."
+}

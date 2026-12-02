@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010296",
+ "pmid": "12563210",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0faa729903f2cb865ee7ad731b66bc8d427a3a32c11b28c613d0923dd4590a93",
+ "abstract_chars": 2430,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:36:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cross-sectional diagnostic study comparing contrast-enhanced duplex ultrasound with CTA for endoleak detection in EVAR patients, directly matching the review's population, index tests, and reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 725,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a cross-sectional diagnostic study comparing contrast-enhanced duplex ultrasound with CTA for endoleak detection in EVAR patients, directly matching the review's population, index tests, and reference standard."
+}

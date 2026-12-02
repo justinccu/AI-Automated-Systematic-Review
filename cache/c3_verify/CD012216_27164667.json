@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "27164667",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ef58e37a756e03fb103b4e37126599b07d592baa4b36ae320e75323ca8890b93",
+ "abstract_chars": 1372,
+ "latency_s": 9.43,
+ "timestamp": "2026-11-13T23:20:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study models acceleration of decline relative to CSF A\u03b242 rather than evaluating the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia against a clinical reference standard such as NINCDS-ADRDA or DSM-IV.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study models acceleration of decline relative to CSF A\u03b242 rather than evaluating the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia against a clinical reference standard such as NINCDS-ADRDA or DSM-IV."
+}

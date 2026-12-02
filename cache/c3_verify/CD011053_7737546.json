@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "7737546",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "247fa0bd9bff2d6700df88df95b82fa6448efd160fe8ca2ce49e5dedc9711cf4",
+ "abstract_chars": 1027,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-13T23:03:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a general review of peripheral vascular disease management in pregnancy and does not report a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The record is a general review of peripheral vascular disease management in pregnancy and does not report a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria."
+}

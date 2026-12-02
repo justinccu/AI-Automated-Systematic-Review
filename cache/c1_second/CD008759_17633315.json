@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "17633315",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d499ca9d9a4b1dbc37135bab6618d9077b4e69ba3fa117d2eedcc90040e870fd",
+ "abstract_chars": 2466,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:40:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical treatment study comparing shunt procedures, not a diagnostic accuracy study evaluating platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy for detecting oesophageal varices.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 959,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical treatment study comparing shunt procedures, not a diagnostic accuracy study evaluating platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy for detecting oesophageal varices."
+}

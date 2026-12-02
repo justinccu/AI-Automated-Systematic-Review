@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "10344349",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "62d41bcd6fd2189bee393bb51590bdf0761fac3b4d80ded1a9e1feb70bc0f32c",
+ "abstract_chars": 1961,
+ "latency_s": 7.32,
+ "timestamp": "2026-11-13T23:01:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal physiology study in pregnant rats and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an eligible reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 850,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is an animal physiology study in pregnant rats and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an eligible reference standard."
+}

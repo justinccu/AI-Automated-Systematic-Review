@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "22452244",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "344ffbe1efc1dced82e50401d3320033da00db505e52f614115c7030691877e5",
+ "abstract_chars": 1068,
+ "latency_s": 2.88,
+ "timestamp": "2026-11-13T23:11:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serum/urine amylase for diagnosing acute pancreatitis in children, not amylase in drain fluid at 48+ hours for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serum/urine amylase for diagnosing acute pancreatitis in children, not amylase in drain fluid at 48+ hours for pancreatic leak after pancreatic resection."
+}

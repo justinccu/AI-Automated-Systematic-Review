@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "11236048",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f588d5327ac8063cf14fd39189332f38fdd2c04a182e445e76457ce97972e7e7",
+ "abstract_chars": 1440,
+ "latency_s": 7.68,
+ "timestamp": "2026-11-13T22:42:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (PCR and reverse hybridization of the 16S rRNA gene) in clinical samples including neonates with suspected sepsis, using culture-positive samples as the reference standard, which plausibly meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 584,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (PCR and reverse hybridization of the 16S rRNA gene) in clinical samples including neonates with suspected sepsis, using culture-positive samples as the reference standard, which plausibly meets the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009647",
+ "pmid": "1810307",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8e2fdaa9b0c6874eb2670b2df52027a7526550976d565e7bfe7b74f1a46b0d22",
+ "abstract_chars": 1483,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:29:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is healthy adults aged 18-74 (mean ~30-37 years), not people aged 65 and over, and it estimates total body water rather than assessing diagnostic accuracy for water-loss dehydration.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 808,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study population is healthy adults aged 18-74 (mean ~30-37 years), not people aged 65 and over, and it estimates total body water rather than assessing diagnostic accuracy for water-loss dehydration."
+}

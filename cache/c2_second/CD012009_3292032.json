@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "3292032",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1a7a6fff8d9a017361e002c39fe39baafe30ddebae96a60fec54de65d519e6eb",
+ "abstract_chars": 1464,
+ "latency_s": 2.68,
+ "timestamp": "2026-11-13T23:12:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines general surgical complications after cardiac transplantation, not the diagnostic accuracy of amylase in drain fluid for pancreatic leak in patients who underwent pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study examines general surgical complications after cardiac transplantation, not the diagnostic accuracy of amylase in drain fluid for pancreatic leak in patients who underwent pancreatic resection."
+}

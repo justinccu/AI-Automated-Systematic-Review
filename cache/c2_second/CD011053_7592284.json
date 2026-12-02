@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "7592284",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "84d57a40c16552d2891347968866e0196e360ea3997823d62e11df64ee73417d",
+ "abstract_chars": 900,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T23:00:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on postpartum abdominal pain imaging rather than diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism during pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 448,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on postpartum abdominal pain imaging rather than diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism during pregnancy."
+}

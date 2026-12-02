@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "9749400",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8278799378d354da740e0cec28b1657a14198ef1ace438a090c0b11069cc2e27",
+ "abstract_chars": 1745,
+ "latency_s": 2.71,
+ "timestamp": "2026-11-13T23:10:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses molecular typing (RAPD) for outbreak epidemiology and resistance characterization rather than evaluating a molecular assay's diagnostic accuracy for sepsis against culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 668,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study uses molecular typing (RAPD) for outbreak epidemiology and resistance characterization rather than evaluating a molecular assay's diagnostic accuracy for sepsis against culture in neonates with suspected sepsis."
+}

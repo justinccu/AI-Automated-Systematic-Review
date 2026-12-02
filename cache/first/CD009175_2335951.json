@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "2335951",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abdf51d2ba28f0ecc240660fe1262e3a913f4b513cae6f6845fd792a9919f2e5",
+ "abstract_chars": 371,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:36:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not specify that it concerns children/adolescents with community-acquired pneumonia or that M. pneumoniae was confirmed by serology, and it reports only overall algorithm accuracy rather than symptom/sign data for M. pneumoniae to construct 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 372,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record does not specify that it concerns children/adolescents with community-acquired pneumonia or that M. pneumoniae was confirmed by serology, and it reports only overall algorithm accuracy rather than symptom/sign data for M. pneumoniae to construct 2x2 tables."
+}

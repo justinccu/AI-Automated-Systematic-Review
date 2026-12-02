@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008170",
+ "pmid": "23403268",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a6cb935f35bae001a12fd97b8029860420c09f159a80654e30947b359514dd69",
+ "abstract_chars": 1736,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-30T03:09:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a secondary analysis of the LIFE RCT, which randomized hypertensive patients to losartan (an ARB, i.e., a RAS inhibitor) versus atenolol (a beta-blocker) with >6 months follow-up and reports mortality outcomes (sudden cardiac death), so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 833,
+  "completion": 88
+ },
+ "decision": "include",
+ "reason": "This is a secondary analysis of the LIFE RCT, which randomized hypertensive patients to losartan (an ARB, i.e., a RAS inhibitor) versus atenolol (a beta-blocker) with >6 months follow-up and reports mortality outcomes (sudden cardiac death), so it cannot be ruled out at title/abstract screening."
+}

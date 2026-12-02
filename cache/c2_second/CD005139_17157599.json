@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005139",
+ "pmid": "17157599",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bfc03408a7d90640dd3646939aee92d2d1c416ae66d811a19b8690f6032646d3",
+ "abstract_chars": 1160,
+ "latency_s": 4.47,
+ "timestamp": "2026-11-30T02:25:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective case series (not an RCT) with only six-month follow-up, failing the selection criteria requiring randomized controlled trials with at least one year of follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 838,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective case series (not an RCT) with only six-month follow-up, failing the selection criteria requiring randomized controlled trials with at least one year of follow-up."
+}

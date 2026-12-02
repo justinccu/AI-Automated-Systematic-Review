@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009694",
+ "pmid": "16012313",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4084928860b1ab589fbabf4dfbc437722bfd2e9dc09b838e22fdf0885c1f8748",
+ "abstract_chars": 277,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:42:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a case report of CT angiography used to confirm brain death after clinical neurological criteria, and the title/abstract do not provide enough information to rule out eligibility as a case series/cohort comparing CTA with the neurological diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 302,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "This is a case report of CT angiography used to confirm brain death after clinical neurological criteria, and the title/abstract do not provide enough information to rule out eligibility as a case series/cohort comparing CTA with the neurological diagnosis."
+}

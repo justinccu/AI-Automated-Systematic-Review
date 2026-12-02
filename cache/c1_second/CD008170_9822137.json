@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "9822137",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "49aa69162056a6d19a1c8a54a635e53809f007018cd81916c051957520326647",
+ "abstract_chars": 1712,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:39:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record describes a randomized, blinded 5-year trial comparing an ACE inhibitor (RAS inhibitor) with a calcium antagonist as first-line therapy in hypertensive patients, plausibly meeting the RCT, active-controlled, double-blinded, \u22656-month follow-up, and relevant population/comparator criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The record describes a randomized, blinded 5-year trial comparing an ACE inhibitor (RAS inhibitor) with a calcium antagonist as first-line therapy in hypertensive patients, plausibly meeting the RCT, active-controlled, double-blinded, \u22656-month follow-up, and relevant population/comparator criteria."
+}

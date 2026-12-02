@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "22749065",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b887ec3340f7b3a1e19f02754038b08ca6bd8d333b0db56deca83e4c1fc6da24",
+ "abstract_chars": 2671,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:40:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates florbetapir PET imaging against neuropathology at autopsy, not plasma or CSF amyloid beta levels, so it does not address the review's index tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 930,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates florbetapir PET imaging against neuropathology at autopsy, not plasma or CSF amyloid beta levels, so it does not address the review's index tests."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "5503646",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cde0671f6b8efd1b73ba4adb4c32397218d4d5cd18630c162fc1a6349d234126",
+ "abstract_chars": 0,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-13T23:10:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title describes a dynamic radiologic study of atlas-axis relations in children, with no indication of blunt trauma or evaluation of the NEXUS criteria or Canadian C-spine Rule, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 364,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The title describes a dynamic radiologic study of atlas-axis relations in children, with no indication of blunt trauma or evaluation of the NEXUS criteria or Canadian C-spine Rule, so it clearly does not meet the selection criteria."
+}

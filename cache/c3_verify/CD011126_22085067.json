@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "22085067",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "009e735b1547fd681a7b633b89178716a129ce9de199cc21a77d2410f305ab52",
+ "abstract_chars": 796,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T23:05:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This cost-effectiveness study of transvaginal ultrasound in acute gynaecology does not evaluate diagnostic accuracy of 2D SIS or 3D SIS for intracavitary lesions against hysteroscopy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 826,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This cost-effectiveness study of transvaginal ultrasound in acute gynaecology does not evaluate diagnostic accuracy of 2D SIS or 3D SIS for intracavitary lesions against hysteroscopy, so it clearly fails the selection criteria."
+}

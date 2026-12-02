@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012233",
+ "pmid": "15810087",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "60d9a01098f76b1885388823ff0fc1e094c47f32e61c90b1c76d95aab5ba2452",
+ "abstract_chars": 1532,
+ "latency_s": 2.6,
+ "timestamp": "2026-11-30T02:15:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study reports diagnostic accuracy data (sensitivity and specificity) of TAUS for gallbladder polyp detection and malignancy differentiation with histopathology after cholecystectomy as the reference standard, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This study reports diagnostic accuracy data (sensitivity and specificity) of TAUS for gallbladder polyp detection and malignancy differentiation with histopathology after cholecystectomy as the reference standard, meeting the selection criteria."
+}

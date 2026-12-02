@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009020",
+ "pmid": "8483150",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e4efbfe7db2eefaccc4a8e51bc3efb5f2f87929088a3f2585f162fa1e1908809",
+ "abstract_chars": 858,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:41:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study appears to assess MRI against surgical findings in patients with rotator cuff syndrome, but the abstract does not specify prospective design or timing between MRI and surgery, so it cannot be clearly ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 499,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The study appears to assess MRI against surgical findings in patients with rotator cuff syndrome, but the abstract does not specify prospective design or timing between MRI and surgery, so it cannot be clearly ruled out."
+}

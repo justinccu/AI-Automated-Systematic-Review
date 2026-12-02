@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010019",
+ "pmid": "28574054",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8fb769032ef8e57244aaf9d03c1e4c6c34abfe9f6213aaf47610ce4c90c45637",
+ "abstract_chars": 5716,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-30T02:45:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record clearly does not meet the criteria because it investigates laparoscopic aortoiliac arterial reconstruction for occlusive arterial disease, not outpatient versus inpatient treatment of acute pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1924,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This record clearly does not meet the criteria because it investigates laparoscopic aortoiliac arterial reconstruction for occlusive arterial disease, not outpatient versus inpatient treatment of acute pulmonary embolism."
+}

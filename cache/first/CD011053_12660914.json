@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "12660914",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f4a12ad98b1eb52b9072d16c23ca9c16ffd1858a60c58ec28ef610a6c9939667",
+ "abstract_chars": 338,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-13T22:36:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of thrombolysis in a premature infant with intracardiac thrombus, not a study of imaging tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 321,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of thrombolysis in a premature infant with intracardiac thrombus, not a study of imaging tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnant patients."
+}

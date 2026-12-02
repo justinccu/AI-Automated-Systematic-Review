@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "17349640",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f295320b2ba7406d89188146ef00632f085e13bc39d599c9e16d1cf596dc5a56",
+ "abstract_chars": 1531,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:36:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of intracranial sinus thrombosis during IVF, not a study of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 545,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of intracranial sinus thrombosis during IVF, not a study of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

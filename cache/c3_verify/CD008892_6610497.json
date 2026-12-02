@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "6610497",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0db8488ec3aefcf533572c32d677c079b20c40ce086eaae00be8ebe5bafa074d",
+ "abstract_chars": 705,
+ "latency_s": 6.05,
+ "timestamp": "2026-11-13T22:48:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a coagglutination kit for cerebrospinal meningitis and only mentions typhoid fever as a possible future application, with no diagnostic accuracy study of an enteric fever RDT in febrile patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record describes a coagglutination kit for cerebrospinal meningitis and only mentions typhoid fever as a possible future application, with no diagnostic accuracy study of an enteric fever RDT in febrile patients in endemic areas."
+}

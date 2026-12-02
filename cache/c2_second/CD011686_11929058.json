@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "11929058",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3e9301ebc946bf032662dc205506685b16badfa3e37b68854ad8d0764e01ee34",
+ "abstract_chars": 1358,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T22:41:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study describes injury mechanisms in predominantly adult mountain bikers and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study describes injury mechanisms in predominantly adult mountain bikers and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric patients."
+}

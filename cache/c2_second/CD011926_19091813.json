@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "19091813",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f04aa04f0e2f1ad079bf34eddb8ba1cf3bf04f92dbf5a0bd6c4985f6174d27e0",
+ "abstract_chars": 1815,
+ "latency_s": 6.39,
+ "timestamp": "2026-11-13T23:08:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is positive blood culture bottles (not neonates with suspected sepsis) and the comparison is organism identification rather than diagnosis of sepsis against culture in neonates, so it does not meet the participant/index-test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study population is positive blood culture bottles (not neonates with suspected sepsis) and the comparison is organism identification rather than diagnosis of sepsis against culture in neonates, so it does not meet the participant/index-test criteria."
+}

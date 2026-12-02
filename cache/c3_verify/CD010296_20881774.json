@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "20881774",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2ebd1024539b21c419f9adf7eac61d4e3c607a904376b33ca46cc46ba89a3b9a",
+ "abstract_chars": 1677,
+ "latency_s": 17.39,
+ "timestamp": "2026-11-13T22:55:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study develops a risk scoring tool for AAA screening in a general population and does not involve participants who received EVAR or evaluate ultrasound against CT for endoleak detection, failing the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 712,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study develops a risk scoring tool for AAA screening in a general population and does not involve participants who received EVAR or evaluate ultrasound against CT for endoleak detection, failing the selection criteria."
+}

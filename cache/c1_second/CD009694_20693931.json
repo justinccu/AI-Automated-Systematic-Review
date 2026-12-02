@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009694",
+ "pmid": "20693931",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1c7a9877f631349c0778911ee764a6acb5488ff4e0bca559a749c24aad42b540",
+ "abstract_chars": 953,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:42:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a two-case report on pseudosubarachnoid hemorrhage, not a large case series or cohort study comparing CT angiography with neurological criteria for brain death.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 444,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a two-case report on pseudosubarachnoid hemorrhage, not a large case series or cohort study comparing CT angiography with neurological criteria for brain death."
+}

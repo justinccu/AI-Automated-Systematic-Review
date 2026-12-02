@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007394",
+ "pmid": "11211181",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ed8c8f7d1664d3a9e9b22ec4d776f3dba6cd1951db294728629a7de6de73f8dc",
+ "abstract_chars": 1348,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:24:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a retrospective case-control study assessing galactomannan detection accuracy for invasive aspergillosis, and although the population is liver transplant recipients rather than explicitly neutropenic patients, the title/abstract do not clearly rule out that these immunocompromised patients meet the neutrophil criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "This is a retrospective case-control study assessing galactomannan detection accuracy for invasive aspergillosis, and although the population is liver transplant recipients rather than explicitly neutropenic patients, the title/abstract do not clearly rule out that these immunocompromised patients meet the neutrophil criterion."
+}

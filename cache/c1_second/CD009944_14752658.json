@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "14752658",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d05c0c2f6dcd1f061886df79fdc1e726a2122b459a5cf10f97e98ddde45bc75",
+ "abstract_chars": 1547,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:43:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes 49 patients with gastric tumors undergoing EUS with pathology comparison for T-stage and N-stage, plausibly meeting the minimum sample size and index/reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "The study includes 49 patients with gastric tumors undergoing EUS with pathology comparison for T-stage and N-stage, plausibly meeting the minimum sample size and index/reference standard criteria."
+}

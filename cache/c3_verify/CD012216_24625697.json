@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24625697",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9190b2e0ae331096b2d52be0e869e61975b8e5eb9d099b04e6080cb3363f0561",
+ "abstract_chars": 2198,
+ "latency_s": 4.12,
+ "timestamp": "2026-11-13T23:19:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines cross-sectional associations between amyloid-\u03b2 (florbetapir PET) and cerebral blood flow/structure rather than evaluating the diagnostic test accuracy of florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard at follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 898,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study examines cross-sectional associations between amyloid-\u03b2 (florbetapir PET) and cerebral blood flow/structure rather than evaluating the diagnostic test accuracy of florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard at follow-up."
+}

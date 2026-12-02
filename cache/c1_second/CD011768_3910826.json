@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011768",
+ "pmid": "3910826",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d07a67178576a0f468d9a54cb121a2e51fa88015c944f29f92d0e8c4bac4de1",
+ "abstract_chars": 2410,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:47:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns pig reproduction and breeding management, not educational interventions for caregivers of infants aged 4 to 24 months, so it clearly does not meet the review's population or intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 800,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This record concerns pig reproduction and breeding management, not educational interventions for caregivers of infants aged 4 to 24 months, so it clearly does not meet the review's population or intervention criteria."
+}

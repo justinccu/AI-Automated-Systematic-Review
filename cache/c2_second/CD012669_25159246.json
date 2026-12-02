@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012669",
+ "pmid": "25159246",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "11573de93e1d216cc5cf5a8b6e88cc168c81ab1a8ac46548d66db25f955bede7",
+ "abstract_chars": 2315,
+ "latency_s": 4.74,
+ "timestamp": "2026-11-30T03:08:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the impact of FAST on CT utilization rather than the diagnostic accuracy of FAST, and does not provide data to construct a 2x2 table comparing FAST results against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1020,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the impact of FAST on CT utilization rather than the diagnostic accuracy of FAST, and does not provide data to construct a 2x2 table comparing FAST results against a reference standard."
+}

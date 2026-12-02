@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007867",
+ "pmid": "25139979",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4dfc5846f1b9c582d17e04a7d9df7eb29ea8d6e4718f88378df5d80ecbdeacd0",
+ "abstract_chars": 1704,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:25:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial is in critically ill neonates, not adults, and compares cysteine supplementation rather than hypocaloric versus standard nutrition support.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 696,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This trial is in critically ill neonates, not adults, and compares cysteine supplementation rather than hypocaloric versus standard nutrition support."
+}

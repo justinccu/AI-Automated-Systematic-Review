@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "18490557",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "af17afc74b7679153d2463ce36a574579f47ed5baeff8a384e4ea1d97276dcdc",
+ "abstract_chars": 1583,
+ "latency_s": 3.43,
+ "timestamp": "2026-11-13T23:16:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective case series describing the management and outcomes of pancreatic fistulas, not a diagnostic test accuracy study evaluating amylase in drain fluid at 48 hours or more against a reference standard for diagnosing pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 744,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective case series describing the management and outcomes of pancreatic fistulas, not a diagnostic test accuracy study evaluating amylase in drain fluid at 48 hours or more against a reference standard for diagnosing pancreatic leak."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "6737522",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be90d171b47703902bbc1fd17ecda53bf0686731541a35ffd4a8bc8a80466b71",
+ "abstract_chars": 1659,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:38:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns duodenal trauma diagnosis and management, not the diagnostic accuracy of drain fluid amylase after pancreatic resection, so it clearly does not meet the review's population and test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study concerns duodenal trauma diagnosis and management, not the diagnostic accuracy of drain fluid amylase after pancreatic resection, so it clearly does not meet the review's population and test criteria."
+}

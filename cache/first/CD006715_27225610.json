@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006715",
+ "pmid": "27225610",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c498ce3d4198a2786739f652981d31e5693b9af39c3aba9d22caeb08440dd1b",
+ "abstract_chars": 1643,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:24:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT enrolled patients undergoing elective open-lung (thoracotomy) surgery, not adults undergoing cardiac surgery, so it fails the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This RCT enrolled patients undergoing elective open-lung (thoracotomy) surgery, not adults undergoing cardiac surgery, so it fails the population criterion."
+}

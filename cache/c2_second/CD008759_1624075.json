@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008759",
+ "pmid": "1624075",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c090b53c673dec2ba136c6ae006fab066d38e8ace8e1088e2fcd18020277d4ec",
+ "abstract_chars": 1019,
+ "latency_s": 5.08,
+ "timestamp": "2026-11-30T02:33:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an experimental animal study in dogs evaluating sclerosant effects on coagulation and hemodynamics, not a diagnostic accuracy study of platelet count, spleen length, or their ratio against endoscopy in humans with chronic liver disease or portal vein thrombosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 697,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This is an experimental animal study in dogs evaluating sclerosant effects on coagulation and hemodynamics, not a diagnostic accuracy study of platelet count, spleen length, or their ratio against endoscopy in humans with chronic liver disease or portal vein thrombosis."
+}

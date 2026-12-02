@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "15823670",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "971e7cd8c6d5177ae1c9b6cf384e566548f259a7215b85d7676234b0819db78e",
+ "abstract_chars": 1201,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:40:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract addresses CSF amyloid beta biomarkers in MCI for detecting incipient AD, which plausibly matches the review's target population and index test, and provides insufficient detail to rule it out at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 564,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The abstract addresses CSF amyloid beta biomarkers in MCI for detecting incipient AD, which plausibly matches the review's target population and index test, and provides insufficient detail to rule it out at title/abstract stage."
+}

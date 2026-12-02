@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "21145845",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8ca5b0d37f1f30faebdfdac7a1f782b9e51724cfbec7f47ed3f2cf5a879e9706",
+ "abstract_chars": 1712,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-13T23:13:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pregnant women with hepatitis E, not neonates with suspected sepsis, and it does not evaluate a molecular assay for sepsis diagnosis against microbial culture as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 826,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study population is pregnant women with hepatitis E, not neonates with suspected sepsis, and it does not evaluate a molecular assay for sepsis diagnosis against microbial culture as the reference standard."
+}

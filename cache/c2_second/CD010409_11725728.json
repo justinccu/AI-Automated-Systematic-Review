@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "11725728",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f012684a186cb083bd667ab98a02ca9d721c90f346e317cd45e2b718240dd1c3",
+ "abstract_chars": 1706,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T22:40:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates sentinel node assessment using traceable agents (lymphoscintigraphy, blue dye, gamma probe) with histological examination including microstaging in vulvar cancer patients, and while complete IFL was not performed in all cases, the abstract does not provide enough information to rule out that some patients may have had complete lymphadenectomy for comparison.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 89
+ },
+ "decision": "include",
+ "reason": "This study evaluates sentinel node assessment using traceable agents (lymphoscintigraphy, blue dye, gamma probe) with histological examination including microstaging in vulvar cancer patients, and while complete IFL was not performed in all cases, the abstract does not provide enough information to rule out that some patients may have had complete lymphadenectomy for comparison."
+}

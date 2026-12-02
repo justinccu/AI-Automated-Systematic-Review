@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "18211496",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5187847b23fae2b53815ceff6c82fe0f6a28e2f27b7a3574bfd7eb2083ced0a2",
+ "abstract_chars": 1758,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:46:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT concerns flexural atopic dermatitis, not infantile seborrhoeic dermatitis/cradle cap, so the population does not meet the ISD criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This RCT concerns flexural atopic dermatitis, not infantile seborrhoeic dermatitis/cradle cap, so the population does not meet the ISD criterion."
+}

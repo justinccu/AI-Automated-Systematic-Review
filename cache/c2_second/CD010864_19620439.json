@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010864",
+ "pmid": "19620439",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "048667033f44ea6f2ce177d13b2e0d92ace4b0e46a2c554bcaf1d2a2611c117a",
+ "abstract_chars": 1918,
+ "latency_s": 3.42,
+ "timestamp": "2026-11-30T02:53:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This cross-sectional study evaluates D-dimer accuracy against CT pulmonary angiography as the reference standard in emergency department patients with suspected acute PE, with pre-test probability determined by the revised Geneva score, meeting the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 794,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This cross-sectional study evaluates D-dimer accuracy against CT pulmonary angiography as the reference standard in emergency department patients with suspected acute PE, with pre-test probability determined by the revised Geneva score, meeting the review's selection criteria."
+}

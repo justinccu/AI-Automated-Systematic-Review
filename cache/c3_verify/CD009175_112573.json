@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "112573",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2d12b33d5125fdfa4cf2e076fc96f63c1499f0a5fd3c18ce8b9565d1bdd628ab",
+ "abstract_chars": 887,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-13T22:49:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report of Neisseria meningitidis group Y pneumonia, not a prospective study of children with community-acquired pneumonia evaluating clinical symptoms and signs against serologically confirmed Mycoplasma pneumoniae, so it clearly fails the pathogen, design, and 2x2 data criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 83
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report of Neisseria meningitidis group Y pneumonia, not a prospective study of children with community-acquired pneumonia evaluating clinical symptoms and signs against serologically confirmed Mycoplasma pneumoniae, so it clearly fails the pathogen, design, and 2x2 data criteria."
+}

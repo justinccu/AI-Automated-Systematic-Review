@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "13529898",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b1eeb0837244e94982a35db3a7d7557f84ca46bdd9a94697ed95351375ff50ac",
+ "abstract_chars": 0,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:36:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns bronchogram findings of lymph node compression and fistula healing, not sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 293,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The title concerns bronchogram findings of lymph node compression and fistula healing, not sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly does not meet the review's population or index test criteria."
+}

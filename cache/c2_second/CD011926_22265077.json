@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "22265077",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d6a3ee4e9569060864d6057909b9bf8e23700c86ec4dc993f91c27df03f9cecc",
+ "abstract_chars": 958,
+ "latency_s": 19.86,
+ "timestamp": "2026-11-13T23:09:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is not neonates with suspected sepsis and the condition is viral chikungunya, not bacterial/fungal sepsis diagnosis versus microbial culture.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 520,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study population is not neonates with suspected sepsis and the condition is viral chikungunya, not bacterial/fungal sepsis diagnosis versus microbial culture."
+}

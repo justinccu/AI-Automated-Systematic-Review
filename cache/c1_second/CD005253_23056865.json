@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005253",
+ "pmid": "23056865",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "618484499707a98702c113bbc8f07deeba4923bf8816e15d30cea7e7fbcd4528",
+ "abstract_chars": 1758,
+ "latency_s": 0.77,
+ "timestamp": "2026-11-30T02:37:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational study of hearing impairment in congenitally hypothyroid children, not a randomised or quasi-randomised trial of iodine supplementation in preterm infants.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is an observational study of hearing impairment in congenitally hypothyroid children, not a randomised or quasi-randomised trial of iodine supplementation in preterm infants."
+}

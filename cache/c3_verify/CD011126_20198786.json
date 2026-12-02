@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "20198786",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fdfbf067652814d7d18db21dd078e368b46424378245bd4598a098f8bccef01d",
+ "abstract_chars": 466,
+ "latency_s": 16.58,
+ "timestamp": "2026-11-13T23:05:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a congenital M\u00fcllerian anomaly diagnosed by 3D transvaginal ultrasound, not a diagnostic accuracy study of 2D/3D saline infusion sonography for acquired intracavitary lesions with hysteroscopy as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 815,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a congenital M\u00fcllerian anomaly diagnosed by 3D transvaginal ultrasound, not a diagnostic accuracy study of 2D/3D saline infusion sonography for acquired intracavitary lesions with hysteroscopy as the reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26643548",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ec16231a6ab08b3ed9bfc7430d905e42471d14d02f562cd9d236302e3d1355bb",
+ "abstract_chars": 1829,
+ "latency_s": 7.33,
+ "timestamp": "2026-11-13T23:20:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a cross-sectional analysis of the association between amyloid burden and gait speed, not a diagnostic test accuracy study evaluating progression from MCI to dementia against a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 838,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study is a cross-sectional analysis of the association between amyloid burden and gait speed, not a diagnostic test accuracy study evaluating progression from MCI to dementia against a reference standard, so it clearly fails the selection criteria."
+}

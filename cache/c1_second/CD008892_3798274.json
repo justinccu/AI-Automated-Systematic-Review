@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "3798274",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cfa41a39e7ed7e7e8a3abf37eb6fde23139a1e01ce3224481f1a265adcc5ecea",
+ "abstract_chars": 583,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:39:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of typhoid fever without evaluating any rapid diagnostic test against a reference standard, so it does not meet the criteria for a diagnostic accuracy study of enteric fever RDTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 416,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of typhoid fever without evaluating any rapid diagnostic test against a reference standard, so it does not meet the criteria for a diagnostic accuracy study of enteric fever RDTs."
+}

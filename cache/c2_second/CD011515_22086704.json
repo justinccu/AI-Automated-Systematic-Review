@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011515",
+ "pmid": "22086704",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a720ddb3d5f7da3037d9b8af6222ac1392a90bbb80d491cea0850788b37d99e7",
+ "abstract_chars": 1216,
+ "latency_s": 3.11,
+ "timestamp": "2026-11-30T02:47:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a surgical technique for a benign/borderline tumor, not a diagnostic accuracy study of imaging for resectability in pancreatic or periampullary cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 584,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a surgical technique for a benign/borderline tumor, not a diagnostic accuracy study of imaging for resectability in pancreatic or periampullary cancer."
+}

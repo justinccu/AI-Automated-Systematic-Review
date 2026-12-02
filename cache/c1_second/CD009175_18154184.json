@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "18154184",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "675b0fa21245ee21ea6f3b8c467db5faf5fa665ce1b0cd7650a68fb95c4b7116",
+ "abstract_chars": 676,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:39:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns infectious complications in adults with chronic renal failure, not children/adolescents with community-acquired pneumonia evaluated for M. pneumoniae diagnostic accuracy, so it clearly does not meet the population or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study concerns infectious complications in adults with chronic renal failure, not children/adolescents with community-acquired pneumonia evaluated for M. pneumoniae diagnostic accuracy, so it clearly does not meet the population or target condition criteria."
+}

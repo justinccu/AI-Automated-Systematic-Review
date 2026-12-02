@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005139",
+ "pmid": "21400056",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aa8ba607b9dc9dcbafa2298c12bbb0bed6bea2118431dd7eef0166c969e9767d",
+ "abstract_chars": 1258,
+ "latency_s": 3.54,
+ "timestamp": "2026-11-30T02:25:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective chart review without randomization or a control group, so it clearly fails the RCT selection criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 859,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective chart review without randomization or a control group, so it clearly fails the RCT selection criterion."
+}

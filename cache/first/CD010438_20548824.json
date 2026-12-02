@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010438",
+ "pmid": "20548824",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "725fbec5ce5b5b40bc449d87971d4254fc7dd1831f1691cac26c48caaa9b90f3",
+ "abstract_chars": 889,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:31:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of ROTEM in a cardiac surgery patient with idiopathic thrombocytopenia, not a study of adult trauma patients with bleeding or suspected TIC.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of ROTEM in a cardiac surgery patient with idiopathic thrombocytopenia, not a study of adult trauma patients with bleeding or suspected TIC."
+}

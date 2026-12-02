@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011602",
+ "pmid": "19221539",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "07438f305a231adaf8d3761af6bd9d053e3d87f455fcedae7cbd382409e87c25",
+ "abstract_chars": 2050,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:33:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on treatment of hepatopulmonary syndrome with TIPS and liver transplantation, not a diagnostic accuracy study of ultrasonography for cirrhosis using liver biopsy as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 790,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on treatment of hepatopulmonary syndrome with TIPS and liver transplantation, not a diagnostic accuracy study of ultrasonography for cirrhosis using liver biopsy as reference standard."
+}

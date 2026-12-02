@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "12493915",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fc1ef4c5155a0a0f6b1e61fe0e1982e8b358e1cde34305603846cb4bdc8e8426",
+ "abstract_chars": 1097,
+ "latency_s": 3.49,
+ "timestamp": "2026-11-13T22:45:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic molecular biology study of enzyme regulation in Salmonella, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 659,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a basic molecular biology study of enzyme regulation in Salmonella, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients, so it clearly does not meet the selection criteria."
+}

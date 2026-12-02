@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "15096568",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8ac3c9c72cbcca3b9a2aba3fe032593da94798266bb08e389f34defb10423c8c",
+ "abstract_chars": 1554,
+ "latency_s": 2.3,
+ "timestamp": "2026-11-13T23:11:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a molecular assay for respiratory viruses in nasopharyngeal samples from patients with suspected respiratory infection, not for bacterial/fungal sepsis in neonates, so it fails the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 769,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a molecular assay for respiratory viruses in nasopharyngeal samples from patients with suspected respiratory infection, not for bacterial/fungal sepsis in neonates, so it fails the participants and target condition criteria."
+}

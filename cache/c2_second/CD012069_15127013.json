@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "15127013",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "58307b5d3aa74c11b732cab662071c28cc63bffdf261d0e5372aa0b0ef3029d9",
+ "abstract_chars": 386,
+ "latency_s": 4.35,
+ "timestamp": "2026-11-30T02:59:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report of an adverse event (stuttering priapism) associated with methylphenidate withdrawal in an adolescent treated for ADHD, which meets the inclusion criterion of patient reports/series assessing adverse events of methylphenidate in children and adolescents with ADHD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 490,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "This is a patient report of an adverse event (stuttering priapism) associated with methylphenidate withdrawal in an adolescent treated for ADHD, which meets the inclusion criterion of patient reports/series assessing adverse events of methylphenidate in children and adolescents with ADHD."
+}

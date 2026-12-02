@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "23040512",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d4071c13c671340a13f8fe33f88aafd3ae00c1bc70d6bf42eb129d26458e5c45",
+ "abstract_chars": 1026,
+ "latency_s": 3.53,
+ "timestamp": "2026-11-13T23:09:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is hospitalized children with respiratory infection, not neonates with suspected sepsis, and the reference standard is not microbial culture for bacterial/fungal sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study population is hospitalized children with respiratory infection, not neonates with suspected sepsis, and the reference standard is not microbial culture for bacterial/fungal sepsis."
+}

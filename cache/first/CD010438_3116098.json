@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010438",
+ "pmid": "3116098",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e8e3f94c1f1c1acc9c28625eec8c70a378e04d1d1386a39321c997d78ae48cb4",
+ "abstract_chars": 1340,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:31:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns IL-2 production and purification from buffy coat lymphocytes, with no mention of TEG/ROTEM, trauma patients, or trauma-induced coagulopathy, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This record concerns IL-2 production and purification from buffy coat lymphocytes, with no mention of TEG/ROTEM, trauma patients, or trauma-induced coagulopathy, so it clearly does not meet the review's selection criteria."
+}

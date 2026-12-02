@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007867",
+ "pmid": "17123782",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cc851636fdec6edf483ed6ea6ba318a079e49d213f0198673df323c08a523425",
+ "abstract_chars": 1959,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:25:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates dose-dependent intravenous calcium gluconate therapy for hypocalcemia, not hypocaloric versus standard nutrition support, so it does not meet the review's intervention comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 769,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates dose-dependent intravenous calcium gluconate therapy for hypocalcemia, not hypocaloric versus standard nutrition support, so it does not meet the review's intervention comparison criteria."
+}

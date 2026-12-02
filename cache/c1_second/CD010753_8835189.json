@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "8835189",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "264e5eafbb794f7f3471cc28e1e9cc952e2f29f7426574bfba9c9436a67e3c09",
+ "abstract_chars": 1209,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:45:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines sleep architecture in cocaine-exposed newborn infants and does not involve antidepressants or a primary diagnosis of insomnia in adults, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 482,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study examines sleep architecture in cocaine-exposed newborn infants and does not involve antidepressants or a primary diagnosis of insomnia in adults, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "21782373",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "79593bd71e3587cd1bb91576bbe577a2f44d81924aa4b734d9753eb24e03d9d8",
+ "abstract_chars": 1457,
+ "latency_s": 6.57,
+ "timestamp": "2026-11-13T22:59:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node assessment using a traceable agent (technetium-99m nanocolloid) with histological examination against complete inguinofemoral lymphadenectomy in women with FIGO stage Ib vulvar cancer, and reports detection rates, metastatic cases, and false negatives sufficient to construct a two-by-two table, meeting all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 91
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node assessment using a traceable agent (technetium-99m nanocolloid) with histological examination against complete inguinofemoral lymphadenectomy in women with FIGO stage Ib vulvar cancer, and reports detection rates, metastatic cases, and false negatives sufficient to construct a two-by-two table, meeting all selection criteria."
+}

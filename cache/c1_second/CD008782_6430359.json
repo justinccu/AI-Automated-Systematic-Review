@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "6430359",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d88610a9a94223347f95fba77ae1d2a5c8e4c2356c4e7ec707761f4ed4417750",
+ "abstract_chars": 0,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:40:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns plasma lithium and red blood cell choline in Alzheimer-type dementia, not plasma or CSF amyloid beta levels, so it clearly does not meet the biomarker criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 361,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The record concerns plasma lithium and red blood cell choline in Alzheimer-type dementia, not plasma or CSF amyloid beta levels, so it clearly does not meet the biomarker criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010239",
+ "pmid": "26301964",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "549aff9c84938c577b060db314393272c5b592a2cb6af887986cc4ee52c01a37",
+ "abstract_chars": 2920,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:31:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational study comparing ventilation modes (SIMV vs CPAP) and oxidative stress biomarkers, not a randomised trial allocating preterm infants to lower versus higher initial oxygen concentrations titrated to saturation targets.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 995,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is an observational study comparing ventilation modes (SIMV vs CPAP) and oxidative stress biomarkers, not a randomised trial allocating preterm infants to lower versus higher initial oxygen concentrations titrated to saturation targets."
+}

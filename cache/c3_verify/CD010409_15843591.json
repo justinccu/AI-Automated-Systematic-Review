@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "15843591",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8aadf6a34af3c161164b458d0954535bb1a7c2bcf2854669c6db710c884365a0",
+ "abstract_chars": 1274,
+ "latency_s": 43.35,
+ "timestamp": "2026-11-13T22:58:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a mouse immunology study on asthma and does not evaluate diagnostic accuracy of traceable agents for sentinel node assessment in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record is a mouse immunology study on asthma and does not evaluate diagnostic accuracy of traceable agents for sentinel node assessment in women with vulval cancer."
+}

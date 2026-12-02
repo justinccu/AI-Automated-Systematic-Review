@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "6448976",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2426da411cd88f67209e46c99630b92bdb444f2d7d9ab7772e539540687cb0fa",
+ "abstract_chars": 0,
+ "latency_s": 3.58,
+ "timestamp": "2026-11-13T22:52:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates the study focuses on whooping cough (Bordetella pertussis), not Mycoplasma pneumoniae, and thus does not meet the target condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 406,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The title indicates the study focuses on whooping cough (Bordetella pertussis), not Mycoplasma pneumoniae, and thus does not meet the target condition criterion."
+}

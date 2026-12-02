@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009044",
+ "pmid": "21882359",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a7f6ad1e24ac9fa1067a675b819799ce716e08bec84cf507eb8a1c8034fa6f9f",
+ "abstract_chars": 1427,
+ "latency_s": 4.29,
+ "timestamp": "2026-11-30T02:37:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines the factor structure of the Parenting Stress Index-Short Form, which is not one of the six included ASD diagnostic tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS), and does not report diagnostic test accuracy for ASD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 900,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study examines the factor structure of the Parenting Stress Index-Short Form, which is not one of the six included ASD diagnostic tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS), and does not report diagnostic test accuracy for ASD."
+}

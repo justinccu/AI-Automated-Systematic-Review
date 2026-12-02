@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "21307733",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2085d5f4ec492d886c89c637b15c06eb1185fb0c4f3e8989e31737eb0cbab11d",
+ "abstract_chars": 1909,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-13T23:05:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is adults (average age 47.1 years) and evaluates CT-based cervical spine clearance rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study population is adults (average age 47.1 years) and evaluates CT-based cervical spine clearance rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children."
+}

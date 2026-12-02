@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012165",
+ "pmid": "3069268",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d1f7e2513ea75d7858924236472f5a0a36ddb232b17d8859daf3c089da652b7",
+ "abstract_chars": 1687,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:34:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment study of LHRH analogues for endometriosis and does not evaluate the diagnostic accuracy of endometrial biomarkers against a surgical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment study of LHRH analogues for endometriosis and does not evaluate the diagnostic accuracy of endometrial biomarkers against a surgical reference standard."
+}

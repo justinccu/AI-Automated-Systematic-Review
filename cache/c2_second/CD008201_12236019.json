@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008201",
+ "pmid": "12236019",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "98dc6c4493783d697e7479803b55ea50c333f3b3a5bc70b25d15f349fe04860a",
+ "abstract_chars": 1454,
+ "latency_s": 4.63,
+ "timestamp": "2026-11-30T02:31:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review about recurrence risk and duration of secondary thromboprophylaxis after VTE, not an RCT of a system-wide intervention to increase prophylaxis implementation in hospitalized at-risk patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review about recurrence risk and duration of secondary thromboprophylaxis after VTE, not an RCT of a system-wide intervention to increase prophylaxis implementation in hospitalized at-risk patients."
+}

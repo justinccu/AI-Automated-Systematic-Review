@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "21848482",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b2c7059cce5f2cec88a7dda29b02110f73c6638942420b716609c04c38d15d3f",
+ "abstract_chars": 1227,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:37:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns screening for pre-eclampsia using uterine artery Doppler and markers, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record concerns screening for pre-eclampsia using uterine artery Doppler and markers, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "12850681",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a611a1d996fb9735e5576591cda087dfaa948335f1f9139707a74d9711b3695b",
+ "abstract_chars": 2540,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:42:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a comparative surgical outcomes study of PG vs PJ that does not evaluate the diagnostic accuracy of drain fluid amylase for diagnosing pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 848,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a comparative surgical outcomes study of PG vs PJ that does not evaluate the diagnostic accuracy of drain fluid amylase for diagnosing pancreatic leak."
+}

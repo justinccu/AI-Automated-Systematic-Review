@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010019",
+ "pmid": "27565284",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "167d17499c67c35338ca75eb4d5a39ef509d35357476fa3c5cebfc0995e739ae",
+ "abstract_chars": 1740,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:43:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a reanalysis of a network meta-analysis of anticoagulants for atrial fibrillation, not a randomised controlled trial of outpatient versus inpatient treatment for acute pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 601,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a reanalysis of a network meta-analysis of anticoagulants for atrial fibrillation, not a randomised controlled trial of outpatient versus inpatient treatment for acute pulmonary embolism."
+}

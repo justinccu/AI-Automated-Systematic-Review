@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "2752693",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6d6f2b93e5b25082be00c58664f63d9c8154c630b8fbbc42836253c3c2098177",
+ "abstract_chars": 400,
+ "latency_s": 3.41,
+ "timestamp": "2026-11-13T22:59:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes CT/MRI of dilated lumbar lymphatic trunks and does not evaluate diagnostic accuracy of sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 462,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This case report describes CT/MRI of dilated lumbar lymphatic trunks and does not evaluate diagnostic accuracy of sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy in women with vulval cancer."
+}

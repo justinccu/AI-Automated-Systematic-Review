@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "8736603",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "783037529fefacadaea147543739c6a8c720474383de2239383ea775bceb1995",
+ "abstract_chars": 1175,
+ "latency_s": 11.29,
+ "timestamp": "2026-11-13T23:15:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves HSV1 PCR detection in brain tissue of patients with chronic encephalitis and seizures, not molecular assays for bacterial/fungal sepsis in neonates with suspected sepsis compared against microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study involves HSV1 PCR detection in brain tissue of patients with chronic encephalitis and seizures, not molecular assays for bacterial/fungal sepsis in neonates with suspected sepsis compared against microbial cultures."
+}

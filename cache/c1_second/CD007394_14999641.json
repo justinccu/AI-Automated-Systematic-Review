@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "14999641",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5aed1372af9151a7ba9c40c949a2bf83c24931198f1bac74d34b5fc6d63359a",
+ "abstract_chars": 849,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:38:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates galactomannan antigen testing in hematology patients (neutropenic/immunocompromised), reports false-positive results with a case-control analysis, and the title/abstract do not clearly indicate it fails the reference standard or population criteria, so it cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 474,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The study evaluates galactomannan antigen testing in hematology patients (neutropenic/immunocompromised), reports false-positive results with a case-control analysis, and the title/abstract do not clearly indicate it fails the reference standard or population criteria, so it cannot be ruled out."
+}

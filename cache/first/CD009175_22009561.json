@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "22009561",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d89c6885d29e1f2b4838267a13999ca7482abe1d4ba3f3a42de7d51a11ec63c2",
+ "abstract_chars": 1499,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:36:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective study concerns Enterobacter cloacae pneumonia in adults, not Mycoplasma pneumoniae in children with community-acquired pneumonia, and does not report diagnostic accuracy of symptoms/signs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This retrospective study concerns Enterobacter cloacae pneumonia in adults, not Mycoplasma pneumoniae in children with community-acquired pneumonia, and does not report diagnostic accuracy of symptoms/signs."
+}

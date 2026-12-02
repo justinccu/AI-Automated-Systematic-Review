@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012768",
+ "pmid": "24944716",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d8fc4f7307d678a62e20c26fdd5a056d560508fd111741da77b1e1979c59d4eb",
+ "abstract_chars": 2106,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:36:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a program implementation/descriptive report of pulmonary and extrapulmonary TB without diagnostic accuracy data by extrapulmonary site against culture, so it does not meet the review's selection criteria for diagnostic accuracy studies in people presumed to have extrapulmonary TB.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 761,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a program implementation/descriptive report of pulmonary and extrapulmonary TB without diagnostic accuracy data by extrapulmonary site against culture, so it does not meet the review's selection criteria for diagnostic accuracy studies in people presumed to have extrapulmonary TB."
+}

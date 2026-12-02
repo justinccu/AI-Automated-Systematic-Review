@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012768",
+ "pmid": "26469691",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dcd46d0cb9bec02c78f0338da75f865a793e76fe6f1fc76f1de9d9b6bde5eac3",
+ "abstract_chars": 1980,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:36:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates Xpert MTB/RIF on extrapulmonary specimens in presumptive TB cases, which could plausibly meet the review's criteria for extrapulmonary TB and rifampicin resistance, and the abstract does not provide enough detail on reference standard or site-specific accuracy to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 760,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The study evaluates Xpert MTB/RIF on extrapulmonary specimens in presumptive TB cases, which could plausibly meet the review's criteria for extrapulmonary TB and rifampicin resistance, and the abstract does not provide enough detail on reference standard or site-specific accuracy to rule it out."
+}

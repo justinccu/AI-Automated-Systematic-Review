@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012551",
+ "pmid": "15364307",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dd55fb78c47c7cb3f25f12e0d4b1ec461f4b36148be91ed305683eaccc6edc1c",
+ "abstract_chars": 852,
+ "latency_s": 5.39,
+ "timestamp": "2026-11-30T03:06:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review article describing a research network's findings and treatment guidelines, not a randomised controlled trial of a non-pharmacological intervention.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 421,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a review article describing a research network's findings and treatment guidelines, not a randomised controlled trial of a non-pharmacological intervention."
+}

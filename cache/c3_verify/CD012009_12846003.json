@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "12846003",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "49ea2d188af3b08d87769ea7c73ea95a3aadc68dfb01d4b3b0b34d522cd7e95a",
+ "abstract_chars": 1187,
+ "latency_s": 12.65,
+ "timestamp": "2026-11-13T23:16:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract reports drain fluid amylase measurements extending to postoperative day 9 (beyond 48 hours) in relation to pancreatic fistula development, so the record cannot be ruled out at title/abstract screening and full text is needed to confirm whether accuracy data at \u226548 hours are available.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 613,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "The abstract reports drain fluid amylase measurements extending to postoperative day 9 (beyond 48 hours) in relation to pancreatic fistula development, so the record cannot be ruled out at title/abstract screening and full text is needed to confirm whether accuracy data at \u226548 hours are available."
+}

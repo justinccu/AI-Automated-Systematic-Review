@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "18689231",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d4d652912c444d4b315665c5025c8737948913c2cb5b0742f89e791647ef1ca",
+ "abstract_chars": 1310,
+ "latency_s": 21.57,
+ "timestamp": "2026-11-13T23:08:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on vertical transmission of toxoplasmosis in sheep and humans, not on evaluating molecular assays for diagnosing sepsis in neonates.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on vertical transmission of toxoplasmosis in sheep and humans, not on evaluating molecular assays for diagnosing sepsis in neonates."
+}

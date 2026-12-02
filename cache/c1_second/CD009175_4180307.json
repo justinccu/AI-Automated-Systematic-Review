@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "4180307",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "90421ae9505af5b4478b53c78adf13382085bcc7e080b92aeac884be6781f11b",
+ "abstract_chars": 0,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:40:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a study of oxidation-reduction and blood energy indices in children with pneumonia and allergic manifestations, not a diagnostic accuracy study of clinical symptoms/signs for M. pneumoniae, and no abstract is available to suggest otherwise.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 311,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a study of oxidation-reduction and blood energy indices in children with pneumonia and allergic manifestations, not a diagnostic accuracy study of clinical symptoms/signs for M. pneumoniae, and no abstract is available to suggest otherwise."
+}

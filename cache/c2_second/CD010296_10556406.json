@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "10556406",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fb3d91c9e751816e2059accdc5fabf0bf748f60772455e4bd59a0c9c64d26166",
+ "abstract_chars": 1386,
+ "latency_s": 7.45,
+ "timestamp": "2026-11-13T22:40:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates duplex ultrasound for renal artery stent restenosis, not endoleak detection after EVAR, and uses DSA rather than CT as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates duplex ultrasound for renal artery stent restenosis, not endoleak detection after EVAR, and uses DSA rather than CT as the reference standard."
+}

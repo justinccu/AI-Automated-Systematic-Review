@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "21576347",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2f5aac75be81c4d14b806a36294702ea1a1a41a63d1caa070a282fb1843dc252",
+ "abstract_chars": 878,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:35:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid test (Typhidot) evaluated against blood culture in typhoid cases, which plausibly meets the criteria for enteric fever RDT accuracy studies in symptomatic patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid test (Typhidot) evaluated against blood culture in typhoid cases, which plausibly meets the criteria for enteric fever RDT accuracy studies in symptomatic patients."
+}

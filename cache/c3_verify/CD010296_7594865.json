@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "7594865",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0b9381452033e273605123f1f4e09902050a239af0af9e588d130308dd15e83f",
+ "abstract_chars": 809,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T22:56:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes open cardiac surgery for aortic root and valve disease in Marfan syndrome, not a cross-sectional diagnostic accuracy study of ultrasound versus CT for endoleak detection after EVAR.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 554,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This case report describes open cardiac surgery for aortic root and valve disease in Marfan syndrome, not a cross-sectional diagnostic accuracy study of ultrasound versus CT for endoleak detection after EVAR."
+}

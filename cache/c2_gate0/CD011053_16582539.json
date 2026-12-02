@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011053",
+ "pmid": "16582539",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6e1fa325466f31bf871ade03b3f7f72028055a0765c2d823a549f2fa299a34f1",
+ "abstract_chars": 2088,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-30T01:55:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on neonatal brain damage and its timing, which is unrelated to the diagnostic accuracy of imaging for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on neonatal brain damage and its timing, which is unrelated to the diagnostic accuracy of imaging for pulmonary embolism in pregnancy."
+}

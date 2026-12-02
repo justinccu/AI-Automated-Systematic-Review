@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012455",
+ "pmid": "19097962",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "793fa24f4b1fb3f178094f0042ff5de5c3fbf66fdf901c4e5143f048072b9cd4",
+ "abstract_chars": 1322,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:49:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares propofol versus isoflurane for oxidative stress during one-lung ventilation in thoracic surgery, not melatonin versus a comparator to promote sleep in ICU adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This trial compares propofol versus isoflurane for oxidative stress during one-lung ventilation in thoracic surgery, not melatonin versus a comparator to promote sleep in ICU adults."
+}

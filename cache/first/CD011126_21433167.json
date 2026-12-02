@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "21433167",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2087c741507b473fbbb6434123e59a3cf873f01bc929cc58cc80a7dfca5ce14a",
+ "abstract_chars": 2016,
+ "latency_s": 1.64,
+ "timestamp": "2026-11-13T22:37:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates 2D and 3D transvaginal ultrasound for diagnosing adenomyosis (a myometrial/junctional zone condition) with histology as reference, not saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1043,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates 2D and 3D transvaginal ultrasound for diagnosing adenomyosis (a myometrial/junctional zone condition) with histology as reference, not saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference."
+}

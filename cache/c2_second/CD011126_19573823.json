@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "19573823",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bd3f67a067ede4c7a7329b911b35e89edfbe6776f1e9e5769b4e289e02acb2a7",
+ "abstract_chars": 1163,
+ "latency_s": 2.53,
+ "timestamp": "2026-11-13T23:01:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the prevalence and natural history of endometrial polyps using 2D SIS only, without assessing the diagnostic accuracy of 3D SIS or comparing 2D SIS with 3D SIS.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 870,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the prevalence and natural history of endometrial polyps using 2D SIS only, without assessing the diagnostic accuracy of 3D SIS or comparing 2D SIS with 3D SIS."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "25766986",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "47d7c3f691cf22f249d59fdb18a0961306f31149aa7393bd54759b0fab394c9f",
+ "abstract_chars": 1616,
+ "latency_s": 37.47,
+ "timestamp": "2026-11-13T23:10:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for congenital CMV infection identified through newborn hearing screening, not molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 637,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for congenital CMV infection identified through newborn hearing screening, not molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates with suspected sepsis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "10337876",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9882189bf3bb4ce21b2c8b1fb0befdc4e13523b5b78bbf8286c98cf202d56657",
+ "abstract_chars": 1554,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:41:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates radiographic views and clinical features for CSI but does not assess the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, so it clearly fails the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 538,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates radiographic views and clinical features for CSI but does not assess the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, so it clearly fails the intervention criterion."
+}

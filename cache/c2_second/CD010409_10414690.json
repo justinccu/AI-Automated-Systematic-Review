@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "10414690",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ff9699e25765b6cea15bd4a5ea1ee3471cd6bacf8ed55a919415122a35d15f3a",
+ "abstract_chars": 1608,
+ "latency_s": 2.59,
+ "timestamp": "2026-11-13T22:40:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is breast cancer patients undergoing axillary sentinel node biopsy, not women with vulval cancer undergoing groin lymph node assessment, so it clearly fails the review's population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study population is breast cancer patients undergoing axillary sentinel node biopsy, not women with vulval cancer undergoing groin lymph node assessment, so it clearly fails the review's population criterion."
+}

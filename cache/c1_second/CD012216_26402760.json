@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26402760",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5ef4da2e5dfe94aba9a6b6079243f53030d7ea2cc5936af52b7bba001c2317a7",
+ "abstract_chars": 1725,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:42:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is cognitively healthy older adults, not people with MCI at time of testing, so it does not meet the review's requirement for prospectively defined MCI cohorts.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study population is cognitively healthy older adults, not people with MCI at time of testing, so it does not meet the review's requirement for prospectively defined MCI cohorts."
+}

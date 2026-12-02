@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010355",
+ "pmid": "27310989",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9ed8f9bbff19a33de861c418a4ae93e74c1d8d00d4334fd2daf58e9ae9f1ea91",
+ "abstract_chars": 1787,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:31:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a non-randomised physiological study of intraoperative ventilation during one-lung ventilation, not a randomised/quasi-randomised trial comparing postoperative NIPPV with no intervention or conventional respiratory therapy after pulmonary resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 601,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a non-randomised physiological study of intraoperative ventilation during one-lung ventilation, not a randomised/quasi-randomised trial comparing postoperative NIPPV with no intervention or conventional respiratory therapy after pulmonary resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "2968393",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d5d2d468bc1917fe07fca2cc0582b0e19b4a6779ea76a16cafdcd9c7335db351",
+ "abstract_chars": 1018,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:43:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns amniocentesis uptake and access to care, not evaluation of second trimester maternal serum tests for Down's syndrome.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 430,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "The study concerns amniocentesis uptake and access to care, not evaluation of second trimester maternal serum tests for Down's syndrome."
+}

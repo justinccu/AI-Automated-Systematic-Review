@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "25417925",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "635ec7a9ed4784c3c469fa934364cc6460a7f2e1d061ecb69ea611d26e24ed8c",
+ "abstract_chars": 0,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:41:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns a sliding sign marker in deep infiltrating endometriosis, which does not evaluate 2D or 3D saline infusion sonography for focal intracavitary lesions against hysteroscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 567,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The title concerns a sliding sign marker in deep infiltrating endometriosis, which does not evaluate 2D or 3D saline infusion sonography for focal intracavitary lesions against hysteroscopy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "24949611",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c6bb019052402508001c43cd933455e3605da9abedc0adcb9d9028297b374ab5",
+ "abstract_chars": 1576,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-30T02:40:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study measures anti-Xa activity in patients with acute variceal bleeding and does not evaluate the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy for detecting oesophageal varices.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 791,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study measures anti-Xa activity in patients with acute variceal bleeding and does not evaluate the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy for detecting oesophageal varices."
+}

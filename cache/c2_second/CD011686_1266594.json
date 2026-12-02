@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "1266594",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d234402d26ee117755aed49823f925ec4caa16ed31a823436414d0d26a549f5",
+ "abstract_chars": 152,
+ "latency_s": 2.37,
+ "timestamp": "2026-11-13T23:03:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of cervical spondylolisthesis (a non-traumatic/developmental condition) that does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 313,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of cervical spondylolisthesis (a non-traumatic/developmental condition) that does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients."
+}

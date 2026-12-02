@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "6636284",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ed990f0dd50d3d6715e143856bfade7c9936e72bcb92231428a93dca09fafcd6",
+ "abstract_chars": 1242,
+ "latency_s": 5.24,
+ "timestamp": "2026-11-13T22:48:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a retrospective clinical and epidemiological review of blood culture-proven enteric fever cases and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 624,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record is a retrospective clinical and epidemiological review of blood culture-proven enteric fever cases and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, so it clearly fails the selection criteria."
+}

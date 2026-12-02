@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "18219132",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec30d3e99881645d64b00521cb5a19e3566e577c3ac700db4b0fc8933177f966",
+ "abstract_chars": 1424,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:39:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited hospitalized children with pneumonia, confirmed M. pneumoniae by serology (paired ELISA), and reports clinical symptoms (fever, prolonged cough), so it could plausibly meet the criteria and cannot be excluded on title/abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 624,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited hospitalized children with pneumonia, confirmed M. pneumoniae by serology (paired ELISA), and reports clinical symptoms (fever, prolonged cough), so it could plausibly meet the criteria and cannot be excluded on title/abstract alone."
+}

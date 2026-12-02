@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009263",
+ "pmid": "14962967",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e048356087e12901dfe497fa3ec0af1be3e8e10236d02906a3d190aeea9ce115",
+ "abstract_chars": 1861,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:28:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized placebo-controlled trial of shoulder joint distension for stiff shoulder, with no neuroblastoma, no 123I-MIBG scintigraphy, and no 18F-FDG-PET imaging, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 950,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized placebo-controlled trial of shoulder joint distension for stiff shoulder, with no neuroblastoma, no 123I-MIBG scintigraphy, and no 18F-FDG-PET imaging, so it clearly does not meet the review's selection criteria."
+}

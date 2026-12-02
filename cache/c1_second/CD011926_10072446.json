@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "10072446",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f401ef52829b4726ae5885642811d01c9725539fb3a4516cd32307a4f20adb41",
+ "abstract_chars": 1550,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:41:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cloning and characterization of anti-RSV antibodies for immunotherapy, not molecular assays for diagnosing bacterial or fungal sepsis in neonates compared with microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 585,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cloning and characterization of anti-RSV antibodies for immunotherapy, not molecular assays for diagnosing bacterial or fungal sepsis in neonates compared with microbial cultures."
+}

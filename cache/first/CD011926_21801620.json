@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "21801620",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "440cb16b09b4326ff53b5c93fbf33eb2a8bb6df2c75a5b6380d4a614b4b85844",
+ "abstract_chars": 810,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:37:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates EV68 detection in respiratory specimens for severe pneumonia, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's participants and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 406,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates EV68 detection in respiratory specimens for severe pneumonia, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's participants and target condition criteria."
+}

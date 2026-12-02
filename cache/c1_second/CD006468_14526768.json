@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "14526768",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a0d6bcfb1a13c42873b6b9ae041b3e15982c54d133057714d93d87e4997aabc9",
+ "abstract_chars": 0,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:37:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a comparison of dalteparin (LMWH) with an oral anticoagulant for thromboprophylaxis in cancer patients, which could plausibly meet the RCT criteria, and the absence of an abstract prevents ruling it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 261,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The title indicates a comparison of dalteparin (LMWH) with an oral anticoagulant for thromboprophylaxis in cancer patients, which could plausibly meet the RCT criteria, and the absence of an abstract prevents ruling it out."
+}

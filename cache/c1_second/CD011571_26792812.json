@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011571",
+ "pmid": "26792812",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f7fc73cbf309dc87b19ade7da04dc2f924783b09b1eaa5b0a99b448cf6844f92",
+ "abstract_chars": 1964,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:46:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates apremilast (a phosphodiesterase 4 inhibitor) for psoriatic arthritis, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics) for guttate or chronic plaque psoriasis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 711,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates apremilast (a phosphodiesterase 4 inhibitor) for psoriatic arthritis, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics) for guttate or chronic plaque psoriasis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009519",
+ "pmid": "15382303",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d6a5a2659c4da8933d94afab62deba9731f4e25ea57bae29408c63c3cf50d3fe",
+ "abstract_chars": 2223,
+ "latency_s": 3.64,
+ "timestamp": "2026-11-30T02:40:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record focuses on the surgical management of small cell lung cancer (SCLC) rather than assessing the diagnostic accuracy of integrated PET-CT for mediastinal staging (N2 disease) in patients with suspected resectable non-small cell lung cancer (NSCLC).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 704,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "This record focuses on the surgical management of small cell lung cancer (SCLC) rather than assessing the diagnostic accuracy of integrated PET-CT for mediastinal staging (N2 disease) in patients with suspected resectable non-small cell lung cancer (NSCLC)."
+}

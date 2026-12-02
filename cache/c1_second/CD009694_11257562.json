@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009694",
+ "pmid": "11257562",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7fa072b207a5c6e8d5df200a8e25d20e5ad3a658fbca3b544f53df63523fe8e7",
+ "abstract_chars": 1768,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:42:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines myocardial dysfunction in brain-dead patients and does not evaluate CT angiography as a confirmatory test for brain death, so it does not meet the selection criterion comparing CT angiography with neurological diagnosis of brain death.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study examines myocardial dysfunction in brain-dead patients and does not evaluate CT angiography as a confirmatory test for brain death, so it does not meet the selection criterion comparing CT angiography with neurological diagnosis of brain death."
+}

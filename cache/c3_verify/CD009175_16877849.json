@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "16877849",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6c62f62729f545181d9b2346aea8c0bbf7dec2dfd00c6843e734a6ed11a67291",
+ "abstract_chars": 1323,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:50:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates the etiology of acute respiratory infections using serology but does not report clinical symptoms and signs data in sufficient detail to construct 2x2 tables for M. pneumoniae diagnosis in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 762,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study investigates the etiology of acute respiratory infections using serology but does not report clinical symptoms and signs data in sufficient detail to construct 2x2 tables for M. pneumoniae diagnosis in children with community-acquired pneumonia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "25010598",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b169a686ba8960333cb62aaf65f2001370329182ccd1443196b1bc9b1b8af7e0",
+ "abstract_chars": 1838,
+ "latency_s": 3.47,
+ "timestamp": "2026-11-30T03:01:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This non-randomised cohort study of children and adolescents with ADHD includes participants receiving methylphenidate and reports on side effects, so it plausibly meets the criteria for assessing adverse events.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 760,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "This non-randomised cohort study of children and adolescents with ADHD includes participants receiving methylphenidate and reports on side effects, so it plausibly meets the criteria for assessing adverse events."
+}

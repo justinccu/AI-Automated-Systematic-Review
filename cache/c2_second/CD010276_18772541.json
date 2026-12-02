@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010276",
+ "pmid": "18772541",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "590fcaa86ffd299b69268fbe7523dc894f27ddf70cfeffed071e3844b796c390",
+ "abstract_chars": 0,
+ "latency_s": 3.92,
+ "timestamp": "2026-11-30T02:46:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns radiographic (imaging) techniques, which are not among the eligible index tests (vital staining, oral cytology, light-based detection/spectroscopy, or blood/saliva biomarker analysis).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 331,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record concerns radiographic (imaging) techniques, which are not among the eligible index tests (vital staining, oral cytology, light-based detection/spectroscopy, or blood/saliva biomarker analysis)."
+}

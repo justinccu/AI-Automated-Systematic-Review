@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17609060",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6e676d0446322cdd53e0a917ef612cc308229534307b3ae447b8e1354563c4f7",
+ "abstract_chars": 1237,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:39:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively examined children with CAP using serology/DNA for M. pneumoniae and reported clinical findings comparing atypical pneumonia to other CAP, which could plausibly meet the criteria for symptom/sign diagnostic accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study prospectively examined children with CAP using serology/DNA for M. pneumoniae and reported clinical findings comparing atypical pneumonia to other CAP, which could plausibly meet the criteria for symptom/sign diagnostic accuracy data."
+}

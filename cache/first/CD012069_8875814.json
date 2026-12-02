@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "8875814",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "298d66fe1de4ebe5076458e391927e4babea355e9a2d3e6b951d96bfb671108a",
+ "abstract_chars": 711,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-30T02:35:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a small within-subject (non-randomised/case) study of methylphenidate in children with ADHD, and the abstract does not indicate exclusion criteria such as intellectual disability or co-intervention with another ADHD drug.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 534,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This is a small within-subject (non-randomised/case) study of methylphenidate in children with ADHD, and the abstract does not indicate exclusion criteria such as intellectual disability or co-intervention with another ADHD drug."
+}

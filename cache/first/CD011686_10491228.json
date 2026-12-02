@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "10491228",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "124eb504ac7e9bd2730e02878691cd1839c57bbc8758cee0ac50a5c3e2570bf5",
+ "abstract_chars": 3211,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:37:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns bone densitometry in women with spinal fractures and does not evaluate NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1041,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study concerns bone densitometry in women with spinal fractures and does not evaluate NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

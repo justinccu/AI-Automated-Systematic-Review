@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008170",
+ "pmid": "7662226",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd1f4df40091bd7b33137a4f22b77d031f0c82c50ba029d40d479c1fe2ad8a36",
+ "abstract_chars": 1476,
+ "latency_s": 5.44,
+ "timestamp": "2026-11-30T02:31:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial's active treatment phase was only 4 weeks, failing the selection criterion of at least six months follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The trial's active treatment phase was only 4 weeks, failing the selection criterion of at least six months follow-up."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "21165694",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f12e5f25e5d8ea3a325fbb26f85cbf91ec66ad1ea3b9d217ead7aa8d855d6fc5",
+ "abstract_chars": 1479,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:48:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT comparing methylphenidate (OROS-MPH) versus atomoxetine in children with ADHD, and the methylphenidate group's adverse events data are eligible per the criterion allowing methylphenidate arms from RCTs versus other interventions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 691,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is an RCT comparing methylphenidate (OROS-MPH) versus atomoxetine in children with ADHD, and the methylphenidate group's adverse events data are eligible per the criterion allowing methylphenidate arms from RCTs versus other interventions."
+}

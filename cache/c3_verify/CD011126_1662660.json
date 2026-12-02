@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "1662660",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e471b8338d9c3381bda7f1e381cd254f1c4cb83b560815c409e17846d6fa548f",
+ "abstract_chars": 899,
+ "latency_s": 3.22,
+ "timestamp": "2026-11-13T23:04:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates sonographic features of ovarian fibrothecomas (adnexal masses) rather than the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions against hysteroscopy, so it clearly does not meet the index test or population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 858,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates sonographic features of ovarian fibrothecomas (adnexal masses) rather than the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions against hysteroscopy, so it clearly does not meet the index test or population criteria."
+}

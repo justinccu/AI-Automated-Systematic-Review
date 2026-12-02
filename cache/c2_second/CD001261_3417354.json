@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD001261",
+ "pmid": "3417354",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb6ea68d7b38941a87f7d4349cf94f729789acfa2640858b9fec8ecb2d27ab6f",
+ "abstract_chars": 1555,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-30T02:24:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The abstract describes two groups of 30 subjects given different vaccines with no mention of randomization or quasi-randomization, and it is an immunological comparison rather than a randomized controlled trial.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The abstract describes two groups of 30 subjects given different vaccines with no mention of randomization or quasi-randomization, and it is an immunological comparison rather than a randomized controlled trial."
+}

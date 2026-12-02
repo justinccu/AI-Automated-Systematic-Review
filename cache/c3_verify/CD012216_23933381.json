@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23933381",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f1ee04542812afaa7f36da7f0300b1abd158e485b88c58b565d8ae40511a1fa6",
+ "abstract_chars": 1561,
+ "latency_s": 2.86,
+ "timestamp": "2026-11-13T23:19:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not evaluate 18F-florbetapir PET (it discusses 11C-PIB and 18F-FDG) and reports no diagnostic accuracy data on progression from MCI to dementia, so it clearly fails the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 771,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record does not evaluate 18F-florbetapir PET (it discusses 11C-PIB and 18F-FDG) and reports no diagnostic accuracy data on progression from MCI to dementia, so it clearly fails the index test criterion."
+}

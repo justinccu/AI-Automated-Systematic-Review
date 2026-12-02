@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012164",
+ "pmid": "24796914",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec48784554db7c00abb1c5a9c263aa44fd91dbce1473e3a6b7e5c08d79b7d085",
+ "abstract_chars": 986,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:49:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of PAD and diabetic foot management, not an RCT examining SEPS for venous leg ulcers.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 403,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of PAD and diabetic foot management, not an RCT examining SEPS for venous leg ulcers."
+}

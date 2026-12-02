@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "13949603",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b868a89f081d16e97a7e2bbc2ca8b83e227f99ba064d207df9e4b3d4510fb3a9",
+ "abstract_chars": 1038,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-13T22:39:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns staphylococcal pneumonia and empyema, not Mycoplasma pneumoniae, so it clearly fails the criterion requiring confirmation of M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The study concerns staphylococcal pneumonia and empyema, not Mycoplasma pneumoniae, so it clearly fails the criterion requiring confirmation of M. pneumoniae."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "11421829",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1ca891d840bc5557b3358031a4ab5dd49d2817bf93fa95931aeeb7af5b02de17",
+ "abstract_chars": 1552,
+ "latency_s": 2.36,
+ "timestamp": "2026-11-13T22:40:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates risk factors for nosocomial (hospital-acquired) infections in intensive care patients, not the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 668,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study investigates risk factors for nosocomial (hospital-acquired) infections in intensive care patients, not the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

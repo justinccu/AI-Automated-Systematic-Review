@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010276",
+ "pmid": "7110725",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0a32a531e622632d21b5a30e560559158d79dc88c42fa298ea37ae98dc8ed7c6",
+ "abstract_chars": 0,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:44:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns aspiration cytodiagnosis of salivary tumours, not detection of oral cancer or PMD in patients presenting with clinically evident oral lesions, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 312,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record concerns aspiration cytodiagnosis of salivary tumours, not detection of oral cancer or PMD in patients presenting with clinically evident oral lesions, so it clearly does not meet the selection criteria."
+}

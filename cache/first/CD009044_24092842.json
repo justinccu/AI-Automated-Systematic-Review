@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009044",
+ "pmid": "24092842",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a107cf5054f8fc3aa515771d8db90a4f46dc0a0b3be536af0bff02341f79861b",
+ "abstract_chars": 857,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:27:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines verbal fluency cognitive strategies, not the diagnostic test accuracy of any of the six included tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS) against a multi-disciplinary reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 754,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study examines verbal fluency cognitive strategies, not the diagnostic test accuracy of any of the six included tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS) against a multi-disciplinary reference standard."
+}

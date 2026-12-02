@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011912",
+ "pmid": "15767823",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e7bbfd93326eb4b07efe14dd63c97d438e8a686576415e55e29ff119075fa653",
+ "abstract_chars": 1474,
+ "latency_s": 0.72,
+ "timestamp": "2026-11-30T02:33:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of an adult postpartum woman with cyanosis and stroke, not a study assessing diagnostic accuracy of pulse oximetry screening in asymptomatic newborn infants.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of an adult postpartum woman with cyanosis and stroke, not a study assessing diagnostic accuracy of pulse oximetry screening in asymptomatic newborn infants."
+}

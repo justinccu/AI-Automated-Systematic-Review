@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD006468",
+ "pmid": "7893082",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "870f692a6c9d399f59d6236e6e74b61de0a26cea36d11ee93f76e35ffb5e17af",
+ "abstract_chars": 0,
+ "latency_s": 3.61,
+ "timestamp": "2026-11-30T02:26:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is about hemostasis disorders in surgical treatment of colonic cancer, with no indication of anticoagulation for central venous catheter thromboprophylaxis or RCT design.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 294,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record is about hemostasis disorders in surgical treatment of colonic cancer, with no indication of anticoagulation for central venous catheter thromboprophylaxis or RCT design."
+}

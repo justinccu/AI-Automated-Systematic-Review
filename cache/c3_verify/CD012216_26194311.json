@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26194311",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "58c1b5ead8516f1731842415188063a3da615c49b54781f987931f9a50e02a83",
+ "abstract_chars": 1197,
+ "latency_s": 4.51,
+ "timestamp": "2026-11-13T23:19:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a methodological review of PET core techniques and standardization, not a primary study evaluating the diagnostic accuracy of florbetapir PET for progression from MCI to dementia against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 718,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a methodological review of PET core techniques and standardization, not a primary study evaluating the diagnostic accuracy of florbetapir PET for progression from MCI to dementia against a clinical reference standard."
+}

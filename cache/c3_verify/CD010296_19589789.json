@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "19589789",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "96e668d32fb9ca84dccdf86460a8975af772db54498f2bec0faa68b6aad2c88e",
+ "abstract_chars": 1313,
+ "latency_s": 2.05,
+ "timestamp": "2026-11-13T22:54:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an experimental animal study of aortic arch stenting, not a cross-sectional diagnostic study of EVAR patients comparing ultrasound against CT for endoleak detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 635,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is an experimental animal study of aortic arch stenting, not a cross-sectional diagnostic study of EVAR patients comparing ultrasound against CT for endoleak detection."
+}

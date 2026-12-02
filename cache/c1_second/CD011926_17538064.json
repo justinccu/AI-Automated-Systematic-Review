@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "17538064",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b8d41c8821d11ac068118c81fcdd7569008da0500a145483af1e006c94217e82",
+ "abstract_chars": 1263,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:41:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates an educational breastfeeding intervention for postnatal HIV-1 transmission and does not evaluate a molecular assay for diagnosing bacterial or fungal sepsis against microbial culture in neonates.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 463,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates an educational breastfeeding intervention for postnatal HIV-1 transmission and does not evaluate a molecular assay for diagnosing bacterial or fungal sepsis against microbial culture in neonates."
+}

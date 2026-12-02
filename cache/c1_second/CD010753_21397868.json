@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "21397868",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ac3482ce8d1a204887d3108ecfb7ae217af4a4acd9edd17ae17adec5afaac9fb",
+ "abstract_chars": 1853,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:45:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This RCT in adults with primary chronic insomnia compares an antidepressant (eszopiclone is not an antidepressant, so this needs checking) \u2014 however, the comparator is a non-antidepressant intervention (MBSR) rather than placebo, another antidepressant, or a listed insomnia medication, so it may not meet the comparator criterion; but since eszopiclone is a 'Z' drug and the review includes comparisons with other medications for insomnia, this could plausibly qualify and cannot be clearly excluded.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 111
+ },
+ "decision": "include",
+ "reason": "This RCT in adults with primary chronic insomnia compares an antidepressant (eszopiclone is not an antidepressant, so this needs checking) \u2014 however, the comparator is a non-antidepressant intervention (MBSR) rather than placebo, another antidepressant, or a listed insomnia medication, so it may not meet the comparator criterion; but since eszopiclone is a 'Z' drug and the review includes comparisons with other medications for insomnia, this could plausibly qualify and cannot be clearly excluded."
+}

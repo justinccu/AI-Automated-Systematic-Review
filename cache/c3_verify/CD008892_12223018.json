@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "12223018",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f4ccaf9cd3661148964995dc88f93908aff020bc3997ebb3f170254bf029c030",
+ "abstract_chars": 1355,
+ "latency_s": 4.04,
+ "timestamp": "2026-11-13T22:45:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of endovascular treatment for a Salmonella-infected aortic aneurysm, not a diagnostic accuracy study of an enteric fever rapid diagnostic test in symptomatic endemic-area patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of endovascular treatment for a Salmonella-infected aortic aneurysm, not a diagnostic accuracy study of an enteric fever rapid diagnostic test in symptomatic endemic-area patients."
+}

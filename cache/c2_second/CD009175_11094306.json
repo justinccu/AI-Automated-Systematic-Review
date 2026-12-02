@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "11094306",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9f1af20681f35e1c0054e927b56e2c39017f9be7ac1fb1a49dc8f1691cc9ed53",
+ "abstract_chars": 932,
+ "latency_s": 3.18,
+ "timestamp": "2026-11-13T22:40:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves adult cancer patients with drug-induced pneumonitis, not children with community-acquired pneumonia, and does not assess diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study involves adult cancer patients with drug-induced pneumonitis, not children with community-acquired pneumonia, and does not assess diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae."
+}

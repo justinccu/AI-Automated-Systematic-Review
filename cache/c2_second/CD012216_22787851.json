@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "22787851",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "92f322d339bfa59b3ae00b38877e0f9e171d78c2be6a684cb453e364b806ade5",
+ "abstract_chars": 0,
+ "latency_s": 2.84,
+ "timestamp": "2026-11-13T22:43:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates amyloid PET imaging with [18F]AV-45 (florbetapir), the index test of interest, and with no abstract available there is insufficient information to rule out that the study meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 388,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The title indicates amyloid PET imaging with [18F]AV-45 (florbetapir), the index test of interest, and with no abstract available there is insufficient information to rule out that the study meets the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009372",
+ "pmid": "9420435",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "28425d82e0f235e57e590a6363d7be106b9fa24507feccba891afc55c340c816",
+ "abstract_chars": 593,
+ "latency_s": 2.48,
+ "timestamp": "2026-11-30T02:39:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report that cannot provide data for a contingency table comparing CTA or MRA against IADSA in a study population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 423,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report that cannot provide data for a contingency table comparing CTA or MRA against IADSA in a study population."
+}

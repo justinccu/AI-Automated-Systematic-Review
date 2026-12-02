@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "15785232",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "45157eaf9f20a87c3414589a4bec7634c78f60312835098afe1979514dfb140c",
+ "abstract_chars": 1997,
+ "latency_s": 3.63,
+ "timestamp": "2026-11-13T23:08:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines gender effects on clinical and neurological outcomes after acute cervical spinal cord injury in adults and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in a pediatric population, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 787,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study examines gender effects on clinical and neurological outcomes after acute cervical spinal cord injury in adults and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in a pediatric population, so it clearly fails the selection criteria."
+}

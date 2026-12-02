@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "19735399",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c6c60281d7860aa23b50f2a6ee785edd20ff7d16d98264484f854e447f309fc6",
+ "abstract_chars": 1068,
+ "latency_s": 3.65,
+ "timestamp": "2026-11-30T03:10:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is a documented previous difficult tracheal intubation, which is not among the review's specified airway physical examination index tests (Mallampati, Wilson score, thyromental/sternomental distance, mouth opening, upper lip bite test, or combinations thereof).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The index test is a documented previous difficult tracheal intubation, which is not among the review's specified airway physical examination index tests (Mallampati, Wilson score, thyromental/sternomental distance, mouth opening, upper lip bite test, or combinations thereof)."
+}

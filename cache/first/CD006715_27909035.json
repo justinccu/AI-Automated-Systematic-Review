@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006715",
+ "pmid": "27909035",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e770460b83fe2d526c1dc6f68eed05ba1681afd1eb5bb9575dbe68dcaf7b9217",
+ "abstract_chars": 2170,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:24:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a feasibility pilot protocol in thoracotomy patients comparing two analgesic techniques, not a trial of epidural analgesia in adults undergoing cardiac surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a feasibility pilot protocol in thoracotomy patients comparing two analgesic techniques, not a trial of epidural analgesia in adults undergoing cardiac surgery."
+}

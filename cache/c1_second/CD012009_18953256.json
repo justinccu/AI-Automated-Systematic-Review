@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "18953256",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "707e5d8c0e38a885a8769f678321cfec0d31dec574a1a989dcc4c93e15e6d6f2",
+ "abstract_chars": 1609,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:42:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain fluid amylase (including days 3 and 7) for identifying pancreatic anastomotic leaks after pancreatoduodenectomy, which could plausibly meet the review's diagnostic accuracy criteria, and the abstract does not provide enough detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 613,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain fluid amylase (including days 3 and 7) for identifying pancreatic anastomotic leaks after pancreatoduodenectomy, which could plausibly meet the review's diagnostic accuracy criteria, and the abstract does not provide enough detail to rule it out."
+}

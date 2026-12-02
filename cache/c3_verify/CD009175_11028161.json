@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11028161",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7d1d53013e898c18fe686b114d9233c7b76043ee223b92cbd2e76f6271d7c5d7",
+ "abstract_chars": 878,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-13T22:49:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a neurological complication, not a prospective consecutive study of children with community-acquired pneumonia reporting symptoms/signs data sufficient to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a neurological complication, not a prospective consecutive study of children with community-acquired pneumonia reporting symptoms/signs data sufficient to construct 2x2 tables."
+}

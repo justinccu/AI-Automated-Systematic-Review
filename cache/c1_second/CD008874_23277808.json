@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "23277808",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e7236ab7d09d71fbb1eb4dbdf41047e2fb76b4d0bd06230abfe97b3ce54d1acd",
+ "abstract_chars": 1519,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:40:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study in ASA 1-2 adults evaluating the Mallampati classification, thyromental distance, and upper lip bite test against the intubation difficulty scale for difficult tracheal intubation, which plausibly meets the review's index test and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 843,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study in ASA 1-2 adults evaluating the Mallampati classification, thyromental distance, and upper lip bite test against the intubation difficulty scale for difficult tracheal intubation, which plausibly meets the review's index test and target condition criteria."
+}

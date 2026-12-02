@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009044",
+ "pmid": "23639131",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef2e8377ffe71ccc2ed445c9d3e0300cf2368aa7fff0c232bc65df0190ff75fb",
+ "abstract_chars": 2013,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:27:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines familial patterns and heritability of the broad autism phenotype in parents, not the diagnostic test accuracy of any of the six included tools against a multi-disciplinary reference standard in preschool children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 943,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study examines familial patterns and heritability of the broad autism phenotype in parents, not the diagnostic test accuracy of any of the six included tools against a multi-disciplinary reference standard in preschool children."
+}

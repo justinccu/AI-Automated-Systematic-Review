@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012342",
+ "pmid": "9628429",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c023936175ed5572b379e826446a3f6cdb75dfa8fae3afb178ea9720c6f9a1fc",
+ "abstract_chars": 2952,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T01:55:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pathophysiologic study of megakaryocytopoiesis and platelet survival with no platelet transfusion intervention or comparison of therapeutic versus prophylactic policies.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1000,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a pathophysiologic study of megakaryocytopoiesis and platelet survival with no platelet transfusion intervention or comparison of therapeutic versus prophylactic policies."
+}

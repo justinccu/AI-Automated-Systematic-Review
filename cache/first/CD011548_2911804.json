@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011548",
+ "pmid": "2911804",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5eef6a33164e949425713adf6bb14b67ba2ae9746536c0ab7f95053f8b0de222",
+ "abstract_chars": 1306,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:31:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment/management study of endoscopic drainage for large bile duct stones and does not report diagnostic accuracy data (true positives, false positives, false negatives, true negatives) for ultrasound, bilirubin, or alkaline phosphatase.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 618,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment/management study of endoscopic drainage for large bile duct stones and does not report diagnostic accuracy data (true positives, false positives, false negatives, true negatives) for ultrasound, bilirubin, or alkaline phosphatase."
+}

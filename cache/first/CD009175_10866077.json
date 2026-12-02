@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "10866077",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ecc9700f22ed8e67560803fa052eac4c3fb3c01fbbe199a8bf2e0806ef1796da",
+ "abstract_chars": 1322,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:35:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective CT study of liver transplant recipients does not prospectively recruit children with community-acquired pneumonia nor assess symptoms/signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This retrospective CT study of liver transplant recipients does not prospectively recruit children with community-acquired pneumonia nor assess symptoms/signs for M. pneumoniae diagnosis."
+}

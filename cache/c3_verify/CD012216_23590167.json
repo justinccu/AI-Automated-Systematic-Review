@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23590167",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dffdb76a0fcf4975c0093a2727057c883006889a70aa5a7dd9c8d4cd2f2fb958",
+ "abstract_chars": 1694,
+ "latency_s": 3.48,
+ "timestamp": "2026-11-13T23:18:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of radioligand development, not a primary study evaluating 18F-florbetapir DTA in a prospectively defined MCI cohort with clinical progression follow-up and an accepted reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 880,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of radioligand development, not a primary study evaluating 18F-florbetapir DTA in a prospectively defined MCI cohort with clinical progression follow-up and an accepted reference standard."
+}

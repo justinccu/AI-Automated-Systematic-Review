@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005139",
+ "pmid": "20189654",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f4b03a347fb6fbc95dfaabd541840851c617c7136a46b3434cd554c30b384e53",
+ "abstract_chars": 2230,
+ "latency_s": 3.25,
+ "timestamp": "2026-11-30T02:25:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a secondary analysis of two RCTs (MARINA and ANCHOR) evaluating ranibizumab versus sham or PDT control in neovascular AMD with 24-month follow-up, meeting the inclusion criteria for anti-VEGF versus control with at least one year follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1313,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "This is a secondary analysis of two RCTs (MARINA and ANCHOR) evaluating ranibizumab versus sham or PDT control in neovascular AMD with 24-month follow-up, meeting the inclusion criteria for anti-VEGF versus control with at least one year follow-up."
+}

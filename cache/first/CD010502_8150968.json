@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010502",
+ "pmid": "8150968",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "61da1a00bf56133756bda272b67505efb6ff391542f07baa2865bd03e440b890",
+ "abstract_chars": 796,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:31:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates an optical immunoassay RADT against throat culture in pediatric throat specimens, matching the review's population, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 465,
+  "completion": 42
+ },
+ "decision": "include",
+ "reason": "The study evaluates an optical immunoassay RADT against throat culture in pediatric throat specimens, matching the review's population, index test, and reference standard criteria."
+}

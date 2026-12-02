@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "19625917",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c98d4a928c4082fc57458cc561d6996c1eedaf6eba18240e4b5300aecba0a716",
+ "abstract_chars": 1090,
+ "latency_s": 36.35,
+ "timestamp": "2026-11-13T23:05:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about spinal hydatid cysts (a parasitic disease), not about evaluating the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study is about spinal hydatid cysts (a parasitic disease), not about evaluating the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients."
+}

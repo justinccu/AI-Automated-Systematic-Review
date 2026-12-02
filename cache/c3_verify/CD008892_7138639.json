@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "7138639",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "27a7a9ee3f51ea33e4263976390c291f9e019e7f2c0992f1af90fe9553308aa5",
+ "abstract_chars": 0,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:48:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates hemoculture and bone marrow culture, which are reference standards rather than rapid diagnostic tests (RDTs) or prototypes, failing the selection criteria for index tests.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 388,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates hemoculture and bone marrow culture, which are reference standards rather than rapid diagnostic tests (RDTs) or prototypes, failing the selection criteria for index tests."
+}

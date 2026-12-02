@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008122",
+ "pmid": "9684320",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5bedd554927349bf9a7605e015934a5534e4db86d5515c6d10becb43b670519a",
+ "abstract_chars": 1775,
+ "latency_s": 4.65,
+ "timestamp": "2026-11-30T02:15:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serological testing (ELISA/Western blot) for microsporidia (Encephalitozoon) antibodies, not rapid diagnostic tests for P. falciparum malaria, and does not compare an RDT against microscopy or PCR in patients with suspected malaria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 705,
+  "completion": 78
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serological testing (ELISA/Western blot) for microsporidia (Encephalitozoon) antibodies, not rapid diagnostic tests for P. falciparum malaria, and does not compare an RDT against microscopy or PCR in patients with suspected malaria."
+}

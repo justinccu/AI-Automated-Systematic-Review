@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009786",
+ "pmid": "2521380",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "98ef77fa61e60d127777b6c45e064d6ea0eb4495d93c75b0743a5871dd71ce72",
+ "abstract_chars": 378,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:43:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates laparoscopic removal of dermoid cysts, not the diagnostic accuracy of laparoscopy for determining resectability in advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 304,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates laparoscopic removal of dermoid cysts, not the diagnostic accuracy of laparoscopy for determining resectability in advanced ovarian cancer."
+}

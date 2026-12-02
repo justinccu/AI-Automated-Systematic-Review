@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "7396224",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e89bace6eecac4606ee675ba83f7a383f928b8eb14434e1bb6dd10d300f3c52c",
+ "abstract_chars": 856,
+ "latency_s": 2.27,
+ "timestamp": "2026-11-13T23:00:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This cadaveric anatomical study of axillary lymph nodes does not evaluate sentinel node assessment with traceable agents against histological examination after inguinofemoral lymphadenectomy in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This cadaveric anatomical study of axillary lymph nodes does not evaluate sentinel node assessment with traceable agents against histological examination after inguinofemoral lymphadenectomy in women with vulval cancer."
+}

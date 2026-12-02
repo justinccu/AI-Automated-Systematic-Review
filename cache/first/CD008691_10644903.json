@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008691",
+ "pmid": "10644903",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1774f398bffa1fcc5aba7cc3d2656e39962cd265763763254f034a4f4dd5d379",
+ "abstract_chars": 1976,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:26:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines calcium/parathyroid hormone associations with cardiovascular complications in dialysis patients and does not compare any non-invasive cardiac test against coronary angiography for CAD detection, so it clearly fails the test-accuracy selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 761,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study examines calcium/parathyroid hormone associations with cardiovascular complications in dialysis patients and does not compare any non-invasive cardiac test against coronary angiography for CAD detection, so it clearly fails the test-accuracy selection criteria."
+}

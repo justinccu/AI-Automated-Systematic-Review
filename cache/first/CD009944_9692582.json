@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009944",
+ "pmid": "9692582",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8042fbb9173267b5a876ba8912ce61ed3db73307425c982632ba90bcfe2aa258",
+ "abstract_chars": 1200,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:30:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is oesophageal cancer, not histologically-proven primary gastric carcinoma, so it fails the target condition criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 518,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "The study population is oesophageal cancer, not histologically-proven primary gastric carcinoma, so it fails the target condition criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009786",
+ "pmid": "12109222",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "49ba5a050971012a64c99a2149028ebb699e11cc423084f837bf88aec3276c1f",
+ "abstract_chars": 809,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:29:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates laparoscopic colostomy as a therapeutic procedure, not the diagnostic accuracy of laparoscopy for predicting resectability in advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 397,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates laparoscopic colostomy as a therapeutic procedure, not the diagnostic accuracy of laparoscopy for predicting resectability in advanced ovarian cancer."
+}

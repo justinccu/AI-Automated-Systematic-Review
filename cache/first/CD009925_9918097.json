@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009925",
+ "pmid": "9918097",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c8fdf51b1143945252cc915a856837d057694b48c7fb9f1ec9873c886320d939",
+ "abstract_chars": 0,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:29:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns fetal cardiac echogenic foci (an ultrasound finding), not maternal serum tests in the second trimester, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 215,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The title concerns fetal cardiac echogenic foci (an ultrasound finding), not maternal serum tests in the second trimester, so it clearly does not meet the review's selection criteria."
+}

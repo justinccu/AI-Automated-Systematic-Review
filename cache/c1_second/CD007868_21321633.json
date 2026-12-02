@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007868",
+ "pmid": "21321633",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a42ed532de67726a812d72a1528d28ca15f29f25194125bec5e3248e12d4c32e",
+ "abstract_chars": 2001,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-30T02:38:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT compared potassium citrate versus control toothpastes (both containing the same 0.76% sodium monofluorophosphate) for dentine hypersensitivity over only 8 weeks, so it neither compares different fluoride concentrations nor measures caries over at least 1 year.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 725,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This RCT compared potassium citrate versus control toothpastes (both containing the same 0.76% sodium monofluorophosphate) for dentine hypersensitivity over only 8 weeks, so it neither compares different fluoride concentrations nor measures caries over at least 1 year."
+}

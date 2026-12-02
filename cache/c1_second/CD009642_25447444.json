@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "25447444",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "defa5efc933642a4716d1482affa1350fe11ed1d5c48e57f1c6aef4e464f5d2d",
+ "abstract_chars": 1744,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:42:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This randomized trial compares continuous IV lidocaine infusion to a no-treatment control group in adults undergoing surgery, plausibly meeting the comparison criterion, though timing of infusion start relative to incision is not clearly specified in the abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This randomized trial compares continuous IV lidocaine infusion to a no-treatment control group in adults undergoing surgery, plausibly meeting the comparison criterion, though timing of infusion start relative to incision is not clearly specified in the abstract."
+}

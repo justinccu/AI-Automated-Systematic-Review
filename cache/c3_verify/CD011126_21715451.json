@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "21715451",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "70543eca971bb2d268cfe6d3ea31c658834ee0412051fead6131751c3d80d5c7",
+ "abstract_chars": 1296,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T23:05:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses IVF impact on endometriosis symptoms using transvaginal ultrasonography, not the diagnostic accuracy of 2D/3D saline infusion sonography versus hysteroscopy for intracavitary lesions, so it clearly fails the index test and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 943,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The study assesses IVF impact on endometriosis symptoms using transvaginal ultrasonography, not the diagnostic accuracy of 2D/3D saline infusion sonography versus hysteroscopy for intracavitary lesions, so it clearly fails the index test and reference standard criteria."
+}

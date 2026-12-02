@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "21471340",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "71f1492dad1d3778c8947cd7cccec08b16fa56fcc309a526d985bc9b8912832c",
+ "abstract_chars": 1881,
+ "latency_s": 2.83,
+ "timestamp": "2026-11-13T23:08:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (multiplex PCR, SeptiFast) against blood culture in newborns and children with suspected sepsis, and the mixed pediatric population cannot be ruled out at title/abstract screening since neonatal data may be extractable.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 767,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (multiplex PCR, SeptiFast) against blood culture in newborns and children with suspected sepsis, and the mixed pediatric population cannot be ruled out at title/abstract screening since neonatal data may be extractable."
+}

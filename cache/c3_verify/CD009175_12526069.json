@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "12526069",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "94d9b914eb0be2da44b3067a06d7319375b34c472e2279f988ec5fef9ae2a40c",
+ "abstract_chars": 2462,
+ "latency_s": 2.11,
+ "timestamp": "2026-11-13T22:49:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized treatment trial comparing antibiotics and does not report data on clinical symptoms and signs in sufficient detail to construct 2x2 tables for the diagnosis of M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 978,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized treatment trial comparing antibiotics and does not report data on clinical symptoms and signs in sufficient detail to construct 2x2 tables for the diagnosis of M. pneumoniae."
+}

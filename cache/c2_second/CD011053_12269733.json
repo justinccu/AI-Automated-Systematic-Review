@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "12269733",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "693b31fd310dddb5a4df09eadcab1fbd0aa2c54c8e4c38429f616ffb841d6a08",
+ "abstract_chars": 1171,
+ "latency_s": 2.95,
+ "timestamp": "2026-11-13T22:41:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a child with ischemic stroke and genetic thrombophilia, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 554,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a child with ischemic stroke and genetic thrombophilia, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

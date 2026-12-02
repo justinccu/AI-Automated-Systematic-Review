@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007868",
+ "pmid": "18512513",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0f56c779ffeae86ed50518e36a28f5f70295ba3af9f53e305af756c6fd3daef4",
+ "abstract_chars": 1569,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:38:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vivo SEM study of sealant penetration, not a randomised controlled trial comparing fluoride toothpastes of different concentrations with caries increment over at least 1 year.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 650,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an in vivo SEM study of sealant penetration, not a randomised controlled trial comparing fluoride toothpastes of different concentrations with caries increment over at least 1 year."
+}

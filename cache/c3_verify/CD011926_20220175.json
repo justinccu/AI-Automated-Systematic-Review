@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20220175",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "620367d6233100a16f852edfcb969101c6eb0c7b3fa77e073e9df883a079ab58",
+ "abstract_chars": 1979,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-13T23:13:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses molecular methods for detecting nasopharyngeal pneumococcal carriage in infants, not for diagnosing culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it fails the participants/condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 755,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study assesses molecular methods for detecting nasopharyngeal pneumococcal carriage in infants, not for diagnosing culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it fails the participants/condition criterion."
+}

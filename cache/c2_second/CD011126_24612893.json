@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "24612893",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bf8e28e70ac97ed7df30c04321dce48beaaa111a29b9f570e60f9ff3d0ccd89b",
+ "abstract_chars": 4724,
+ "latency_s": 24.91,
+ "timestamp": "2026-11-13T23:03:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares treatments (UAE vs laparoscopic myomectomy) for fibroids and their effects on ovarian reserve, not diagnostic accuracy of 2D SIS or 3D SIS for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1974,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This study compares treatments (UAE vs laparoscopic myomectomy) for fibroids and their effects on ovarian reserve, not diagnostic accuracy of 2D SIS or 3D SIS for intracavitary lesions."
+}

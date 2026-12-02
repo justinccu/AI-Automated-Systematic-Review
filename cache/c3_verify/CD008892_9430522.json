@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "9430522",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a948421704b96ef760e5ab2f028acc3b0383797f1c6c6d7b1aff498fb32366dd",
+ "abstract_chars": 1565,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T22:48:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the longevity of antibody responses in confirmed enteric fever cases rather than assessing the diagnostic accuracy of the test against a reference standard in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 792,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the longevity of antibody responses in confirmed enteric fever cases rather than assessing the diagnostic accuracy of the test against a reference standard in symptomatic patients."
+}

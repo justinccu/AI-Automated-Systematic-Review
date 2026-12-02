@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010386",
+ "pmid": "22359740",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1d4a48405201284e8fcbc3415a4ee2a181a1567f6501f9b683a79741e87bf9a9",
+ "abstract_chars": 1282,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:44:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses FDG-PET (not 11C-PIB-PET) in Richardson's syndrome, PSP-parkinsonism, and Parkinson's disease patients rather than MCI cohorts, so it clearly fails the intervention and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 564,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study uses FDG-PET (not 11C-PIB-PET) in Richardson's syndrome, PSP-parkinsonism, and Parkinson's disease patients rather than MCI cohorts, so it clearly fails the intervention and population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "7750683",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1a56b7007267b3e792a5ef5738fd63ed55b3df680482982cd19a7da4b796ae4b",
+ "abstract_chars": 1379,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:49:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates the 13C-urea breath test (an eligible index test) against histology with Giemsa staining (an eligible reference standard) in patients suspected of H pylori infection, matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This study evaluates the 13C-urea breath test (an eligible index test) against histology with Giemsa staining (an eligible reference standard) in patients suspected of H pylori infection, matching the review's selection criteria."
+}

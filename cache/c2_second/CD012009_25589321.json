@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "25589321",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5c45f2940d13bdfc98d5b925273ed0d9c7e3848801385108875caf2ceb1072b0",
+ "abstract_chars": 0,
+ "latency_s": 3.9,
+ "timestamp": "2026-11-13T23:12:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns pancreatogenic ascites in chronic pancreatitis, not amylase in drain fluid after pancreatic resection for diagnosing postoperative pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 316,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The record concerns pancreatogenic ascites in chronic pancreatitis, not amylase in drain fluid after pancreatic resection for diagnosing postoperative pancreatic leak."
+}

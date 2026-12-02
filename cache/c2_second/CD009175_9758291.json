@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "9758291",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6584c2ae474ae1797bbb2d2f3a4745d515cb8e8820a1aefdbc5a726dbd0d9e3e",
+ "abstract_chars": 1480,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T22:51:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial comparing antibiotics for community-acquired pneumonia, not a diagnostic accuracy study of clinical symptoms and signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 705,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial comparing antibiotics for community-acquired pneumonia, not a diagnostic accuracy study of clinical symptoms and signs for M. pneumoniae."
+}

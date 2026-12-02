@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010864",
+ "pmid": "16778760",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dff2386606e9e5f4bbf724fcdbe8b71f9a7255bfdf76dab15123626ffe1583b3",
+ "abstract_chars": 1337,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-30T02:32:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report, not a cross-sectional study of D-dimer accuracy against a reference standard, so it clearly does not meet the study design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report, not a cross-sectional study of D-dimer accuracy against a reference standard, so it clearly does not meet the study design criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "25362057",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2cc8f2bbbfe5340b423a36d43353c414722f1ef0c4fe44863fe10e42d4e84506",
+ "abstract_chars": 1744,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-13T22:47:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates pathogenicity of nontyphoidal Salmonella from egg farms in animal and cell models, not the diagnostic accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi A in symptomatic patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 747,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates pathogenicity of nontyphoidal Salmonella from egg farms in animal and cell models, not the diagnostic accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi A in symptomatic patients in endemic areas."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010355",
+ "pmid": "27166086",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2842b5de13cf1c3685252cf521dc93725c5f58d49808f6313cc1809ae40a96f6",
+ "abstract_chars": 1377,
+ "latency_s": 3.46,
+ "timestamp": "2026-11-30T02:48:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is intraoperative ipsilateral ventilation during one-lung ventilation, not non-invasive positive pressure ventilation applied in the immediate postoperative period after pulmonary resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 557,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The intervention is intraoperative ipsilateral ventilation during one-lung ventilation, not non-invasive positive pressure ventilation applied in the immediate postoperative period after pulmonary resection."
+}

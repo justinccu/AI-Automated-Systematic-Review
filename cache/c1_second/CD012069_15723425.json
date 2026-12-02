@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "15723425",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f152b9d8d6a20585f22cefd20ba06100819c5352ced34a0bf3a17710f47dc554",
+ "abstract_chars": 967,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:48:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a 23-year-old female, which fails the age criterion requiring participants to be below 20 years and does not provide data on methylphenidate adverse events in children/adolescents.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 548,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a 23-year-old female, which fails the age criterion requiring participants to be below 20 years and does not provide data on methylphenidate adverse events in children/adolescents."
+}

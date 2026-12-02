@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "11036130",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9fad7b45295254c8822293efda584fb07b45c0a4992983b3d338dddc78705ce3",
+ "abstract_chars": 1076,
+ "latency_s": 3.64,
+ "timestamp": "2026-11-30T02:53:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports sensitivity, specificity, and accuracy data for CEA testing in detecting recurrent colorectal cancer, suggesting extractable 2x2 accuracy data against a reference standard in a relevant patient population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study reports sensitivity, specificity, and accuracy data for CEA testing in detecting recurrent colorectal cancer, suggesting extractable 2x2 accuracy data against a reference standard in a relevant patient population."
+}

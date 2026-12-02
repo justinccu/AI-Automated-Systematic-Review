@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008122",
+ "pmid": "10192710",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "da57f6f2571f3a109f694e4d41d70bac78f76301cb5f924598b2ec2958b4f3c1",
+ "abstract_chars": 1558,
+ "latency_s": 2.56,
+ "timestamp": "2026-11-30T02:14:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates vaccine immunogenicity in healthy infants and does not assess diagnostic accuracy of RDTs for malaria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 662,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates vaccine immunogenicity in healthy infants and does not assess diagnostic accuracy of RDTs for malaria."
+}

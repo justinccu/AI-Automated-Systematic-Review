@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "6739436",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3d42d12964fd09f4fc191de93f2cfb1508d6aa0a55256576490555e66b279bb5",
+ "abstract_chars": 0,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T23:03:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses prenatal diagnosis of thrombocytopenia absent radius syndrome using ultrasound and fetoscopy, which does not involve pregnant patients suspected of pulmonary embolism or any of the index tests (CTPA, lung scintigraphy, MRA) required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 368,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The record addresses prenatal diagnosis of thrombocytopenia absent radius syndrome using ultrasound and fetoscopy, which does not involve pregnant patients suspected of pulmonary embolism or any of the index tests (CTPA, lung scintigraphy, MRA) required by the selection criteria."
+}

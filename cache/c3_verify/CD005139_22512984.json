@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD005139",
+ "pmid": "22512984",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8ef14bf89ee40b890b4bd4389029f898e648e8247a2a2f6d4646c16c1dac723c",
+ "abstract_chars": 2343,
+ "latency_s": 4.68,
+ "timestamp": "2026-11-30T03:09:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a descriptive analysis of baseline fundus morphology within the CATT trial and does not report a randomized comparison of pegaptanib, ranibizumab, or bevacizumab versus each other or a control with at least one year of follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1166,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The record is a descriptive analysis of baseline fundus morphology within the CATT trial and does not report a randomized comparison of pegaptanib, ranibizumab, or bevacizumab versus each other or a control with at least one year of follow-up."
+}

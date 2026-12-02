@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011380",
+ "pmid": "6339295",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bea32f42535cb96982f360171a3c637ca0fee6eda84d08023394f65fb0b4f1be",
+ "abstract_chars": 950,
+ "latency_s": 4.31,
+ "timestamp": "2026-11-30T02:54:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is not a randomized controlled trial and includes a mixed population of children up to 10 years with various dermatoses, not specifically infants under 24 months with clinically diagnosed ISD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 501,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study is not a randomized controlled trial and includes a mixed population of children up to 10 years with various dermatoses, not specifically infants under 24 months with clinically diagnosed ISD."
+}

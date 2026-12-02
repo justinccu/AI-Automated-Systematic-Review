@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012768",
+ "pmid": "21956978",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b26239e12cf8087e825550ec16490d6c05256ea3bb4b8403cc3fdec6563b32c6",
+ "abstract_chars": 1750,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-30T02:50:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates Xpert (GeneXpert MTB/RIF) diagnostic accuracy in extrapulmonary specimens from presumed TB patients, including rifampicin resistance detection, which plausibly meets the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study evaluates Xpert (GeneXpert MTB/RIF) diagnostic accuracy in extrapulmonary specimens from presumed TB patients, including rifampicin resistance detection, which plausibly meets the review's selection criteria."
+}

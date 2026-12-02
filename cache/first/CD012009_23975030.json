@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "23975030",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d830f709067f22294d4ca80f400d55f0173e8de7e22c070047d99cdbeb27576",
+ "abstract_chars": 1395,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:38:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses preoperative risk factors for POPF and does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more as a test for pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 585,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study assesses preoperative risk factors for POPF and does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more as a test for pancreatic leak."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "18561524",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "171ee426bb84c21a9e7ddf0bf30839e8557b559c42c78198112af9db8d950256",
+ "abstract_chars": 1008,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-30T02:48:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report of an 18-year-old with ADHD treated with methylphenidate who experienced a serious adverse event (dilated cardiomyopathy), matching the non-randomised design and population criteria, with insufficient information to rule out the age/intellectual capacity requirements.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is a patient report of an 18-year-old with ADHD treated with methylphenidate who experienced a serious adverse event (dilated cardiomyopathy), matching the non-randomised design and population criteria, with insufficient information to rule out the age/intellectual capacity requirements."
+}

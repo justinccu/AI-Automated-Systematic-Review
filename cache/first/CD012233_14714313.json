@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012233",
+ "pmid": "14714313",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "26b238fdf64bdc24fd9021cfc3d74a28f036c6bdfa56dfe40052b4d82d1d1ded",
+ "abstract_chars": 1250,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:14:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The abstract reports clinical and pathological features of polypoid lesions without any diagnostic accuracy data (true/false positives/negatives) for TAUS or EUS, so it cannot meet the requirement for diagnostic accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The abstract reports clinical and pathological features of polypoid lesions without any diagnostic accuracy data (true/false positives/negatives) for TAUS or EUS, so it cannot meet the requirement for diagnostic accuracy data."
+}

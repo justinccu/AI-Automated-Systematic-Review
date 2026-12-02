@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "10655676",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d4cd39b2d354ede81923d746db314670d2ee45bbf82c62e3c61074897a472de4",
+ "abstract_chars": 1118,
+ "latency_s": 6.45,
+ "timestamp": "2026-11-13T22:49:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates pediatric patients with pneumonia using serology for M. pneumoniae and reports clinical features (e.g., wheezing), so it could plausibly provide symptom/sign data for 2x2 tables, and the abstract does not rule out prospective consecutive recruitment.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 680,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "The study evaluates pediatric patients with pneumonia using serology for M. pneumoniae and reports clinical features (e.g., wheezing), so it could plausibly provide symptom/sign data for 2x2 tables, and the abstract does not rule out prospective consecutive recruitment."
+}

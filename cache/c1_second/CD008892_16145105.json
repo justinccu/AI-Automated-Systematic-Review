@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "16145105",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "faba9b240dbf6ed9dd9b003c0b89495a461492051869f2c10dc78e4db5ebc2aa",
+ "abstract_chars": 1670,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:39:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a serologic/dot immunobinding diagnostic reagent for typhoid fever in patients with confirmed typhoid and other fevers, which could plausibly be a prototype RDT for enteric fever, and the abstract does not clearly rule out meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 693,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study evaluates a serologic/dot immunobinding diagnostic reagent for typhoid fever in patients with confirmed typhoid and other fevers, which could plausibly be a prototype RDT for enteric fever, and the abstract does not clearly rule out meeting the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "16258155",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68ea35a50de69633c02d50b50521da5a0da08352689250072c32f44039563ee5",
+ "abstract_chars": 1428,
+ "latency_s": 3.66,
+ "timestamp": "2026-11-13T23:07:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (real-time PCR detecting bacterial DNA) in neonates being evaluated for sepsis and compares results directly against blood culture as the reference standard, meeting the index test, participant, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (real-time PCR detecting bacterial DNA) in neonates being evaluated for sepsis and compares results directly against blood culture as the reference standard, meeting the index test, participant, and reference standard criteria."
+}

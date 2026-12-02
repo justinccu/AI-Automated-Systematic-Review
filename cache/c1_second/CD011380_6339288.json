@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "6339288",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b5dcdb6bad480cae532ddbe88f001f9b545b69edd0e21a2e339c6b4967a314b8",
+ "abstract_chars": 1253,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:46:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The trial includes infants with seborrhoeic dermatitis treated with halometasone, but the abstract does not specify age distribution or confirm RCT design, so it cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 525,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "The trial includes infants with seborrhoeic dermatitis treated with halometasone, but the abstract does not specify age distribution or confirm RCT design, so it cannot be ruled out."
+}

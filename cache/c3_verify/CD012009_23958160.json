@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "23958160",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "075909fbf9acf8b168b5da568ea783b67f6b89f929e894e281a3e5c2111b5209",
+ "abstract_chars": 1949,
+ "latency_s": 124.73,
+ "timestamp": "2026-11-13T23:19:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized comparison of drainage techniques for preventing pancreatic fistula, not a diagnostic test accuracy study of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 882,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized comparison of drainage techniques for preventing pancreatic fistula, not a diagnostic test accuracy study of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak, so it clearly does not meet the selection criteria."
+}

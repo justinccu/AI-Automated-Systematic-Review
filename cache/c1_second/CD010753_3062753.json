@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "3062753",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c43b3f5c83ef0b17db02e7c62e35e25586246430fb0d99872e597a991833f5f8",
+ "abstract_chars": 0,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:45:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title does not specify the drug class, population, or study design, so it cannot be ruled out as a potentially eligible RCT of antidepressant treatment for insomnia in adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 245,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title does not specify the drug class, population, or study design, so it cannot be ruled out as a potentially eligible RCT of antidepressant treatment for insomnia in adults."
+}

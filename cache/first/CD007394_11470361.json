@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007394",
+ "pmid": "11470361",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec959292fddda4e89db6a40887f79b169e09c7a3744d22de859f54c7169cb379",
+ "abstract_chars": 634,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:24:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic molecular biology study of a carnitine carrier in Aspergillus nidulans and does not assess galactomannan detection for diagnosing invasive aspergillosis in immunocompromised patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 420,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a basic molecular biology study of a carnitine carrier in Aspergillus nidulans and does not assess galactomannan detection for diagnosing invasive aspergillosis in immunocompromised patients."
+}

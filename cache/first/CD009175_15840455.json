@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "15840455",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1568ad2efd2417b3edfc564ed24feaa35311825298b55623b045ce220c20abe2",
+ "abstract_chars": 1466,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-13T22:35:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports M. pneumoniae prevalence in patients with CAP using serology, but the abstract does not specify whether the population was restricted to children/adolescents or whether clinical symptom/sign data sufficient for 2x2 tables were reported, so it cannot be clearly ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 607,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "The study reports M. pneumoniae prevalence in patients with CAP using serology, but the abstract does not specify whether the population was restricted to children/adolescents or whether clinical symptom/sign data sufficient for 2x2 tables were reported, so it cannot be clearly ruled out."
+}

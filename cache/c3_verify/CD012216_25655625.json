@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25655625",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1aeb52fbbb8b8866dd642f1dfb3b99adb7018d78832027315ea6b5bcc337199d",
+ "abstract_chars": 2172,
+ "latency_s": 7.3,
+ "timestamp": "2026-11-13T23:19:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates 18F-florbetapir PET in patients with established AD and FTD versus healthy controls, not in a prospectively defined MCI cohort followed for progression to dementia as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1050,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates 18F-florbetapir PET in patients with established AD and FTD versus healthy controls, not in a prospectively defined MCI cohort followed for progression to dementia as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012347",
+ "pmid": "23122486",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "074aed4adb7fee409b7d45228053068a56e04cd35343f6248784f9c40673f76e",
+ "abstract_chars": 1643,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:35:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational prevalence study of psychiatric morbidity, not a randomised controlled trial comparing psychological therapy with a control condition.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 533,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "This is an observational prevalence study of psychiatric morbidity, not a randomised controlled trial comparing psychological therapy with a control condition."
+}

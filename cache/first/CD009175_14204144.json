@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "14204144",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1da6ebab4f7e99d1949171a54c5270949fa128b46566a0770c379eb3b131fa4c",
+ "abstract_chars": 0,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:35:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates the study concerns whooping cough (pertussis), not Mycoplasma pneumoniae in children with community-acquired pneumonia, so it clearly does not meet the review's target condition.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 308,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The title indicates the study concerns whooping cough (pertussis), not Mycoplasma pneumoniae in children with community-acquired pneumonia, so it clearly does not meet the review's target condition."
+}

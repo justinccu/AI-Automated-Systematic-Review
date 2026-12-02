@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009944",
+ "pmid": "9692582",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8042fbb9173267b5a876ba8912ce61ed3db73307425c982632ba90bcfe2aa258",
+ "abstract_chars": 1200,
+ "latency_s": 5.31,
+ "timestamp": "2026-11-30T02:45:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients with oesophageal cancer, not primary gastric carcinoma, so it clearly fails the target condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients with oesophageal cancer, not primary gastric carcinoma, so it clearly fails the target condition criterion."
+}

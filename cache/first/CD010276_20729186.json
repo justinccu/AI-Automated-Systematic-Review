@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010276",
+ "pmid": "20729186",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d31a89542e52864cc7909639be2eccb3b90b86873353540395ee7be1e6fb0574",
+ "abstract_chars": 1787,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:30:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates radiography and visual inspection for dental caries in primary teeth, which is not an index test (vital staining, oral cytology, light-based detection/spectroscopy, or blood/saliva analysis) for oral cancer or PMD as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 621,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates radiography and visual inspection for dental caries in primary teeth, which is not an index test (vital staining, oral cytology, light-based detection/spectroscopy, or blood/saliva analysis) for oral cancer or PMD as required by the selection criteria."
+}

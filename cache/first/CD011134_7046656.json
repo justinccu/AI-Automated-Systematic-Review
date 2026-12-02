@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011134",
+ "pmid": "7046656",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f125f87db47b065ea760f72b685bd11869f5142d84c23bcdea57619b0e4b35e8",
+ "abstract_chars": 1967,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:32:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cohort study of post-resection colorectal cancer follow-up comparing CEA monitoring to recurrence (reference standard), and the abstract reports sensitivity/specificity-type accuracy data, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 676,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This is a cohort study of post-resection colorectal cancer follow-up comparing CEA monitoring to recurrence (reference standard), and the abstract reports sensitivity/specificity-type accuracy data, so it plausibly meets the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010386",
+ "pmid": "22145510",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "35e6928b9365e386456d5a60211fbc65d3c74c5b92d8dc5cd6292e239606ba0c",
+ "abstract_chars": 1781,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:44:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates 18F-FDG PET/CT in thyroid carcinoma, not 11C-PIB-PET for detecting conversion from MCI to dementia, so it clearly does not meet the review's population and index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 736,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates 18F-FDG PET/CT in thyroid carcinoma, not 11C-PIB-PET for detecting conversion from MCI to dementia, so it clearly does not meet the review's population and index test criteria."
+}

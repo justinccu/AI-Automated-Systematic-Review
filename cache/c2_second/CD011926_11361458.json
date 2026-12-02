@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "11361458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b0cf40d0bd41eb6e2a0f7b04b74b0376e6c43f4afa51d124ad4bf3dd84ca9a5",
+ "abstract_chars": 1532,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:42:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates HIV-1 infection diagnosis and outcomes in children born to HIV-infected mothers, not molecular assays for diagnosing bacterial or fungal sepsis in neonates with suspected sepsis against microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 698,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates HIV-1 infection diagnosis and outcomes in children born to HIV-infected mothers, not molecular assays for diagnosing bacterial or fungal sepsis in neonates with suspected sepsis against microbial cultures."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007427",
+ "pmid": "18678575",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1884b230e279b99fdf2a21c9d7d67bb2759e62cea7076f35c186703efeae9fc8",
+ "abstract_chars": 1865,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:38:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a translation and psychometric validation study of a patient-reported outcome questionnaire (DASH), not a diagnostic test accuracy study of any physical index test against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a translation and psychometric validation study of a patient-reported outcome questionnaire (DASH), not a diagnostic test accuracy study of any physical index test against a reference standard."
+}

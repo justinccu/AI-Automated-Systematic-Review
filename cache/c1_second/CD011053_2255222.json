@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "2255222",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ddee49dd49830780170b416114120b3d3e5200ebe4e19a719badbe0e7a996cd",
+ "abstract_chars": 2111,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-13T22:40:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of neurologic complications of pregnancy and does not report diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of neurologic complications of pregnancy and does not report diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients."
+}

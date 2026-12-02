@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009591",
+ "pmid": "17876490",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1feab4db07febdf1f3f5b1c409955e3b833619e6f0dca4afa7bda5ccabe96ec3",
+ "abstract_chars": 1057,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-30T02:28:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey of surgical prevalence in interstitial cystitis, not a cross-sectional or RCT study evaluating diagnostic test accuracy of an imaging modality against surgical visualization for endometriosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a survey of surgical prevalence in interstitial cystitis, not a cross-sectional or RCT study evaluating diagnostic test accuracy of an imaging modality against surgical visualization for endometriosis."
+}

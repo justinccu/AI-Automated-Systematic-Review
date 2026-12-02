@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "15321867",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8c8f0035645e93dd784feea9e3543c73c4e157cc135075474ebb54ab702d8067",
+ "abstract_chars": 1391,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:37:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study reports prevalence and risk factors for spinal injury in a trauma database and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 536,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study reports prevalence and risk factors for spinal injury in a trauma database and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule."
+}

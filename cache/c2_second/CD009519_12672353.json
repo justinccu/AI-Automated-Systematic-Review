@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009519",
+ "pmid": "12672353",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5664281ba345f303de977d9cf75dcc4345a2a8228669c3ef7b1305ec39965c15",
+ "abstract_chars": 0,
+ "latency_s": 3.29,
+ "timestamp": "2026-11-30T02:40:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a commentary/defence of the New York Early Lung Cancer Project with no abstract, and there is no indication it is a diagnostic accuracy study of PET-CT for mediastinal staging of NSCLC.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 286,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record is a commentary/defence of the New York Early Lung Cancer Project with no abstract, and there is no indication it is a diagnostic accuracy study of PET-CT for mediastinal staging of NSCLC."
+}

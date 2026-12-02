@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009694",
+ "pmid": "15088604",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8c02fb2dd42be40afb05b725a41c155807c102c3d97e9e32007f83377f677ac4",
+ "abstract_chars": 1190,
+ "latency_s": 0.68,
+ "timestamp": "2026-11-30T02:29:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report, not a large case series or cohort study comparing CT angiography with neurological criteria for brain death.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 479,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report, not a large case series or cohort study comparing CT angiography with neurological criteria for brain death."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011602",
+ "pmid": "19403033",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a0e38c7e36537c6138809ed278cb5c10b57eefd1f17c59b23a973cf50ea24fa4",
+ "abstract_chars": 0,
+ "latency_s": 0.8,
+ "timestamp": "2026-11-30T02:46:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the record cannot be ruled out on title alone and may evaluate portal hemodynamics by ultrasound against liver biopsy in patients with cirrhosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 352,
+  "completion": 42
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the record cannot be ruled out on title alone and may evaluate portal hemodynamics by ultrasound against liver biopsy in patients with cirrhosis."
+}

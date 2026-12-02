@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "3302917",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9eebb1978f8f996814b6f888951593a022ba2e2deb0dcf687e929d51491c5cab",
+ "abstract_chars": 1587,
+ "latency_s": 15.95,
+ "timestamp": "2026-11-13T22:50:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a therapeutic trial of antibiotic regimens for Pseudomonas infections in cystic fibrosis patients, not a diagnostic accuracy study of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 691,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a therapeutic trial of antibiotic regimens for Pseudomonas infections in cystic fibrosis patients, not a diagnostic accuracy study of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia."
+}

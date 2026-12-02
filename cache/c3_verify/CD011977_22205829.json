@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011977",
+ "pmid": "22205829",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "870cc7d69d5f092cd549a3c30da74e93c5dd3c212158b65b2423a8a8d557c522",
+ "abstract_chars": 1820,
+ "latency_s": 3.06,
+ "timestamp": "2026-11-30T03:10:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial compares aspheric versus spherical IOLs (Acrysof SN60WF, Tecnis ZA9000, Hoya Py60AD, Acrysof SN60AT) with no blue-light filtering IOL comparison, so it clearly fails the intervention criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 682,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The trial compares aspheric versus spherical IOLs (Acrysof SN60WF, Tecnis ZA9000, Hoya Py60AD, Acrysof SN60AT) with no blue-light filtering IOL comparison, so it clearly fails the intervention criterion."
+}

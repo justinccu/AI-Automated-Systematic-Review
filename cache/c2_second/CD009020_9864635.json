@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009020",
+ "pmid": "9864635",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8a82783fd94352012524672890cf307d219206b0dbc5ecfe182edfc588843618",
+ "abstract_chars": 1156,
+ "latency_s": 4.15,
+ "timestamp": "2026-11-30T02:37:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cohort study of conservative treatment outcomes after traumatic shoulder dislocation, not a diagnostic accuracy study comparing MRI/MRA/US against arthroscopy or open surgery in people being considered for surgery.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a cohort study of conservative treatment outcomes after traumatic shoulder dislocation, not a diagnostic accuracy study comparing MRI/MRA/US against arthroscopy or open surgery in people being considered for surgery."
+}

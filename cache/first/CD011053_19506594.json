@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "19506594",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "341ddd49e11a705c228a6c2dee7880db5c252f391432d04b4537afa2e50d1a7a",
+ "abstract_chars": 0,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:37:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns postpartum cerebral venous sinus thrombosis presenting with papilloedema, not imaging for pulmonary embolism in pregnancy, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 249,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record concerns postpartum cerebral venous sinus thrombosis presenting with papilloedema, not imaging for pulmonary embolism in pregnancy, so it clearly does not meet the review's population or index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "23939565",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "741423d8ffe18aaba14f88c38a47fbdda3eb42d39c2e37e5f51efaac09e56407",
+ "abstract_chars": 1536,
+ "latency_s": 3.23,
+ "timestamp": "2026-11-13T23:02:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of gynecologic procedures that does not evaluate the diagnostic accuracy of 2D SIS versus 3D SIS for intracavitary lesions, so it clearly does not meet the index test and study design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 903,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of gynecologic procedures that does not evaluate the diagnostic accuracy of 2D SIS versus 3D SIS for intracavitary lesions, so it clearly does not meet the index test and study design criteria."
+}

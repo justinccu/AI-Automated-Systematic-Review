@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "22647511",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aa1935210840a599c0a700d8ca0213ed99d86b75a3f8dc229033569a812440a6",
+ "abstract_chars": 847,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:41:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns vein of Galen aneurysmal malformation and dural arteriovenous fistula, not imaging for pulmonary embolism in pregnancy, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 438,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns vein of Galen aneurysmal malformation and dural arteriovenous fistula, not imaging for pulmonary embolism in pregnancy, so it clearly does not meet the review's selection criteria."
+}

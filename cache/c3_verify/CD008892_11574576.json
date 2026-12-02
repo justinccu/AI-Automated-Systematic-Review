@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "11574576",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b5473c8c64b04e770222e677cf9d353b5d977717b6a6a49986f0f724d94f35c0",
+ "abstract_chars": 1975,
+ "latency_s": 2.39,
+ "timestamp": "2026-11-13T22:44:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates turnaround time and antibiotic susceptibility testing of blood culture isolates rather than the diagnostic accuracy of a rapid diagnostic test for detecting Salmonella Typhi/Paratyphi in symptomatic patients, so it does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 781,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates turnaround time and antibiotic susceptibility testing of blood culture isolates rather than the diagnostic accuracy of a rapid diagnostic test for detecting Salmonella Typhi/Paratyphi in symptomatic patients, so it does not meet the selection criteria."
+}

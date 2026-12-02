@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "12075200",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1b85e64859310bd4cdd432ee8d7a4f2f8841296cc75a6e165730b86e211cb09c",
+ "abstract_chars": 1081,
+ "latency_s": 2.01,
+ "timestamp": "2026-11-13T22:40:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates needle biopsy of head and neck lesions, not sentinel node assessment with traceable agents in vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 531,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates needle biopsy of head and neck lesions, not sentinel node assessment with traceable agents in vulval cancer."
+}

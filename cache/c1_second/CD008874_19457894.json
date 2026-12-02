@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "19457894",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5a03d051ad41cab815b6160d1b13b79964524259d9274429ae16c2423f3b338f",
+ "abstract_chars": 1533,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:40:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cohort study of risk factors for difficult intubation, not a diagnostic test accuracy study evaluating airway examination index tests against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 773,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a cohort study of risk factors for difficult intubation, not a diagnostic test accuracy study evaluating airway examination index tests against a reference standard."
+}

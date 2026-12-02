@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012342",
+ "pmid": "23416822",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "25c56799ecd94da112f4d00be3d4dd2393f533bd2103eac991d39dea54b6dbbe",
+ "abstract_chars": 1279,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T01:55:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional study, which is explicitly excluded by the selection criteria, and it compares platelet product types rather than therapeutic-only versus prophylactic transfusion policies.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional study, which is explicitly excluded by the selection criteria, and it compares platelet product types rather than therapeutic-only versus prophylactic transfusion policies."
+}

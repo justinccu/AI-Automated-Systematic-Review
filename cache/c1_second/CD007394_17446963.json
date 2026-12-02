@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "17446963",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8c83d176a67486da9220689786e18a7a39eb5fd78e2d25b2aa4f4b2d1d72e67d",
+ "abstract_chars": 1270,
+ "latency_s": 1.66,
+ "timestamp": "2026-11-30T02:38:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study assesses galactomannan EIA accuracy against EORTC case definitions in at-risk patients, plausibly meeting the review's criteria for diagnostic accuracy studies in immunocompromised/neutropenic patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study assesses galactomannan EIA accuracy against EORTC case definitions in at-risk patients, plausibly meeting the review's criteria for diagnostic accuracy studies in immunocompromised/neutropenic patients."
+}

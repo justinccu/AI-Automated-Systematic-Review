@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011912",
+ "pmid": "26360420",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1d325e13124a0220bebd371116a506072ddfe83802c27e105191d358148355c0",
+ "abstract_chars": 2530,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:47:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study screened asymptomatic term newborns with pulse oximetry and used echocardiography as reference standard, reporting CCHD diagnostic accuracy, thus plausibly meeting the design, population, test, and outcome criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 986,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study screened asymptomatic term newborns with pulse oximetry and used echocardiography as reference standard, reporting CCHD diagnostic accuracy, thus plausibly meeting the design, population, test, and outcome criteria."
+}

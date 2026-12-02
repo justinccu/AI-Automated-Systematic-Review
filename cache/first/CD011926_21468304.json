@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "21468304",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "50ddfc651048f9e086be320aa2a1b446ae6801bc9b9b6a48d42b06fb6311782f",
+ "abstract_chars": 2481,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:37:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates HIV drug resistance emergence in HIV-infected infants, not the diagnostic accuracy of molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 840,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates HIV drug resistance emergence in HIV-infected infants, not the diagnostic accuracy of molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis."
+}

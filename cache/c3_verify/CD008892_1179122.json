@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "1179122",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "04430e944cbb7e84dc15f5bd1571641586cf40629f3ebdb85d0c5bb0600171c7",
+ "abstract_chars": 1158,
+ "latency_s": 11.14,
+ "timestamp": "2026-11-13T22:45:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates diagnostic features of spondylodiscitis/Pott's disease, not the accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi in febrile patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates diagnostic features of spondylodiscitis/Pott's disease, not the accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi in febrile patients in endemic areas."
+}

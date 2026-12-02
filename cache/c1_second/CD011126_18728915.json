@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "18728915",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "16c0f6b0fd6e85e46e8f17af5bb748005be8cfb7a2f0a1e9e89f67a4109ed818",
+ "abstract_chars": 1336,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:41:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns virtual endoscopy from CT for sinus surgery, not 3D or 2D saline infusion sonography for diagnosing intracavitary uterine lesions in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 812,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study concerns virtual endoscopy from CT for sinus surgery, not 3D or 2D saline infusion sonography for diagnosing intracavitary uterine lesions in women with AUB or subfertility."
+}

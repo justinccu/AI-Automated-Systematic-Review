@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008782",
+ "pmid": "14615052",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "733eb6e1ab4504bfc77e7e2655eb6970fe8dd6b8b3bc0112014fe9befc9a8a85",
+ "abstract_chars": 605,
+ "latency_s": 3.9,
+ "timestamp": "2026-11-30T02:34:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates CSF beta-amyloid(1-42) (along with tau markers) for predicting conversion from MCI to Alzheimer's disease, providing diagnostic accuracy data (sensitivity/specificity) consistent with the review's criteria for CSF A\u00df biomarkers in MCI cohorts.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 80
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates CSF beta-amyloid(1-42) (along with tau markers) for predicting conversion from MCI to Alzheimer's disease, providing diagnostic accuracy data (sensitivity/specificity) consistent with the review's criteria for CSF A\u00df biomarkers in MCI cohorts."
+}

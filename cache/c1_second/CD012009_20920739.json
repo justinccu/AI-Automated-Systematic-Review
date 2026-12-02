@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "20920739",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9cd947a1d82b0782679d7bb55945b0ac330beda44dc2541cea9c634f07c39a57",
+ "abstract_chars": 1615,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:42:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns protein plug clearance in choledochal cysts, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 612,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This study concerns protein plug clearance in choledochal cysts, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "11428378",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d21f6a8f6765a54986f981c4946b0ad0b43aeb30d4afde2ac39cef82ebcc232e",
+ "abstract_chars": 2387,
+ "latency_s": 11.61,
+ "timestamp": "2026-11-13T23:15:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates diagnosis and management of traumatic pancreatic duct injuries in children using CT, ERCP, and serum amylase, not the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 862,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates diagnosis and management of traumatic pancreatic duct injuries in children using CT, ERCP, and serum amylase, not the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection."
+}

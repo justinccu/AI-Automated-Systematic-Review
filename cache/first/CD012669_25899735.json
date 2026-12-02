@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012669",
+ "pmid": "25899735",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f6091e45c4d0d0a378f7288472784f38f81c4b4b3269ea532075e29ad1de1eb0",
+ "abstract_chars": 1806,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:36:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a registry-based study of injury incidence and imaging value that does not report 2x2 diagnostic accuracy data for POCS compared to a reference standard, so it cannot meet the requirement for sufficient information to construct a 2x2 table.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a registry-based study of injury incidence and imaging value that does not report 2x2 diagnostic accuracy data for POCS compared to a reference standard, so it cannot meet the requirement for sufficient information to construct a 2x2 table."
+}

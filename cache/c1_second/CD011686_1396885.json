@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "1396885",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9a8691b4aa26452b37219ccd867d6172545b08028b8d2aaf3d61042af9880587",
+ "abstract_chars": 928,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:41:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of erythroleukaemia with an epidural spinal mass and does not evaluate the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 441,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of erythroleukaemia with an epidural spinal mass and does not evaluate the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma."
+}

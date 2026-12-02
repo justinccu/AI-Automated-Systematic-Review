@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012521",
+ "pmid": "26792089",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "81bff04a08d9becd1b15b2921621e0f803cc1ade42d8380a48880351b195c937",
+ "abstract_chars": 1561,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-30T02:50:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional online survey examining associations between social/sexual media use and sexual risk behaviors, not an RCT or non-randomised intervention study evaluating contraception uptake/adherence in reproductive-age women.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional online survey examining associations between social/sexual media use and sexual risk behaviors, not an RCT or non-randomised intervention study evaluating contraception uptake/adherence in reproductive-age women."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "25180895",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d0d08273ecae2f558cb067213d67a9f70cd6247904c672a9932fc10f24ede168",
+ "abstract_chars": 1744,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:48:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This population-based retrospective cohort study of children with ADHD receiving stimulant medication (including methylphenidate) reports side effects and meets the non-randomised design and participant criteria, so it could plausibly be included.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 720,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This population-based retrospective cohort study of children with ADHD receiving stimulant medication (including methylphenidate) reports side effects and meets the non-randomised design and participant criteria, so it could plausibly be included."
+}

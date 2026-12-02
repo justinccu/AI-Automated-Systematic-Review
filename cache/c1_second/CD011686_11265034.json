@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "11265034",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6826d925f5b5846cc7a0c5f4f14298eadfd8b3f4781101039ef124132621f29b",
+ "abstract_chars": 978,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:41:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates a clinical decision rule for cervical spine radiography in trauma patients, which may be NEXUS or Canadian C-spine Rule, and the abstract does not specify the age range or rule name, so it cannot be clearly ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 446,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates a clinical decision rule for cervical spine radiography in trauma patients, which may be NEXUS or Canadian C-spine Rule, and the abstract does not specify the age range or rule name, so it cannot be clearly ruled out."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012165",
+ "pmid": "7544070",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9b50d0fd59ca211784790b66adaffc3825f6917a45e7e399e02afbd61bc49970",
+ "abstract_chars": 1245,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:34:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines immunohistochemical properties of peritoneal fluid cells rather than endometrial biomarkers for diagnosing endometriosis, and does not report diagnostic accuracy against surgical diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 500,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study examines immunohistochemical properties of peritoneal fluid cells rather than endometrial biomarkers for diagnosing endometriosis, and does not report diagnostic accuracy against surgical diagnosis."
+}

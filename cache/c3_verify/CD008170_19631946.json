@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008170",
+ "pmid": "19631946",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3a76edba111862ecf17c4ce3d73b8c72759fc1553cc5895ad27ea3e060ea47f6",
+ "abstract_chars": 2714,
+ "latency_s": 4.53,
+ "timestamp": "2026-11-30T03:09:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a secondary observational analysis of ECG LVH regression within the LIFE trial rather than a report of the randomized active-controlled comparison of first-line RAS inhibitors versus other antihypertensive classes, so it does not meet the study design criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1132,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a secondary observational analysis of ECG LVH regression within the LIFE trial rather than a report of the randomized active-controlled comparison of first-line RAS inhibitors versus other antihypertensive classes, so it does not meet the study design criterion."
+}

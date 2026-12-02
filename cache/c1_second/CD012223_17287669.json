@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012223",
+ "pmid": "17287669",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b5663cf46f5955d3c59ac938c53e237598492a7f4576c19eb85cc38187cc3c46",
+ "abstract_chars": 2066,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:49:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective study of intravitreal triamcinolone for diabetic macular edema, not a randomized/quasi-randomized trial of a cyclodestructive procedure for refractory glaucoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 771,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective study of intravitreal triamcinolone for diabetic macular edema, not a randomized/quasi-randomized trial of a cyclodestructive procedure for refractory glaucoma."
+}

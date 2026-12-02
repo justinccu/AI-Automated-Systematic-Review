@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "24949820",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79b56cfcfa380c4c9e63c06861753b932e6891ad8951e2c892a53ae295d97646",
+ "abstract_chars": 1736,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:24:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cohort/observational analysis of CATT participants examining delayed choroidal filling, not a randomized controlled trial comparing anti-VEGF agents versus control or each other as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 966,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a cohort/observational analysis of CATT participants examining delayed choroidal filling, not a randomized controlled trial comparing anti-VEGF agents versus control or each other as required by the selection criteria."
+}

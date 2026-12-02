@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007394",
+ "pmid": "24218286",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "af759709957aafefe3add9946d822042a61aa68adf621bb0acd8930d1cdc4801",
+ "abstract_chars": 1993,
+ "latency_s": 2.06,
+ "timestamp": "2026-11-30T02:24:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment safety/efficacy study of cyclophosphamide and rituximab in childhood lupus with no assessment of galactomannan diagnostic accuracy for invasive aspergillosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 696,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment safety/efficacy study of cyclophosphamide and rituximab in childhood lupus with no assessment of galactomannan diagnostic accuracy for invasive aspergillosis."
+}

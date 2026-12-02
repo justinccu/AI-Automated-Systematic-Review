@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010778",
+ "pmid": "9097855",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee22d855ccdcc0bc55fce58c7d00e2f7f6f0515f8bb214c1956df871e0c282e5",
+ "abstract_chars": 2015,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:45:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case series concerns clear cell chondrosarcoma, a distinct variant, not central low-grade chondrosarcoma of the long bones as specified in the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 717,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This case series concerns clear cell chondrosarcoma, a distinct variant, not central low-grade chondrosarcoma of the long bones as specified in the selection criteria."
+}

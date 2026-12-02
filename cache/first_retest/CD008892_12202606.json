@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD008892",
+ "pmid": "12202606",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3122699f3230ba85904c3e8912e00fb25bbc3ada9ff14455a95cd0060a286ef6",
+ "abstract_chars": 376,
+ "latency_s": 1.63,
+ "timestamp": "2026-11-13T22:38:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record evaluates a rapid dipstick assay for typhoid fever diagnosis, which could plausibly meet the criteria for diagnostic accuracy studies of enteric fever RDTs, and the abstract lacks details to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 357,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The record evaluates a rapid dipstick assay for typhoid fever diagnosis, which could plausibly meet the criteria for diagnostic accuracy studies of enteric fever RDTs, and the abstract lacks details to rule it out."
+}

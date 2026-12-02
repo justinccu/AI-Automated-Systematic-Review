@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "2015711",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b22901a5b5f25c4aa9396697440c3ae24ad7434d73d01e93c917c912f7793c2d",
+ "abstract_chars": 1767,
+ "latency_s": 2.56,
+ "timestamp": "2026-11-13T22:56:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about autoimmune thyroid disease in SCID mice, not about sentinel node assessment for vulval cancer, and thus clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study is about autoimmune thyroid disease in SCID mice, not about sentinel node assessment for vulval cancer, and thus clearly does not meet the review's selection criteria."
+}

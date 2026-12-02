@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010239",
+ "pmid": "9556010",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b54b99827482d3221576143d9dd326124a995b0abee0fe42f237677c485fe69f",
+ "abstract_chars": 1938,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:31:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial randomized preterm infants to surfactant versus placebo, not to lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 680,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This trial randomized preterm infants to surfactant versus placebo, not to lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion."
+}

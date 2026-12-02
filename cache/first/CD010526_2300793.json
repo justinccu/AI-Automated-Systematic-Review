@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "2300793",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "579c344bbf20cca53dccd80d42dc2d7c8bd8f153eb16fe87a89e99c72f84cdc6",
+ "abstract_chars": 977,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:31:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates Class V restorations, not Class I or Class II posterior resin-based composite restorations as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates Class V restorations, not Class I or Class II posterior resin-based composite restorations as required by the selection criteria."
+}

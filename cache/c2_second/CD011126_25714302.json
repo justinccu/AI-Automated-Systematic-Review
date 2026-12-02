@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "25714302",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f3ec08725c97f63b496dd9e382caaa5bb8f3a7f194ff1bcc51e6ff9a9a4453a9",
+ "abstract_chars": 1990,
+ "latency_s": 8.11,
+ "timestamp": "2026-11-13T23:03:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the clinical impact of pelvic MRI for indeterminate pelvic masses, not the diagnostic accuracy of 3D SIS or 2D SIS compared to hysteroscopy for focal intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 998,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the clinical impact of pelvic MRI for indeterminate pelvic masses, not the diagnostic accuracy of 3D SIS or 2D SIS compared to hysteroscopy for focal intracavitary lesions."
+}

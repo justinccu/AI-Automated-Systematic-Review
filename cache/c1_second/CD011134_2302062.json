@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011134",
+ "pmid": "2302062",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "163bf62bb2070b13d0e7e57120950d22ba31c0f622e4c37b487807bd0908e3b5",
+ "abstract_chars": 1197,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:46:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates indium-111 ZCE-025 immunoscintigraphy imaging, not the diagnostic accuracy of blood CEA levels for detecting recurrence, so it does not compare CEA to a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 534,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates indium-111 ZCE-025 immunoscintigraphy imaging, not the diagnostic accuracy of blood CEA levels for detecting recurrence, so it does not compare CEA to a reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26968515",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "180355ba9b4193ecee161edefec64b5cdb5a88df8cdb85e2fa67b3b9277efc6e",
+ "abstract_chars": 1700,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-13T23:14:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates florbetapir PET against CSF-A\u03b21-42 as a comparator rather than assessing its diagnostic accuracy for predicting progression from MCI to Alzheimer's dementia or other dementias using a clinical reference standard at follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 793,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates florbetapir PET against CSF-A\u03b21-42 as a comparator rather than assessing its diagnostic accuracy for predicting progression from MCI to Alzheimer's dementia or other dementias using a clinical reference standard at follow-up."
+}

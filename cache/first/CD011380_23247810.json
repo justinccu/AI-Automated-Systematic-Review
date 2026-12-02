@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011380",
+ "pmid": "23247810",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "32755a5266dd5ce49d502dfa75b4a764778561315e08c1f7c1bb0eafeb9c2351",
+ "abstract_chars": 1508,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:33:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a microbiological study of Malassezia species in seborrhoeic dermatitis patients, not an RCT of an intervention in infants aged 0-24 months with ISD/cradle cap.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 566,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a microbiological study of Malassezia species in seborrhoeic dermatitis patients, not an RCT of an intervention in infants aged 0-24 months with ISD/cradle cap."
+}

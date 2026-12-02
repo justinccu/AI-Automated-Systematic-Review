@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011926",
+ "pmid": "20038705",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "629f5f7b6eefef710313952b0dace64a3e66a108544d924958cda707f2062072",
+ "abstract_chars": 1545,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-13T22:38:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates genes and pigmentation in Cronobacter sakazakii under environmental stress and does not evaluate a molecular assay for diagnosing sepsis in neonates against microbial culture.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study investigates genes and pigmentation in Cronobacter sakazakii under environmental stress and does not evaluate a molecular assay for diagnosing sepsis in neonates against microbial culture."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "8613339",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f6d4eebdbb8bdef974b52c8dd99f6d4586bbdabdf92755971c91f2437922b74d",
+ "abstract_chars": 0,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:48:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns the Widal reaction in Kala-azar (visceral leishmaniasis) patients, not an RDT for enteric fever in febrile patients in endemic areas, so it clearly falls outside the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 373,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record concerns the Widal reaction in Kala-azar (visceral leishmaniasis) patients, not an RDT for enteric fever in febrile patients in endemic areas, so it clearly falls outside the selection criteria."
+}

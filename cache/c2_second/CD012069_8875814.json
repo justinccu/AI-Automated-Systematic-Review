@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "8875814",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "298d66fe1de4ebe5076458e391927e4babea355e9a2d3e6b951d96bfb671108a",
+ "abstract_chars": 711,
+ "latency_s": 3.94,
+ "timestamp": "2026-11-30T03:01:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study involves methylphenidate in children with ADHD and uses a within-subject design that could provide adverse event data, meeting the inclusion criteria for non-randomised studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 577,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "The study involves methylphenidate in children with ADHD and uses a within-subject design that could provide adverse event data, meeting the inclusion criteria for non-randomised studies."
+}

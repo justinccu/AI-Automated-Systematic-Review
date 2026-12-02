@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "12561996",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12e81de00d26d983f047f31f1eaf9dbdf4a145b3a3c4f2a50fde268b42e4ae90",
+ "abstract_chars": 1167,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-13T22:35:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates an antinuclear antibody test substrate, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it clearly does not meet the review's diagnostic test accuracy criteria for enteric fever RDTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 503,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates an antinuclear antibody test substrate, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it clearly does not meet the review's diagnostic test accuracy criteria for enteric fever RDTs."
+}

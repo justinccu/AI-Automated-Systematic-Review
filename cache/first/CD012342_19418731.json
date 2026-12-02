@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012342",
+ "pmid": "19418731",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5690c36bd3fb1393300daa727c32812f7d36256bad53c5fd11f78020f1c38228",
+ "abstract_chars": 1506,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T01:55:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of cITP treatments, not a primary comparative study of therapeutic-only versus prophylactic platelet transfusion policies, and it does not report platelet transfusion trigger comparisons.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 672,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of cITP treatments, not a primary comparative study of therapeutic-only versus prophylactic platelet transfusion policies, and it does not report platelet transfusion trigger comparisons."
+}

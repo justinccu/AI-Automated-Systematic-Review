@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "21926377",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c187000acc0d058cfc91401942c235cb4860c9e1e2af0f8d2cfe30bbaa039c9f",
+ "abstract_chars": 2144,
+ "latency_s": 1.97,
+ "timestamp": "2026-11-30T02:42:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study assessed FDG PET/CT for N stage assessment in NSCLC patients with surgical/pathologic reference standard and per-patient analysis, which could plausibly meet the review's criteria for PET-CT diagnostic accuracy in N2 staging.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 802,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "This prospective study assessed FDG PET/CT for N stage assessment in NSCLC patients with surgical/pathologic reference standard and per-patient analysis, which could plausibly meet the review's criteria for PET-CT diagnostic accuracy in N2 staging."
+}

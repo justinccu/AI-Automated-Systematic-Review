@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23793320",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ece3b2c4f4b365eea303246d0087d13165729b11f80eb680ea5313b8ec9dc0e1",
+ "abstract_chars": 0,
+ "latency_s": 3.43,
+ "timestamp": "2026-11-13T23:06:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of M\u00fcllerian adenosarcoma and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy in the target population, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 698,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of M\u00fcllerian adenosarcoma and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy in the target population, so it clearly fails the selection criteria."
+}

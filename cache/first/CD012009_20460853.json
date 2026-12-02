@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "20460853",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "739525b2d79f34b8bcfc21f94116508336d05bd94b30a22ef8908f2c6a799912",
+ "abstract_chars": 929,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:38:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of pancreaticopleural fistula with pleural fluid amylase, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 469,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of pancreaticopleural fistula with pleural fluid amylase, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection."
+}

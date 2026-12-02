@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006468",
+ "pmid": "9569911",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c1948c52966caa4a610fc9c7ff1155ca79319aa07982cbeef1ce14cee6e4986d",
+ "abstract_chars": 0,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:24:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns prostacyclin in distal ischemia indicating cancer, not anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter, and no abstract suggests it is an RCT of UFH, LMWH, VKA, or fondaparinux.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 253,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The title concerns prostacyclin in distal ischemia indicating cancer, not anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter, and no abstract suggests it is an RCT of UFH, LMWH, VKA, or fondaparinux."
+}

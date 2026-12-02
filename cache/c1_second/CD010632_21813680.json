@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010632",
+ "pmid": "21813680",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "991465a958f4337f694d4c225b4a05c9fc551bd299d70c33e984153abb3a6487",
+ "abstract_chars": 1586,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:45:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines FDG metabolism and amyloid in normal aging with no MCI population and no assessment of conversion to dementia, so it does not evaluate the diagnostic accuracy of 18F-FDG PET for MCI conversion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 610,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study examines FDG metabolism and amyloid in normal aging with no MCI population and no assessment of conversion to dementia, so it does not evaluate the diagnostic accuracy of 18F-FDG PET for MCI conversion."
+}

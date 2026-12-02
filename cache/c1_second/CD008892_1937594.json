@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "1937594",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "18db861ed0a9ee0ace57a2dabac5e538069431385d11e20a63208266d69e357f",
+ "abstract_chars": 1253,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-13T22:39:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns enterotoxin production and virulence of Salmonella typhimurium, not diagnostic accuracy of rapid diagnostic tests for typhoid/paratyphoid fever.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 534,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study concerns enterotoxin production and virulence of Salmonella typhimurium, not diagnostic accuracy of rapid diagnostic tests for typhoid/paratyphoid fever."
+}

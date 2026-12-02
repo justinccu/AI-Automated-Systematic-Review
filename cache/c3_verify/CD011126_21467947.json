@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "21467947",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e2e3893258fe8c97ca61d68114207eb8b8b3def1a866e3057bf034c2fe6279b8",
+ "abstract_chars": 2020,
+ "latency_s": 2.21,
+ "timestamp": "2026-11-13T23:05:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates 3D MR spectroscopy of ovarian masses, not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1157,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates 3D MR spectroscopy of ovarian masses, not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it fails the index test and population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "13784408",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7bd5b5b82856a24fe804033f74f96bb5ce2c63cf7494f2d017848487b656d593",
+ "abstract_chars": 913,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:39:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a slide agglutination serological test for typhoid/typhus diagnosis, not a commercially available rapid diagnostic test detecting Salmonella Typhi/Paratyphi A antigen, and does not use the specified Grade 1 or Grade 2 reference standards.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 494,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a slide agglutination serological test for typhoid/typhus diagnosis, not a commercially available rapid diagnostic test detecting Salmonella Typhi/Paratyphi A antigen, and does not use the specified Grade 1 or Grade 2 reference standards."
+}

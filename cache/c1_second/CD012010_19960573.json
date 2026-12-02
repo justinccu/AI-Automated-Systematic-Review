@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012010",
+ "pmid": "19960573",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ca4cb25967d114299fba3638172ff5205588365d2a6885d23b33a413a0f7c01b",
+ "abstract_chars": 1409,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:47:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (rat) model study that does not evaluate the diagnostic test accuracy of the index tests against a clinical reference standard in patients with suspected acute pancreatitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (rat) model study that does not evaluate the diagnostic test accuracy of the index tests against a clinical reference standard in patients with suspected acute pancreatitis."
+}

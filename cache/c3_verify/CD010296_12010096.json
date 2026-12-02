@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "12010096",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "50e27213581df6d8e7de837062dd0004833edb0f1036576c5f8519f9af10a4ea",
+ "abstract_chars": 1394,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-13T22:53:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Cross-sectional diagnostic study of EVAR patients evaluated with both ultrasound (unenhanced and contrast-enhanced color/power Doppler) and same-day biphasic CT, meeting the population, index test, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "Cross-sectional diagnostic study of EVAR patients evaluated with both ultrasound (unenhanced and contrast-enhanced color/power Doppler) and same-day biphasic CT, meeting the population, index test, and reference standard criteria."
+}

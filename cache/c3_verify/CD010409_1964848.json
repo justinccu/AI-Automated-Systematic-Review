@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "1964848",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c7c221dca92f5d11e7ed7c02cd8cfe762b0dec9677c3dc4b7c26f2e293798cbb",
+ "abstract_chars": 499,
+ "latency_s": 7.45,
+ "timestamp": "2026-11-13T22:59:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines coeliac/mesenteric lymph nodes in schistosomiasis patients, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study examines coeliac/mesenteric lymph nodes in schistosomiasis patients, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

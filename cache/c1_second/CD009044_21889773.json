@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009044",
+ "pmid": "21889773",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1778c5ac0486c3ad4f9467c893fe5ae19cfbaf5e9bcb64c154a69e981c2a8a43",
+ "abstract_chars": 1868,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-30T02:41:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes communicative functions and forms rather than reporting diagnostic test accuracy for any of the six included tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS), so it clearly fails selection criterion 1.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 905,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes communicative functions and forms rather than reporting diagnostic test accuracy for any of the six included tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS), so it clearly fails selection criterion 1."
+}

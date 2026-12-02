@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "27286033",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a191bdfdeab59df99bf7c1885cf58606ea4d13ea4c175b89aa364742df907191",
+ "abstract_chars": 2173,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:46:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates a mineral oil shampoo for head lice infestation, not infantile seborrhoeic dermatitis/cradle cap, so it does not meet the condition criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 754,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates a mineral oil shampoo for head lice infestation, not infantile seborrhoeic dermatitis/cradle cap, so it does not meet the condition criterion."
+}

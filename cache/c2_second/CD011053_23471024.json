@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "23471024",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a7aabaf9dc4df406f1a151015292e2c6c99fbff86f7e2a00e87ca2cedf42ebff",
+ "abstract_chars": 1507,
+ "latency_s": 3.43,
+ "timestamp": "2026-11-13T22:59:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates brain CT for cerebral venous sinus thrombosis, not CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 649,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates brain CT for cerebral venous sinus thrombosis, not CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients."
+}

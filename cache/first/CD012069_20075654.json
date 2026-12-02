@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "20075654",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "415eaa9e37f7aeba158d0f86014fbdfac2411302835467dd0aa4a86cf3719332",
+ "abstract_chars": 0,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:34:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns aripiprazole-induced dystonia after stimulant discontinuation, not methylphenidate administration, so it does not meet the criterion of assessing methylphenidate adverse events.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 384,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record concerns aripiprazole-induced dystonia after stimulant discontinuation, not methylphenidate administration, so it does not meet the criterion of assessing methylphenidate adverse events."
+}

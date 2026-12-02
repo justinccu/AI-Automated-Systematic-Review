@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "1137791",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "535ca8dcddb4b18d7782eaee9b43c19d5d21219a042e77e08b0fa59f30296c74",
+ "abstract_chars": 0,
+ "latency_s": 3.1,
+ "timestamp": "2026-11-13T23:15:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is an editorial on blunt pancreatic injury, which clearly does not involve diagnostic accuracy of amylase in drain fluid after pancreatic resection, so it fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 377,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record is an editorial on blunt pancreatic injury, which clearly does not involve diagnostic accuracy of amylase in drain fluid after pancreatic resection, so it fails the selection criteria."
+}

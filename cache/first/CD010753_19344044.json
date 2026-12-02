@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "19344044",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95d1c057748bd20c67758df0d3058233ddb298ac3a690ab8849b9c9672e16073",
+ "abstract_chars": 1885,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:32:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional survey, not a randomised controlled trial, so it clearly fails the RCT design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 623,
+  "completion": 34
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional survey, not a randomised controlled trial, so it clearly fails the RCT design criterion."
+}

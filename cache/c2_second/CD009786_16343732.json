@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009786",
+ "pmid": "16343732",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "550f4819f789a597a5430add52dd45e86a3f3198f749f1018395f04f34564265",
+ "abstract_chars": 1502,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-30T02:43:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the anatomical distribution of pelvic lymph nodes during lymphadenectomy, not the diagnostic accuracy of laparoscopy for predicting resectability in advanced ovarian cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the anatomical distribution of pelvic lymph nodes during lymphadenectomy, not the diagnostic accuracy of laparoscopy for predicting resectability in advanced ovarian cancer."
+}

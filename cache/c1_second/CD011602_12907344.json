@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011602",
+ "pmid": "12907344",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd08f6ca909b1a8a4308f609003af822dd9ab2ff3215ee75eb31ae694ac0764a",
+ "abstract_chars": 2570,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:46:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates risk factors for symptomatic gallstones in cirrhotic patients, not the diagnostic accuracy of ultrasonography for cirrhosis against liver biopsy as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 847,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates risk factors for symptomatic gallstones in cirrhotic patients, not the diagnostic accuracy of ultrasonography for cirrhosis against liver biopsy as reference standard."
+}

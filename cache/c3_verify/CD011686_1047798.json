@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "1047798",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b970d3eeba7bdb182c2bc3050e884cd7f00bc68b2221fda39ec2f1e1e1e13651",
+ "abstract_chars": 0,
+ "latency_s": 3.79,
+ "timestamp": "2026-11-13T23:07:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses nursing care for totally dependent patients and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients, failing the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 360,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record addresses nursing care for totally dependent patients and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients, failing the index test and population criteria."
+}

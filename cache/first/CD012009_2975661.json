@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "2975661",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "999392725dd3ea657ef1fcc9ee2e08c4c4e5e9efab3a35fc2784a332b40c5018",
+ "abstract_chars": 1416,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:38:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns pancreas transplantation and urine amylase monitoring for rejection, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 619,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This study concerns pancreas transplantation and urine amylase monitoring for rejection, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

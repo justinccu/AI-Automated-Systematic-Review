@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007427",
+ "pmid": "18006674",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3da1893c3e6b93f3286c18c8c4cd22bf9f57d395dec0664a97820e3fb9c12ce2",
+ "abstract_chars": 2104,
+ "latency_s": 4.32,
+ "timestamp": "2026-11-30T02:28:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy case-control study evaluating physical examination tests against arthroscopy for type II SLAP lesions, which are labral lesions that may accompany impingement and thus meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 759,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy case-control study evaluating physical examination tests against arthroscopy for type II SLAP lesions, which are labral lesions that may accompany impingement and thus meet the selection criteria."
+}

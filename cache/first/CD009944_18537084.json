@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009944",
+ "pmid": "18537084",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5213bfd01502bae36b6188c3816d735d08271ec62f38af34b24f38d611ec1f86",
+ "abstract_chars": 880,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:30:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract reports EUS staging accuracy for gastric carcinoma T and N stages, but provides insufficient detail on sample size, histologic confirmation, and pathology reference standard to rule out eligibility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 481,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "The abstract reports EUS staging accuracy for gastric carcinoma T and N stages, but provides insufficient detail on sample size, histologic confirmation, and pathology reference standard to rule out eligibility."
+}

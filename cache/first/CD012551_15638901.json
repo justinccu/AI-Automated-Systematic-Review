@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012551",
+ "pmid": "15638901",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a77f113c87af0bd1f51915dc812e70b18ebfee99eefc08cda0fb8fe4c2dad143",
+ "abstract_chars": 1276,
+ "latency_s": 0.79,
+ "timestamp": "2026-11-30T02:36:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a diagnostic/correlational study of symptom quantification and potassium-sensitivity testing, not a randomised controlled trial of a non-pharmacological intervention.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 499,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a diagnostic/correlational study of symptom quantification and potassium-sensitivity testing, not a randomised controlled trial of a non-pharmacological intervention."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "8795315",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "345f83f05ad2b88abd6903f292485a18be0b2a43ecc4d6cde610d8be4c581dfe",
+ "abstract_chars": 515,
+ "latency_s": 13.89,
+ "timestamp": "2026-11-30T02:36:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a case-control design comparing 10 patients with a history of difficult intubation to 10 controls, which does not meet the requirement for a diagnostic test accuracy study in a representative patient cohort.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 533,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study is a case-control design comparing 10 patients with a history of difficult intubation to 10 controls, which does not meet the requirement for a diagnostic test accuracy study in a representative patient cohort."
+}

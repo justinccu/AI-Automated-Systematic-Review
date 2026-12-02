@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010632",
+ "pmid": "22441582",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6270bb0297bae4ada7b86866b5372b35c329674c1f0ade2bfb535aeca82e7ee2",
+ "abstract_chars": 1848,
+ "latency_s": 3.87,
+ "timestamp": "2026-11-30T03:10:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines longitudinal tracer changes in MCI and AD patients but does not assess the diagnostic accuracy of 18F-FDG PET for predicting conversion from MCI to dementia, so it does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 953,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study examines longitudinal tracer changes in MCI and AD patients but does not assess the diagnostic accuracy of 18F-FDG PET for predicting conversion from MCI to dementia, so it does not meet the selection criteria."
+}

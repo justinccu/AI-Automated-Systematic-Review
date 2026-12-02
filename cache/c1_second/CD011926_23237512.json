@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "23237512",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4aebfe070ac9c17bb6c5b405a9135e1a634442929743d0ca786b8b65ab758b0f",
+ "abstract_chars": 1928,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:41:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates viral respiratory infections in children with lower respiratory tract infections, not molecular assays for bacterial/fungal sepsis in neonates with suspected sepsis, so it clearly does not meet the population or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 637,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates viral respiratory infections in children with lower respiratory tract infections, not molecular assays for bacterial/fungal sepsis in neonates with suspected sepsis, so it clearly does not meet the population or target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD005139",
+ "pmid": "24070809",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "489f665c3e429ed48da19c4139bf989e230b68e3cb3fd80bc29dfae766e44dfb",
+ "abstract_chars": 2598,
+ "latency_s": 3.65,
+ "timestamp": "2026-11-30T03:09:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a pharmacogenetic cohort study analyzing genetic associations with treatment response, not a randomized controlled trial comparing pegaptanib, ranibizumab, or bevacizumab versus each other or a control treatment as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1231,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record is a pharmacogenetic cohort study analyzing genetic associations with treatment response, not a randomized controlled trial comparing pegaptanib, ranibizumab, or bevacizumab versus each other or a control treatment as required by the selection criteria."
+}

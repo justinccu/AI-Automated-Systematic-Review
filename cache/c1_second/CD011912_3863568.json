@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011912",
+ "pmid": "3863568",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "852b76e2c7a98ccf3ccd8b5a5dfaf9cb72e77c7503b3e4355d4705af4db0d1f6",
+ "abstract_chars": 1382,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:47:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical treatment study of pulmonary valvotomy, not a diagnostic accuracy study of pulse oximetry screening for critical congenital heart defects in asymptomatic newborns.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 702,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical treatment study of pulmonary valvotomy, not a diagnostic accuracy study of pulse oximetry screening for critical congenital heart defects in asymptomatic newborns."
+}

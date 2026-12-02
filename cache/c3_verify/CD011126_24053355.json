@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24053355",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ed26b3a4b83c9e522bfa83a57583b7100979dbeabeb8bb2ed3e51b21ab454b1a",
+ "abstract_chars": 2156,
+ "latency_s": 2.48,
+ "timestamp": "2026-11-13T23:06:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a structural biology study of a Toxoplasma gondii enzyme and does not involve 2D/3D saline infusion sonography, women with AUB or subfertility, or hysteroscopy as a reference standard, so it clearly fails the population and index-test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1173,
+  "completion": 79
+ },
+ "decision": "exclude",
+ "reason": "This record is a structural biology study of a Toxoplasma gondii enzyme and does not involve 2D/3D saline infusion sonography, women with AUB or subfertility, or hysteroscopy as a reference standard, so it clearly fails the population and index-test criteria."
+}

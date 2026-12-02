@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "1431354",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e032cbe3ffbbcba6cf00386f6bf9fae0a308c29cd77a1dae6115e62c8ca42ef4",
+ "abstract_chars": 735,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-13T22:35:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns Chlamydia psittaci pneumonia, not Mycoplasma pneumoniae, and does not report clinical symptoms/signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 471,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The study concerns Chlamydia psittaci pneumonia, not Mycoplasma pneumoniae, and does not report clinical symptoms/signs for M. pneumoniae diagnosis."
+}

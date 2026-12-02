@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "18187079",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4dcd146c3b2d476079b6cf8b7ff38fe1dbc42b6f1a965fb32afdc8224e328028",
+ "abstract_chars": 1973,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:38:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment study of caspofungin efficacy, not a diagnostic accuracy study of galactomannan detection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment study of caspofungin efficacy, not a diagnostic accuracy study of galactomannan detection."
+}

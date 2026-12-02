@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011515",
+ "pmid": "2417760",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aa4ea177669023f1a48b50a1c1c9f8cf944be1dbcc1bdca16b1b20df4d8526e3",
+ "abstract_chars": 0,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:30:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns biliary tract disease in the elderly generally and does not indicate a diagnostic accuracy study of MRI, PET, PET-CT, or EUS for assessing resectability in pancreatic/periampullary cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 295,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The title concerns biliary tract disease in the elderly generally and does not indicate a diagnostic accuracy study of MRI, PET, PET-CT, or EUS for assessing resectability in pancreatic/periampullary cancer."
+}

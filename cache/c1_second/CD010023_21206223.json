@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010023",
+ "pmid": "21206223",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bb94759d90b2808f1d5cf3b6b1899c02fcc86328584589299fa2131c12c005ee",
+ "abstract_chars": 1291,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:43:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a consecutive-series study evaluating CT and bone scintigraphy accuracy against an adequate reference standard (concordant imaging or follow-up clinical/radiographic evidence) for suspected scaphoid fractures with negative radiographs, matching the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 588,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a consecutive-series study evaluating CT and bone scintigraphy accuracy against an adequate reference standard (concordant imaging or follow-up clinical/radiographic evidence) for suspected scaphoid fractures with negative radiographs, matching the selection criteria."
+}

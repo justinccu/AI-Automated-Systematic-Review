@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "22721899",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "986106a0b438a73cec85b22735671c10980ae799bd7835142e964b59bce43da5",
+ "abstract_chars": 1746,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-30T02:23:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cluster randomized controlled trial comparing ViCPS typhoid vaccine with a Hepatitis A vaccine control in children, meeting the criteria for RCTs comparing typhoid vaccines with an inactive agent.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 610,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This is a cluster randomized controlled trial comparing ViCPS typhoid vaccine with a Hepatitis A vaccine control in children, meeting the criteria for RCTs comparing typhoid vaccines with an inactive agent."
+}

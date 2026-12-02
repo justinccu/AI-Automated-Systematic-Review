@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010019",
+ "pmid": "29502768",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aa58ad8f06b28d4ad6968e32552b46263172a56f6cdc577b840c31d2558b5ea1",
+ "abstract_chars": 705,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:43:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of anticoagulation trends, not a randomised controlled trial comparing outpatient versus inpatient treatment of acute PE.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 366,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of anticoagulation trends, not a randomised controlled trial comparing outpatient versus inpatient treatment of acute PE."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "22098357",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a6130109384f397726ce65e71e2ba3496646c38c4353e57ec04106ebe1c7eb60",
+ "abstract_chars": 1076,
+ "latency_s": 39.99,
+ "timestamp": "2026-11-13T22:47:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serodiagnosis of rickettsioses (Rickettsia typhi and R. conorii), not rapid diagnostic tests for Salmonella Typhi or Paratyphi A in patients with suspected enteric fever, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 611,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serodiagnosis of rickettsioses (Rickettsia typhi and R. conorii), not rapid diagnostic tests for Salmonella Typhi or Paratyphi A in patients with suspected enteric fever, so it clearly does not meet the selection criteria."
+}

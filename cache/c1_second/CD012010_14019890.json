@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012010",
+ "pmid": "14019890",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "34238f85876aa1562f9d043a11938935eec306794a962bb8881948186679e683",
+ "abstract_chars": 0,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:47:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract available and the title does not rule out eligibility, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 329,
+  "completion": 34
+ },
+ "decision": "include",
+ "reason": "No abstract available and the title does not rule out eligibility, so it cannot be excluded at title/abstract screening."
+}

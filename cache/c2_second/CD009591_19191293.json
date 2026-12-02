@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "19191293",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "efa7117a380bb29a8e968cf3283e904b14ca0aaa1149d1a67b9098d77499e960",
+ "abstract_chars": 871,
+ "latency_s": 3.49,
+ "timestamp": "2026-11-30T02:40:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns fine-needle cytology of metastatic endometrioid neoplasms (cancer), not imaging modalities for non-invasive diagnosis of endometriosis, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study concerns fine-needle cytology of metastatic endometrioid neoplasms (cancer), not imaging modalities for non-invasive diagnosis of endometriosis, so it clearly does not meet the selection criteria."
+}

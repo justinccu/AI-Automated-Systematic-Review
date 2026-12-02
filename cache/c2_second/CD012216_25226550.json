@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "25226550",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "63080e888cd0c75e4e46147c98bf51f00e4fba72784ef0ffcd62b1fb6fc5d6f2",
+ "abstract_chars": 2431,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-13T23:13:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a two-patient case report of individuals with traumatic brain injury/CTE, not a prospective cohort study of people with MCI evaluating progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 963,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a two-patient case report of individuals with traumatic brain injury/CTE, not a prospective cohort study of people with MCI evaluating progression to dementia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009786",
+ "pmid": "3576712",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "770201ce0c144a2ff4d9b5618d0186d23f13f0f66546ba71020f292868a0dcf6",
+ "abstract_chars": 996,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:29:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates adjuvant melphalan chemotherapy in patients with no residual disease after surgery, not the diagnostic accuracy of laparoscopy for predicting resectability in advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 467,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates adjuvant melphalan chemotherapy in patients with no residual disease after surgery, not the diagnostic accuracy of laparoscopy for predicting resectability in advanced ovarian cancer."
+}

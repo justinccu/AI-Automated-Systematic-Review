@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "23402900",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "67e2c1a7249656658217744621f82790a5c721a60093804be90ac02feb94121c",
+ "abstract_chars": 1736,
+ "latency_s": 2.89,
+ "timestamp": "2026-11-13T22:43:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Animal study in transgenic mice, not a prospective human cohort with MCI, so it clearly fails the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 828,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "Animal study in transgenic mice, not a prospective human cohort with MCI, so it clearly fails the population criterion."
+}

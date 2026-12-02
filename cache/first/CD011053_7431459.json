@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "7431459",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "18210d1d004d66ac5f7687ba67e03d0e491580a1ce73a67c0cbbba23998e7af9",
+ "abstract_chars": 358,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:37:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on traumatic renal hemorrhage exacerbated by heparin, with no evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 303,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on traumatic renal hemorrhage exacerbated by heparin, with no evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "18362880",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e4b94d717a9437d15f195809f2084f468e72d7d15252309b50389b826efe9080",
+ "abstract_chars": 561,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:48:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient case report of a child with ADHD experiencing an adverse event (photophobia) on methylphenidate, which meets the non-randomised design and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 482,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "This is a patient case report of a child with ADHD experiencing an adverse event (photophobia) on methylphenidate, which meets the non-randomised design and population criteria."
+}

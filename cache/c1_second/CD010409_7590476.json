@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "7590476",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c65f938f1cf1623befdf2580559cd1de8695188a72e018601f76fc7b8e8fc32f",
+ "abstract_chars": 2200,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:40:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates sentinel node identification with a traceable agent (isosulfan blue) plus histological examination against complete inguinal lymphadenectomy in vulvar cancer patients, potentially providing data for two-by-two tables, so it may meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 754,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This study evaluates sentinel node identification with a traceable agent (isosulfan blue) plus histological examination against complete inguinal lymphadenectomy in vulvar cancer patients, potentially providing data for two-by-two tables, so it may meet the selection criteria."
+}

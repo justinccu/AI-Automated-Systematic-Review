@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012768",
+ "pmid": "26922570",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "77af072a1e9dcf01011cd08d92630b759876215c157cda2d6e04cd0502da9264",
+ "abstract_chars": 962,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-30T02:50:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a 19-month-old with pleural TB, not a diagnostic accuracy study of Xpert, and it reports no site-specific accuracy data against the review's reference standards.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a 19-month-old with pleural TB, not a diagnostic accuracy study of Xpert, and it reports no site-specific accuracy data against the review's reference standards."
+}

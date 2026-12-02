@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "11477965",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "858426bb2b966d33747400036b3cbf2eb9c18172f6e41817697084727a797d1f",
+ "abstract_chars": 1496,
+ "latency_s": 2.17,
+ "timestamp": "2026-11-13T22:44:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a vaccine efficacy trial, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 722,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a vaccine efficacy trial, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever, so it clearly does not meet the review's selection criteria."
+}

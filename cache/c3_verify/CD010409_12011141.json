@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "12011141",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f9b9bfa232a3f4076541a5e3ae7a44049d8ace3a342a186d6cebd942e8e8b29b",
+ "abstract_chars": 0,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-13T22:57:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns lymph node staging in resectable non-small-cell lung cancer, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 390,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record concerns lymph node staging in resectable non-small-cell lung cancer, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

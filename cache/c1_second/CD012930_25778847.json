@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012930",
+ "pmid": "25778847",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7fa037ea82dbe8a46f48f9eac1733a335c33a5a3427413254291876ec99ce8d4",
+ "abstract_chars": 0,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:50:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record concerns aclidinium bromide plus formoterol (a once-daily LAMA/LABA combination) for COPD, and the title/abstract provide insufficient information to determine whether it is an RCT versus placebo of adequate duration, so it cannot be clearly excluded.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 335,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The record concerns aclidinium bromide plus formoterol (a once-daily LAMA/LABA combination) for COPD, and the title/abstract provide insufficient information to determine whether it is an RCT versus placebo of adequate duration, so it cannot be clearly excluded."
+}

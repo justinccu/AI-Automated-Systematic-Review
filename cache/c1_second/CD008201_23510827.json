@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008201",
+ "pmid": "23510827",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3948b7e87ce3a35c203ebb9a93ea54c603ce4bd1df4e35093fe3c3f4f6640244",
+ "abstract_chars": 2770,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:39:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review/commentary on diuretic overuse in the elderly, not an RCT of a system-wide intervention to increase thromboprophylaxis or reduce VTE in hospitalized patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 874,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review/commentary on diuretic overuse in the elderly, not an RCT of a system-wide intervention to increase thromboprophylaxis or reduce VTE in hospitalized patients."
+}

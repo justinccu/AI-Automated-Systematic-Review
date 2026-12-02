@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "1299252",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be3cf68667d84d544c84e47568036fb004a611c905dbc5fbcefbef20b592b8ad",
+ "abstract_chars": 1213,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:31:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates heat-treated resin composite inlays rather than comparing cavity liners under direct Class I/II resin-based composite restorations, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 501,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates heat-treated resin composite inlays rather than comparing cavity liners under direct Class I/II resin-based composite restorations, so it does not meet the intervention criterion."
+}

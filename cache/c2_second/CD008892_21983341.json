@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "21983341",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6a3962b15663043b724212aac82cb1fa648af08bb7425891c2637831a80fc800",
+ "abstract_chars": 1667,
+ "latency_s": 1.95,
+ "timestamp": "2026-11-13T22:45:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic science study of E. coli peptide binding protein structure and function, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever in symptomatic patients from endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a basic science study of E. coli peptide binding protein structure and function, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever in symptomatic patients from endemic areas."
+}

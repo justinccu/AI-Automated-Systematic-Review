@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010753",
+ "pmid": "11465523",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1688dd4911d597d7587a3a91ab61699024b91ce4472761c83aaf87a12ec3c2a8",
+ "abstract_chars": 2231,
+ "latency_s": 3.79,
+ "timestamp": "2026-11-30T02:51:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blind, placebo-controlled trial of the antidepressant doxepin as monotherapy in adults with a primary diagnosis of insomnia (DSM-IV primary insomnia), directly matching the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 805,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blind, placebo-controlled trial of the antidepressant doxepin as monotherapy in adults with a primary diagnosis of insomnia (DSM-IV primary insomnia), directly matching the selection criteria."
+}

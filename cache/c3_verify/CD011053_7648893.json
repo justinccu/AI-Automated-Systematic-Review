@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "7648893",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4af7021fa82a9f21133e6c99123c20d5d496772ee404cfed3553f6ac4d58be45",
+ "abstract_chars": 546,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T23:03:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of three postpartum patients with ovarian vein thrombophlebitis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with reference-standard confirmation.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of three postpartum patients with ovarian vein thrombophlebitis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with reference-standard confirmation."
+}

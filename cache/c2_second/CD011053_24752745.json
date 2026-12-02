@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "24752745",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12d1e3e6486e27211190c41bbaa5faf3395f0b031108ab2f0de601dcc7a90cdc",
+ "abstract_chars": 1188,
+ "latency_s": 42.86,
+ "timestamp": "2026-11-13T23:00:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on the preventative treatment of adverse obstetric outcomes with low molecular weight heparin, not on the diagnostic accuracy of imaging tests for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 548,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on the preventative treatment of adverse obstetric outcomes with low molecular weight heparin, not on the diagnostic accuracy of imaging tests for pulmonary embolism in pregnancy."
+}

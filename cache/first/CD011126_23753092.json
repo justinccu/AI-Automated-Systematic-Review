@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "23753092",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "06dbdf2eb77ffa5befb11922ada7934fe3211610e07fc8c279f77f93fe50d376",
+ "abstract_chars": 346,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:37:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on acute ovarian torsion and hypothyroidism, not a diagnostic accuracy study of 2D/3D saline infusion sonography in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on acute ovarian torsion and hypothyroidism, not a diagnostic accuracy study of 2D/3D saline infusion sonography in women with AUB or subfertility."
+}

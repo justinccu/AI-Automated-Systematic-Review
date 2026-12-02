@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012551",
+ "pmid": "15879822",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9b212222a573f74d6605bd14287bfc9f08199d612730249009cf290607b4e27a",
+ "abstract_chars": 1452,
+ "latency_s": 2.31,
+ "timestamp": "2026-11-30T02:50:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, placebo-controlled, double-blind trial of a non-pharmacological intervention (pelvic electromagnetic therapy) in men with CP/CPPS (NIH category III prostatitis), meeting the review's inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 520,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This is a randomized, placebo-controlled, double-blind trial of a non-pharmacological intervention (pelvic electromagnetic therapy) in men with CP/CPPS (NIH category III prostatitis), meeting the review's inclusion criteria."
+}

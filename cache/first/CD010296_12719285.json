@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010296",
+ "pmid": "12719285",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a557760a7b5d303bcf8aea46ce7fe8bfdb7d8b26665a6331528323c5c198f8c5",
+ "abstract_chars": 1489,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:36:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study of sirolimus for graft vascular disease, not a diagnostic accuracy study of ultrasound for endoleak detection after EVAR.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 649,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study of sirolimus for graft vascular disease, not a diagnostic accuracy study of ultrasound for endoleak detection after EVAR."
+}

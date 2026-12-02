@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012164",
+ "pmid": "12618690",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "59a35502f990c2ca10718e8dcb67666a08cc76b3df430cc1751e11827ad054c7",
+ "abstract_chars": 2929,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-30T02:35:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record describes a study of SEPS (with a prospectively randomized subset) for advanced chronic venous insufficiency including C6 ulcers, and the title/abstract do not clearly establish that it fails the RCT criterion, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 835,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The record describes a study of SEPS (with a prospectively randomized subset) for advanced chronic venous insufficiency including C6 ulcers, and the title/abstract do not clearly establish that it fails the RCT criterion, so it cannot be ruled out at title/abstract screening."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "16324436",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d8315d04cc3448da80bc354703824d119d90e066f5dfc8d6d6ad10dcf7cce19d",
+ "abstract_chars": 872,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-30T02:34:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a critical survey/commentary of the MTA trial design and outcomes, not a non-randomised study reporting adverse events of methylphenidate, so it does not meet the required study design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 545,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a critical survey/commentary of the MTA trial design and outcomes, not a non-randomised study reporting adverse events of methylphenidate, so it does not meet the required study design criteria."
+}

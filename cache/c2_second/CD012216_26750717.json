@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26750717",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "87538d431884e00ac09c05ad348ab17ee0fb4c5da427b6bcfee579cf5e4ea315",
+ "abstract_chars": 2106,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T23:14:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the psychological safety and tolerability of disclosing amyloid PET results in healthy older adults, not the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 773,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the psychological safety and tolerability of disclosing amyloid PET results in healthy older adults, not the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia."
+}

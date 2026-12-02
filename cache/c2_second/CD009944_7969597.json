@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009944",
+ "pmid": "7969597",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "67689409dc80e46de6a0026a595237ca5dd0043cce7a6b7022e881240bb58e23",
+ "abstract_chars": 0,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-30T02:44:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns malignant esophagus tumors, not primary gastric carcinoma, so it does not meet the target condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 345,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The record concerns malignant esophagus tumors, not primary gastric carcinoma, so it does not meet the target condition criterion."
+}

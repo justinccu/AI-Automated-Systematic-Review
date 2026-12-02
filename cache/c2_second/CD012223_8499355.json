@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012223",
+ "pmid": "8499355",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bc6a01e6b0f5e97f31f6564e83a64c54f0f55efd50bed4ef93c3eaa207b32089",
+ "abstract_chars": 1665,
+ "latency_s": 4.3,
+ "timestamp": "2026-11-30T03:04:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns corticosteroid regimens after photorefractive keratectomy for myopia, not cyclodestructive procedures or any treatment for refractory glaucoma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study concerns corticosteroid regimens after photorefractive keratectomy for myopia, not cyclodestructive procedures or any treatment for refractory glaucoma."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "23545164",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ca98cdc6f113904e185fef781572aa4991cf60d8b969f99c588214866ffa0ab9",
+ "abstract_chars": 1868,
+ "latency_s": 43.08,
+ "timestamp": "2026-11-13T23:03:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness decision model comparing endometrial biopsy and transvaginal ultrasound for endometrial cancer screening prior to morcellation, not a diagnostic accuracy study evaluating 2D SIS and/or 3D SIS against hysteroscopy for focal intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1014,
+  "completion": 79
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness decision model comparing endometrial biopsy and transvaginal ultrasound for endometrial cancer screening prior to morcellation, not a diagnostic accuracy study evaluating 2D SIS and/or 3D SIS against hysteroscopy for focal intracavitary lesions."
+}

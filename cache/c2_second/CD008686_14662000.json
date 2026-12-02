@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008686",
+ "pmid": "14662000",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4719520d619eef799aaedf94bd46f1a1d25760e8d78fa1825ee71ed8af1027be",
+ "abstract_chars": 1104,
+ "latency_s": 3.0,
+ "timestamp": "2026-11-30T02:32:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates bisphosphonate therapy for bone metastases rather than assessing the diagnostic accuracy of red flags (history/physical examination) against imaging for detecting spinal malignancy in low-back pain patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 467,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates bisphosphonate therapy for bone metastases rather than assessing the diagnostic accuracy of red flags (history/physical examination) against imaging for detecting spinal malignancy in low-back pain patients."
+}

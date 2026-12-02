@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "25714302",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f3ec08725c97f63b496dd9e382caaa5bb8f3a7f194ff1bcc51e6ff9a9a4453a9",
+ "abstract_chars": 1990,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-13T22:41:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates pelvic MRI for indeterminate gynecologic masses, not 2D or 3D saline infusion sonography, and does not meet the index test or reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 951,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates pelvic MRI for indeterminate gynecologic masses, not 2D or 3D saline infusion sonography, and does not meet the index test or reference standard criteria."
+}

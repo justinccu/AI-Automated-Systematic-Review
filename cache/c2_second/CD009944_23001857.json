@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009944",
+ "pmid": "23001857",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "05d07fea3340146da77bdd2c1da804e3af5efb0bf87a77d8fa6719817b39c958",
+ "abstract_chars": 1237,
+ "latency_s": 4.3,
+ "timestamp": "2026-11-30T02:44:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on gastric polyps (benign/premalignant lesions) rather than the diagnostic accuracy of EUS for T and N staging of primary gastric carcinoma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on gastric polyps (benign/premalignant lesions) rather than the diagnostic accuracy of EUS for T and N staging of primary gastric carcinoma."
+}

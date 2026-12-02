@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "10772578",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9daf9b242c4768b343dec4e30318b7fbb54dc167950b9ae07f7b635f47da8846",
+ "abstract_chars": 1246,
+ "latency_s": 3.56,
+ "timestamp": "2026-11-13T22:44:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a diagnostic test (IgM ELISA) for S. paratyphi A in patients with fever and compares results against blood culture (hemoculture), meeting the review's inclusion criteria for diagnostic accuracy studies of enteric fever tests.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The study evaluates a diagnostic test (IgM ELISA) for S. paratyphi A in patients with fever and compares results against blood culture (hemoculture), meeting the review's inclusion criteria for diagnostic accuracy studies of enteric fever tests."
+}

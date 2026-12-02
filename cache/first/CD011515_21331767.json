@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011515",
+ "pmid": "21331767",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1519880278c06896d99daadb2de9d0bb26a89a9a70d6db6b5c34dd4e83afb636",
+ "abstract_chars": 1697,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:30:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates chemosensitivity testing in unresectable pancreatic cancer patients, not the diagnostic accuracy of imaging modalities for assessing resectability in patients with potentially resectable disease on CT.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 708,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates chemosensitivity testing in unresectable pancreatic cancer patients, not the diagnostic accuracy of imaging modalities for assessing resectability in patients with potentially resectable disease on CT."
+}

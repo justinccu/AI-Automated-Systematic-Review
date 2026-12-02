@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD012216",
+ "pmid": "26643548",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1b2a6ef81bf2756508258559c1277fdfb48710973d3b676ac9671083bc6a0581",
+ "abstract_chars": 1829,
+ "latency_s": 4.35,
+ "timestamp": "2026-11-30T01:55:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a cross-sectional analysis of the association between florbetapir PET amyloid burden and gait speed, not a longitudinal evaluation of the test's accuracy for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 759,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study is a cross-sectional analysis of the association between florbetapir PET amyloid burden and gait speed, not a longitudinal evaluation of the test's accuracy for predicting progression from MCI to dementia."
+}

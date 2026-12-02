@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008018",
+ "pmid": "21537042",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "726dd441ca8ba0077eddf44e39c077fc2e2c3cd01271193e4c94072fe0af6a92",
+ "abstract_chars": 1979,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:38:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective randomized controlled trial examining the effect of a GnRH analogue (goserelin) on chemotherapy-induced ovarian failure in premenopausal women, meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 709,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This is a prospective randomized controlled trial examining the effect of a GnRH analogue (goserelin) on chemotherapy-induced ovarian failure in premenopausal women, meeting the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010019",
+ "pmid": "27565284",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "167d17499c67c35338ca75eb4d5a39ef509d35357476fa3c5cebfc0995e739ae",
+ "abstract_chars": 1740,
+ "latency_s": 3.1,
+ "timestamp": "2026-11-30T02:45:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines anticoagulant choice for atrial fibrillation, not outpatient versus inpatient treatment of acute pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study examines anticoagulant choice for atrial fibrillation, not outpatient versus inpatient treatment of acute pulmonary embolism."
+}

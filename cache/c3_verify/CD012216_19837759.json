@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "19837759",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b1e68054ee6d43fdfd066cdad3ff6bbf82f895af47152769dd795fc5d03be116",
+ "abstract_chars": 1665,
+ "latency_s": 15.09,
+ "timestamp": "2026-11-13T21:55:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is preclinical (in vitro, animal, and postmortem tissue) and does not involve a prospectively defined MCI cohort with follow-up for progression to dementia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 887,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study is preclinical (in vitro, animal, and postmortem tissue) and does not involve a prospectively defined MCI cohort with follow-up for progression to dementia, so it clearly fails the selection criteria."
+}

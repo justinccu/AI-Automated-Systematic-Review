@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012165",
+ "pmid": "18089598",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bdba99071db2cd2260488691b6779a2b45e96a5e0d8bc69a0f8c4d5bfb7d8663",
+ "abstract_chars": 1404,
+ "latency_s": 5.71,
+ "timestamp": "2026-11-30T02:58:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares endometrial biomarker expression between endometriosis patients and healthy controls without using surgical diagnosis as the reference standard in a population of women suspected of endometriosis, so it is a case-control pathophysiology study rather than a diagnostic accuracy study meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 642,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The study compares endometrial biomarker expression between endometriosis patients and healthy controls without using surgical diagnosis as the reference standard in a population of women suspected of endometriosis, so it is a case-control pathophysiology study rather than a diagnostic accuracy study meeting the selection criteria."
+}

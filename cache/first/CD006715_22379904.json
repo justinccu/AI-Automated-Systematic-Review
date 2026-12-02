@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006715",
+ "pmid": "22379904",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2f3a4aa8f41785accd03606c53f57cc25d61cda09871e8886e784c31ef560877",
+ "abstract_chars": 987,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:24:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not a randomized controlled trial comparing epidural analgesia to another postoperative pain modality in cardiac surgery patients; it compares epidural anesthesia with pulmonary atrium-femoral bypass for intestinal perfusion outcomes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 441,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is not a randomized controlled trial comparing epidural analgesia to another postoperative pain modality in cardiac surgery patients; it compares epidural anesthesia with pulmonary atrium-femoral bypass for intestinal perfusion outcomes."
+}

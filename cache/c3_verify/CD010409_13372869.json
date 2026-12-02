@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "13372869",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9784e942eb539fa96c5a8299be9c2e642bbb6a91ec7536d205abce69328aadc3",
+ "abstract_chars": 0,
+ "latency_s": 2.21,
+ "timestamp": "2026-11-13T22:57:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns factitial proctitis and lymphatic destruction, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 390,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record concerns factitial proctitis and lymphatic destruction, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer, so it clearly fails the selection criteria."
+}

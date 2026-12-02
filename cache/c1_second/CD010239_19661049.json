@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010239",
+ "pmid": "19661049",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f61487eba4574b72e1d57ed912c673e540652de4c888c4b9b14c70fb7efa19ab",
+ "abstract_chars": 1658,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:44:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised trial in preterm infants resuscitated at birth with 30% versus 90% oxygen titrated to target saturations, matching the lower (<0.4) versus higher (\u22650.4) FiO2 comparison.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 709,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This is a randomised trial in preterm infants resuscitated at birth with 30% versus 90% oxygen titrated to target saturations, matching the lower (<0.4) versus higher (\u22650.4) FiO2 comparison."
+}

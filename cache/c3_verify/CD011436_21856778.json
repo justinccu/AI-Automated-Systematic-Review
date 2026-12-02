@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011436",
+ "pmid": "21856778",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9e6abd150d14ebd8bde309ad4b38e85add2b9666c6c433c374cc23f49a8e91d3",
+ "abstract_chars": 2095,
+ "latency_s": 3.49,
+ "timestamp": "2026-11-30T03:10:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The selection criteria require trials evaluating the effect of ultrasound guidance itself, but this RCT compares an ultrasound-guided block against local anaesthetic infiltration, so ultrasound guidance is not the intervention under comparison.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 860,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The selection criteria require trials evaluating the effect of ultrasound guidance itself, but this RCT compares an ultrasound-guided block against local anaesthetic infiltration, so ultrasound guidance is not the intervention under comparison."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "9589534",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8e231672c028a387cb33c0673b1fe0acff66e416178d08484e15af03eb929c9e",
+ "abstract_chars": 2242,
+ "latency_s": 10.15,
+ "timestamp": "2026-11-13T23:07:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates surgeon opinions on management of cervical spine injuries rather than the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 718,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates surgeon opinions on management of cervical spine injuries rather than the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric trauma patients."
+}

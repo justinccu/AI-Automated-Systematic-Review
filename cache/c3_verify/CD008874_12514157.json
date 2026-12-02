@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "12514157",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fcd21a2ae01a097fd0f2a11c3b10a2ab92a801f8dff2dcb40c2b2cbeaa82e754",
+ "abstract_chars": 1658,
+ "latency_s": 3.7,
+ "timestamp": "2026-11-30T03:09:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of patients with pharyngo-laryngeal disease undergoing laryngeal microsurgery, which violates the selection criterion requiring participants to be adults without obvious airway abnormalities.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 852,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of patients with pharyngo-laryngeal disease undergoing laryngeal microsurgery, which violates the selection criterion requiring participants to be adults without obvious airway abnormalities."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "26259579",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee9057985f44f23e7e9c64ce2fc8eba9d284301d6420b4a5bd6a4b6f0d69a5c9",
+ "abstract_chars": 1796,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:38:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an autoradiography study of myocardial AL/ATTR amyloid deposits, not a diagnostic test accuracy study of 18F-florbetapir PET for progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 826,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is an autoradiography study of myocardial AL/ATTR amyloid deposits, not a diagnostic test accuracy study of 18F-florbetapir PET for progression from MCI to dementia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009044",
+ "pmid": "24863681",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "348b40afd5c95f8fd975db450683f45f8448dc35b35360e2eae40b553cc4396f",
+ "abstract_chars": 1665,
+ "latency_s": 3.28,
+ "timestamp": "2026-11-30T02:37:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This meta-analysis examines imitation abilities in ASD rather than reporting diagnostic test accuracy for any of the six specified diagnostic tools.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 904,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This meta-analysis examines imitation abilities in ASD rather than reporting diagnostic test accuracy for any of the six specified diagnostic tools."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008782",
+ "pmid": "15823670",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "971e7cd8c6d5177ae1c9b6cf384e566548f259a7215b85d7676234b0819db78e",
+ "abstract_chars": 1201,
+ "latency_s": 1.57,
+ "timestamp": "2026-11-30T02:26:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The abstract discusses CSF A\u00df biomarkers in MCI patients for detecting incipient AD, which plausibly meets the review's criteria for prospective cohorts with MCI and CSF A\u00df data, and the title/abstract do not provide enough detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 564,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The abstract discusses CSF A\u00df biomarkers in MCI patients for detecting incipient AD, which plausibly meets the review's criteria for prospective cohorts with MCI and CSF A\u00df data, and the title/abstract do not provide enough detail to rule it out."
+}

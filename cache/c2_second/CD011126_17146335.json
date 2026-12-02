@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "17146335",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bf295db1d9b36c8e1a056c7a06fcba6c4487f763ff8480a6ddc039cba5f7a2be",
+ "abstract_chars": 543,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T23:00:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record focuses on endometriosis and adnexal masses rather than intracavitary lesions, and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 700,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This record focuses on endometriosis and adnexal masses rather than intracavitary lesions, and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy."
+}

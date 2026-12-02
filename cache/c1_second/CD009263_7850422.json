@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009263",
+ "pmid": "7850422",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d5ac7db0de4fed1e90e4cc18c3df86c9f09f83b69fe2136b27e124958febdc3a",
+ "abstract_chars": 970,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:41:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This PET study of sound movement in human auditory cortex does not involve children with neuroblastoma nor evaluate 123I-MIBG or 18F-FDG-PET for neuroblastoma diagnosis, clearly failing the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 731,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This PET study of sound movement in human auditory cortex does not involve children with neuroblastoma nor evaluate 123I-MIBG or 18F-FDG-PET for neuroblastoma diagnosis, clearly failing the selection criteria."
+}

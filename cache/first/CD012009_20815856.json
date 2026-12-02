@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "20815856",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "21c9d119a9932012385ba758098935b33c77301ed0100fe7fd2e0ae68ee74b36",
+ "abstract_chars": 1879,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:38:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain fluid amylase as a predictor of clinically relevant pancreatic fistula after pancreatic resection, which could plausibly meet the review's diagnostic accuracy criteria, and the abstract does not clearly rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 695,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain fluid amylase as a predictor of clinically relevant pancreatic fistula after pancreatic resection, which could plausibly meet the review's diagnostic accuracy criteria, and the abstract does not clearly rule it out."
+}

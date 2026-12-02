@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "17157599",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bfc03408a7d90640dd3646939aee92d2d1c416ae66d811a19b8690f6032646d3",
+ "abstract_chars": 1160,
+ "latency_s": 0.79,
+ "timestamp": "2026-11-30T02:24:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective case series, not a randomized controlled trial, and it reports only six-month results, failing both the RCT design and the at-least-one-year follow-up selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 775,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective case series, not a randomized controlled trial, and it reports only six-month results, failing both the RCT design and the at-least-one-year follow-up selection criteria."
+}

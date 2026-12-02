@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011768",
+ "pmid": "24650219",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "83c52c121ed832a04fb49402347e733d1423a095470fe302e005acd0725ff8e2",
+ "abstract_chars": 2062,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:33:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates a maternal micronutrient supplement intervention starting preconception, not an educational intervention for improving complementary feeding practices, so it clearly does not meet the review's intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 714,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates a maternal micronutrient supplement intervention starting preconception, not an educational intervention for improving complementary feeding practices, so it clearly does not meet the review's intervention criteria."
+}

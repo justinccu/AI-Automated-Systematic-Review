@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "16010158",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6c55fff18ef6cf30eb2fe69b73f2b1c992be2a780ecf2b91e26d290bf6d9c8ab",
+ "abstract_chars": 1359,
+ "latency_s": 6.38,
+ "timestamp": "2026-11-13T23:12:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates an assay for HIV-1 infection diagnosis, not molecular assays for bacterial or fungal sepsis in neonates, so it clearly fails the review's target condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates an assay for HIV-1 infection diagnosis, not molecular assays for bacterial or fungal sepsis in neonates, so it clearly fails the review's target condition criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "8624593",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f2e2bb49ccfab8319fd447b113d8d8d24eb54093680bed7aba32576003ad91e6",
+ "abstract_chars": 962,
+ "latency_s": 46.06,
+ "timestamp": "2026-11-13T23:01:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on intrauterine transfusion in fetuses with erythroblastosis, not on imaging for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 523,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on intrauterine transfusion in fetuses with erythroblastosis, not on imaging for pulmonary embolism in pregnancy."
+}

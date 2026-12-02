@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010239",
+ "pmid": "8117122",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e35e385f129a4a3851ce7bf8e9c11016eacbb634cffaa0768769db2b46d4cbae",
+ "abstract_chars": 1580,
+ "latency_s": 3.21,
+ "timestamp": "2026-11-30T02:47:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates surfactant treatment effects on respiratory compliance rather than comparing lower versus higher initial oxygen concentrations during resuscitation of preterm infants at birth.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates surfactant treatment effects on respiratory compliance rather than comparing lower versus higher initial oxygen concentrations during resuscitation of preterm infants at birth."
+}

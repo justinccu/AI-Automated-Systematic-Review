@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011548",
+ "pmid": "9734183",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b3e55f3a726fac7f41839139ba18114c7755ae2ce7816a2e659972fdfd1f2e1b",
+ "abstract_chars": 826,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:31:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns fetal cholelithiasis (gallbladder stones in fetuses), not diagnosis of common bile duct stones in people suspected of having CBD stones, and it does not report test accuracy data for ultrasound or liver function tests against the required reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 527,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study concerns fetal cholelithiasis (gallbladder stones in fetuses), not diagnosis of common bile duct stones in people suspected of having CBD stones, and it does not report test accuracy data for ultrasound or liver function tests against the required reference standard."
+}

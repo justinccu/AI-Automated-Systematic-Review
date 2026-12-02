@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011686",
+ "pmid": "12053848",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68f91be68fd1713c017ad891fd004fbe43ee3900de896f37d10ee6c49f9134cb",
+ "abstract_chars": 1187,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-13T22:38:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a radiograph-based cervical spine clearance protocol, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and does not specify a pediatric population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 462,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a radiograph-based cervical spine clearance protocol, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and does not specify a pediatric population."
+}

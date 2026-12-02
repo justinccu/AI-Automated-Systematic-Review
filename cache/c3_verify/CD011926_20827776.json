@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20827776",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ed1f3d6883501feb12fe55c54b3a5d6b2959e74e73b0c61572dcd5733d5726b9",
+ "abstract_chars": 1185,
+ "latency_s": 3.66,
+ "timestamp": "2026-11-13T23:13:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates diagnostic tests for measles infection rather than molecular assays for suspected bacterial/fungal sepsis in neonates, so it clearly fails the participants/condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 619,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates diagnostic tests for measles infection rather than molecular assays for suspected bacterial/fungal sepsis in neonates, so it clearly fails the participants/condition criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "25375784",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5bc217b7f53b82953029bdaaf96d4badc7f556e4af860378de3ee3746f9d7369",
+ "abstract_chars": 1594,
+ "latency_s": 47.49,
+ "timestamp": "2026-11-13T22:48:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports sensitivity and specificity of typhoid IgM and IgG rapid tests against blood culture (Grade 2 reference standard) in febrile patients in an endemic area, plausibly meeting the criteria for RDT diagnostic accuracy studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 816,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The study reports sensitivity and specificity of typhoid IgM and IgG rapid tests against blood culture (Grade 2 reference standard) in febrile patients in an endemic area, plausibly meeting the criteria for RDT diagnostic accuracy studies."
+}

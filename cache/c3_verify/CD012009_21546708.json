@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "21546708",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9e3fc2bdc611f749013f79e0805f971fe12811e5f36da34e19bdbb73cade298b",
+ "abstract_chars": 1607,
+ "latency_s": 2.6,
+ "timestamp": "2026-11-13T23:16:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a recurrent pancreatic pseudocyst treated with cystogastrostomy, not a diagnostic accuracy study of amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 696,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a recurrent pancreatic pseudocyst treated with cystogastrostomy, not a diagnostic accuracy study of amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

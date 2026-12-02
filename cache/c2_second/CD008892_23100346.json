@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "23100346",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "da3e07a9b7d870a9a471baacf4cec6229c9b13811f926cec331fac6298a9f4cd",
+ "abstract_chars": 1530,
+ "latency_s": 3.01,
+ "timestamp": "2026-11-13T22:46:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates a rapid diagnostic test for S. Typhi detection in patients with suspected typhoid fever in an endemic area (Laos), reporting diagnostic accuracy measures against blood culture reference standards, which meets the inclusion criteria for RDT accuracy studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 698,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This study evaluates a rapid diagnostic test for S. Typhi detection in patients with suspected typhoid fever in an endemic area (Laos), reporting diagnostic accuracy measures against blood culture reference standards, which meets the inclusion criteria for RDT accuracy studies."
+}

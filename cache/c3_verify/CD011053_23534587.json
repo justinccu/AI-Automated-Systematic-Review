@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "23534587",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7c9b1671fca01f8124aee37278653392f2238f67537d1b149a98be23f0183702",
+ "abstract_chars": 1735,
+ "latency_s": 26.84,
+ "timestamp": "2026-11-13T23:03:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates an MRI technique (SSFP) in pregnant patients with suspected PE, meeting the index test and population criteria, and the abstract does not provide enough information about the reference standard to rule it out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study evaluates an MRI technique (SSFP) in pregnant patients with suspected PE, meeting the index test and population criteria, and the abstract does not provide enough information about the reference standard to rule it out at title/abstract screening."
+}

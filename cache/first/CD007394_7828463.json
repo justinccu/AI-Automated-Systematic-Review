@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007394",
+ "pmid": "7828463",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a9fbff8536911f7e58c98697b3cdfa5411edaf244d284d737c00a26066e99672",
+ "abstract_chars": 1382,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-30T02:24:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of cerebral toxoplasmosis in an AIDS patient with no assessment of galactomannan detection for invasive aspergillosis, so it clearly does not meet the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of cerebral toxoplasmosis in an AIDS patient with no assessment of galactomannan detection for invasive aspergillosis, so it clearly does not meet the review's diagnostic accuracy criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009786",
+ "pmid": "19568245",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "18b218f011b00907a5dca3e6c89d17ba2fd1971bb512580fb516e5d7cb603bbf",
+ "abstract_chars": 1645,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-30T02:43:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns endometrial cancer treated with neoadjuvant chemotherapy and interval debulking, not the diagnostic accuracy of laparoscopy for predicting resectability in suspected advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 639,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study concerns endometrial cancer treated with neoadjuvant chemotherapy and interval debulking, not the diagnostic accuracy of laparoscopy for predicting resectability in suspected advanced ovarian cancer."
+}

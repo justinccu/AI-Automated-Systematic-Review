@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "17719015",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "224093bb84c2e9f439b307d450fecc37779765fcd561a8a71e2f8331df48ba48",
+ "abstract_chars": 1383,
+ "latency_s": 2.99,
+ "timestamp": "2026-11-30T02:59:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study involves methylphenidate treatment in children with ADHD using a non-randomized before-after design, and the abstract does not provide enough information to rule out assessment of adverse events.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This study involves methylphenidate treatment in children with ADHD using a non-randomized before-after design, and the abstract does not provide enough information to rule out assessment of adverse events."
+}

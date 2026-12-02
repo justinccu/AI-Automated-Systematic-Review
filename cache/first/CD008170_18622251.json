@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "18622251",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e978c20f10c9af5b4a1fb03826f2406fdf21ceba118fb6e2314b14fa147adc8b",
+ "abstract_chars": 1336,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:25:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blind, active-controlled trial comparing an ACE inhibitor (RAS inhibitor) with a calcium channel blocker in hypertensive patients over 52 weeks, and although it reports retinal microvascular rather than morbidity/mortality outcomes, the abstract does not clearly rule out blood pressure outcomes, so it cannot be confidently excluded at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 534,
+  "completion": 81
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blind, active-controlled trial comparing an ACE inhibitor (RAS inhibitor) with a calcium channel blocker in hypertensive patients over 52 weeks, and although it reports retinal microvascular rather than morbidity/mortality outcomes, the abstract does not clearly rule out blood pressure outcomes, so it cannot be confidently excluded at title/abstract stage."
+}

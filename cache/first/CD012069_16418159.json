@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "16418159",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e4d01180d20c3a5b25a0448834745942dcefbbf6f90879e2aad054d915855aa6",
+ "abstract_chars": 1755,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:34:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized trial comparing methylphenidate with atomoxetine in children with ADHD, and the review explicitly includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 780,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "This is a randomized trial comparing methylphenidate with atomoxetine in children with ADHD, and the review explicitly includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD."
+}

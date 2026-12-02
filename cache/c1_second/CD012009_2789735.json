@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "2789735",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd588ca7d8082ea605883ef99ba2570bdc363e3e5667efae1f8982d5007df601",
+ "abstract_chars": 981,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-13T22:42:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a pancreatico-colo-cutaneous fistula after hemicolectomy, not a diagnostic accuracy study of drain amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 489,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a pancreatico-colo-cutaneous fistula after hemicolectomy, not a diagnostic accuracy study of drain amylase for pancreatic leak after pancreatic resection."
+}

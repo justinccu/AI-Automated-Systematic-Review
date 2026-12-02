@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "9915529",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0991688d352fc701f1cbf6c97e9773884979ae3c6a73aea102d0fa508bca9733",
+ "abstract_chars": 1017,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:48:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of abdominal wall endometriomas diagnosed by imaging/excision, not a study of endometrial biomarkers with surgical reference standard in women suspected of pelvic endometriosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 461,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of abdominal wall endometriomas diagnosed by imaging/excision, not a study of endometrial biomarkers with surgical reference standard in women suspected of pelvic endometriosis."
+}

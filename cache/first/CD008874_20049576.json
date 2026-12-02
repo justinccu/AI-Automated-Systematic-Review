@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "20049576",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14e11f83b073ff12eea06af5e17294a4f9f342b340bd1b37a6ba2c11809e25f2",
+ "abstract_chars": 1853,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:27:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective case-review of RSI practice and complications, not a diagnostic test accuracy study evaluating airway examination tests against a difficult airway reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective case-review of RSI practice and complications, not a diagnostic test accuracy study evaluating airway examination tests against a difficult airway reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "23292622",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "48d450d91fe09be7a7968c68ed1d9d9f6bda7f8709ce98fcc60ca396d3d3a05c",
+ "abstract_chars": 2105,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-30T03:01:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This RCT comparing methylphenidate versus buspirone in children with ADHD includes a methylphenidate group with adverse event data, which meets the inclusion criterion for methylphenidate groups from RCTs assessing methylphenidate versus other interventions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 920,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "This RCT comparing methylphenidate versus buspirone in children with ADHD includes a methylphenidate group with adverse event data, which meets the inclusion criterion for methylphenidate groups from RCTs assessing methylphenidate versus other interventions."
+}

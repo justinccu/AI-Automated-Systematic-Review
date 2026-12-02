@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011515",
+ "pmid": "22241511",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e3b430fdf23989c58851d848d25d1cdc2cd74b098fbeaf699724600c9088da2e",
+ "abstract_chars": 1611,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:44:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates MR enterography for Crohn disease in children, not MRI/PET/EUS/PET-CT for assessing resectability in pancreatic or periampullary cancer, so it clearly does not meet the population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates MR enterography for Crohn disease in children, not MRI/PET/EUS/PET-CT for assessing resectability in pancreatic or periampullary cancer, so it clearly does not meet the population and intervention criteria."
+}

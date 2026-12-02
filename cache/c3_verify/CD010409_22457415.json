@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "22457415",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a5bf5d9fa3e5618872a917ea3ba729ac4abeb91802f5b7d946fe99c87427dd76",
+ "abstract_chars": 834,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-13T22:59:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns imaging of fat-containing intra-abdominal lymph nodes in chronic lymphocytic leukaemia and does not evaluate sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 585,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns imaging of fat-containing intra-abdominal lymph nodes in chronic lymphocytic leukaemia and does not evaluate sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the review's selection criteria."
+}

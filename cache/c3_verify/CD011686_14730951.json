@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "14730951",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3e44149525e22dbbc7d42d6c592f9cab68d17ac58e3807935eb542a5afe917e1",
+ "abstract_chars": 1923,
+ "latency_s": 3.56,
+ "timestamp": "2026-11-13T23:08:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates MRI sequences in healthy adult volunteers for cervical spondylosis, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 866,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates MRI sequences in healthy adult volunteers for cervical spondylosis, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "1117737",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "277a35a78e416bae76258f8c36d1e8f007f66c7639624fe15153b0c2981f3f82",
+ "abstract_chars": 885,
+ "latency_s": 2.99,
+ "timestamp": "2026-11-13T23:01:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes extracorporeal membrane lung perfusion for acute respiratory failure, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an appropriate reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 531,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record describes extracorporeal membrane lung perfusion for acute respiratory failure, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an appropriate reference standard."
+}

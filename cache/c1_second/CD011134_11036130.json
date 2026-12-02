@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011134",
+ "pmid": "11036130",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9fad7b45295254c8822293efda584fb07b45c0a4992983b3d338dddc78705ce3",
+ "abstract_chars": 1076,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:46:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates FDG-PET accuracy for staging recurrent colorectal cancer, not the diagnostic accuracy of blood CEA levels for detecting recurrence, so it does not address the review's index test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates FDG-PET accuracy for staging recurrent colorectal cancer, not the diagnostic accuracy of blood CEA levels for detecting recurrence, so it does not address the review's index test."
+}

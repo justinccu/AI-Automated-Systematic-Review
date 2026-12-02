@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010632",
+ "pmid": "11255457",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "829749275af8f7c46afa4568f51ccf25f0f55ef98fcd01b941b84c9b476783a4",
+ "abstract_chars": 1265,
+ "latency_s": 3.0,
+ "timestamp": "2026-11-30T02:51:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a patient with dementia (not MCI at baseline) using 15O PET (not 18F-FDG PET), so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a patient with dementia (not MCI at baseline) using 15O PET (not 18F-FDG PET), so it clearly does not meet the selection criteria."
+}

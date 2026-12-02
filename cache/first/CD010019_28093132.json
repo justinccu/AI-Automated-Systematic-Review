@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010019",
+ "pmid": "28093132",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9e2598f209ac923cfbdcb4edea617cf53f91f02fe680c21df716bd6a763c291",
+ "abstract_chars": 1674,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:30:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT concerns pain management after uterine artery embolisation for fibroids, not outpatient versus inpatient treatment of acute pulmonary embolism in adults.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This RCT concerns pain management after uterine artery embolisation for fibroids, not outpatient versus inpatient treatment of acute pulmonary embolism in adults."
+}

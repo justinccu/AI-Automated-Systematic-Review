@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012521",
+ "pmid": "28659456",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f00e2bf89b94d8f361526ddb5386bf8bd972bbb6fa0df1d94d8ca5db4b547a76",
+ "abstract_chars": 1917,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:50:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an mHealth text-messaging HIV prevention program for sexual minority male adolescents, not an intervention using social networking sites to promote contraception in reproductive-age women, so it clearly does not meet the population or intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is an mHealth text-messaging HIV prevention program for sexual minority male adolescents, not an intervention using social networking sites to promote contraception in reproductive-age women, so it clearly does not meet the population or intervention criteria."
+}

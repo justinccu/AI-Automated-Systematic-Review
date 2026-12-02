@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "24526759",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cc4194ce4520e839b3dc91917e7f106d950efd5accf9c09b9a91206d38402bc6",
+ "abstract_chars": 805,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:42:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a fluorescent eye-scanning technique for distinguishing AD from healthy volunteers rather than assessing 18F-florbetapir PET diagnostic accuracy for progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 531,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a fluorescent eye-scanning technique for distinguishing AD from healthy volunteers rather than assessing 18F-florbetapir PET diagnostic accuracy for progression from MCI to dementia."
+}

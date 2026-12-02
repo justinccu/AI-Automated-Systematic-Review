@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009263",
+ "pmid": "19378292",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "08472e41f9be14ef629150f4985fdbcd5ed504c25fd0193a24b8d2b23e5a8ec6",
+ "abstract_chars": 1820,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:41:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (rat) study of diffusion tensor imaging in a Parkinson's disease model, not a diagnostic accuracy study of 123I-MIBG or 18F-FDG-PET in children with neuroblastoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 914,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (rat) study of diffusion tensor imaging in a Parkinson's disease model, not a diagnostic accuracy study of 123I-MIBG or 18F-FDG-PET in children with neuroblastoma."
+}

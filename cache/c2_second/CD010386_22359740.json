@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010386",
+ "pmid": "22359740",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1d4a48405201284e8fcbc3415a4ee2a181a1567f6501f9b683a79741e87bf9a9",
+ "abstract_chars": 1282,
+ "latency_s": 7.82,
+ "timestamp": "2026-11-30T02:48:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses FDG-PET rather than 11C-PIB-PET and examines patients with Richardson's syndrome, progressive supranuclear palsy, and Parkinson's disease rather than MCI cohorts assessed for conversion to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study uses FDG-PET rather than 11C-PIB-PET and examines patients with Richardson's syndrome, progressive supranuclear palsy, and Parkinson's disease rather than MCI cohorts assessed for conversion to dementia."
+}

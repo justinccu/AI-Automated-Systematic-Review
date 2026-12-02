@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "3521548",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1a4b5c58fb43b852d7db89c98902bddbb3ab3991038671a5fe4d1fd4e9178ab4",
+ "abstract_chars": 0,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:38:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns IgE and IgG antibodies to Dermatophagoides farinae (house dust mite) rather than galactomannan detection for invasive aspergillosis, so it clearly does not meet the review's intervention and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 281,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record concerns IgE and IgG antibodies to Dermatophagoides farinae (house dust mite) rather than galactomannan detection for invasive aspergillosis, so it clearly does not meet the review's intervention and target condition criteria."
+}

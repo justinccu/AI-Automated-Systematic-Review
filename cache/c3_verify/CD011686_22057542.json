@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "22057542",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ad710c9f2015fbb9f498be1dc4b2ffe4d708fcbfeb7b7f6bff3bd40cc344276c",
+ "abstract_chars": 1338,
+ "latency_s": 2.07,
+ "timestamp": "2026-11-13T23:09:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study explicitly excluded children \u226417 years and evaluated ACR Appropriateness Criteria rather than the NEXUS criteria or Canadian C-spine Rule, failing both the pediatric population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 642,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study explicitly excluded children \u226417 years and evaluated ACR Appropriateness Criteria rather than the NEXUS criteria or Canadian C-spine Rule, failing both the pediatric population and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "22002525",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "99d1d3484fd10572f11adcc77629f382ca551c853eaccef1c3c75616dcf4c796",
+ "abstract_chars": 671,
+ "latency_s": 2.17,
+ "timestamp": "2026-11-13T23:09:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report on post-traumatic scapular winging that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 496,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report on post-traumatic scapular winging that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26768154",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "42d5f05787b95b3911706a2fb652c25672cf001cc79729a33cca6690043ece87",
+ "abstract_chars": 1765,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:42:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates reference tissue normalization methods for 18F-florbetapir SUVR and correlates PET with CSF A\u03b21-42, but does not assess diagnostic test accuracy for progression from MCI to Alzheimer's dementia using a clinical reference standard (e.g., NINCDS-ADRDA or DSM-IV).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 713,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates reference tissue normalization methods for 18F-florbetapir SUVR and correlates PET with CSF A\u03b21-42, but does not assess diagnostic test accuracy for progression from MCI to Alzheimer's dementia using a clinical reference standard (e.g., NINCDS-ADRDA or DSM-IV)."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012669",
+ "pmid": "14978990",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e774ff539c6138102e29452290b611ef12d929fe25a8dc7e4ba0133f97e16657",
+ "abstract_chars": 913,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:36:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates diagnostic peritoneal lavage (DPL), not point-of-care ultrasonography, so it does not address the review's index test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates diagnostic peritoneal lavage (DPL), not point-of-care ultrasonography, so it does not address the review's index test."
+}

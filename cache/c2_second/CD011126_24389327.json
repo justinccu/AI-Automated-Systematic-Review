@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "24389327",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "526e514aebb86b6adb2bcf943d8dd35760b38d6ac0aa3a0f70213dcef4f61eae",
+ "abstract_chars": 1854,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-13T23:02:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a preclinical animal study of molecular ultrasound imaging in a murine ovarian cancer model, which does not involve human women with AUB or subfertility, nor does it evaluate 2D/3D saline infusion sonography for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 987,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This is a preclinical animal study of molecular ultrasound imaging in a murine ovarian cancer model, which does not involve human women with AUB or subfertility, nor does it evaluate 2D/3D saline infusion sonography for intracavitary lesions."
+}

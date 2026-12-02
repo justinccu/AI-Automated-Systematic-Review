@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010355",
+ "pmid": "9620517",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "60b8be645fb53821840ee4886ea39126b06a94a82a6afebd74644b1a2b6873df",
+ "abstract_chars": 1834,
+ "latency_s": 2.44,
+ "timestamp": "2026-11-30T02:48:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares two anesthetic agents (isoflurane vs sevoflurane) during intraoperative one-lung ventilation, not NIPPV in the immediate postoperative period after pulmonary resection, so it does not meet the intervention criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 736,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This study compares two anesthetic agents (isoflurane vs sevoflurane) during intraoperative one-lung ventilation, not NIPPV in the immediate postoperative period after pulmonary resection, so it does not meet the intervention criterion."
+}

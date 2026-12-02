@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008018",
+ "pmid": "9524560",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "daa81a4d7f109d001ef70280569eec9526b5b60071c4def805e1e42455cf4c2c",
+ "abstract_chars": 1305,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:25:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review article on hormonal stimulation of spermatogenesis recovery in males, not an RCT of GnRH analogues for preventing chemotherapy-induced ovarian failure in premenopausal women.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a review article on hormonal stimulation of spermatogenesis recovery in males, not an RCT of GnRH analogues for preventing chemotherapy-induced ovarian failure in premenopausal women."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first_gate0",
+ "topic": "CD008892",
+ "pmid": "8885503",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d59a4c7534b3bbc4d735b040e68e4a61701757c7c4d940bff3a295a1574f5bfc",
+ "abstract_chars": 549,
+ "latency_s": 0.76,
+ "timestamp": "2026-11-30T01:55:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of an unusual clinical presentation, not a diagnostic accuracy study evaluating RDTs against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 378,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of an unusual clinical presentation, not a diagnostic accuracy study evaluating RDTs against a reference standard."
+}

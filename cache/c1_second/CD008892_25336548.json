@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "25336548",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d6f814491fe78b52c41330da4203442bab246d2732e9d686e9e30254331e53aa",
+ "abstract_chars": 706,
+ "latency_s": 1.62,
+ "timestamp": "2026-11-13T22:39:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of an individual patient's unusual clinical presentation, not a diagnostic accuracy study assessing RDT performance against a reference standard in a series of febrile patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 416,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of an individual patient's unusual clinical presentation, not a diagnostic accuracy study assessing RDT performance against a reference standard in a series of febrile patients."
+}

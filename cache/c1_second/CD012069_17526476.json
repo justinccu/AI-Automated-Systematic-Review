@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "17526476",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7f9f9cd800431bba5b9a6f24f56e2d0394fa9c3e15f032d6d1a20cd8580a6b99",
+ "abstract_chars": 1491,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:48:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised patient series of children with ADHD receiving methylphenidate with relevant cardiac adverse-event data, plausibly meeting the non-randomised design and participant criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 737,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised patient series of children with ADHD receiving methylphenidate with relevant cardiac adverse-event data, plausibly meeting the non-randomised design and participant criteria."
+}

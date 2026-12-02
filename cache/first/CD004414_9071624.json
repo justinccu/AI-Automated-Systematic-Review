@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD004414",
+ "pmid": "9071624",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b64565b2c18891ef7807f6884f57379c092fcedc878204d22f2940e0fea29b9f",
+ "abstract_chars": 3852,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:24:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial treats onychomycosis (nail fungal infection) with antifungal therapy, not primary prevention of occupational irritant hand dermatitis in at-risk workers.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1121,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This trial treats onychomycosis (nail fungal infection) with antifungal therapy, not primary prevention of occupational irritant hand dermatitis in at-risk workers."
+}

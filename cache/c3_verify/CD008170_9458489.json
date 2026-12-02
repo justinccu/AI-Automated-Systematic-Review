@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008170",
+ "pmid": "9458489",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "25fdfe8cc51c2c6e815c966630cf6fe8cc50f7dbeb4d90463cbfda37830df3e8",
+ "abstract_chars": 1519,
+ "latency_s": 13.41,
+ "timestamp": "2026-11-30T03:09:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial enrolled patients with chronic glomerulonephritis, which constitutes secondary (renal) hypertension that the criteria explicitly exclude.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 801,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The trial enrolled patients with chronic glomerulonephritis, which constitutes secondary (renal) hypertension that the criteria explicitly exclude."
+}

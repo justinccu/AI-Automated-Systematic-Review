@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "2469729",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "89d8b8b52ebdbcb2972641ce733af5515f26dfc5c89bee75a258875e086d5d10",
+ "abstract_chars": 1413,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:15:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an immunological T cell epitope study with no evaluation of rapid diagnostic test accuracy against microscopy or PCR, so it clearly does not meet the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 563,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an immunological T cell epitope study with no evaluation of rapid diagnostic test accuracy against microscopy or PCR, so it clearly does not meet the review's diagnostic accuracy criteria."
+}

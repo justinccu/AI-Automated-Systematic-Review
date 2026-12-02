@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "24004959",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3c07b1a00dab02478a0dd39f99c69579b4b7fc19a788248a5a6d4b22bd2c6874",
+ "abstract_chars": 1672,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:46:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates head louse infestation treatment, not infantile seborrhoeic dermatitis/cradle cap in children up to 24 months, so it clearly does not meet the population/condition criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates head louse infestation treatment, not infantile seborrhoeic dermatitis/cradle cap in children up to 24 months, so it clearly does not meet the population/condition criterion."
+}

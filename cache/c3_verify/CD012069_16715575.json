@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012069",
+ "pmid": "16715575",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8bd77e48890408319344dfc6b4d9f29796a00d2f2df23a8dafb523c39793ac02",
+ "abstract_chars": 0,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-30T03:10:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a case of acute dilated cardiomyopathy with no mention of methylphenidate exposure or ADHD diagnosis, failing the criterion of methylphenidate treatment in children/adolescents with ADHD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 496,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a case of acute dilated cardiomyopathy with no mention of methylphenidate exposure or ADHD diagnosis, failing the criterion of methylphenidate treatment in children/adolescents with ADHD."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "3407014",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7f5ac441c881a94a769835343b3d3d0f6b96672a765fe9e665234a39c949fe2d",
+ "abstract_chars": 559,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:35:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate a rapid diagnostic test against a Grade 1 or Grade 2 reference standard (blood/bone marrow culture or PCR), using instead extensive serology and clinical response, so it clearly does not meet the diagnostic accuracy selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 388,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate a rapid diagnostic test against a Grade 1 or Grade 2 reference standard (blood/bone marrow culture or PCR), using instead extensive serology and clinical response, so it clearly does not meet the diagnostic accuracy selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009925",
+ "pmid": "1528010",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "135ed34264ec53625e15c578cd8505b3d73807e8549c9ad8cda0ef2765790905",
+ "abstract_chars": 1782,
+ "latency_s": 2.31,
+ "timestamp": "2026-11-30T02:43:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about X chromosome inactivation in development and does not evaluate second trimester maternal serum screening tests for Down's syndrome.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 599,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record is about X chromosome inactivation in development and does not evaluate second trimester maternal serum screening tests for Down's syndrome."
+}

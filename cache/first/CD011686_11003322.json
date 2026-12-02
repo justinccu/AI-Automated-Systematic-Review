@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "11003322",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3e7f574e0105cab35cf825eb95870d1091f46ae302d83a315e17fbe933ddb066",
+ "abstract_chars": 1704,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-13T22:37:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a local cervical spine clearance protocol rather than the NEXUS criteria or Canadian C-spine Rule, and it does not report diagnostic accuracy in a pediatric population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 599,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a local cervical spine clearance protocol rather than the NEXUS criteria or Canadian C-spine Rule, and it does not report diagnostic accuracy in a pediatric population."
+}

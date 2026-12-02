@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "17984819",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "83882de01ab041a1f35ba4ae98cc0279176b5cd7dc38d3ebc55b2750b9497662",
+ "abstract_chars": 431,
+ "latency_s": 17.91,
+ "timestamp": "2026-11-13T23:12:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (16S rRNA gene PCR) in neonates with suspected sepsis (born after maternal intrapartum fever) against blood culture as the reference standard, matching the review's index test, participants, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 488,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (16S rRNA gene PCR) in neonates with suspected sepsis (born after maternal intrapartum fever) against blood culture as the reference standard, matching the review's index test, participants, and reference standard criteria."
+}

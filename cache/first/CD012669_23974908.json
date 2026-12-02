@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012669",
+ "pmid": "23974908",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d8973aeb7ff94140cae22bb3730373c84e2b759bc7a699ed3ed36925b9152aa9",
+ "abstract_chars": 1746,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:36:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates cardiac ultrasound for cardiac pathology in a general emergency population, not point-of-care ultrasonography for thoracoabdominal injuries in blunt trauma patients, so it clearly does not meet the review's population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 680,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates cardiac ultrasound for cardiac pathology in a general emergency population, not point-of-care ultrasonography for thoracoabdominal injuries in blunt trauma patients, so it clearly does not meet the review's population and target condition criteria."
+}

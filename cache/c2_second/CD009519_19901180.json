@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009519",
+ "pmid": "19901180",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "539bee1f74931294a78bcb0e6ecbe21a04c14a384f6d1a012dd673251f4c3496",
+ "abstract_chars": 0,
+ "latency_s": 4.2,
+ "timestamp": "2026-11-30T02:40:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is about intramedullary spinal cord metastasis, not PET-CT diagnostic accuracy for mediastinal lymph node staging in suspected resectable NSCLC.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 285,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record is about intramedullary spinal cord metastasis, not PET-CT diagnostic accuracy for mediastinal lymph node staging in suspected resectable NSCLC."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005139",
+ "pmid": "25745942",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f1f7aa0cbb78d5a7cf06fefd94e324ff8381333d6fb5e4b12d533f191e25ff5",
+ "abstract_chars": 1680,
+ "latency_s": 6.45,
+ "timestamp": "2026-11-30T02:25:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a preclinical/mechanistic study of tetraspanin-targeting antiangiogenic agents in animal models, not an RCT of pegaptanib, ranibizumab, or bevacizumab in patients with neovascular AMD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 892,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This is a preclinical/mechanistic study of tetraspanin-targeting antiangiogenic agents in animal models, not an RCT of pegaptanib, ranibizumab, or bevacizumab in patients with neovascular AMD."
+}

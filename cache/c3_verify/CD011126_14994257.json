@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "14994257",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "451ba0efa457166ec4ff653615137a763f480bf0b349c873664c7f8356f73636",
+ "abstract_chars": 1204,
+ "latency_s": 4.96,
+ "timestamp": "2026-11-13T23:04:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes parovarian cystadenoma imaging, not 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy reference in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 926,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record describes parovarian cystadenoma imaging, not 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy reference in women with AUB or subfertility."
+}

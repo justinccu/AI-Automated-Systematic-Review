@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "19238436",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4da8b3f35958fb58faf2e763345eb0b1bb713f6a3cae435674c59fcc5ab4cfb8",
+ "abstract_chars": 1004,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:36:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled hospitalized children with CAP defined by WHO guidelines and performed an extensive etiological workup, so it may report M. pneumoniae detection and clinical symptoms/signs, and the abstract does not provide enough detail to rule out eligibility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled hospitalized children with CAP defined by WHO guidelines and performed an extensive etiological workup, so it may report M. pneumoniae detection and clinical symptoms/signs, and the abstract does not provide enough detail to rule out eligibility."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "1137791",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e68d2ca9c12dcb86612844a6a1ec8b843c4a12b196de4c1c1b3c127d7a97804d",
+ "abstract_chars": 0,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:38:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns blunt pancreatic injury, not diagnostic accuracy of drain fluid amylase after pancreatic resection, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 281,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The record concerns blunt pancreatic injury, not diagnostic accuracy of drain fluid amylase after pancreatic resection, so it clearly does not meet the review's selection criteria."
+}

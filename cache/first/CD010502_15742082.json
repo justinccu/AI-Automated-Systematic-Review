@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010502",
+ "pmid": "15742082",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7958031100fffb246282a6aad498354c26abd5634295433f91a918852d887cd0",
+ "abstract_chars": 1480,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:31:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluated children aged 2-13 with sore throat comparing a Streptococcus rapid test against throat culture, which plausibly meets the criteria of RADT versus blood agar culture in children in ambulatory care.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 528,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study evaluated children aged 2-13 with sore throat comparing a Streptococcus rapid test against throat culture, which plausibly meets the criteria of RADT versus blood agar culture in children in ambulatory care."
+}

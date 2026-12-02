@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "23395194",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7c80924d1d3cd4707d2b25937887e1986fd814bd79148f00198df39aa0641403",
+ "abstract_chars": 1559,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:42:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional comparison of AD patients versus healthy controls examining amyloid-cognition associations, not a prospectively defined MCI cohort with follow-up to dementia as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 727,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional comparison of AD patients versus healthy controls examining amyloid-cognition associations, not a prospectively defined MCI cohort with follow-up to dementia as required by the selection criteria."
+}

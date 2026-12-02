@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010438",
+ "pmid": "5148891",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec67d0aab278a7a996ea976088c66bba5f1000d72657444699c379c12c3c6e32",
+ "abstract_chars": 0,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:44:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns thrombocyte changes under adriamycin therapy, not TEG/ROTEM diagnostic accuracy for trauma-induced coagulopathy in adult trauma patients with bleeding.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 316,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The record concerns thrombocyte changes under adriamycin therapy, not TEG/ROTEM diagnostic accuracy for trauma-induced coagulopathy in adult trauma patients with bleeding."
+}

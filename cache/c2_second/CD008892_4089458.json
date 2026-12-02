@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "4089458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bc14b133e23d6c9a50a791209167f2030937977a745fa60f284d3c738793b06b",
+ "abstract_chars": 0,
+ "latency_s": 2.26,
+ "timestamp": "2026-11-13T22:46:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns the Widal test for prolonged septicemic salmonellosis rather than a rapid diagnostic test for enteric (typhoid/paratyphoid) fever in symptomatic patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 315,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record concerns the Widal test for prolonged septicemic salmonellosis rather than a rapid diagnostic test for enteric (typhoid/paratyphoid) fever in symptomatic patients in endemic areas."
+}

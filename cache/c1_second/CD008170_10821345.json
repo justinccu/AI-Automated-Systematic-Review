@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "10821345",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6805a61ce78de092b89ed2d0719a30381251e263e47a7bc74704be8142d58452",
+ "abstract_chars": 1614,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:38:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a meta-analysis of published RCTs comparing drugs within the AIIA class, not a randomized double-blinded active-controlled trial comparing first-line RAS inhibitors with other antihypertensive classes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 637,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a meta-analysis of published RCTs comparing drugs within the AIIA class, not a randomized double-blinded active-controlled trial comparing first-line RAS inhibitors with other antihypertensive classes."
+}

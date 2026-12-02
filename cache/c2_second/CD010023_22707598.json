@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010023",
+ "pmid": "22707598",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1de1f9786cf92779dd675d9ebb563d01bc2f19ffba512b69dcc9db49bf257018",
+ "abstract_chars": 794,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-30T02:45:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of carpal contusions (not scaphoid fractures) in a diver, lacking a consecutive series of patients and not evaluating diagnostic accuracy of CT, MRI, or bone scintigraphy for suspected scaphoid fractures against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of carpal contusions (not scaphoid fractures) in a diver, lacking a consecutive series of patients and not evaluating diagnostic accuracy of CT, MRI, or bone scintigraphy for suspected scaphoid fractures against a reference standard."
+}

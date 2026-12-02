@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011134",
+ "pmid": "8532413",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9202484d4ad6aaf4c653775f41e32913fd914ae31946e5e4715131d9cef925c7",
+ "abstract_chars": 377,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-30T02:32:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a granular cell tumor, not a diagnostic accuracy study of CEA for detecting colorectal cancer recurrence.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 339,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a granular cell tumor, not a diagnostic accuracy study of CEA for detecting colorectal cancer recurrence."
+}

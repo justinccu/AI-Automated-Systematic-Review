@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "21079141",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "54c9d1e40d5e6d932c3f4c52b3a34278666604590b902cd9b68a6d545c7bca20",
+ "abstract_chars": 1762,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:25:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial in head and neck cancer patients, not a diagnostic accuracy study of HC2 HPV testing versus repeat cytology in women with ASCUS/LSIL.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 872,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial in head and neck cancer patients, not a diagnostic accuracy study of HC2 HPV testing versus repeat cytology in women with ASCUS/LSIL."
+}

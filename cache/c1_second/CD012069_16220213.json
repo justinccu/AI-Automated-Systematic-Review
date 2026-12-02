@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "16220213",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69172c1ab69566e2dfc9f99da35c0e86e480bb15d2fad22cc35871a427614f87",
+ "abstract_chars": 1331,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:48:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Open-label non-randomised study of children/adolescents with ADHD receiving methylphenidate (OROS MPH) without another ADHD drug co-intervention, matching the review's non-randomised design and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 716,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "Open-label non-randomised study of children/adolescents with ADHD receiving methylphenidate (OROS MPH) without another ADHD drug co-intervention, matching the review's non-randomised design and population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009647",
+ "pmid": "14733088",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8124e8379fa99298fe161658dcf8fc5fce933e608273ecb418785cf00b339e11",
+ "abstract_chars": 876,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:42:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on spinal anesthesia technique in a post-poliomyelitis patient, with no reference standard or index test for diagnosing water-loss dehydration in older people.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 539,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on spinal anesthesia technique in a post-poliomyelitis patient, with no reference standard or index test for diagnosing water-loss dehydration in older people."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "24045240",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fb98fd086301e79829f624cde78400b9ecff54bc8532fac9138a8e053a11462c",
+ "abstract_chars": 1132,
+ "latency_s": 22.03,
+ "timestamp": "2026-11-13T23:10:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children with Kawasaki disease/cervical lymphadenopathy rather than pediatric blunt trauma patients, and it does not evaluate the accuracy of NEXUS or the Canadian C-spine Rule for detecting cervical spine injury.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 646,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study population is children with Kawasaki disease/cervical lymphadenopathy rather than pediatric blunt trauma patients, and it does not evaluate the accuracy of NEXUS or the Canadian C-spine Rule for detecting cervical spine injury."
+}

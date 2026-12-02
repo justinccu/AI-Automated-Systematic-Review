@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD008892",
+ "pmid": "18057480",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0e81ee2fa1320cf3ed455a7eb8a8460264e4630fc290dd658550f8f9652214af",
+ "abstract_chars": 1157,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:38:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized treatment trial comparing antibiotics, not a diagnostic accuracy study of enteric fever RDTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 554,
+  "completion": 34
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized treatment trial comparing antibiotics, not a diagnostic accuracy study of enteric fever RDTs."
+}

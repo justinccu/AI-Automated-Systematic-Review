@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "2491537",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8f0140fe49e56262317498cc507d51f3170e20756239617a403c08f4f8e25a35",
+ "abstract_chars": 910,
+ "latency_s": 3.09,
+ "timestamp": "2026-11-13T22:51:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a laboratory biomarker (adenosine deaminase) for tuberculous pleurisy rather than clinical symptoms/signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly fails the index test, target condition, and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 637,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a laboratory biomarker (adenosine deaminase) for tuberculous pleurisy rather than clinical symptoms/signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly fails the index test, target condition, and population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011140",
+ "pmid": "18760765",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7178b49a7c4c41f80854766e6e8638c115ef67cfd098afc055c0b6b4266ff7eb",
+ "abstract_chars": 1778,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T01:55:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective clinical trial with fellow-eye controls comparing the IMT versus no IMT in end-stage AMD, and the title/abstract do not confirm randomization status, so it cannot be clearly ruled out as a non-randomized design.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a prospective clinical trial with fellow-eye controls comparing the IMT versus no IMT in end-stage AMD, and the title/abstract do not confirm randomization status, so it cannot be clearly ruled out as a non-randomized design."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009020",
+ "pmid": "16869012",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1e3c9b7dd656b5fb398041a3a5787c925f85a79046599421b6d0f43b5a97a9a3",
+ "abstract_chars": 640,
+ "latency_s": 7.87,
+ "timestamp": "2026-11-30T02:36:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report about teres minor denervation in suspected quadrilateral space syndrome, not a prospective diagnostic accuracy study of MRI, MRA or US for detecting rotator cuff tears against a surgical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 467,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report about teres minor denervation in suspected quadrilateral space syndrome, not a prospective diagnostic accuracy study of MRI, MRA or US for detecting rotator cuff tears against a surgical reference standard."
+}

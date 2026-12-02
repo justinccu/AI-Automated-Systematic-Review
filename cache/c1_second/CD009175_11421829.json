@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "11421829",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1ca891d840bc5557b3358031a4ab5dd49d2817bf93fa95931aeeb7af5b02de17",
+ "abstract_chars": 1552,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-13T22:39:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a study of risk factors for nosocomial intensive care infections in all ICU patients, not a study of children with community-acquired pneumonia assessing diagnostic accuracy of symptoms and signs for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 624,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a study of risk factors for nosocomial intensive care infections in all ICU patients, not a study of children with community-acquired pneumonia assessing diagnostic accuracy of symptoms and signs for M. pneumoniae."
+}

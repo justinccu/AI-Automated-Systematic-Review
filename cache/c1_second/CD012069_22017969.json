@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "22017969",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dc6cf5c8997a21499c92e8783a89503d183b547ca57997c608f41bb206593e8c",
+ "abstract_chars": 1530,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:48:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial comparing methylphenidate (OROS-MPH) with atomoxetine in children/adolescents with ADHD, and the review explicitly includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial comparing methylphenidate (OROS-MPH) with atomoxetine in children/adolescents with ADHD, and the review explicitly includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD."
+}

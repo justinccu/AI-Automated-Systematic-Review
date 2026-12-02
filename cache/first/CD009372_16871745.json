@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009372",
+ "pmid": "16871745",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "70cacb84211a5e8820e392498ba3ca58ce72afbd9381cef003d4fa9c89783109",
+ "abstract_chars": 1209,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:28:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of endoscopic diagnosis of tumor-related hemorrhage with no comparison of CTA or MRA against IADSA for detecting vascular malformations, so it cannot provide the required contingency table data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of endoscopic diagnosis of tumor-related hemorrhage with no comparison of CTA or MRA against IADSA for detecting vascular malformations, so it cannot provide the required contingency table data."
+}

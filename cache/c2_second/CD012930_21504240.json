@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012930",
+ "pmid": "21504240",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d38eab668c0789a60937ec553d353b3ab7c0cc6334b50d7fcca322bacfdcfd5",
+ "abstract_chars": 3102,
+ "latency_s": 3.58,
+ "timestamp": "2026-11-30T03:08:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is budesonide/formoterol (an ICS/LABA) added to tiotropium versus placebo added to tiotropium, not a once-daily LABA/LAMA fixed-dose combination in a single inhaler versus placebo, and the ICS is part of the randomised treatment, which the criteria exclude.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1084,
+  "completion": 85
+ },
+ "decision": "exclude",
+ "reason": "The intervention is budesonide/formoterol (an ICS/LABA) added to tiotropium versus placebo added to tiotropium, not a once-daily LABA/LAMA fixed-dose combination in a single inhaler versus placebo, and the ICS is part of the randomised treatment, which the criteria exclude."
+}

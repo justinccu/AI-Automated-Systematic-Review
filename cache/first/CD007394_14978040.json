@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007394",
+ "pmid": "14978040",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f883f8b6b25af6a4cd434dcd1cea316aa9a20a235c3bba7e524797d5a3e0bc8b",
+ "abstract_chars": 1285,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:24:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic molecular biology study of NEK2A/MAD1 in mitosis, not a diagnostic accuracy study of galactomannan detection for invasive aspergillosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 554,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a basic molecular biology study of NEK2A/MAD1 in mitosis, not a diagnostic accuracy study of galactomannan detection for invasive aspergillosis."
+}

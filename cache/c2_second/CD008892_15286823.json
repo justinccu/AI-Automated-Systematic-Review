@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "15286823",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef706ac5a552b37f9877c01ba4cad4234bda71ccd7ee75d277067d3cb1053522",
+ "abstract_chars": 728,
+ "latency_s": 2.2,
+ "timestamp": "2026-11-13T22:44:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Salmonella enterica subsp houtenae (not Typhi or Paratyphi A) and does not evaluate a rapid diagnostic test for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Salmonella enterica subsp houtenae (not Typhi or Paratyphi A) and does not evaluate a rapid diagnostic test for enteric fever."
+}

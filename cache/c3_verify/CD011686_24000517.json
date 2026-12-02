@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "24000517",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9fc11fa7222f393d77a16cd450ed8be339b4ad44a3acee2637e28d9e0d56e494",
+ "abstract_chars": 844,
+ "latency_s": 35.62,
+ "timestamp": "2026-11-13T23:10:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a spinal epidural abscess, not a study evaluating the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a spinal epidural abscess, not a study evaluating the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

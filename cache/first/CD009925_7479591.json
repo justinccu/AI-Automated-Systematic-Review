@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009925",
+ "pmid": "7479591",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e21484c8db4190d97d580c6bf830f799a08a1fb3a6632bc10f223cac03ba04b6",
+ "abstract_chars": 980,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:29:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study concerns free beta hCG as a second-trimester maternal serum marker for Down's syndrome screening, and the title/abstract do not clearly rule out evaluation against a reference standard, so it could plausibly meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 443,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study concerns free beta hCG as a second-trimester maternal serum marker for Down's syndrome screening, and the title/abstract do not clearly rule out evaluation against a reference standard, so it could plausibly meet the selection criteria."
+}

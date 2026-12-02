@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008691",
+ "pmid": "9857935",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f600e51f4cc794e346908daddf06497cdba5c119b2f755afeba7b5c530cc308d",
+ "abstract_chars": 1441,
+ "latency_s": 3.19,
+ "timestamp": "2026-11-30T02:33:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record discusses the biochemistry of troponins for diagnosing acute coronary syndromes, not the accuracy of cardiac tests compared to coronary angiography in potential kidney transplant recipients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 578,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This record discusses the biochemistry of troponins for diagnosing acute coronary syndromes, not the accuracy of cardiac tests compared to coronary angiography in potential kidney transplant recipients."
+}

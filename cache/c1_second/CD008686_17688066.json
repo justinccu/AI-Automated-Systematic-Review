@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008686",
+ "pmid": "17688066",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2a11e4fbe4854eed07a7b4207abc2062a6d115c6037d772f5768a9209cdb1664",
+ "abstract_chars": 372,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:39:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on surgical treatment of rare intramedullary cysts without evaluating red flags for spinal malignancy or comparing history/physical examination against imaging in LBP patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 315,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on surgical treatment of rare intramedullary cysts without evaluating red flags for spinal malignancy or comparing history/physical examination against imaging in LBP patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "23313830",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8de7d8d81045ed0980105705f13387463ccafa1c216ba9f2c9d543bfd8b9e4c8",
+ "abstract_chars": 1650,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:41:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about bocavirus evolution and gastroenteritis in infants, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 613,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This study is about bocavirus evolution and gastroenteritis in infants, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial cultures."
+}

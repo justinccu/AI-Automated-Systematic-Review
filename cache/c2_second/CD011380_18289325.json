@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011380",
+ "pmid": "18289325",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b1c962d4eb0dab4a27c3f3cbbb59723ccc404e526706139ce0bb0183f431bc47",
+ "abstract_chars": 1235,
+ "latency_s": 3.58,
+ "timestamp": "2026-11-30T02:54:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is about head lice (pediculosis), not infantile seborrhoeic dermatitis or cradle cap, and is a cross-sectional survey rather than an RCT of an intervention for ISD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 505,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record is about head lice (pediculosis), not infantile seborrhoeic dermatitis or cradle cap, and is a cross-sectional survey rather than an RCT of an intervention for ISD."
+}

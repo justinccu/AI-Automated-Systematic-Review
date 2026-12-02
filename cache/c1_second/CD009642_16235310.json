@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "16235310",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "637bdac5189a9c355363c8166ae083c3e03c92383037fd622e7d70cb296ce9b9",
+ "abstract_chars": 2568,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:42:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This review compares spinal anaesthesia with lidocaine versus other local anaesthetics, not continuous perioperative IV lidocaine infusion versus placebo/no treatment or TEA.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 808,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This review compares spinal anaesthesia with lidocaine versus other local anaesthetics, not continuous perioperative IV lidocaine infusion versus placebo/no treatment or TEA."
+}

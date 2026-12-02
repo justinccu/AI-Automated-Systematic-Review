@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011548",
+ "pmid": "11455494",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9ce046bddbfb9ca3612598d1a3d132bacee89883b02d4271748113753d91fc8f",
+ "abstract_chars": 1102,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:44:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of gallbladder carcinoma with biliobiliary fistula that does not evaluate the diagnostic accuracy of ultrasound, serum bilirubin, or serum alkaline phosphatase against the specified reference standard for common bile duct stones.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of gallbladder carcinoma with biliobiliary fistula that does not evaluate the diagnostic accuracy of ultrasound, serum bilirubin, or serum alkaline phosphatase against the specified reference standard for common bile duct stones."
+}

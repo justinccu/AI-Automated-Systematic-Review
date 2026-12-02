@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011515",
+ "pmid": "10883467",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "16c005d0717506c193fb8724ca641e7eadb0e490edd8b565552dfbd7552c9655",
+ "abstract_chars": 1490,
+ "latency_s": 3.5,
+ "timestamp": "2026-11-30T02:47:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of two patients with insulinomas (not pancreatic/periampullary cancer) evaluating the SACI test and intraoperative glucose monitoring (not MRI, PET, PET-CT, or EUS as add-on to CT for resectability), so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 82
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of two patients with insulinomas (not pancreatic/periampullary cancer) evaluating the SACI test and intraoperative glucose monitoring (not MRI, PET, PET-CT, or EUS as add-on to CT for resectability), so it clearly does not meet the selection criteria."
+}

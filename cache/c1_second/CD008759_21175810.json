@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "21175810",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0df85348e2b46a0b3e55d803fb945c2b6910dbb9ceafb2be81bacb8c4c020025",
+ "abstract_chars": 1755,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:40:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates spleen stiffness by transient elastography, not platelet count, spleen length, or platelet count-to-spleen length ratio, so it does not assess any of the review's index tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 759,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates spleen stiffness by transient elastography, not platelet count, spleen length, or platelet count-to-spleen length ratio, so it does not assess any of the review's index tests."
+}

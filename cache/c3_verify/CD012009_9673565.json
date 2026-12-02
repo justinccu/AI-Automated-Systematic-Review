@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "9673565",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e469bac95afaf389b114d74ad136b3ae746e17db8b19225401be973ea53c8dce",
+ "abstract_chars": 1957,
+ "latency_s": 4.22,
+ "timestamp": "2026-11-13T23:18:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates surgical management of urologic complications after pancreas transplantation, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 855,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates surgical management of urologic complications after pancreas transplantation, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

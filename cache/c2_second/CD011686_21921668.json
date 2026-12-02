@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "21921668",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f543a2ad862936a3ac4505ac9761c230cab9b4e802100768af47d474b542ad29",
+ "abstract_chars": 878,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T23:05:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical case series of pediatric craniovertebral junction abnormalities (mostly developmental) that does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule against a reference standard in blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 518,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical case series of pediatric craniovertebral junction abnormalities (mostly developmental) that does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule against a reference standard in blunt trauma patients."
+}

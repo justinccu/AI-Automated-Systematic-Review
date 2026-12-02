@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "4444310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "472d4b6cb55ad5304da72256d6b6ab5766c8c410a4231d3bc86bc98feb8bf527",
+ "abstract_chars": 0,
+ "latency_s": 18.86,
+ "timestamp": "2026-11-13T22:48:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available, the title's focus on Widal-Felix serodiagnosis of typhoid fever cannot rule out a diagnostic accuracy study of an enteric fever test in symptomatic patients, so it should proceed to full-text screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 400,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "With no abstract available, the title's focus on Widal-Felix serodiagnosis of typhoid fever cannot rule out a diagnostic accuracy study of an enteric fever test in symptomatic patients, so it should proceed to full-text screening."
+}

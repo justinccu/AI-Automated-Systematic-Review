@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005253",
+ "pmid": "20857061",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "27caf1f327d1f6c42e2ab0372257094d0cb7774bd30cef5e19f05ad2fdf5f1e6",
+ "abstract_chars": 939,
+ "latency_s": 3.33,
+ "timestamp": "2026-11-30T02:25:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a genetic screening study of PAX8 mutations in congenital hypothyroidism patients, not a randomised controlled trial of iodine supplementation in preterm infants.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 495,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a genetic screening study of PAX8 mutations in congenital hypothyroidism patients, not a randomised controlled trial of iodine supplementation in preterm infants."
+}

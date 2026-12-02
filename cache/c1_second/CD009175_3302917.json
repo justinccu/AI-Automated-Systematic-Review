@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "3302917",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9eebb1978f8f996814b6f888951593a022ba2e2deb0dcf687e929d51491c5cab",
+ "abstract_chars": 1587,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:40:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is a treatment trial in cystic fibrosis patients with Pseudomonas infections and does not address diagnosis of Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study is a treatment trial in cystic fibrosis patients with Pseudomonas infections and does not address diagnosis of Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

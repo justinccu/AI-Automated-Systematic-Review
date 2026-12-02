@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009642",
+ "pmid": "26044546",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "221b008861e472bf5714984a1d0fc4ecb3adb778f650ad487e8ced6cb095dc17",
+ "abstract_chars": 1793,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T02:29:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a meta-analysis of RCTs, not a primary randomized controlled trial, so it does not meet the criterion of including randomized controlled trials.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 636,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a meta-analysis of RCTs, not a primary randomized controlled trial, so it does not meet the criterion of including randomized controlled trials."
+}

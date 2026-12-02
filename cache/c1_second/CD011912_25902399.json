@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011912",
+ "pmid": "25902399",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ac3c4e4bc7bdc82849b73f8808d2f490aefeda8e0ff54ee59023594b8ab8060",
+ "abstract_chars": 1268,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:47:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This cohort study assesses pulse oximetry screening for CCHD in asymptomatic newborns with saturation thresholds and timing consistent with the review's criteria, and reports diagnostic accuracy outcomes against clinical diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 736,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This cohort study assesses pulse oximetry screening for CCHD in asymptomatic newborns with saturation thresholds and timing consistent with the review's criteria, and reports diagnostic accuracy outcomes against clinical diagnosis."
+}

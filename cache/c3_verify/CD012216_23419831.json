@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23419831",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dca7b1c1ba8be0774b9d3f4ae2c5b4ee0fae2c0b2f4d3f49fd5f4367e3b42bd6",
+ "abstract_chars": 1594,
+ "latency_s": 2.6,
+ "timestamp": "2026-11-13T23:18:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a genetic association (GWAS) study of amyloid burden using florbetapir PET, not a diagnostic test accuracy study evaluating 18F-florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 858,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This is a genetic association (GWAS) study of amyloid burden using florbetapir PET, not a diagnostic test accuracy study evaluating 18F-florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard."
+}

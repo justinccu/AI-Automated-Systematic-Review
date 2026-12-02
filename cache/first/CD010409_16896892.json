@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "16896892",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8c653ca48de1032146aaa63bf8ff841e17792a69d09de6809b6ec9c445f04426",
+ "abstract_chars": 1130,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:36:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about EBV infection in pediatric Hodgkin lymphoma and does not evaluate sentinel node assessment or groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 516,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study is about EBV infection in pediatric Hodgkin lymphoma and does not evaluate sentinel node assessment or groin lymph node metastasis in vulval cancer."
+}

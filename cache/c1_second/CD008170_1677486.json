@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "1677486",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "97605fc01ad17594567a49b251e80dd0be40401cb747d9ce5346b535553d5bb8",
+ "abstract_chars": 576,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:39:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review/discussion of treatment principles in elderly hypertension, not a randomized active-controlled double-blinded trial with at least six months follow-up reporting morbidity/mortality or blood pressure outcomes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 370,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review/discussion of treatment principles in elderly hypertension, not a randomized active-controlled double-blinded trial with at least six months follow-up reporting morbidity/mortality or blood pressure outcomes."
+}

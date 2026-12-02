@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "15131144",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1402367c7c1523d98fef028fe11f22fa5cdee9a5e4e59b2f6094cad7660d3670",
+ "abstract_chars": 1684,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-13T22:45:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of commercial typhoid RDTs (Multi-Test Dip-S-Ticks, TyphiDot, TUBEX) in febrile patients in an endemic area (Vietnam) with blood culture as the reference standard, meeting the review's population, index test, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 750,
+  "completion": 86
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of commercial typhoid RDTs (Multi-Test Dip-S-Ticks, TyphiDot, TUBEX) in febrile patients in an endemic area (Vietnam) with blood culture as the reference standard, meeting the review's population, index test, and reference standard criteria."
+}

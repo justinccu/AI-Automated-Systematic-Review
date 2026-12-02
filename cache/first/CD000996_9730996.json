@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD000996",
+ "pmid": "9730996",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4360b03278b9c747e031bba0d620094dff999ac72cc0487850037b0423951253",
+ "abstract_chars": 1357,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:23:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind, placebo-controlled randomized trial of inhaled fluticasone in patients with bronchiectasis, matching the RCT and ICS-vs-placebo criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "This is a double-blind, placebo-controlled randomized trial of inhaled fluticasone in patients with bronchiectasis, matching the RCT and ICS-vs-placebo criteria."
+}

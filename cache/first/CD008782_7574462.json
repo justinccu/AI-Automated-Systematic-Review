@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008782",
+ "pmid": "7574462",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b3bede9b7487263ce57a1bb2e363f2d118c2e8365f78bdbcecd6ff1977f2803",
+ "abstract_chars": 1076,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:27:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study measures CSF tau, not amyloid beta, and compares AD patients with non-AD controls rather than a prospectively defined MCI cohort, so it does not meet the review's biomarker or population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study measures CSF tau, not amyloid beta, and compares AD patients with non-AD controls rather than a prospectively defined MCI cohort, so it does not meet the review's biomarker or population criteria."
+}

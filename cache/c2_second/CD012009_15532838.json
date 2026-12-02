@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "15532838",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2c1de52dec7b61817ccbd3b5aae2b482ea54650e9ad3e110342fda159ffe9019",
+ "abstract_chars": 1759,
+ "latency_s": 2.22,
+ "timestamp": "2026-11-13T23:10:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serum amylase (not amylase in drain fluid) as a predictor of pancreatic fistula, so it does not assess the index test specified in the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serum amylase (not amylase in drain fluid) as a predictor of pancreatic fistula, so it does not assess the index test specified in the review's selection criteria."
+}

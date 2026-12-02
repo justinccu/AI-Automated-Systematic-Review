@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012768",
+ "pmid": "25361020",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ecfa3b3592f1279657e0a9f5837234b083862080c363e7d36fab49d3e74aaf96",
+ "abstract_chars": 1788,
+ "latency_s": 1.59,
+ "timestamp": "2026-11-30T02:50:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of Xpert MTB/RIF on fine needle aspirates in children with suspected mycobacterial lymphadenitis, which matches the review's inclusion of lymph node extrapulmonary TB, though the reference standard (combined cytology/culture) differs from the review's culture-based standard and should be assessed at full text.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 80
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of Xpert MTB/RIF on fine needle aspirates in children with suspected mycobacterial lymphadenitis, which matches the review's inclusion of lymph node extrapulmonary TB, though the reference standard (combined cytology/culture) differs from the review's culture-based standard and should be assessed at full text."
+}

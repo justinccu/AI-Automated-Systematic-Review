@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD012216",
+ "pmid": "24335535",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12a282348591d0b09e8353c1bbe6a595e7b6ba4f7f6abe146c16fd7aa2094a4f",
+ "abstract_chars": 1571,
+ "latency_s": 4.9,
+ "timestamp": "2026-11-30T01:55:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses postmortem neuropathological examination as the reference standard in patients already diagnosed with AD and nondemented controls, not a prospective MCI cohort with clinical progression to dementia assessed by accepted clinical criteria (e.g., NINCDS-ADRDA/DSM-IV).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 750,
+  "completion": 79
+ },
+ "decision": "exclude",
+ "reason": "This study uses postmortem neuropathological examination as the reference standard in patients already diagnosed with AD and nondemented controls, not a prospective MCI cohort with clinical progression to dementia assessed by accepted clinical criteria (e.g., NINCDS-ADRDA/DSM-IV)."
+}

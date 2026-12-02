@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010778",
+ "pmid": "25568425",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fcc3ad71a273f008cb810240995c07dea01a496110042502322fd419d8c4091d",
+ "abstract_chars": 1522,
+ "latency_s": 5.86,
+ "timestamp": "2026-11-30T02:52:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a study of MRI appearances of bone grafts for diagnostic purposes, not a comparative study or case series evaluating treatment outcomes (recurrence-free survival, function, complications) of intralesional treatment versus wide resection for central low-grade chondrosarcoma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 625,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This is a study of MRI appearances of bone grafts for diagnostic purposes, not a comparative study or case series evaluating treatment outcomes (recurrence-free survival, function, complications) of intralesional treatment versus wide resection for central low-grade chondrosarcoma."
+}

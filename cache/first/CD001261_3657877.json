@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "3657877",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d2de18b7e59761222154a6657d8c4f58e667f7fde046fb62105df3a5c64726f",
+ "abstract_chars": 1592,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:23:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial in humans comparing Vi typhoid vaccine with pneumococcus vaccine (an inactive control) in children and adults, meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 43
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial in humans comparing Vi typhoid vaccine with pneumococcus vaccine (an inactive control) in children and adults, meeting the selection criteria."
+}

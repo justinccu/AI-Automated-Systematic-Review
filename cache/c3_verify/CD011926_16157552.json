@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "16157552",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3b3f894c821f44db8bb8b1b7035fd68cb6a1a5a2ab1e8188d4aed4338e3065d7",
+ "abstract_chars": 1661,
+ "latency_s": 3.81,
+ "timestamp": "2026-11-13T23:12:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children under 3 years with respiratory tract infections, not neonates with suspected sepsis, and the target condition is viral respiratory infection rather than culture-positive bacterial or fungal sepsis, clearly failing the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study population is children under 3 years with respiratory tract infections, not neonates with suspected sepsis, and the target condition is viral respiratory infection rather than culture-positive bacterial or fungal sepsis, clearly failing the participants and target condition criteria."
+}

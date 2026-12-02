@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "19857410",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a4b66a3afa90a0b06ba61ff35270021a6da5ded8599dc3a2cba3338d26389624",
+ "abstract_chars": 0,
+ "latency_s": 4.11,
+ "timestamp": "2026-11-30T03:00:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns accidental ingestions (poisoning/toxicology) of amphetamine and methylphenidate rather than methylphenidate treatment in children/adolescents diagnosed with ADHD, so it does not meet the participant/intervention criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 425,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record concerns accidental ingestions (poisoning/toxicology) of amphetamine and methylphenidate rather than methylphenidate treatment in children/adolescents diagnosed with ADHD, so it does not meet the participant/intervention criteria."
+}

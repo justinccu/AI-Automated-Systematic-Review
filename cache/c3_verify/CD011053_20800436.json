@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "20800436",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5dfdf50bacc1a9e0b9fa71b7f74d279f9bc1c96aa2f8f33ad5de1548b8670779",
+ "abstract_chars": 2604,
+ "latency_s": 2.79,
+ "timestamp": "2026-11-13T23:02:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective incidence study of VTE in pregnancy identified from discharge codes, not a consecutive series of pregnant patients suspected of PE undergoing an index test (CTPA, lung scintigraphy, or MRA) with a reference standard for diagnostic accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1012,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective incidence study of VTE in pregnancy identified from discharge codes, not a consecutive series of pregnant patients suspected of PE undergoing an index test (CTPA, lung scintigraphy, or MRA) with a reference standard for diagnostic accuracy."
+}

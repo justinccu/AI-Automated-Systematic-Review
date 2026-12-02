@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011977",
+ "pmid": "3454916",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2f87ba75ba1454bb2528294845a550726d2754fad2b71254ee8fbde2e2ee95a3",
+ "abstract_chars": 872,
+ "latency_s": 5.26,
+ "timestamp": "2026-11-30T02:57:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves glaucoma and ocular hypertension patients undergoing psychophysical testing, not adult participants undergoing cataract extraction with blue-light filtering versus non-blue-light filtering IOLs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 440,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study involves glaucoma and ocular hypertension patients undergoing psychophysical testing, not adult participants undergoing cataract extraction with blue-light filtering versus non-blue-light filtering IOLs."
+}

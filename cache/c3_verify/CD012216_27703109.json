@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "27703109",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2de1a9b5af7cbe88d77d69b750355c6ee23e62973c62a32f102caec58e40d179",
+ "abstract_chars": 704,
+ "latency_s": 6.61,
+ "timestamp": "2026-11-13T23:20:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of florbetapir PET's clinical usefulness and appropriate use, not a primary study with a prospectively defined MCI cohort assessed for progression to dementia against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 629,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of florbetapir PET's clinical usefulness and appropriate use, not a primary study with a prospectively defined MCI cohort assessed for progression to dementia against a reference standard."
+}

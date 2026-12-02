@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008686",
+ "pmid": "14662000",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4719520d619eef799aaedf94bd46f1a1d25760e8d78fa1825ee71ed8af1027be",
+ "abstract_chars": 1104,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:39:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns bisphosphonate therapy for skeletal complications in oncology, not the diagnostic accuracy of red flags/history and physical examination for spinal malignancy in patients with low-back pain.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 424,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This record concerns bisphosphonate therapy for skeletal complications in oncology, not the diagnostic accuracy of red flags/history and physical examination for spinal malignancy in patients with low-back pain."
+}

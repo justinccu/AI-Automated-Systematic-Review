@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20038705",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3a46cfff0ed83dbe73028124c55135b508a057cc851cc8a68e5d65e64252470c",
+ "abstract_chars": 1545,
+ "latency_s": 4.05,
+ "timestamp": "2026-11-13T23:13:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates pigment gene function and environmental fitness in Cronobacter sakazakii and does not evaluate a molecular assay for diagnosing sepsis in neonates against microbial culture, so it clearly fails the index test and participant criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 691,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study investigates pigment gene function and environmental fitness in Cronobacter sakazakii and does not evaluate a molecular assay for diagnosing sepsis in neonates against microbial culture, so it clearly fails the index test and participant criteria."
+}

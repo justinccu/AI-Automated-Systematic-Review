@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "8937663",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "06b63065b8ce40e3a566953f4a5bc35ad95b205ce378a2ebe08f919f03456bc9",
+ "abstract_chars": 810,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:41:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study analyzes diving technique and water depths in children, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule for cervical spine injury.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 410,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study analyzes diving technique and water depths in children, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule for cervical spine injury."
+}

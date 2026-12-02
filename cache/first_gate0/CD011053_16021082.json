@@ -1,0 +1,24 @@
+{
+ "agent": "first_gate0",
+ "topic": "CD011053",
+ "pmid": "16021082",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6f6bb4dcb31046471f6cd7a32fa48c1fef8df59a27e589c618e610e8c024f129",
+ "abstract_chars": 1026,
+ "latency_s": 0.69,
+ "timestamp": "2026-11-30T01:55:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive registry study of deep vein thrombosis, not a diagnostic accuracy study of imaging for pulmonary embolism in pregnant patients suspected of PE.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 445,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive registry study of deep vein thrombosis, not a diagnostic accuracy study of imaging for pulmonary embolism in pregnant patients suspected of PE."
+}

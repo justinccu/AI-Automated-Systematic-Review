@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010023",
+ "pmid": "22441500",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7409793fecda871f6940e75a766059aa90dcfff8f848ffd8febdfe1e562a210b",
+ "abstract_chars": 771,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:43:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on tarsal navicular fracture dislocation, not a study of imaging accuracy for suspected scaphoid fractures, so it does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 461,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on tarsal navicular fracture dislocation, not a study of imaging accuracy for suspected scaphoid fractures, so it does not meet the selection criteria."
+}

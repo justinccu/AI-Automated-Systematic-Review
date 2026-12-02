@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "16898288",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6b9b3e9df336b1edc81da27ea45ff05b72e19afd03654e66537eab652dad3eef",
+ "abstract_chars": 881,
+ "latency_s": 2.12,
+ "timestamp": "2026-11-13T22:48:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on elderly patients rather than children and adolescents, and does not address Mycoplasma pneumoniae diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on elderly patients rather than children and adolescents, and does not address Mycoplasma pneumoniae diagnosis."
+}

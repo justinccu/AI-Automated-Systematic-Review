@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "15651502",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9076e3ddc0d10a8ee102d71e505ec73c976bd165c37fc61e2b7dcc1b0dea7736",
+ "abstract_chars": 776,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:35:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Salmonella typhimurium gonarthritis and abscess detection by FDG-PET, not a diagnostic accuracy study of an enteric fever RDT.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 439,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Salmonella typhimurium gonarthritis and abscess detection by FDG-PET, not a diagnostic accuracy study of an enteric fever RDT."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "2732974",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bb1d254f60d1dfdeadda3e28963c083c13cd359c5ec94746156616f6108e30a2",
+ "abstract_chars": 1365,
+ "latency_s": 13.94,
+ "timestamp": "2026-11-13T23:10:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates MRI for traumatic brachial plexus lesions rather than the accuracy of NEXUS criteria or the Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma, so it clearly fails the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates MRI for traumatic brachial plexus lesions rather than the accuracy of NEXUS criteria or the Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma, so it clearly fails the index test criterion."
+}

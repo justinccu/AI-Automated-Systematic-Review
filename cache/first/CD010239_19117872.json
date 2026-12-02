@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010239",
+ "pmid": "19117872",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a2279db0f324fe9d8dc89eaf1288f95577337aef6ef5f0748088b06b3d6a620",
+ "abstract_chars": 2909,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:31:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares early surfactant versus CPAP alone, not lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 793,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This trial compares early surfactant versus CPAP alone, not lower versus higher initial oxygen concentrations titrated to target saturations, so it does not meet the intervention criterion."
+}

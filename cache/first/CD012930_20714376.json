@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012930",
+ "pmid": "20714376",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "98669fb6147dc96c9486aded6f92f8facffde6e21046dd39857c7b0cb5f42f55",
+ "abstract_chars": 1408,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:36:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of nebulized formoterol monotherapy (not a once-daily LABA/LAMA fixed-dose combination versus placebo RCT), so it clearly does not meet the design/intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 623,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of nebulized formoterol monotherapy (not a once-daily LABA/LAMA fixed-dose combination versus placebo RCT), so it clearly does not meet the design/intervention criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011140",
+ "pmid": "15134116",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c126a2a3f735f4b7a6fdf04bcfe3d3d3e87eee38bc2b2dfa14d47d98532d71dc",
+ "abstract_chars": 924,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T01:55:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of choroidal neovascularization after phakic refractive/iris-claw lens implantation in myopic patients, not a randomized or quasi-randomized trial of the implantable miniature telescope for AMD.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 462,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of choroidal neovascularization after phakic refractive/iris-claw lens implantation in myopic patients, not a randomized or quasi-randomized trial of the implantable miniature telescope for AMD."
+}

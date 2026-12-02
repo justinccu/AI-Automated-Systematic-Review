@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011912",
+ "pmid": "7453232",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cf652807f6f4e42902da5db3d72c3d71ad5e4f6f77318ebbebb75af715afb123",
+ "abstract_chars": 1622,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:33:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates prostaglandin E1 as a preoperative adjunct in symptomatic neonates with known congenital heart disease, not the diagnostic accuracy of pulse oximetry screening in asymptomatic newborns.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 791,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates prostaglandin E1 as a preoperative adjunct in symptomatic neonates with known congenital heart disease, not the diagnostic accuracy of pulse oximetry screening in asymptomatic newborns."
+}

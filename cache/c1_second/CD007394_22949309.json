@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "22949309",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "78fa3b3316de6f186b04602b9d4943d8720e8897b127e6d8e6e3195bcae3cd48",
+ "abstract_chars": 1398,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:38:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses galactomannan in bronchoalveolar lavage fluid, not serum, so it does not meet the review's criterion of evaluating serum galactomannan detection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study assesses galactomannan in bronchoalveolar lavage fluid, not serum, so it does not meet the review's criterion of evaluating serum galactomannan detection."
+}

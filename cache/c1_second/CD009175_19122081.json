@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "19122081",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14c5212226f1c6517bb1f932f9b7566f292d44a682835aa79733beb2dd4701b2",
+ "abstract_chars": 2513,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:39:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cohort study of complications from halo-vest immobilization, not a study of diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 803,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a cohort study of complications from halo-vest immobilization, not a study of diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

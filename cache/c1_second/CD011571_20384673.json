@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011571",
+ "pmid": "20384673",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7edc60569d09d070048c501d10ae67f2238c0dd97dcc613ce3bc5bfc1512382b",
+ "abstract_chars": 1652,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:46:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT compares mycophenolate mofetil with methotrexate, which are not antistreptococcal interventions (tonsillectomy or systemic antibiotics), so it clearly does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 679,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This RCT compares mycophenolate mofetil with methotrexate, which are not antistreptococcal interventions (tonsillectomy or systemic antibiotics), so it clearly does not meet the intervention criterion."
+}

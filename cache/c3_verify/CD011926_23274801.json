@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23274801",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "65fa02b7d37e652c8d86ff5ca2ec118025a8f9939e6b300d28d8069a172e6f27",
+ "abstract_chars": 1800,
+ "latency_s": 18.73,
+ "timestamp": "2026-11-13T23:14:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is dengue patients (including children) rather than neonates with suspected sepsis, and the index test is IL-17 cytokine levels rather than a molecular assay compared against microbial culture, so it clearly fails the participants and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 743,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study population is dengue patients (including children) rather than neonates with suspected sepsis, and the index test is IL-17 cytokine levels rather than a molecular assay compared against microbial culture, so it clearly fails the participants and index test criteria."
+}

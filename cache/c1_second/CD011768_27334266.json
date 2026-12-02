@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011768",
+ "pmid": "27334266",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0b919c5537690a65f5817286d54fffb2dd0ce0cfc34845548fb715ef81235007",
+ "abstract_chars": 1369,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:47:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of esophageal pressure monitoring in acute respiratory failure, not an RCT of educational interventions for caregiver complementary feeding practices.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 526,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a review of esophageal pressure monitoring in acute respiratory failure, not an RCT of educational interventions for caregiver complementary feeding practices."
+}

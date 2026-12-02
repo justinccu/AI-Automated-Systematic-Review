@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "11565517",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1454dc54ce4e776c5acf4dc2f26711794814a63f18d1182ab26fbc649ced493b",
+ "abstract_chars": 2141,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:25:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial enrolled patients with nephropathy due to type 2 diabetes (a secondary/renal cause of hypertension) and compared irbesartan with amlodipine or placebo, so it does not meet the criterion of excluding proven secondary hypertension and lacks a qualifying active comparator.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This trial enrolled patients with nephropathy due to type 2 diabetes (a secondary/renal cause of hypertension) and compared irbesartan with amlodipine or placebo, so it does not meet the criterion of excluding proven secondary hypertension and lacks a qualifying active comparator."
+}

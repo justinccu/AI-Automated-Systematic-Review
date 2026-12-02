@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "11568709",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fc46432c4921f8e751489ee9f765de7c18c9ed8476b7dea494844953045d563a",
+ "abstract_chars": 802,
+ "latency_s": 3.5,
+ "timestamp": "2026-11-13T23:07:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This single case report on nonoperative management of a cervical spine injury does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which the selection criteria require.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 515,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This single case report on nonoperative management of a cervical spine injury does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which the selection criteria require."
+}

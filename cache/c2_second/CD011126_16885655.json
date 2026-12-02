@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "16885655",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "66ca976d8819d6147d2b17b8582bd43516754b8f561eef9d562026bb2e0b899a",
+ "abstract_chars": 700,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-13T22:41:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record evaluates surgical management of ovarian endometrioma, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 718,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This record evaluates surgical management of ovarian endometrioma, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions, so it clearly does not meet the selection criteria."
+}

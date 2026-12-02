@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009642",
+ "pmid": "2960132",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "884b0a25dffdf74d410e759dc52ee293c78f03fb45b8775b7e8800f4fa26593b",
+ "abstract_chars": 1161,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:29:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a non-randomized study of epidural steroid injection for low-back pain, not a randomized trial of continuous perioperative IV lidocaine infusion started before incision.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a non-randomized study of epidural steroid injection for low-back pain, not a randomized trial of continuous perioperative IV lidocaine infusion started before incision."
+}

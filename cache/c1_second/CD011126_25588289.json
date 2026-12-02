@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "25588289",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "40484816c1bdc8212111db7589d266e6123af0a48a7cd05a4aa0af2a50432467",
+ "abstract_chars": 588,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:41:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of cervical tuberculosis with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly does not meet the diagnostic test accuracy selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 658,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of cervical tuberculosis with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly does not meet the diagnostic test accuracy selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "15482667",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "92af83b84f977f05f72b1fb7f7c00b6a318975a87edd91b653aeaa7833d57803",
+ "abstract_chars": 3302,
+ "latency_s": 11.95,
+ "timestamp": "2026-11-13T23:12:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is primarily a laboratory validation of the oligonucleotide array using bacterial isolates and culture broths rather than a cohort or cross-sectional study of neonates with suspected sepsis compared against microbial culture as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1029,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study is primarily a laboratory validation of the oligonucleotide array using bacterial isolates and culture broths rather than a cohort or cross-sectional study of neonates with suspected sepsis compared against microbial culture as the reference standard."
+}

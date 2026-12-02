@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012165",
+ "pmid": "11407835",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e21667744351799fb6c8d38782814e356686544abeea2c618b5c42a719db8137",
+ "abstract_chars": 0,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:34:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns extrapelvic endometriosis associated with groin hernias, not endometrial biomarkers for diagnosing ovarian, peritoneal, or deep infiltrating endometriosis, so it clearly does not meet the review's target condition or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 270,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The title concerns extrapelvic endometriosis associated with groin hernias, not endometrial biomarkers for diagnosing ovarian, peritoneal, or deep infiltrating endometriosis, so it clearly does not meet the review's target condition or index test criteria."
+}

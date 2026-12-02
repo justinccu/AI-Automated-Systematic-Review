@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "8397357",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8e0644c1b57bf023b3a08aad8a5de8bae436c296cd37c03e5eaf209f80e989ba",
+ "abstract_chars": 1221,
+ "latency_s": 3.03,
+ "timestamp": "2026-11-13T23:03:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record studies prenatal diagnosis of congenital cytomegalovirus infection using ultrasound, amniocentesis, and fetal blood sampling, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 81
+ },
+ "decision": "exclude",
+ "reason": "The record studies prenatal diagnosis of congenital cytomegalovirus infection using ultrasound, amniocentesis, and fetal blood sampling, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly fails the index test and target condition criteria."
+}

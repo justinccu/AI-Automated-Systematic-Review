@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "15128009",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b9274dec813f42eacb63ab77cd2c87ad061eab3c3ccd7feeaac3fedcc7f16f42",
+ "abstract_chars": 1842,
+ "latency_s": 11.3,
+ "timestamp": "2026-11-13T22:58:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of sentinel node biopsy across gynaecological malignancies that presents no primary diagnostic accuracy data or two-by-two tables comparing sentinel node assessment with histology after complete inguinofemoral lymphadenectomy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 720,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of sentinel node biopsy across gynaecological malignancies that presents no primary diagnostic accuracy data or two-by-two tables comparing sentinel node assessment with histology after complete inguinofemoral lymphadenectomy, so it clearly fails the selection criteria."
+}

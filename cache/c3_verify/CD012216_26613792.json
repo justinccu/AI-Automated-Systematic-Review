@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26613792",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cca927611b1ff36d455d4b8c77c6de156c7a5775bc394063dcd2eeffd822ad3a",
+ "abstract_chars": 2007,
+ "latency_s": 9.67,
+ "timestamp": "2026-11-13T23:20:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record is a systematic review/meta-analysis of 18F amyloid PET tracers including florbetapir for AD diagnosis, and the title/abstract does not provide enough detail to confirm whether any included studies address MCI progression to dementia using an accepted reference standard, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 835,
+  "completion": 85
+ },
+ "decision": "include",
+ "reason": "The record is a systematic review/meta-analysis of 18F amyloid PET tracers including florbetapir for AD diagnosis, and the title/abstract does not provide enough detail to confirm whether any included studies address MCI progression to dementia using an accepted reference standard, so it cannot be ruled out at title/abstract screening."
+}

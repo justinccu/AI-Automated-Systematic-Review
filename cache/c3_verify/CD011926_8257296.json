@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "8257296",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "31eff8870255e5d5c1f17a99e68b8acebb9ccf5ab526d6680331700105d53f0a",
+ "abstract_chars": 1243,
+ "latency_s": 7.94,
+ "timestamp": "2026-11-13T23:15:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study characterizes adenovirus strains and does not evaluate a molecular assay for diagnosing bacterial or fungal sepsis in neonates against microbial cultures, so it clearly fails the index test and participant criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study characterizes adenovirus strains and does not evaluate a molecular assay for diagnosing bacterial or fungal sepsis in neonates against microbial cultures, so it clearly fails the index test and participant criteria."
+}

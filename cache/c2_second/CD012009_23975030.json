@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "23975030",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d830f709067f22294d4ca80f400d55f0173e8de7e22c070047d99cdbeb27576",
+ "abstract_chars": 1395,
+ "latency_s": 2.37,
+ "timestamp": "2026-11-13T23:11:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a risk factor study for POPF based on preoperative pancreatic configuration, not a diagnostic test accuracy study of drain fluid amylase.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 635,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a risk factor study for POPF based on preoperative pancreatic configuration, not a diagnostic test accuracy study of drain fluid amylase."
+}

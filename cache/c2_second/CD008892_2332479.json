@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "2332479",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c54285fae0bdbca168415d462a85127d32c218c7482e4f7030ef99c7254d7f24",
+ "abstract_chars": 465,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-13T22:46:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a culture-based laboratory method rather than a commercially available rapid diagnostic test (RDT) or prototype for detecting Salmonella Typhi or Paratyphi A infection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 426,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a culture-based laboratory method rather than a commercially available rapid diagnostic test (RDT) or prototype for detecting Salmonella Typhi or Paratyphi A infection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009044",
+ "pmid": "23720500",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "668224ee4b10c91c56c87b3b31e3bffbf32227fd16bf340b840f933b671ce98d",
+ "abstract_chars": 1178,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:27:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns atrial septal defect (ASD) closure and migraine, not diagnostic test accuracy for autism spectrum disorder, so it clearly fails the criterion of reporting accuracy of the six included ASD diagnostic tools.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 844,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study concerns atrial septal defect (ASD) closure and migraine, not diagnostic test accuracy for autism spectrum disorder, so it clearly fails the criterion of reporting accuracy of the six included ASD diagnostic tools."
+}

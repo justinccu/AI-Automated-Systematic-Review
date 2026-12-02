@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "12660914",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f4a12ad98b1eb52b9072d16c23ca9c16ffd1858a60c58ec28ef610a6c9939667",
+ "abstract_chars": 338,
+ "latency_s": 13.28,
+ "timestamp": "2026-11-13T22:41:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes treatment of an intracardiac thrombus in a premature infant, not diagnostic imaging for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 376,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The record describes treatment of an intracardiac thrombus in a premature infant, not diagnostic imaging for pulmonary embolism in pregnant patients."
+}

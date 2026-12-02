@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012768",
+ "pmid": "24944716",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d8fc4f7307d678a62e20c26fdd5a056d560508fd111741da77b1e1979c59d4eb",
+ "abstract_chars": 2106,
+ "latency_s": 3.64,
+ "timestamp": "2026-11-30T03:08:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on pulmonary TB (sputum AFB smear-positive cases) and does not evaluate Xpert for extrapulmonary TB, which is the target condition of this review.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 824,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on pulmonary TB (sputum AFB smear-positive cases) and does not evaluate Xpert for extrapulmonary TB, which is the target condition of this review."
+}

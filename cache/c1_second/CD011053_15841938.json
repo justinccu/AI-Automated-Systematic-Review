@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "15841938",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d3c63f100aa04c111dfb46d0213d88efef6b6f8f39a9183bcdf2818345394ce",
+ "abstract_chars": 1044,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-13T22:40:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of subchorionic hematoma diagnosed by antenatal ultrasound, not a study of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 471,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of subchorionic hematoma diagnosed by antenatal ultrasound, not a study of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "22006654",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "72fc378785764089cc226ca2ee7ad6af8ecd6bc02e4a3e3e11f9d934a9ac1a97",
+ "abstract_chars": 1586,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:37:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This retrospective series of pregnant women suspected of PE undergoing MDCT-PA with 3-month/postpartum follow-up as reference appears to meet the index test and reference standard criteria, and the abstract does not clearly rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This retrospective series of pregnant women suspected of PE undergoing MDCT-PA with 3-month/postpartum follow-up as reference appears to meet the index test and reference standard criteria, and the abstract does not clearly rule it out."
+}

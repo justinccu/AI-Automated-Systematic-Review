@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "7639381",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "94ce745984ea0e9fa581bd5328187f4434c5d711cab04ff46a622bf5f63cac78",
+ "abstract_chars": 1766,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:42:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The IV lidocaine was given only as a bolus or started 15 min before the end of surgery, not as a continuous infusion started intraoperatively prior to incision and continued until the end of surgery, and the outcomes concern arousal from anesthesia rather than postoperative pain/recovery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 787,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The IV lidocaine was given only as a bolus or started 15 min before the end of surgery, not as a continuous infusion started intraoperatively prior to incision and continued until the end of surgery, and the outcomes concern arousal from anesthesia rather than postoperative pain/recovery."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009263",
+ "pmid": "21285924",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c51197ac7294fd2d80289e48f07215805b8cbb741984db4e8a89044714982425",
+ "abstract_chars": 1743,
+ "latency_s": 3.55,
+ "timestamp": "2026-11-30T02:38:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates SPECT reconstruction algorithms in phantom studies and patients with suspected inflammation using 99mTc-HMPAO leukocyte scintigraphy, not 123I-MIBG or 18F-FDG-PET imaging in children with neuroblastoma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 971,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates SPECT reconstruction algorithms in phantom studies and patients with suspected inflammation using 99mTc-HMPAO leukocyte scintigraphy, not 123I-MIBG or 18F-FDG-PET imaging in children with neuroblastoma."
+}

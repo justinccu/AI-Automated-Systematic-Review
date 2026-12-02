@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "4546042",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "18249a1f2d084847eea0b0bf19f1bc930e83ca17afa2f020efce65b91ab394f3",
+ "abstract_chars": 0,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:40:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title does not provide enough information to rule out eligibility, so the record must be included for full-text assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 421,
+  "completion": 39
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title does not provide enough information to rule out eligibility, so the record must be included for full-text assessment."
+}

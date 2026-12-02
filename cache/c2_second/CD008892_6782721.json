@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "6782721",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1fd81de4c8ff2bd54094c59f349c7da615990ae8abb88c0d42644bb5e46fafad",
+ "abstract_chars": 0,
+ "latency_s": 2.58,
+ "timestamp": "2026-11-13T22:47:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates bone marrow culture (a reference standard) in chronic salmonellosis, not the diagnostic accuracy of rapid diagnostic tests for enteric fever in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 306,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates bone marrow culture (a reference standard) in chronic salmonellosis, not the diagnostic accuracy of rapid diagnostic tests for enteric fever in symptomatic patients."
+}

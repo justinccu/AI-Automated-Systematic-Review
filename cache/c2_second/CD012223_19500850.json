@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012223",
+ "pmid": "19500850",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a2a9db445907a81ae4aa9b000bea6fd28aeaeef3bfc8ebdf5340adb0e1194c43",
+ "abstract_chars": 2386,
+ "latency_s": 3.41,
+ "timestamp": "2026-11-30T03:04:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective cohort study on optic disc change predicting visual field progression, not a randomized or quasi-randomized trial of cyclodestructive procedures for refractory glaucoma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 815,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective cohort study on optic disc change predicting visual field progression, not a randomized or quasi-randomized trial of cyclodestructive procedures for refractory glaucoma."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012455",
+ "pmid": "10836590",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9cada75f187bbe46f08f8fc303e931cce20b68efbf8709525deb6c3b6351449a",
+ "abstract_chars": 1888,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:49:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a description of a computerized simulator for training radiologists, not a randomized or quasi-randomized controlled trial of melatonin versus a comparator in adult ICU patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a description of a computerized simulator for training radiologists, not a randomized or quasi-randomized controlled trial of melatonin versus a comparator in adult ICU patients."
+}

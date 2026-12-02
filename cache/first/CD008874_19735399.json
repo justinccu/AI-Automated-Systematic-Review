@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "19735399",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be8a0899111c1a77a386aad762464b691720fd44b2571865c5e25943762404a6",
+ "abstract_chars": 1068,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:27:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is a documented previous difficult tracheal intubation, which is not one of the review's specified index tests (Mallampati, Wilson risk score, thyromental/sternomental distance, mouth opening, upper lip bite test, or combinations).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The index test is a documented previous difficult tracheal intubation, which is not one of the review's specified index tests (Mallampati, Wilson risk score, thyromental/sternomental distance, mouth opening, upper lip bite test, or combinations)."
+}

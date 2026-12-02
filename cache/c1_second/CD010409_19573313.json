@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "19573313",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "00c9808cf8875d9c8ce7f0f15985d5032a262fddc49c760707346ac9c65d0cf2",
+ "abstract_chars": 1899,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-13T22:40:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates SLNB with blue dye and radioactive tracer against pathological examination of resected nodes in vulvar cancer patients, potentially meeting the criteria for traceable agent accuracy versus lymph node histology, with possible 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 742,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study evaluates SLNB with blue dye and radioactive tracer against pathological examination of resected nodes in vulvar cancer patients, potentially meeting the criteria for traceable agent accuracy versus lymph node histology, with possible 2x2 data."
+}

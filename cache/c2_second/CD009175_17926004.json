@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "17926004",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3836e35da4b98733ec32f08a16eae687407819394ea43ab396ba70c8fe13f3c7",
+ "abstract_chars": 438,
+ "latency_s": 33.82,
+ "timestamp": "2026-11-13T22:49:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a child with meningoencephalitis (not community-acquired pneumonia) and therefore cannot provide data to construct 2x2 tables for diagnostic accuracy of symptoms/signs in CAP.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 449,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a child with meningoencephalitis (not community-acquired pneumonia) and therefore cannot provide data to construct 2x2 tables for diagnostic accuracy of symptoms/signs in CAP."
+}

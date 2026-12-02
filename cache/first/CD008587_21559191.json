@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008587",
+ "pmid": "21559191",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f49c502aa6583c5083323d2eaebd10aec9f7b5cebc769c3619f6187463fce2ac",
+ "abstract_chars": 1312,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:26:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective study of HPV reflex testing for ASCUS triage in menopausal women, not a comparative accuracy study of HPV versus cytology in primary screening of the general population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective study of HPV reflex testing for ASCUS triage in menopausal women, not a comparative accuracy study of HPV versus cytology in primary screening of the general population."
+}

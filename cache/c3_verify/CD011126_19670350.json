@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "19670350",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "50f71e4ba32cf6bcdda105f068c10ca95c4e8d7301f52ac9d131c71aa62b2a74",
+ "abstract_chars": 1355,
+ "latency_s": 10.35,
+ "timestamp": "2026-11-13T23:05:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses sonographic myoma characteristics as predictors of delivery blood loss in pregnant women, not the diagnostic accuracy of 2D/3D saline infusion sonography against hysteroscopy for intracavitary lesions in women with AUB or subfertility, so it fails the index test, reference standard, and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 975,
+  "completion": 87
+ },
+ "decision": "exclude",
+ "reason": "The study assesses sonographic myoma characteristics as predictors of delivery blood loss in pregnant women, not the diagnostic accuracy of 2D/3D saline infusion sonography against hysteroscopy for intracavitary lesions in women with AUB or subfertility, so it fails the index test, reference standard, and population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009044",
+ "pmid": "21503797",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "61bddb50f1dfb5d942bdb7dad56db95cee1992b92e19b930e32bd0fe442b23ae",
+ "abstract_chars": 1290,
+ "latency_s": 3.36,
+ "timestamp": "2026-11-30T02:37:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an intervention study of a social competence program in elementary-age children (6-10 years), not a diagnostic test accuracy study of any included tool in preschool children.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 865,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is an intervention study of a social competence program in elementary-age children (6-10 years), not a diagnostic test accuracy study of any included tool in preschool children."
+}

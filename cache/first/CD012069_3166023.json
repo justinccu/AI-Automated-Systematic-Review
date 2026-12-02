@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "3166023",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d6009ad397bbb74c6b04a173bb88a9cbd3d6718fefc187da1043f215b3aafb3",
+ "abstract_chars": 1612,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:34:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns male pseudohermaphroditism due to 17-ketosteroid reductase deficiency, not methylphenidate treatment for ADHD, so it clearly does not meet the review's population/intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 831,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This record concerns male pseudohermaphroditism due to 17-ketosteroid reductase deficiency, not methylphenidate treatment for ADHD, so it clearly does not meet the review's population/intervention criteria."
+}

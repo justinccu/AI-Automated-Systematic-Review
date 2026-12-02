@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008201",
+ "pmid": "20547549",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "52c22687f9bb8bce690a0a09fcda702c727fe28af0092656327ae9aff2abcb0e",
+ "abstract_chars": 1473,
+ "latency_s": 1.55,
+ "timestamp": "2026-11-30T02:39:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective observational study of DVT incidence in outpatients, not an RCT of a system-wide implementation intervention in hospitalized patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective observational study of DVT incidence in outpatients, not an RCT of a system-wide implementation intervention in hospitalized patients."
+}

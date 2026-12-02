@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010632",
+ "pmid": "11255457",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "829749275af8f7c46afa4568f51ccf25f0f55ef98fcd01b941b84c9b476783a4",
+ "abstract_chars": 1265,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:45:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report using oxygen-15 PET (not 18F-FDG) in a patient without MCI, so it does not evaluate 18F-FDG PET accuracy for conversion from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report using oxygen-15 PET (not 18F-FDG) in a patient without MCI, so it does not evaluate 18F-FDG PET accuracy for conversion from MCI to dementia."
+}

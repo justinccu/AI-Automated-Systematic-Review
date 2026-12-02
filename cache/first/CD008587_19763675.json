@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008587",
+ "pmid": "19763675",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8dc1f9bababbefcf6aa03769cc4a21eba5fc71cdc868492a5d7b06f7099f249a",
+ "abstract_chars": 1056,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:26:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report/discussion about anal intraepithelial neoplasia screening in men, not a comparative diagnostic accuracy study of HPV testing versus cytology for cervical cancer screening in the general population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 496,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a case report/discussion about anal intraepithelial neoplasia screening in men, not a comparative diagnostic accuracy study of HPV testing versus cytology for cervical cancer screening in the general population."
+}

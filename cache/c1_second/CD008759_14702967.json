@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "14702967",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "89e5b463808a58e5fd5cd991db32c2eefd125d402ab2ad14d705a6736bd59a61",
+ "abstract_chars": 1028,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:39:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a therapeutic procedure (hand-assisted laparoscopic hepatectomy after partial splenic embolization) with no evaluation of the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy for oesophageal varices.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 628,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a therapeutic procedure (hand-assisted laparoscopic hepatectomy after partial splenic embolization) with no evaluation of the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio against endoscopy for oesophageal varices."
+}

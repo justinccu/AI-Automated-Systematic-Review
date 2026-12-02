@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "25485099",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79bb2c41f27ca00f4e9c37d81f43a842aea33946834f843b5dd36c56dfad8f6b",
+ "abstract_chars": 1905,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:27:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is restricted to obese patients (BMI>30), not the apparently normal adult patients required by the review's selection criteria, and the index tests (age, short neck, neck circumference) are not among the specified airway examination tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 759,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study population is restricted to obese patients (BMI>30), not the apparently normal adult patients required by the review's selection criteria, and the index tests (age, short neck, neck circumference) are not among the specified airway examination tests."
+}

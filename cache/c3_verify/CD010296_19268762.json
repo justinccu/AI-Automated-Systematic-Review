@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "19268762",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d09edc459f53dd8c6aa4938224f989122af7b16bdde439176ac316c79c6f28ed",
+ "abstract_chars": 2495,
+ "latency_s": 2.14,
+ "timestamp": "2026-11-13T22:54:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses venous thromboembolism incidence after AAA repair using duplex ultrasonography, not the diagnostic accuracy of ultrasound versus CT for endoleak detection after EVAR.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 958,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study assesses venous thromboembolism incidence after AAA repair using duplex ultrasonography, not the diagnostic accuracy of ultrasound versus CT for endoleak detection after EVAR."
+}

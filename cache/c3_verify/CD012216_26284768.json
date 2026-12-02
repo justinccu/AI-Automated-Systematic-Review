@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26284768",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "738c69aabbdd5144fcbbec755425bf380cd3827b4a2e8c0e29168aff78a273aa",
+ "abstract_chars": 575,
+ "latency_s": 8.47,
+ "timestamp": "2026-11-13T23:20:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a single case of peripheral nerve AL amyloidosis, not a prospective MCI cohort assessed with 18F-florbetapir PET for progression to Alzheimer's or other dementias, so it fails the population and study design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record describes a single case of peripheral nerve AL amyloidosis, not a prospective MCI cohort assessed with 18F-florbetapir PET for progression to Alzheimer's or other dementias, so it fails the population and study design criteria."
+}

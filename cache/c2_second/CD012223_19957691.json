@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012223",
+ "pmid": "19957691",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b064d2e1ab9260168094ab6d5a456c540bbc277d3b73ec00023dc38a603be37",
+ "abstract_chars": 1558,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-30T03:04:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case-control study investigating antibody profiles in glaucoma patients, not a randomized or quasi-randomized trial of cyclodestructive procedures for refractory glaucoma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 663,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a case-control study investigating antibody profiles in glaucoma patients, not a randomized or quasi-randomized trial of cyclodestructive procedures for refractory glaucoma."
+}

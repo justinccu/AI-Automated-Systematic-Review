@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "22779692",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bdd551ad16981bbab6f0f4b34b7577d7971b5e4c94f5cec7c51804152e249925",
+ "abstract_chars": 1634,
+ "latency_s": 10.27,
+ "timestamp": "2026-11-13T23:09:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates viral (adenovirus) detection in children with respiratory infections, not molecular assays for bacterial/fungal sepsis in neonates, so it does not meet the population or target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 635,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates viral (adenovirus) detection in children with respiratory infections, not molecular assays for bacterial/fungal sepsis in neonates, so it does not meet the population or target condition criteria."
+}

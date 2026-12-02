@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD001261",
+ "pmid": "22954612",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1fee9d6458c7760cc6ec901c4c9407f0cfda4e124b97b9dbd677e8afa356a870",
+ "abstract_chars": 1041,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-30T02:24:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review article summarizing vaccination guidelines for HIV-infected travelers, not a randomized or quasi-randomized controlled trial comparing typhoid vaccines.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 456,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a review article summarizing vaccination guidelines for HIV-infected travelers, not a randomized or quasi-randomized controlled trial comparing typhoid vaccines."
+}

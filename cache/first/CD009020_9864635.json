@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009020",
+ "pmid": "9864635",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8a82783fd94352012524672890cf307d219206b0dbc5ecfe182edfc588843618",
+ "abstract_chars": 1156,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-30T02:27:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective follow-up study of conservative treatment after shoulder dislocation, not a prospective diagnostic accuracy study comparing MRI/MRA/US against surgery as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective follow-up study of conservative treatment after shoulder dislocation, not a prospective diagnostic accuracy study comparing MRI/MRA/US against surgery as reference standard."
+}

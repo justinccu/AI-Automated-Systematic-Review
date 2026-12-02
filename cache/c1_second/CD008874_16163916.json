@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "16163916",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5b4df23db217b314c9c7d5294177489a5ed1cf61f560ff9ab73f4a841f002346",
+ "abstract_chars": 1608,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:40:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test evaluated is lateral neck radiography, which is not among the review's eligible index tests (Mallampati, Wilson risk score, thyromental/sternomental distance, mouth opening, upper lip bite test).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 706,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The index test evaluated is lateral neck radiography, which is not among the review's eligible index tests (Mallampati, Wilson risk score, thyromental/sternomental distance, mouth opening, upper lip bite test)."
+}

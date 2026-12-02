@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005253",
+ "pmid": "24576827",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d3504752922c3f0ff550b5ef6dce2fc3a367321295335a6560bb73e3a47af183",
+ "abstract_chars": 800,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:24:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a protocol summary for a randomised controlled trial of iodine supplementation in preterm infants, which plausibly meets the criterion of RCTs comparing iodine supplementation versus placebo/no supplementation in preterm infants.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 377,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This is a protocol summary for a randomised controlled trial of iodine supplementation in preterm infants, which plausibly meets the criterion of RCTs comparing iodine supplementation versus placebo/no supplementation in preterm infants."
+}

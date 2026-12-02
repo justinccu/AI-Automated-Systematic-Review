@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "15127335",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1d24ddbc40f06ba2df36bb9ae73055bc880ef82f6c78cd7a61361b3aad6dc53a",
+ "abstract_chars": 1123,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:37:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates virulence and mortality of Burkholderia cepacia bacteremia strains, not the diagnostic accuracy of a molecular assay against culture for neonatal sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 496,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates virulence and mortality of Burkholderia cepacia bacteremia strains, not the diagnostic accuracy of a molecular assay against culture for neonatal sepsis."
+}

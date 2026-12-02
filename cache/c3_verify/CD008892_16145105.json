@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "16145105",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "060f1ac24355c238837c3341c2d32a047c4bf85508152d287a7040abd8b29c66",
+ "abstract_chars": 1670,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T22:45:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a prototype serologic dot immunobinding test for typhoid fever in patients with bacteriologically confirmed typhoid and other febrile illnesses, which plausibly meets the criteria for diagnostic accuracy studies of enteric fever RDTs or prototypes in symptomatic persons, and the abstract does not provide enough information to rule out endemic setting or rapid test format.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 862,
+  "completion": 95
+ },
+ "decision": "include",
+ "reason": "The study evaluates a prototype serologic dot immunobinding test for typhoid fever in patients with bacteriologically confirmed typhoid and other febrile illnesses, which plausibly meets the criteria for diagnostic accuracy studies of enteric fever RDTs or prototypes in symptomatic persons, and the abstract does not provide enough information to rule out endemic setting or rapid test format."
+}

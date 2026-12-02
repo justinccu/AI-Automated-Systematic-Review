@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009647",
+ "pmid": "19515476",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "200299569c82a88a94130c9603b15987e53833e19610523aa118caad2148ad32",
+ "abstract_chars": 1660,
+ "latency_s": 4.63,
+ "timestamp": "2026-11-30T03:10:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a case series examining causes and tonicity balance of ICU-acquired hypernatremia, with no diagnostic accuracy evaluation of clinical index tests against a reference standard for dehydration, and it does not report a population aged \u226565 years.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 863,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study is a case series examining causes and tonicity balance of ICU-acquired hypernatremia, with no diagnostic accuracy evaluation of clinical index tests against a reference standard for dehydration, and it does not report a population aged \u226565 years."
+}

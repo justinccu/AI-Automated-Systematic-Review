@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008691",
+ "pmid": "19945953",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb445b947974b56dc32ac10f054fde6fe3d70c596abcb72d815a8b2fa8a50ffa",
+ "abstract_chars": 1439,
+ "latency_s": 3.55,
+ "timestamp": "2026-11-30T02:33:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is in renal transplant recipients (post-transplant), not potential kidney transplant candidates, and it evaluates predictors of allograft survival rather than diagnostic accuracy of cardiac tests against coronary angiography for detecting CAD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 569,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study is in renal transplant recipients (post-transplant), not potential kidney transplant candidates, and it evaluates predictors of allograft survival rather than diagnostic accuracy of cardiac tests against coronary angiography for detecting CAD."
+}

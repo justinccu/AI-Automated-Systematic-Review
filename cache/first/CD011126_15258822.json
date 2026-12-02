@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "15258822",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "476c57cee266c77c919a19a56f6a8f54c4118a4c298e148cfbab3d459c629bec",
+ "abstract_chars": 1762,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:37:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates gallbladder lesions using volume contrast ultrasound, not 3D/2D saline infusion sonography for intracavitary uterine lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 924,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates gallbladder lesions using volume contrast ultrasound, not 3D/2D saline infusion sonography for intracavitary uterine lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria."
+}

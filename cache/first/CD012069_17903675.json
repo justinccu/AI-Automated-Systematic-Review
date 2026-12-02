@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "17903675",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "82ff21d18e9d4a0ceeeeb0fe1aded4336e5bb132d0f615fc635c5afd7236cd78",
+ "abstract_chars": 531,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:34:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report/series of a child under 20 with ADHD-like stimulant treatment describing an adverse event (dyskinesia) from methylphenidate, meeting the non-randomised design and adverse event criteria, with insufficient information to rule out the ADHD diagnosis or intellectual capacity requirement.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "This is a patient report/series of a child under 20 with ADHD-like stimulant treatment describing an adverse event (dyskinesia) from methylphenidate, meeting the non-randomised design and adverse event criteria, with insufficient information to rule out the ADHD diagnosis or intellectual capacity requirement."
+}

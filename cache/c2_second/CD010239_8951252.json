@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010239",
+ "pmid": "8951252",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c0dd43c7c8f8b4910650fce929cd9ea6582343e2dbaeab0c2072e7fc899592c6",
+ "abstract_chars": 2638,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-30T02:47:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares high-frequency oscillatory ventilation versus conventional ventilation after surfactant administration in the NICU, not lower versus higher initial oxygen concentrations titrated to oxygen saturation targets during resuscitation at birth.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 844,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This trial compares high-frequency oscillatory ventilation versus conventional ventilation after surfactant administration in the NICU, not lower versus higher initial oxygen concentrations titrated to oxygen saturation targets during resuscitation at birth."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "20460576",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "52852a65053368b70e0ef533210b3a745e35681ed5a4b3842f12543349063f21",
+ "abstract_chars": 0,
+ "latency_s": 4.44,
+ "timestamp": "2026-11-30T02:35:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a case of tracheobronchopathia osteochondroplastica, which is an apparent anatomical airway abnormality, and thus does not meet the participant criterion of adults without obvious airway abnormalities.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 438,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record describes a case of tracheobronchopathia osteochondroplastica, which is an apparent anatomical airway abnormality, and thus does not meet the participant criterion of adults without obvious airway abnormalities."
+}

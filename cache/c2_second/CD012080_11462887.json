@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012080",
+ "pmid": "11462887",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b993eb5f0d8a1f37a2c2cc50de4e80788021908226b9494562d705913e84ea17",
+ "abstract_chars": 1501,
+ "latency_s": 4.2,
+ "timestamp": "2026-11-30T03:01:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test evaluated is a urine antibody test (RAPIRUN), which is not one of the specified index tests (urea breath test, serology, or stool antigen test), and the reference standard is a composite of multiple tests rather than histopathological examination alone.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 681,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The index test evaluated is a urine antibody test (RAPIRUN), which is not one of the specified index tests (urea breath test, serology, or stool antigen test), and the reference standard is a composite of multiple tests rather than histopathological examination alone."
+}

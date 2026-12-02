@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "8225631",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "36172529ad018671ca32e42239fe6f10d96e4a8d8347a6973ef6b2507ed07b8f",
+ "abstract_chars": 591,
+ "latency_s": 2.88,
+ "timestamp": "2026-11-13T22:48:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a non-typhoidal Salmonella (S. typhimurium) cerebral abscess, not a diagnostic accuracy study of an enteric fever RDT for S. Typhi or Paratyphi A in febrile patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 513,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a non-typhoidal Salmonella (S. typhimurium) cerebral abscess, not a diagnostic accuracy study of an enteric fever RDT for S. Typhi or Paratyphi A in febrile patients in endemic areas."
+}

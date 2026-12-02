@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012567",
+ "pmid": "15537966",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8ad582df35cf7a93d753bb77a2820a3f2234b01e70c25b3386da14803761d43d",
+ "abstract_chars": 1129,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-30T02:50:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns CT/MR imaging of tubo-ovarian abscesses, not the diagnostic accuracy of FDG-PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 534,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This record concerns CT/MR imaging of tubo-ovarian abscesses, not the diagnostic accuracy of FDG-PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011436",
+ "pmid": "21804893",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "42788530fb63ccc227fcaea5addeb58d6bf136a6a5bb5f96486125eafd8cec4c",
+ "abstract_chars": 1841,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:33:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series (non-randomized, no parallel RCT comparison), so it clearly does not meet the criterion requiring parallel randomized controlled trials.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 655,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a case series (non-randomized, no parallel RCT comparison), so it clearly does not meet the criterion requiring parallel randomized controlled trials."
+}

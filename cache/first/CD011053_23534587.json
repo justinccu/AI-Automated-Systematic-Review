@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "23534587",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1368c00eac4a627b7e0647949305f4611596e7a0190d34ad0a95e007c97ab9a7",
+ "abstract_chars": 1735,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:37:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record describes MRI (including a non-contrast SSFP technique) in pregnant patients with suspected PE, which could plausibly meet the index test criterion, and the abstract does not report the reference test or diagnostic accuracy data needed to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The record describes MRI (including a non-contrast SSFP technique) in pregnant patients with suspected PE, which could plausibly meet the index test criterion, and the abstract does not report the reference test or diagnostic accuracy data needed to rule it out."
+}

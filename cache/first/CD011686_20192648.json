@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "20192648",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fffeec2f502aa150d5276b8b54c1f7eed02ebbb6f18e4c8c63bb4a2587f9319c",
+ "abstract_chars": 1920,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:37:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a general cervical spine clearance protocol, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, so it does not meet the review's index test criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 643,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a general cervical spine clearance protocol, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, so it does not meet the review's index test criterion."
+}

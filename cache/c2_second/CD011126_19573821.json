@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "19573821",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1c5416d3d633ad8df07dcd88d12f9d0560601a2e5e3f4947ac18c71b6174fa7f",
+ "abstract_chars": 1897,
+ "latency_s": 3.15,
+ "timestamp": "2026-11-13T23:01:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ultrasound detection of abdominal adhesions for laparoscopic safety, not 2D or 3D saline infusion sonography for diagnosing intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1029,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ultrasound detection of abdominal adhesions for laparoscopic safety, not 2D or 3D saline infusion sonography for diagnosing intracavitary lesions in women with AUB or subfertility."
+}

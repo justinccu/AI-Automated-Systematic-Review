@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "25535621",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "357b0290e8656873faa398dd9717eebe706e2a14d121e59deaf44ef86deb441a",
+ "abstract_chars": 1300,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:48:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised patient series of children with ADHD reporting methylphenidate adverse events, meeting the design and population criteria, with no clear exclusion (age/intellectual capacity not stated but not ruled out).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 649,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised patient series of children with ADHD reporting methylphenidate adverse events, meeting the design and population criteria, with no clear exclusion (age/intellectual capacity not stated but not ruled out)."
+}

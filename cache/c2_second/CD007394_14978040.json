@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007394",
+ "pmid": "14978040",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f883f8b6b25af6a4cd434dcd1cea316aa9a20a235c3bba7e524797d5a3e0bc8b",
+ "abstract_chars": 1285,
+ "latency_s": 3.53,
+ "timestamp": "2026-11-30T02:27:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates spindle checkpoint signaling in mitosis and does not assess the diagnostic accuracy of galactomannan detection for invasive aspergillosis in immunocompromised patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study investigates spindle checkpoint signaling in mitosis and does not assess the diagnostic accuracy of galactomannan detection for invasive aspergillosis in immunocompromised patients."
+}

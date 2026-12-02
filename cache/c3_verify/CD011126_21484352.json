@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "21484352",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e14b0414a7ea985d19547559dba0cac4ea9b07e3d7e53fd67851a4cd0c7844ab",
+ "abstract_chars": 1321,
+ "latency_s": 25.68,
+ "timestamp": "2026-11-13T23:06:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is third-trimester pregnant women with late pregnancy bleeding and the index test is MRI versus colour Doppler ultrasound, neither of which matches the required population (premenopausal women with AUB/subfertility or postmenopausal women with AUB) or the index tests (2D SIS and 3D SIS with hysteroscopy reference).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 973,
+  "completion": 94
+ },
+ "decision": "exclude",
+ "reason": "The study population is third-trimester pregnant women with late pregnancy bleeding and the index test is MRI versus colour Doppler ultrasound, neither of which matches the required population (premenopausal women with AUB/subfertility or postmenopausal women with AUB) or the index tests (2D SIS and 3D SIS with hysteroscopy reference)."
+}

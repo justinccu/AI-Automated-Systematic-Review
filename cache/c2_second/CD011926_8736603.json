@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "8736603",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "864b1194f4d20039601f25af45df028c0549bf963e3ecc204befe6bc9a0a1a80",
+ "abstract_chars": 1175,
+ "latency_s": 3.04,
+ "timestamp": "2026-11-13T23:10:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report involves PCR detection of HSV1 in brain tissue of patients with seizure disorders (not neonates with suspected sepsis) and does not compare against microbial culture as a reference standard for bacterial/fungal sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This case report involves PCR detection of HSV1 in brain tissue of patients with seizure disorders (not neonates with suspected sepsis) and does not compare against microbial culture as a reference standard for bacterial/fungal sepsis."
+}

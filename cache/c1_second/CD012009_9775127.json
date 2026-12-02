@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "9775127",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d44daa041701bb5dddf455ad243817a7e680a9c83b9aba3bd7754e11492413b0",
+ "abstract_chars": 1080,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:42:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a pancreatic-vascular fistula with subcutaneous fat necrosis, not a study evaluating drain fluid amylase for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 525,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a pancreatic-vascular fistula with subcutaneous fat necrosis, not a study evaluating drain fluid amylase for diagnosing pancreatic leak after pancreatic resection."
+}

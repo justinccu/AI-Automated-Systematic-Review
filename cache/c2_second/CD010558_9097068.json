@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010558",
+ "pmid": "9097068",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f3e5edbd5be6037c9948c933fc84dc86e716453b46f0549005a18f28fbad354",
+ "abstract_chars": 1909,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-30T02:15:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a 5-year observational follow-up study of a treatment trial, not a randomised controlled trial comparing psychological therapies for treatment-resistant depression.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 751,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a 5-year observational follow-up study of a treatment trial, not a randomised controlled trial comparing psychological therapies for treatment-resistant depression."
+}

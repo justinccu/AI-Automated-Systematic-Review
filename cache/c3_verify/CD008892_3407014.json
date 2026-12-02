@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "3407014",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "34ed4fa7a8df0de9b4ba40b5bcf924dce6339b7974d6fffa742c8bffaa9d35c8",
+ "abstract_chars": 559,
+ "latency_s": 33.61,
+ "timestamp": "2026-11-13T22:48:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate a rapid diagnostic test for enteric fever against a Grade 1 or Grade 2 reference standard (blood/bone marrow culture or PCR), relying instead on serology and clinical response, so it clearly fails the diagnostic accuracy selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 505,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate a rapid diagnostic test for enteric fever against a Grade 1 or Grade 2 reference standard (blood/bone marrow culture or PCR), relying instead on serology and clinical response, so it clearly fails the diagnostic accuracy selection criteria."
+}

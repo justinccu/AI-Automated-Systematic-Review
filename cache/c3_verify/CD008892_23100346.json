@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "23100346",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c261e8132cccc62c6c56f6ae897122019022fbc8f31ff799a5b12ef65d20ee5c",
+ "abstract_chars": 1530,
+ "latency_s": 3.33,
+ "timestamp": "2026-11-13T22:47:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a commercially available S. Typhi antigen RDT in patients in an endemic area (Laos), which plausibly meets the review's criteria for population and index test.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a commercially available S. Typhi antigen RDT in patients in an endemic area (Laos), which plausibly meets the review's criteria for population and index test."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012342",
+ "pmid": "25537844",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ccd1534bf1063dd15d1bfa1f3adaf21bb6945660193feec462d5e012871c6f3a",
+ "abstract_chars": 1795,
+ "latency_s": 1.53,
+ "timestamp": "2026-11-30T01:55:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical practice guideline, not a primary RCT, non-RCT, or CBA study comparing therapeutic-only versus prophylactic platelet transfusion policies.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 711,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical practice guideline, not a primary RCT, non-RCT, or CBA study comparing therapeutic-only versus prophylactic platelet transfusion policies."
+}

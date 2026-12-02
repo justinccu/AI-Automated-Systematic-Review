@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010864",
+ "pmid": "21969343",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "56500a3c02c4c4b25cef760800c3061d7b401de0876d597bcbd53b447c73cc99",
+ "abstract_chars": 2248,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:46:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a meta-analysis of clinical decision rules/gestalt combined with D-dimer for PE diagnosis, not a primary cross-sectional study reporting D-dimer test accuracy against the specified reference standards, so it does not meet the study design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 797,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a meta-analysis of clinical decision rules/gestalt combined with D-dimer for PE diagnosis, not a primary cross-sectional study reporting D-dimer test accuracy against the specified reference standards, so it does not meet the study design criterion."
+}

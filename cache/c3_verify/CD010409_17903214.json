@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "17903214",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6111dbcae094d3361085447788071bffab6c816258533077e654c06dd0893c32",
+ "abstract_chars": 1510,
+ "latency_s": 25.04,
+ "timestamp": "2026-11-13T22:59:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a case report of intraperitoneal rituximab treatment for mantle cell lymphoma and does not evaluate sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 700,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record describes a case report of intraperitoneal rituximab treatment for mantle cell lymphoma and does not evaluate sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy in women with vulval cancer."
+}

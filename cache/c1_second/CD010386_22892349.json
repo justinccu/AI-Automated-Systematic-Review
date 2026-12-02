@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010386",
+ "pmid": "22892349",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f128f7362ce370df1f705daa924c1e4f306ae9d956fda63e4ca758fa96602607",
+ "abstract_chars": 1333,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-30T02:44:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses the [\u00b9\u00b9C]DAA1106 ligand for peripheral benzodiazepine receptor imaging, not the \u00b9\u00b9C-PIB-PET scan required by the review's index test criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study uses the [\u00b9\u00b9C]DAA1106 ligand for peripheral benzodiazepine receptor imaging, not the \u00b9\u00b9C-PIB-PET scan required by the review's index test criterion."
+}

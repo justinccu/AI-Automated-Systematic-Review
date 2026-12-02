@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "10214086",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5c629ebc6d46f74a5be3ba1962632afacd72042dbdd6d0b0638b48d185edbf50",
+ "abstract_chars": 2842,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:35:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This cohort study examines birthweight as a determinant of pneumonia mortality, not the diagnostic accuracy of symptoms and signs for M. pneumoniae, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 890,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This cohort study examines birthweight as a determinant of pneumonia mortality, not the diagnostic accuracy of symptoms and signs for M. pneumoniae, so it clearly does not meet the review's selection criteria."
+}

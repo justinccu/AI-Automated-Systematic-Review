@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010778",
+ "pmid": "14574602",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2aa59b4a5a0cf7a231559e52af7f8cdc43dfde2b8a21aa5157e23379eec26c76",
+ "abstract_chars": 1058,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:45:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a recurrent grade II chondrosarcoma of the phalanx (not a central LGCS of the long bones) and does not evaluate intralesional treatment versus wide resection in the eligible population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 536,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a recurrent grade II chondrosarcoma of the phalanx (not a central LGCS of the long bones) and does not evaluate intralesional treatment versus wide resection in the eligible population."
+}

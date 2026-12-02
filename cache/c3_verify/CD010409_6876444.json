@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "6876444",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bcc5670f4c3325db2e0700006ce5872c84db4f62d18ca2bedc0d1a2c03a69079",
+ "abstract_chars": 810,
+ "latency_s": 2.11,
+ "timestamp": "2026-11-13T23:00:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves pulmonary adenocarcinoma and examines immunomorphologic responses of regional lymph nodes rather than the diagnostic accuracy of traceable agents for sentinel node assessment in vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 549,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study involves pulmonary adenocarcinoma and examines immunomorphologic responses of regional lymph nodes rather than the diagnostic accuracy of traceable agents for sentinel node assessment in vulval cancer."
+}

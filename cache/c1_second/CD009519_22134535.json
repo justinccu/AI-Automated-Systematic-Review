@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "22134535",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "86655420572469d16a21b48bb7e877886729970a1c00751727a4762129aaf528",
+ "abstract_chars": 1443,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:42:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates PET/CT in pediatric primary bone tumors, not mediastinal nodal staging (N2 disease) in resectable NSCLC, so it clearly does not meet the review's population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 564,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates PET/CT in pediatric primary bone tumors, not mediastinal nodal staging (N2 disease) in resectable NSCLC, so it clearly does not meet the review's population and target condition criteria."
+}

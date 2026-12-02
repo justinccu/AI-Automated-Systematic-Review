@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010438",
+ "pmid": "21817820",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3ad551b0e6b8bc715a3f086927c300c231e23937c1fff1ddddb9d175f0c5df06",
+ "abstract_chars": 1609,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-30T02:49:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves cardiac surgery patients (OPCAB) rather than adult trauma patients with bleeding, failing the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 740,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study involves cardiac surgery patients (OPCAB) rather than adult trauma patients with bleeding, failing the population criterion."
+}

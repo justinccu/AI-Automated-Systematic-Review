@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008760",
+ "pmid": "19661814",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c675a5a6db0edba5346ee4c2b7694e5db61cdec740a652c13887cee05a73a7a8",
+ "abstract_chars": 1728,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:40:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness decision analysis comparing PillCam ESO with EGD, not a study evaluating the diagnostic accuracy of capsule endoscopy against EGD as the reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 624,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness decision analysis comparing PillCam ESO with EGD, not a study evaluating the diagnostic accuracy of capsule endoscopy against EGD as the reference standard."
+}

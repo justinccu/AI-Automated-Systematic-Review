@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008760",
+ "pmid": "16644462",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f347cb395f4e5abb12127521d9bb35f9eb09dcccdf02ef8f0a889a3becbb1b45",
+ "abstract_chars": 1200,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:40:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an economic/cost-effectiveness commentary on PillCam without reporting diagnostic accuracy of capsule endoscopy against oesophago-gastro-duodenoscopy for oesophageal varices, so it does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is an economic/cost-effectiveness commentary on PillCam without reporting diagnostic accuracy of capsule endoscopy against oesophago-gastro-duodenoscopy for oesophageal varices, so it does not meet the selection criteria."
+}

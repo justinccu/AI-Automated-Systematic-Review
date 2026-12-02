@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009944",
+ "pmid": "23001857",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "05d07fea3340146da77bdd2c1da804e3af5efb0bf87a77d8fa6719817b39c958",
+ "abstract_chars": 1237,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:30:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of gastric polyps and EUS for subepithelial lesions, not a study comparing EUS with pathology for T- or N-staging of primary gastric carcinoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 554,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of gastric polyps and EUS for subepithelial lesions, not a study comparing EUS with pathology for T- or N-staging of primary gastric carcinoma."
+}

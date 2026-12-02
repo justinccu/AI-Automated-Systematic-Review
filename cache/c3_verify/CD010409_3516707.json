@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "3516707",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1dc0048091a719e8ba4635e22e9b7095add609f7198bfd405a35456083f19a60",
+ "abstract_chars": 764,
+ "latency_s": 61.44,
+ "timestamp": "2026-11-13T23:00:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines macrophage characteristics in axillary lymph nodes from breast cancer patients, clearly failing the review's population (vulval cancer) and index test (sentinel node assessment with traceable agents for groin lymph node metastasis) criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study examines macrophage characteristics in axillary lymph nodes from breast cancer patients, clearly failing the review's population (vulval cancer) and index test (sentinel node assessment with traceable agents for groin lymph node metastasis) criteria."
+}

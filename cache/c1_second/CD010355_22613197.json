@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010355",
+ "pmid": "22613197",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "747df38659e80d38eae929402090ad59bab86704abf834e19b875d18c6195853",
+ "abstract_chars": 1617,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:44:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective randomized controlled trial comparing helmet CPAP (a form of NIPPV) with conventional oxygen therapy after pulmonary lobectomy, directly matching the review's population, intervention, comparator, and design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a prospective randomized controlled trial comparing helmet CPAP (a form of NIPPV) with conventional oxygen therapy after pulmonary lobectomy, directly matching the review's population, intervention, comparator, and design criteria."
+}

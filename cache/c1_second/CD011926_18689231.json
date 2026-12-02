@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "18689231",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d4d652912c444d4b315665c5025c8737948913c2cb5b0742f89e791647ef1ca",
+ "abstract_chars": 1310,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-13T22:41:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates vertical transmission of Toxoplasma in sheep and humans, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 495,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates vertical transmission of Toxoplasma in sheep and humans, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial cultures."
+}

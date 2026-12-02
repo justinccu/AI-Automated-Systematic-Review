@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008686",
+ "pmid": "6641201",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b41798cd4c3c562e7d7bbebb26042f7b3267786ab9314c48200170550b86421",
+ "abstract_chars": 539,
+ "latency_s": 2.84,
+ "timestamp": "2026-11-30T02:32:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns peripheral nerve compression by a ganglion cyst, not red flags for spinal malignancy in low-back pain patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 383,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The study concerns peripheral nerve compression by a ganglion cyst, not red flags for spinal malignancy in low-back pain patients."
+}

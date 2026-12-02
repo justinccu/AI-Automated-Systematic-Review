@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "7948526",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "eb40dfb30bec7df18308708f972bb68026ccd6d1c2729bb73974662546c37d81",
+ "abstract_chars": 974,
+ "latency_s": 19.11,
+ "timestamp": "2026-11-13T22:48:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid test (dot EIA) for typhoid fever in febrile patients in an endemic area, using culture as the reference standard, which meets the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 636,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid test (dot EIA) for typhoid fever in febrile patients in an endemic area, using culture as the reference standard, which meets the review's selection criteria."
+}

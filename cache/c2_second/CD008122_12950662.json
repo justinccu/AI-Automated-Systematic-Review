@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008122",
+ "pmid": "12950662",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "746d70582dfafb9edba03b439c9523c719e7fe834507f29e3f606dcd6d93ac5d",
+ "abstract_chars": 1604,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-30T02:14:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an entomological study of mosquito vectors and transmission intensity, not a diagnostic accuracy study comparing RDTs with microscopy or PCR in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is an entomological study of mosquito vectors and transmission intensity, not a diagnostic accuracy study comparing RDTs with microscopy or PCR in symptomatic patients."
+}

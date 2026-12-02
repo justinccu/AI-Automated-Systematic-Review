@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012521",
+ "pmid": "21811843",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f1fe0186d1da5fabdb589dabd786a695af193b67adfe54a490c596abae73e0c",
+ "abstract_chars": 1050,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:35:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a systematic review of social network-based interventions (offline self-identified groups), not a primary RCT or non-randomised interventional study, and it does not evaluate social networking sites.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 438,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a systematic review of social network-based interventions (offline self-identified groups), not a primary RCT or non-randomised interventional study, and it does not evaluate social networking sites."
+}

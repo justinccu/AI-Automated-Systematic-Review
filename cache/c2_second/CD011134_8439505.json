@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "8439505",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d37c92e5233321ed11462bc48dfa100f26a06f743c2a7ef882fe5983eeaa65a",
+ "abstract_chars": 1524,
+ "latency_s": 3.86,
+ "timestamp": "2026-11-30T02:54:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study's index test is the 90K antigen response to interferon, not blood CEA levels, and CEA was only measured as a non-modified comparator without accuracy data against a reference standard for recurrence.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study's index test is the 90K antigen response to interferon, not blood CEA levels, and CEA was only measured as a non-modified comparator without accuracy data against a reference standard for recurrence."
+}

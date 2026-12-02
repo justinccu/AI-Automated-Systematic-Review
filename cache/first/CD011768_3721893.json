@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011768",
+ "pmid": "3721893",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5a1d7105bcde4eed1a9e3d2f19de9a283ae2746c30c6cb0f2ea05af88118aa59",
+ "abstract_chars": 628,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T02:33:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational comparison of breast-fed versus bottle-fed infants with no educational intervention, so it is not an RCT of an educational intervention for complementary feeding practices.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 431,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is an observational comparison of breast-fed versus bottle-fed infants with no educational intervention, so it is not an RCT of an educational intervention for complementary feeding practices."
+}

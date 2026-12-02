@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008686",
+ "pmid": "12887953",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7760b3d72649379b7ef7891eeb4fbab18bc9438127d44c929118d32789314179",
+ "abstract_chars": 1249,
+ "latency_s": 3.73,
+ "timestamp": "2026-11-30T03:09:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares two radiographic views (AP vs lateral X-ray) rather than evaluating history/physical examination red flags against diagnostic imaging for spinal malignancy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 607,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study compares two radiographic views (AP vs lateral X-ray) rather than evaluating history/physical examination red flags against diagnostic imaging for spinal malignancy, so it clearly fails the selection criteria."
+}

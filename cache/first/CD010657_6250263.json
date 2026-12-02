@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010657",
+ "pmid": "6250263",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d025c9870423cbe3c933f030fbabeb9512cacb10663472ca506f23efba80ea97",
+ "abstract_chars": 316,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:28:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of renal nuclear imaging without reporting diagnostic accuracy of DMSA scan or RBUS against VCUG in children with culture-confirmed UTI.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 334,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of renal nuclear imaging without reporting diagnostic accuracy of DMSA scan or RBUS against VCUG in children with culture-confirmed UTI."
+}

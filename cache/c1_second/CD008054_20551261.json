@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "20551261",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a08ccb4f7f10d0b426aa0dc866fb522453c9085dc542211d37586640d820cf68",
+ "abstract_chars": 1353,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-30T02:38:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates HPV testing accuracy against biopsy-confirmed CIN2+/CIN3+ in women with ASCUS or LSIL, meeting the review's eligibility criteria for HC2 testing and reference standard verification.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 818,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study evaluates HPV testing accuracy against biopsy-confirmed CIN2+/CIN3+ in women with ASCUS or LSIL, meeting the review's eligibility criteria for HC2 testing and reference standard verification."
+}

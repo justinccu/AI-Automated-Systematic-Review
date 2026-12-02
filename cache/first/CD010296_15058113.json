@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010296",
+ "pmid": "15058113",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9857fc4021edd08134bf65428ee4c1e9751169b4f6aaa76255b4f78c6ccbe83b",
+ "abstract_chars": 921,
+ "latency_s": 0.78,
+ "timestamp": "2026-11-13T22:36:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on treatment of prosthetic graft infection, not a diagnostic accuracy study of ultrasound for endoleak detection after EVAR.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 399,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on treatment of prosthetic graft infection, not a diagnostic accuracy study of ultrasound for endoleak detection after EVAR."
+}

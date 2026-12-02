@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "10992718",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6cb993b7f3c3bdee13a8ad17746b6dd98c8372853055a91192aa89c3e7c79568",
+ "abstract_chars": 1317,
+ "latency_s": 1.69,
+ "timestamp": "2026-11-13T22:39:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective culture/sensitivity surveillance study with no evaluation of rapid diagnostic test accuracy against a reference standard, so it clearly does not meet the diagnostic accuracy selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective culture/sensitivity surveillance study with no evaluation of rapid diagnostic test accuracy against a reference standard, so it clearly does not meet the diagnostic accuracy selection criteria."
+}

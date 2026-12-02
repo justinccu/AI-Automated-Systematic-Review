@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "14204144",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1da6ebab4f7e99d1949171a54c5270949fa128b46566a0770c379eb3b131fa4c",
+ "abstract_chars": 0,
+ "latency_s": 27.63,
+ "timestamp": "2026-11-13T22:48:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record title indicates a focus on whooping cough (pertussis) rather than Mycoplasma pneumoniae in children with community-acquired pneumonia, and no abstract is available to suggest it meets the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 340,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record title indicates a focus on whooping cough (pertussis) rather than Mycoplasma pneumoniae in children with community-acquired pneumonia, and no abstract is available to suggest it meets the review's selection criteria."
+}

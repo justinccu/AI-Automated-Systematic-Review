@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD010296",
+ "pmid": "20363153",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0f652c8be287aa71b801b718bbadb1e77e6487469aaa8675e1d3b9bf9fbb334d",
+ "abstract_chars": 1728,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-13T22:38:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cross-sectional diagnostic accuracy study comparing contrast-enhanced ultrasound with CT angiography for endoleak detection in EVAR patients, directly matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 44
+ },
+ "decision": "include",
+ "reason": "This is a cross-sectional diagnostic accuracy study comparing contrast-enhanced ultrasound with CT angiography for endoleak detection in EVAR patients, directly matching the review's selection criteria."
+}

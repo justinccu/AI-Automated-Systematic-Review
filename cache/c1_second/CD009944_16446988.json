@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "16446988",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "08da8e1009ce4731bbe7a88d0391a5eb76149fa6dd03a7680981f3c53d700853",
+ "abstract_chars": 1822,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:43:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes >10 patients with histologically proven gastric cancer and compares EUS T-stage and N-stage with pathology, meeting the main inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 764,
+  "completion": 41
+ },
+ "decision": "include",
+ "reason": "The study includes >10 patients with histologically proven gastric cancer and compares EUS T-stage and N-stage with pathology, meeting the main inclusion criteria."
+}

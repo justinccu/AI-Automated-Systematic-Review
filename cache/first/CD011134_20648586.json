@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011134",
+ "pmid": "20648586",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f676f0c5fe3b6d380aa812575c820ed1653eee2e8ec7dfb0f186fa928df3dbc9",
+ "abstract_chars": 1291,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:32:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This appears to be a cohort study of post-resection colorectal cancer follow-up reporting CEA sensitivity and specificity against recurrence, potentially providing 2x2 accuracy data, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 533,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This appears to be a cohort study of post-resection colorectal cancer follow-up reporting CEA sensitivity and specificity against recurrence, potentially providing 2x2 accuracy data, so it cannot be excluded at title/abstract screening."
+}

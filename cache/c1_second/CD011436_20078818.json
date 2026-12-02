@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011436",
+ "pmid": "20078818",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e6d0fd8414f3aa720503561aefd563c090ae630e0ecdf4aadf7426e8e91f67af",
+ "abstract_chars": 0,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:46:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests ultrasound-guided regional anesthesia in a clinical setting, but with no abstract available it cannot be determined whether it is a parallel RCT in children, so it cannot be confidently excluded at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 253,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The title suggests ultrasound-guided regional anesthesia in a clinical setting, but with no abstract available it cannot be determined whether it is a parallel RCT in children, so it cannot be confidently excluded at title/abstract screening."
+}

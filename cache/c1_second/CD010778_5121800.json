@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010778",
+ "pmid": "5121800",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d8916572bf34a68b5a19909e7d8adfde377ec85b0fee522b56020e734c13a9f",
+ "abstract_chars": 0,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-30T02:45:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns chondroma of the hand bones, not central low-grade chondrosarcoma of the long bones, so it clearly falls outside the review's population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 294,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The record concerns chondroma of the hand bones, not central low-grade chondrosarcoma of the long bones, so it clearly falls outside the review's population."
+}

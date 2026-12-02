@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "7080181",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ea86e52bd54a17f1919f11f62bc5832ab126ba011c7588936842c90fe3dca193",
+ "abstract_chars": 906,
+ "latency_s": 2.6,
+ "timestamp": "2026-11-13T22:48:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates immune responses (LMIT and Widal test) rather than evaluating the diagnostic accuracy of commercially available rapid diagnostic tests for enteric fever, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study investigates immune responses (LMIT and Widal test) rather than evaluating the diagnostic accuracy of commercially available rapid diagnostic tests for enteric fever, so it clearly does not meet the selection criteria."
+}

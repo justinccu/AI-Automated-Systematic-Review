@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011548",
+ "pmid": "19465848",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d5a06332ea68e09401c1eaaa70f744adfb01d0fa2f1b3ca1aac0d53112d1924d",
+ "abstract_chars": 661,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:44:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of endoscopic ultrasound developments without primary diagnostic accuracy data (no true/false positive/negative counts) for ultrasound or liver function tests against the specified reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 474,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of endoscopic ultrasound developments without primary diagnostic accuracy data (no true/false positive/negative counts) for ultrasound or liver function tests against the specified reference standard."
+}

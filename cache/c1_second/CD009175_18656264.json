@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "18656264",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a787c1127084b3a92f1e7c57729a792bd1c1a1693e270b2b14971a7125d0fad5",
+ "abstract_chars": 1440,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:39:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case-series study of methylprednisolone treatment for refractory M. pneumoniae pneumonia that does not evaluate diagnostic accuracy of symptoms/signs or report 2x2 table data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 588,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case-series study of methylprednisolone treatment for refractory M. pneumoniae pneumonia that does not evaluate diagnostic accuracy of symptoms/signs or report 2x2 table data."
+}

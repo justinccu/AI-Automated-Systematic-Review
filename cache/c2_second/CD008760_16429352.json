@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008760",
+ "pmid": "16429352",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "05b0344711e3d9737ea4f7fb4097f9916adbab18cb601186c12a1a2923e8b50d",
+ "abstract_chars": 1756,
+ "latency_s": 3.58,
+ "timestamp": "2026-11-30T02:34:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study directly compares capsule endoscopy (PillCam ESO) with EGD as the reference standard for diagnosing oesophageal varices in patients with cirrhosis (chronic liver disease), meeting all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This study directly compares capsule endoscopy (PillCam ESO) with EGD as the reference standard for diagnosing oesophageal varices in patients with cirrhosis (chronic liver disease), meeting all selection criteria."
+}

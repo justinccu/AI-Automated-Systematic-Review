@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "10804040",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef4b077d08a2c747767ba5268b71e4e43816b2309f003ed93fcf67d19a606fc3",
+ "abstract_chars": 2070,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:32:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of zolpidem (a non-antidepressant hypnotic) and is not a randomised controlled trial of an antidepressant, so it clearly does not meet the intervention or study design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of zolpidem (a non-antidepressant hypnotic) and is not a randomised controlled trial of an antidepressant, so it clearly does not meet the intervention or study design criteria."
+}

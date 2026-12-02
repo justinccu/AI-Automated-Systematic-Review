@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "11527173",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ed51f4bd9d1911bd2e8eb18287806e638f29fe5a9c82332562dd329c7ad04164",
+ "abstract_chars": 2342,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:39:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about bacterial cholangitis in biliary atresia patients and does not evaluate the diagnostic accuracy of rapid diagnostic tests for typhoid/paratyphoid fever.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 778,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study is about bacterial cholangitis in biliary atresia patients and does not evaluate the diagnostic accuracy of rapid diagnostic tests for typhoid/paratyphoid fever."
+}

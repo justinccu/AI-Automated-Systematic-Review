@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "12200868",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cc307e418aa42b62fd18dfdad81cfcb26c64525cbbdb95536dc1027e4cc6bed6",
+ "abstract_chars": 2606,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:35:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a genomic codon-usage analysis of S. pneumoniae with no clinical symptoms/signs data or M. pneumoniae diagnostic accuracy, clearly failing the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 862,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a genomic codon-usage analysis of S. pneumoniae with no clinical symptoms/signs data or M. pneumoniae diagnostic accuracy, clearly failing the selection criteria."
+}

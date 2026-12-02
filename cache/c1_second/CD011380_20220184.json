@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "20220184",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3d7052c437dc793510879fc68f31ff95a36e19b6f9fd4d84599efb8e4b259cf",
+ "abstract_chars": 2020,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:46:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT treats head lice in children at least 2 years of age, not infantile seborrhoeic dermatitis in children from birth to 24 months.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 750,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This RCT treats head lice in children at least 2 years of age, not infantile seborrhoeic dermatitis in children from birth to 24 months."
+}

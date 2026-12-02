@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "10473232",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b16016fd3e207209e0a0a8fafdc573e777c868da0886c6fb64d7d8e3492e9b84",
+ "abstract_chars": 1577,
+ "latency_s": 1.75,
+ "timestamp": "2026-11-13T22:39:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized treatment trial comparing azithromycin versus chloramphenicol, not a diagnostic accuracy study of enteric fever RDTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 629,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized treatment trial comparing azithromycin versus chloramphenicol, not a diagnostic accuracy study of enteric fever RDTs."
+}

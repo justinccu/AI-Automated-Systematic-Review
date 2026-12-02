@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008782",
+ "pmid": "19236926",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "332f110f4f3790b3ee8e737f7a679f01e97fcceebd910aaf36f4203c3e66c1a5",
+ "abstract_chars": 2293,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-30T03:09:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines correlations between ventricular expansion and CSF biomarkers rather than evaluating the diagnostic accuracy of plasma/CSF A\u03b2 for predicting conversion from MCI to dementia, with no 2x2 table data by disease status.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 987,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study examines correlations between ventricular expansion and CSF biomarkers rather than evaluating the diagnostic accuracy of plasma/CSF A\u03b2 for predicting conversion from MCI to dementia, with no 2x2 table data by disease status."
+}

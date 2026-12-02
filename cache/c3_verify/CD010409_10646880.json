@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "10646880",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "391f7c37ec289d9e84614b0d3424bce092d764d691e79f1d3f5179aa228d3a5c",
+ "abstract_chars": 1557,
+ "latency_s": 3.8,
+ "timestamp": "2026-11-13T22:57:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node biopsy using a traceable agent (Tc-99m-labelled colloid) with histological examination compared against complete inguinofemoral lymphadenectomy in vulvar cancer patients, with sufficient data to construct two-by-two tables, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 696,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node biopsy using a traceable agent (Tc-99m-labelled colloid) with histological examination compared against complete inguinofemoral lymphadenectomy in vulvar cancer patients, with sufficient data to construct two-by-two tables, meeting the selection criteria."
+}

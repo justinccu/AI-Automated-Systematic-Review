@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "19351660",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aef02f4c1a22803a6b20b0397d221bd125519dfa92c8d1fceb43282c1f05d9ed",
+ "abstract_chars": 1699,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:37:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns vessel-contouring-based pelvic radiotherapy for cervical cancer and does not evaluate 2D or 3D saline infusion sonography for diagnosing intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 912,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study concerns vessel-contouring-based pelvic radiotherapy for cervical cancer and does not evaluate 2D or 3D saline infusion sonography for diagnosing intracavitary lesions with hysteroscopy as reference."
+}

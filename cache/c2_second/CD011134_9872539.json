@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "9872539",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "169a91c4fe1649979de8ce7e62ce3e23632daf41f53929b05fa7ccf45f01436d",
+ "abstract_chars": 1096,
+ "latency_s": 3.24,
+ "timestamp": "2026-11-30T02:54:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cohort study of post-resection colorectal cancer patients monitored with CEA that reports sensitivity data for recurrence detection, which plausibly allows extraction of 2x2 accuracy data against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is a cohort study of post-resection colorectal cancer patients monitored with CEA that reports sensitivity data for recurrence detection, which plausibly allows extraction of 2x2 accuracy data against a reference standard."
+}

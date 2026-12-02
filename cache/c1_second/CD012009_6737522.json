@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "6737522",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be90d171b47703902bbc1fd17ecda53bf0686731541a35ffd4a8bc8a80466b71",
+ "abstract_chars": 1659,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:42:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns duodenal trauma management and does not evaluate amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This study concerns duodenal trauma management and does not evaluate amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

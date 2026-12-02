@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "19670350",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8f33e7822b2056fb7818694740be740f8d140df956e6ef9d1df90fa286237a12",
+ "abstract_chars": 1355,
+ "latency_s": 13.4,
+ "timestamp": "2026-11-13T23:01:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pregnant women with myomas and the outcome is blood loss at delivery, not the diagnostic accuracy of 2D/3D SIS against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 888,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study population is pregnant women with myomas and the outcome is blood loss at delivery, not the diagnostic accuracy of 2D/3D SIS against hysteroscopy in women with AUB or subfertility."
+}

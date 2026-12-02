@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011548",
+ "pmid": "21951476",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dd05af283bc9006fa8d65a3185805a1716fe2cda307ab9798061009b0a8542ac",
+ "abstract_chars": 0,
+ "latency_s": 1.65,
+ "timestamp": "2026-11-30T02:44:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates single-operator cholangioscopy rather than ultrasound, serum bilirubin, or serum alkaline phosphatase, so it clearly does not evaluate the tests under review.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 368,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The title indicates single-operator cholangioscopy rather than ultrasound, serum bilirubin, or serum alkaline phosphatase, so it clearly does not evaluate the tests under review."
+}

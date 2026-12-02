@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "6770275",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "98f2beba909f8c4671bb6078e9b6a2c55db35f37cb298b3ea76492aa9a8f5c7b",
+ "abstract_chars": 0,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-13T22:36:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title does not provide enough information to rule out the study, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 296,
+  "completion": 40
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title does not provide enough information to rule out the study, so it cannot be excluded at title/abstract screening."
+}

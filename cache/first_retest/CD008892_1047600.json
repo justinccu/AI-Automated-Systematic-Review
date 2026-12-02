@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD008892",
+ "pmid": "1047600",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eba509fbe72de335de505d38a0c40c10dcdb8c9356bf71154895db6abd0eab3e",
+ "abstract_chars": 1271,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:38:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical/bacteriological case report on antibiotic resistance mechanisms, not a diagnostic accuracy study of an enteric fever RDT.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 554,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical/bacteriological case report on antibiotic resistance mechanisms, not a diagnostic accuracy study of an enteric fever RDT."
+}

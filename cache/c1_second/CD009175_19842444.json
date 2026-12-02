@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "19842444",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69077ddf82ed1c9b64eea45d9879fe747e8b88b814655b1c9a0ebb35c4e45548",
+ "abstract_chars": 1951,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:40:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study addresses radiographic diagnosis of bacterial versus viral pneumonia and does not report clinical symptoms/signs for confirmed Mycoplasma pneumoniae infection, so it clearly does not meet the criterion of confirming M. pneumoniae by serology and reporting symptom/sign accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study addresses radiographic diagnosis of bacterial versus viral pneumonia and does not report clinical symptoms/signs for confirmed Mycoplasma pneumoniae infection, so it clearly does not meet the criterion of confirming M. pneumoniae by serology and reporting symptom/sign accuracy data."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "7544070",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9b50d0fd59ca211784790b66adaffc3825f6917a45e7e399e02afbd61bc49970",
+ "abstract_chars": 1245,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:48:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory immunohistochemical study of peritoneal fluid cells, not a diagnostic accuracy study of endometrial biomarkers with surgical reference standard, and it does not report test accuracy for diagnosing endometriosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 500,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory immunohistochemical study of peritoneal fluid cells, not a diagnostic accuracy study of endometrial biomarkers with surgical reference standard, and it does not report test accuracy for diagnosing endometriosis."
+}

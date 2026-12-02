@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012455",
+ "pmid": "28368352",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4f72253ce377ad0d3be0ef6fd730f8c3359a528d6198210b1f143b1662ee1973",
+ "abstract_chars": 1718,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:35:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized placebo-controlled trial of oral melatonin in adult ICU patients, and although the abstract focuses on antioxidant outcomes, it does not rule out sleep-related outcomes, so it could plausibly meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a randomized placebo-controlled trial of oral melatonin in adult ICU patients, and although the abstract focuses on antioxidant outcomes, it does not rule out sleep-related outcomes, so it could plausibly meet the selection criteria."
+}

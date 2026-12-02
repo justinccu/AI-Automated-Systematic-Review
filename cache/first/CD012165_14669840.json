@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012165",
+ "pmid": "14669840",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5e70bc066d4e5bfa0f1cad0ca61b0a07458503c81f979df5710ab505d9e958a",
+ "abstract_chars": 1926,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-30T02:34:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pharmacology review of a hormone replacement therapy formulation, not a cross-sectional or randomised study evaluating endometrial biomarker diagnostic accuracy for endometriosis against surgical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a pharmacology review of a hormone replacement therapy formulation, not a cross-sectional or randomised study evaluating endometrial biomarker diagnostic accuracy for endometriosis against surgical reference standard."
+}

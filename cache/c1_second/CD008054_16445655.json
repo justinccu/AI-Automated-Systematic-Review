@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "16445655",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ac91bc37b0065229329a612a52c77fb61cd40a80e2d85cbc23f406140d547c98",
+ "abstract_chars": 1112,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:38:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on sarcomatoid squamous cell carcinoma of the cervix with no ASCUS/LSIL triage population, no HC2 testing comparison, and no colposcopy/biopsy accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on sarcomatoid squamous cell carcinoma of the cervix with no ASCUS/LSIL triage population, no HC2 testing comparison, and no colposcopy/biopsy accuracy data."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26626881",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4a5bdaef39c8a6a26850081c2c1a2b38be5922efdb0bfa4584ef8eb820bf13a1",
+ "abstract_chars": 2267,
+ "latency_s": 2.25,
+ "timestamp": "2026-11-13T23:14:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a genetic epistasis study using florbetapir PET as an outcome measure of amyloid burden, not a diagnostic test accuracy study of florbetapir PET for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 915,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a genetic epistasis study using florbetapir PET as an outcome measure of amyloid burden, not a diagnostic test accuracy study of florbetapir PET for predicting progression from MCI to dementia."
+}

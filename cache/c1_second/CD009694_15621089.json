@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009694",
+ "pmid": "15621089",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eb817b888a7cb0e8a20b476cca8180d7887f6dc38368cb2dc6d283527ce0c769",
+ "abstract_chars": 1246,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:42:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses non-contrast CT signs at admission to predict progression to brain death, not CT angiography as a confirmatory test compared with neurological brain death criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study assesses non-contrast CT signs at admission to predict progression to brain death, not CT angiography as a confirmatory test compared with neurological brain death criteria."
+}

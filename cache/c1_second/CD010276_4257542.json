@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010276",
+ "pmid": "4257542",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "acc06e89ef98a3ee981973841bbe3b34ad21bd159f97ef54879e94e18a3b5791",
+ "abstract_chars": 0,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:44:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title concerns buccal precancerous states, so it cannot be ruled out as potentially meeting the criteria for diagnostic tests in clinically evident oral lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 300,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title concerns buccal precancerous states, so it cannot be ruled out as potentially meeting the criteria for diagnostic tests in clinically evident oral lesions."
+}

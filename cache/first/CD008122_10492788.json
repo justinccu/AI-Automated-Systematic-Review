@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008122",
+ "pmid": "10492788",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1d499aa67a8a5aa714a879e0658e23a75db1f5cb3935438290302401354bbe73",
+ "abstract_chars": 0,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-30T02:14:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates evaluation of an HRP2 rapid test for P. falciparum diagnosis in Cameroonian children, which could plausibly meet the criteria for RDT accuracy in an endemic area, and the lack of abstract prevents ruling it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 277,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The title indicates evaluation of an HRP2 rapid test for P. falciparum diagnosis in Cameroonian children, which could plausibly meet the criteria for RDT accuracy in an endemic area, and the lack of abstract prevents ruling it out."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008760",
+ "pmid": "18277884",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "596aba28708a57494c72bb47151aed98d52d16b337a59bd588373ef39b639559",
+ "abstract_chars": 1523,
+ "latency_s": 0.79,
+ "timestamp": "2026-11-30T02:40:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluated capsule endoscopy for detecting small intestine lesions/varices, not for diagnosing oesophageal varices against oesophago-gastro-duodenoscopy as the reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study evaluated capsule endoscopy for detecting small intestine lesions/varices, not for diagnosing oesophageal varices against oesophago-gastro-duodenoscopy as the reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "2181652",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "513a56a816fa8021e3ac01e4357436f897f3784820d8230581db644a215ffa51",
+ "abstract_chars": 1259,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-13T23:02:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines Doppler ultrasound of umbilical cord anomalies and fetoplacental circulation, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 637,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study examines Doppler ultrasound of umbilical cord anomalies and fetoplacental circulation, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly fails the index test and target condition criteria."
+}

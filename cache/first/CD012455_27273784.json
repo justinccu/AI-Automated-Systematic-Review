@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012455",
+ "pmid": "27273784",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b3e1caef6a280749c256ff9b4293774fc429eac82766d8a63b12e2a4d99f7de9",
+ "abstract_chars": 1596,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:35:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates adaptive servo-ventilation, not melatonin, in heart failure patients outside the ICU, so it clearly does not meet the intervention or population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 623,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates adaptive servo-ventilation, not melatonin, in heart failure patients outside the ICU, so it clearly does not meet the intervention or population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012164",
+ "pmid": "20109380",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dce3e87ee266eb71c06b62297840b3d4b298f6392a3d2d43965a3ea1d89569a0",
+ "abstract_chars": 1709,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:35:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates a topical lymph-draining cream plus elastocompressive therapy versus elastocompressive therapy alone, with no SEPS intervention, so it clearly does not meet the criterion of examining SEPS independently or in combination.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates a topical lymph-draining cream plus elastocompressive therapy versus elastocompressive therapy alone, with no SEPS intervention, so it clearly does not meet the criterion of examining SEPS independently or in combination."
+}

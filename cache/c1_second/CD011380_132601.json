@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "132601",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "330efbcf137d3f65aac652f273597e735fb269210a2311fa7ab5ec82f0df8d53",
+ "abstract_chars": 185,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:46:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind controlled (placebo) trial of biotin for seborrhoeic dermatitis of infancy, which plausibly meets the RCT and treatment-vs-placebo criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 290,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This is a double-blind controlled (placebo) trial of biotin for seborrhoeic dermatitis of infancy, which plausibly meets the RCT and treatment-vs-placebo criteria."
+}

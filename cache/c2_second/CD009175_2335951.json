@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "2335951",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abdf51d2ba28f0ecc240660fe1262e3a913f4b513cae6f6845fd792a9919f2e5",
+ "abstract_chars": 371,
+ "latency_s": 2.99,
+ "timestamp": "2026-11-13T22:50:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates clinical symptoms for etiological diagnosis of acute pneumonia with reported sensitivity and specificity, and the abstract does not provide enough information to confirm whether M. pneumoniae was specifically assessed or whether participants were children, so it cannot be ruled out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 406,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "The study evaluates clinical symptoms for etiological diagnosis of acute pneumonia with reported sensitivity and specificity, and the abstract does not provide enough information to confirm whether M. pneumoniae was specifically assessed or whether participants were children, so it cannot be ruled out."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD001261",
+ "pmid": "8735556",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "30f23dc47c3fb2d00f380ad958394a0761389d59ad0c59a89257de8d585d2cc8",
+ "abstract_chars": 947,
+ "latency_s": 3.0,
+ "timestamp": "2026-11-30T02:24:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind randomized trial evaluating the efficacy of a typhoid fever vaccine (Vi capsular polysaccharide vaccine), which meets the selection criteria for RCTs comparing typhoid vaccines.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 504,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "This is a double-blind randomized trial evaluating the efficacy of a typhoid fever vaccine (Vi capsular polysaccharide vaccine), which meets the selection criteria for RCTs comparing typhoid vaccines."
+}

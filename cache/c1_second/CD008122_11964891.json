@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "11964891",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aeb3d8565ac428867b21142a622677131773a5d8aeb511ae7d265b1cc7c4b306",
+ "abstract_chars": 1154,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:15:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns artemisinin drugs for malaria treatment, not the diagnostic accuracy of rapid diagnostic tests against microscopy or PCR.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 463,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "The record concerns artemisinin drugs for malaria treatment, not the diagnostic accuracy of rapid diagnostic tests against microscopy or PCR."
+}

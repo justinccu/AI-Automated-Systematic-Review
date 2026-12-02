@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012521",
+ "pmid": "26190841",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e956efbf3b7e5f6acc3bd6a76a1d5f08c52502508faf7ea598a1c1d2b77a9442",
+ "abstract_chars": 1774,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:36:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a systematic review of community education (including mass media, print, text messaging, and community theater) rather than a primary RCT or non-randomised interventional study of an SNS-based intervention, so it does not meet the study design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 584,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a systematic review of community education (including mass media, print, text messaging, and community theater) rather than a primary RCT or non-randomised interventional study of an SNS-based intervention, so it does not meet the study design criterion."
+}

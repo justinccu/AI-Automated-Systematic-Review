@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "18154184",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1de7fb7aac557025cd0c5de835ec52b3cb26c580cfba713c903f76c5643a0981",
+ "abstract_chars": 676,
+ "latency_s": 2.98,
+ "timestamp": "2026-11-13T22:50:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines infectious complications in adult chronic renal failure patients rather than prospectively recruiting children with community-acquired pneumonia to assess diagnostic accuracy of symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study examines infectious complications in adult chronic renal failure patients rather than prospectively recruiting children with community-acquired pneumonia to assess diagnostic accuracy of symptoms/signs for M. pneumoniae."
+}

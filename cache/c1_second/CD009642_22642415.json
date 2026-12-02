@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "22642415",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "39198c444cbafd8476d88033575bc9b82f67790ea410dbc6fd22364b1daed198",
+ "abstract_chars": 1991,
+ "latency_s": 1.59,
+ "timestamp": "2026-11-30T02:42:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates a dorsal penile nerve block with local anesthetic injection, not a continuous perioperative intravenous lidocaine infusion started before incision and continued through surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 702,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates a dorsal penile nerve block with local anesthetic injection, not a continuous perioperative intravenous lidocaine infusion started before incision and continued through surgery."
+}

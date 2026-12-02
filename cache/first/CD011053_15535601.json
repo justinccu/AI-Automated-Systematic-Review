@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "15535601",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "62e52aa2f41da1c1ce676a7dd95c99aeebddb89eb267e33fac81e7ae7900f588",
+ "abstract_chars": 1004,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-13T22:36:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a general review of pulmonary embolism diagnosis with no mention of pregnant patients or diagnostic accuracy of CTPA, lung scintigraphy, or MRA in pregnancy, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 408,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record is a general review of pulmonary embolism diagnosis with no mention of pregnant patients or diagnostic accuracy of CTPA, lung scintigraphy, or MRA in pregnancy, so it clearly does not meet the selection criteria."
+}

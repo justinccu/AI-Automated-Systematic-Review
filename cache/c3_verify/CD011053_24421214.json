@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "24421214",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9eeb1e74c1a6f65fecc9becaa096e457498f29852e8fbaf987ca3019f7fb6f19",
+ "abstract_chars": 1437,
+ "latency_s": 17.38,
+ "timestamp": "2026-11-13T23:03:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a randomized trial of PETN for prevention of IUGR/preeclampsia and does not involve diagnostic accuracy assessment of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 763,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "This record is a randomized trial of PETN for prevention of IUGR/preeclampsia and does not involve diagnostic accuracy assessment of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients, so it clearly fails the selection criteria."
+}

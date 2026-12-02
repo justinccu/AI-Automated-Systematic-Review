@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011140",
+ "pmid": "21723614",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8b23ac0e20b49870e5ab405c8dd895714496c77f548727b111f75b6fb3fbfd09",
+ "abstract_chars": 2388,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-30T01:56:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-utility analysis/modeling study based on previously published trial data, not an RCT or quasi-randomized trial comparing IMT versus no IMT as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 770,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-utility analysis/modeling study based on previously published trial data, not an RCT or quasi-randomized trial comparing IMT versus no IMT as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "26802717",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aa536930858beaa7e590e3268b935d99752e93fbe89f57730c18a35efb3a0277",
+ "abstract_chars": 0,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:24:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title references a comparison of ranibizumab and bevacizumab for neovascular AMD, which is potentially relevant to the review's comparison of anti-VEGF agents, and the lack of an abstract means eligibility cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 543,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The title references a comparison of ranibizumab and bevacizumab for neovascular AMD, which is potentially relevant to the review's comparison of anti-VEGF agents, and the lack of an abstract means eligibility cannot be ruled out."
+}

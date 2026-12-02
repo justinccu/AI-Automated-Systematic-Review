@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "26299324",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "224f76b664c00cf15fa6dd28f87568e19cd8046d6f689fb62b84e03a4192d7ba",
+ "abstract_chars": 2199,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:42:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Randomized trial in adults comparing continuous IV lidocaine infusion started intraoperatively versus saline placebo, with outcomes potentially relevant to recovery, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 731,
+  "completion": 45
+ },
+ "decision": "include",
+ "reason": "Randomized trial in adults comparing continuous IV lidocaine infusion started intraoperatively versus saline placebo, with outcomes potentially relevant to recovery, so it plausibly meets the selection criteria."
+}

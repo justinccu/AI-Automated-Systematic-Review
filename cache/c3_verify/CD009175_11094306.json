@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11094306",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a4f6aa3109f1fffafa4c6d0f2c8a314a7dd00d0c35e9821b5b15a8701f878ac2",
+ "abstract_chars": 932,
+ "latency_s": 3.9,
+ "timestamp": "2026-11-13T22:49:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves adults with non-small cell lung cancer and drug-induced pneumonitis, not children/adolescents with community-acquired pneumonia evaluated for M. pneumoniae diagnosis via symptoms/signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 654,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study involves adults with non-small cell lung cancer and drug-induced pneumonitis, not children/adolescents with community-acquired pneumonia evaluated for M. pneumoniae diagnosis via symptoms/signs."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "26137460",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95310516458b1f75ca87dbc70438d9cff33b22cdda65cfd9a5a96ba431916ae4",
+ "abstract_chars": 1727,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-30T02:40:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates Mallampati score (an eligible index test) against difficult tracheal intubation (an eligible reference standard) in adult surgical patients, and although it focuses on BMI, the Mallampati data may be extractable, so it cannot be clearly excluded at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 760,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The study evaluates Mallampati score (an eligible index test) against difficult tracheal intubation (an eligible reference standard) in adult surgical patients, and although it focuses on BMI, the Mallampati data may be extractable, so it cannot be clearly excluded at title/abstract stage."
+}

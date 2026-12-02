@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "18940222",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "16d6dfcaa13b0475624eed66b1e233302a98880fb361ce7658bd062d5f630706",
+ "abstract_chars": 1140,
+ "latency_s": 41.97,
+ "timestamp": "2026-11-13T22:51:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-of-illness study of influenza burden in the general population, not a study assessing diagnostic accuracy of symptoms and signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-of-illness study of influenza burden in the general population, not a study assessing diagnostic accuracy of symptoms and signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly does not meet the selection criteria."
+}

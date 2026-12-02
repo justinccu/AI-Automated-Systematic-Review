@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011926",
+ "pmid": "20220175",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8529617b22f89bfd849968674c76557567fa828e2abf6ec2174dae0ba6ba35f2",
+ "abstract_chars": 1979,
+ "latency_s": 3.97,
+ "timestamp": "2026-11-30T01:55:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates pneumococcal nasopharyngeal carriage in infants rather than molecular assays for diagnosing sepsis in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 682,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates pneumococcal nasopharyngeal carriage in infants rather than molecular assays for diagnosing sepsis in neonates with suspected sepsis."
+}

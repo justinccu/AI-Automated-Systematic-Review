@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "22100939",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b0351c6f5f985753ce50cb78fd53b0ce524096d0706d5fc2f94cd77397297df4",
+ "abstract_chars": 0,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:42:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a case report on lung cancer in a native lung after single-lung transplantation, which does not assess PET-CT diagnostic accuracy for mediastinal N2 staging in resectable NSCLC.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 255,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a case report on lung cancer in a native lung after single-lung transplantation, which does not assess PET-CT diagnostic accuracy for mediastinal N2 staging in resectable NSCLC."
+}

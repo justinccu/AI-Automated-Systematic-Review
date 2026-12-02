@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "17669866",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "47dfc5cf76d17988cb0eb41cb70682957a1e2408f03479c6682ae1aaaf644163",
+ "abstract_chars": 2215,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T22:54:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cross-sectional diagnostic accuracy study of EVAR patients assessed with both contrast-enhanced ultrasound (Cadence CPS with SonoVue) and CT/CTA at regular follow-up intervals, directly meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 812,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is a cross-sectional diagnostic accuracy study of EVAR patients assessed with both contrast-enhanced ultrasound (Cadence CPS with SonoVue) and CT/CTA at regular follow-up intervals, directly meeting the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008759",
+ "pmid": "15471837",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d6a9f94af73545d701ebfa6f56c0595d69539f9157dd73368c580531d1c99ce",
+ "abstract_chars": 1936,
+ "latency_s": 3.33,
+ "timestamp": "2026-11-30T02:33:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test evaluated is per-rectal portal scintigraphy, not platelet count, spleen length, or platelet count-to-spleen length ratio as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 943,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The index test evaluated is per-rectal portal scintigraphy, not platelet count, spleen length, or platelet count-to-spleen length ratio as required by the selection criteria."
+}

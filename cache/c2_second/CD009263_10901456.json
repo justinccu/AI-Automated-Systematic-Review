@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009263",
+ "pmid": "10901456",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dc2479f9cceae32c58aa3c604fb8e1693c01b69bd0069d33ca3984eceb75404e",
+ "abstract_chars": 1774,
+ "latency_s": 3.26,
+ "timestamp": "2026-11-30T02:38:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates thallium-201 gated SPET for left ventricular ejection fraction in adults with myocardial infarction, not 123I-MIBG or 18F-FDG-PET for neuroblastoma in children aged 0-18 years.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1089,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates thallium-201 gated SPET for left ventricular ejection fraction in adults with myocardial infarction, not 123I-MIBG or 18F-FDG-PET for neuroblastoma in children aged 0-18 years."
+}

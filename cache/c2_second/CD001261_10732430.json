@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD001261",
+ "pmid": "10732430",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b5110886e5ec406b15bcc8b985520c56124227fbb9ac01e09182a56ecbbdbbf1",
+ "abstract_chars": 2573,
+ "latency_s": 2.68,
+ "timestamp": "2026-11-30T02:24:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of new vaccine technologies, not a randomized or quasi-randomized controlled trial comparing typhoid fever vaccines.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 737,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of new vaccine technologies, not a randomized or quasi-randomized controlled trial comparing typhoid fever vaccines."
+}

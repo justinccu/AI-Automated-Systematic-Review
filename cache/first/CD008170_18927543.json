@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "18927543",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4e181d66d6478583c29b75c6e97cf6f974554c87f957d668e6216f1e13eb2b38",
+ "abstract_chars": 1066,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:25:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an invited narrative review of mechanistic findings on calcineurin inhibition, not a randomized double-blinded active-controlled trial with \u22656 months follow-up reporting morbidity/mortality or blood pressure outcomes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is an invited narrative review of mechanistic findings on calcineurin inhibition, not a randomized double-blinded active-controlled trial with \u22656 months follow-up reporting morbidity/mortality or blood pressure outcomes."
+}

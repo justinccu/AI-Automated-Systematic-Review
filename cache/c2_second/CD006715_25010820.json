@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD006715",
+ "pmid": "25010820",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "43193aa1899cfd38413519e5355838f8c0ef8596df90e76fc14f9609945ed5af",
+ "abstract_chars": 2228,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-30T02:26:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial involves abdominal surgery (colorectal, gastrectomy, small bowel resection) and a hemodynamic optimization intervention, not cardiac surgery or epidural analgesia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 886,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The trial involves abdominal surgery (colorectal, gastrectomy, small bowel resection) and a hemodynamic optimization intervention, not cardiac surgery or epidural analgesia, so it clearly fails the selection criteria."
+}

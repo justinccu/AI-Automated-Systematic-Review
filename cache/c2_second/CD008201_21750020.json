@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008201",
+ "pmid": "21750020",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0ba4dbff5826c28f60f7cd5c2123c85ff3c406076fe6244e3036e28b0ec0f027",
+ "abstract_chars": 1058,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-30T02:31:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review about stroke prevention in atrial fibrillation, not an RCT of a system-wide intervention to implement thromboprophylaxis in hospitalized patients at risk for VTE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 569,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review about stroke prevention in atrial fibrillation, not an RCT of a system-wide intervention to implement thromboprophylaxis in hospitalized patients at risk for VTE."
+}

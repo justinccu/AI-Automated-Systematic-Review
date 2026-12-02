@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012080",
+ "pmid": "18196527",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9ee5105609ed9bb854d9ccceafdf9c8fe9884d0d574415202cd9956479e917a8",
+ "abstract_chars": 1201,
+ "latency_s": 3.78,
+ "timestamp": "2026-11-30T03:02:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study evaluating an index test (13C-urea breath test) against the reference standard (histological examination) in symptomatic patients (dyspeptic) suspected of H pylori infection, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 639,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study evaluating an index test (13C-urea breath test) against the reference standard (histological examination) in symptomatic patients (dyspeptic) suspected of H pylori infection, meeting the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007427",
+ "pmid": "18061113",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0193f00712bf44777fa08061b311d77631fc704bdb12ca8c335e9e64dedb62c2",
+ "abstract_chars": 2032,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-30T02:24:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical technique/outcome study of tendon transfer, not a diagnostic test accuracy study comparing a physical index test against a reference test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical technique/outcome study of tendon transfer, not a diagnostic test accuracy study comparing a physical index test against a reference test."
+}

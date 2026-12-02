@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25910041",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a964af7924a492caf99239bd630b98193ca8a69ac2658e2d16efb31f7d213ef8",
+ "abstract_chars": 1692,
+ "latency_s": 9.22,
+ "timestamp": "2026-11-13T23:15:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a laboratory surveillance of carbapenem-resistant Enterobacteriaceae isolates and does not evaluate a molecular assay for diagnosing sepsis in neonates against microbial culture as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 832,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study is a laboratory surveillance of carbapenem-resistant Enterobacteriaceae isolates and does not evaluate a molecular assay for diagnosing sepsis in neonates against microbial culture as the reference standard."
+}

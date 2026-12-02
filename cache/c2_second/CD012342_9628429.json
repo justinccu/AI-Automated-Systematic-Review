@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012342",
+ "pmid": "9628429",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c023936175ed5572b379e826446a3f6cdb75dfa8fae3afb178ea9720c6f9a1fc",
+ "abstract_chars": 2952,
+ "latency_s": 3.11,
+ "timestamp": "2026-11-30T01:56:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a mechanistic laboratory study of platelet survival and megakaryocyte growth in seven patients, not a controlled trial (RCT, non-RCT, or CBA) comparing therapeutic-only versus prophylactic platelet transfusion policies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1110,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a mechanistic laboratory study of platelet survival and megakaryocyte growth in seven patients, not a controlled trial (RCT, non-RCT, or CBA) comparing therapeutic-only versus prophylactic platelet transfusion policies."
+}

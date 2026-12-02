@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "18415635",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bde492ec1e30d924b4d48d797a5df8cfb3fd830fcdc61c943b9a2409c5d067f0",
+ "abstract_chars": 1579,
+ "latency_s": 4.26,
+ "timestamp": "2026-11-30T02:41:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blind, placebo-controlled trial of IV lidocaine infusion started preoperatively (30 min before surgery) and continued for 24 h in adults undergoing elective tonsillectomy, meeting the selection criteria for perioperative IV lidocaine versus placebo.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blind, placebo-controlled trial of IV lidocaine infusion started preoperatively (30 min before surgery) and continued for 24 h in adults undergoing elective tonsillectomy, meeting the selection criteria for perioperative IV lidocaine versus placebo."
+}

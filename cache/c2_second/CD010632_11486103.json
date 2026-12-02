@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010632",
+ "pmid": "11486103",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be82b9e103aa1a5018e18f1a84607ead655f4de9ecf70c3d4bec5966b677194d",
+ "abstract_chars": 1881,
+ "latency_s": 2.56,
+ "timestamp": "2026-11-30T02:51:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes CADASIL patients with established disease rather than evaluating 18F-FDG PET for predicting conversion from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 756,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study describes CADASIL patients with established disease rather than evaluating 18F-FDG PET for predicting conversion from MCI to dementia."
+}

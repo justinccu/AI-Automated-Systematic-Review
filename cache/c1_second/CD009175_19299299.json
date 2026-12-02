@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "19299299",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ae48e7ae21b3635dc190968b7dac250cf6e1d080f5c54e1be319b45f4ca87326",
+ "abstract_chars": 393,
+ "latency_s": 1.61,
+ "timestamp": "2026-11-13T22:40:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports on children with community-acquired pneumonia tested for Mycoplasma and examines clinical/laboratory/radiological variables, which could plausibly provide symptom and sign data for 2x2 tables, and the abstract does not clearly rule out prospective consecutive recruitment or serologic confirmation.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 366,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The study reports on children with community-acquired pneumonia tested for Mycoplasma and examines clinical/laboratory/radiological variables, which could plausibly provide symptom and sign data for 2x2 tables, and the abstract does not clearly rule out prospective consecutive recruitment or serologic confirmation."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011571",
+ "pmid": "15803935",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0fc2bcccee3ed32b2cc7d45b6417c1a7f564bed46e8963924f37f6bfb7c57f3c",
+ "abstract_chars": 500,
+ "latency_s": 7.25,
+ "timestamp": "2026-11-30T02:55:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns mycophenolate mofetil, an immunosuppressive drug, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics) as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 363,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record concerns mycophenolate mofetil, an immunosuppressive drug, not an antistreptococcal intervention (tonsillectomy or systemic antibiotics) as required by the selection criteria."
+}

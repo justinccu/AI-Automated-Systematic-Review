@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011686",
+ "pmid": "12136354",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7924f97c4f32b09b0caa82f0715102c10e2a2dcb47896870a53fcb3528fb3e98",
+ "abstract_chars": 812,
+ "latency_s": 5.19,
+ "timestamp": "2026-11-30T01:55:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients; it is a case report on spinal aneurysmal bone cyst.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 438,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients; it is a case report on spinal aneurysmal bone cyst."
+}

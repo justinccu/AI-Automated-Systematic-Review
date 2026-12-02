@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "17667507",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f3a17b815c2c9993a864b34426cb26c83d55d9e2ecb96daa5723f4477f31fba",
+ "abstract_chars": 1644,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:42:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study evaluates amylase in drain fluid for predicting pancreatic fistula after pancreatic resection, but reports values at postoperative day 1 rather than the 48-hour threshold, and the abstract does not allow ruling out relevance to the review's timing criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This prospective study evaluates amylase in drain fluid for predicting pancreatic fistula after pancreatic resection, but reports values at postoperative day 1 rather than the 48-hour threshold, and the abstract does not allow ruling out relevance to the review's timing criterion."
+}

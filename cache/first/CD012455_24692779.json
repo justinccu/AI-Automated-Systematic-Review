@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012455",
+ "pmid": "24692779",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "446312cdb860f310dd2232e477051b4fefd4cd2ac974ee8a781fcc3800075ccd",
+ "abstract_chars": 3260,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:35:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates dexmedetomidine as an analgesic adjunct to epidural bupivacaine for postoperative pain, not melatonin given to promote sleep, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1163,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates dexmedetomidine as an analgesic adjunct to epidural bupivacaine for postoperative pain, not melatonin given to promote sleep, so it does not meet the intervention criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008686",
+ "pmid": "11317503",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d4cce095430c20b9127e1c5a63c72eca949b26aac94ab8b172aa2a6fbdf7096d",
+ "abstract_chars": 1470,
+ "latency_s": 1.73,
+ "timestamp": "2026-11-30T02:39:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case series describes tethered cord syndrome after dural injury/surgery and does not evaluate red flags from history or physical examination for screening spinal malignancy against imaging in patients with low-back pain.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 531,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This case series describes tethered cord syndrome after dural injury/surgery and does not evaluate red flags from history or physical examination for screening spinal malignancy against imaging in patients with low-back pain."
+}

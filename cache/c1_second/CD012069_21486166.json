@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "21486166",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ecbce23c61b2b82f65df3de4a20211c70b185229989c181131ea40858a8e52c",
+ "abstract_chars": 2077,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:48:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised comparative study of children with ADHD aged 6-18 examining dyskinesia before and after methylphenidate, plausibly meeting the non-randomised design and participant criteria without clear exclusion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 798,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised comparative study of children with ADHD aged 6-18 examining dyskinesia before and after methylphenidate, plausibly meeting the non-randomised design and participant criteria without clear exclusion."
+}

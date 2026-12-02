@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "4066819",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e08ec6587164ced6b2f1b651a2075921b143c8e29efded81574a3562cd7dd1c9",
+ "abstract_chars": 686,
+ "latency_s": 5.35,
+ "timestamp": "2026-11-30T03:01:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study assesses methylphenidate in children with ADD/ADHD and reports behavioural outcomes that could include adverse events, and the abstract does not provide enough information to rule out eligibility as a non-randomised or within-subject study.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The study assesses methylphenidate in children with ADD/ADHD and reports behavioural outcomes that could include adverse events, and the abstract does not provide enough information to rule out eligibility as a non-randomised or within-subject study."
+}

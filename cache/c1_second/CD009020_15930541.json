@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009020",
+ "pmid": "15930541",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d17b7f5ad7885a5f6ca4e09e83c55c1cc8ae3fe307e7c32c736cc3e7cde59bba",
+ "abstract_chars": 2764,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:40:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study assessed office-based ultrasonography against operative findings in patients with suspected rotator cuff tears, which plausibly meets the review's criteria for a prospective diagnostic accuracy study of US versus surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 877,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This prospective study assessed office-based ultrasonography against operative findings in patients with suspected rotator cuff tears, which plausibly meets the review's criteria for a prospective diagnostic accuracy study of US versus surgery."
+}

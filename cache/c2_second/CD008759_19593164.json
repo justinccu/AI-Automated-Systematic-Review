@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008759",
+ "pmid": "19593164",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95e033e12f3d1aa87aaf0612580168ff2407b889b1df2e68c1e39c4d85b3e2fb",
+ "abstract_chars": 1568,
+ "latency_s": 4.14,
+ "timestamp": "2026-11-30T02:33:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates the diagnostic accuracy of the platelet count-to-spleen diameter ratio for diagnosing oesophageal varices in adults with cirrhosis using endoscopy as the reference standard, directly matching the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 837,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study evaluates the diagnostic accuracy of the platelet count-to-spleen diameter ratio for diagnosing oesophageal varices in adults with cirrhosis using endoscopy as the reference standard, directly matching the review's selection criteria."
+}

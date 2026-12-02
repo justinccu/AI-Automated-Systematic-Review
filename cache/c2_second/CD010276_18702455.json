@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010276",
+ "pmid": "18702455",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9e3fffd347cbc83eb1dc0fdd0d52271213f8719c40f1900eb39c201f24d4841e",
+ "abstract_chars": 1065,
+ "latency_s": 3.49,
+ "timestamp": "2026-11-30T02:46:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about herpesvirus infection in owl monkeys, not about diagnostic tests for oral cancer or potentially malignant disorders in humans.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study is about herpesvirus infection in owl monkeys, not about diagnostic tests for oral cancer or potentially malignant disorders in humans."
+}

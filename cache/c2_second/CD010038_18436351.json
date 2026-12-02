@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010038",
+ "pmid": "18436351",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "41d039fc032cde609894c61c725172addf62f11fa9a1b3f1729a9e82c2544444",
+ "abstract_chars": 1942,
+ "latency_s": 4.35,
+ "timestamp": "2026-11-30T02:46:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in swine testing a veterinary vaccine, not a face-to-face educational intervention delivered to parents about early childhood vaccination.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 751,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in swine testing a veterinary vaccine, not a face-to-face educational intervention delivered to parents about early childhood vaccination."
+}

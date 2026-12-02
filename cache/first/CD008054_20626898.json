@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008054",
+ "pmid": "20626898",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e3c87393f84f98a3e8fb6eccf075b32095cef07f14b2b720e599118b836fd15",
+ "abstract_chars": 1726,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:25:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about a face skin transplant in a xeroderma pigmentosa patient and does not involve HPV testing or repeat cytology in women with ASCUS/LSIL, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 786,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This record is about a face skin transplant in a xeroderma pigmentosa patient and does not involve HPV testing or repeat cytology in women with ASCUS/LSIL, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012521",
+ "pmid": "28282651",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d31db182601a46877ed0cffc66fc67c52bf645100a14d756760312c4de38a678",
+ "abstract_chars": 1681,
+ "latency_s": 4.0,
+ "timestamp": "2026-11-30T03:06:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is men who have sex with men, not women of reproductive age, and it is a cross-sectional survey of online sex-seeking behavior rather than an intervention using social networking sites to promote contraception.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study population is men who have sex with men, not women of reproductive age, and it is a cross-sectional survey of online sex-seeking behavior rather than an intervention using social networking sites to promote contraception."
+}

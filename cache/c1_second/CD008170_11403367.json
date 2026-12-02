@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "11403367",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "516da19515955ad9d64035415e39e10883ded790d3e4806cb841db397cd878c0",
+ "abstract_chars": 1819,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:39:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind randomized active-controlled trial in hypertensive patients comparing an RAS inhibitor (irbesartan) with another first-line class (atenolol) for 48 weeks with blood pressure outcomes, plausibly meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 691,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "This is a double-blind randomized active-controlled trial in hypertensive patients comparing an RAS inhibitor (irbesartan) with another first-line class (atenolol) for 48 weeks with blood pressure outcomes, plausibly meeting the selection criteria."
+}

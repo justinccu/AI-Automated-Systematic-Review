@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "11074322",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ff823839f4f01eda04ba8dd29f97e54f288f7cc71d135a771bf7a39cc2ea6c01",
+ "abstract_chars": 1234,
+ "latency_s": 6.36,
+ "timestamp": "2026-11-13T22:39:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective case series describing clinical presentations of confirmed typhoid cases in a US emergency department, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard in an endemic population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective case series describing clinical presentations of confirmed typhoid cases in a US emergency department, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard in an endemic population."
+}

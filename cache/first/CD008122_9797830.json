@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008122",
+ "pmid": "9797830",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "073b1d87f04e0754a97cf885bd3045dc3e2cef5f302c8d2e1ba8cc785140eff1",
+ "abstract_chars": 1078,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:14:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates an ELISA for visceral leishmaniasis, not a rapid diagnostic test for P. falciparum malaria, so it clearly does not meet the review's target condition and test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates an ELISA for visceral leishmaniasis, not a rapid diagnostic test for P. falciparum malaria, so it clearly does not meet the review's target condition and test criteria."
+}

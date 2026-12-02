@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "18597207",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1f47bea3423cbee1078afb7da38602521a6d70ad0ec5c11e67115352a4d21e0d",
+ "abstract_chars": 1662,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:46:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of typhoid fever complicated by myocarditis and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 709,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of typhoid fever complicated by myocarditis and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, so it clearly fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "11265034",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6826d925f5b5846cc7a0c5f4f14298eadfd8b3f4781101039ef124132621f29b",
+ "abstract_chars": 978,
+ "latency_s": 2.09,
+ "timestamp": "2026-11-13T22:41:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a different clinical decision rule (not NEXUS or Canadian C-spine Rule) in a general trauma population without specifying pediatric patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 474,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a different clinical decision rule (not NEXUS or Canadian C-spine Rule) in a general trauma population without specifying pediatric patients."
+}

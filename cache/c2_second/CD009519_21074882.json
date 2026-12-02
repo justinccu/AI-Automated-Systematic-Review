@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009519",
+ "pmid": "21074882",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e998e85418f7c228fdb212ad0ee0d582d8c5592d552508e73c2ee10152ea8ce",
+ "abstract_chars": 1942,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-30T02:40:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on primary tumor GTV delineation using FDG-PET and does not assess mediastinal lymph node involvement (N2 disease) or use pathology as the reference standard for nodal staging.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 693,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on primary tumor GTV delineation using FDG-PET and does not assess mediastinal lymph node involvement (N2 disease) or use pathology as the reference standard for nodal staging."
+}

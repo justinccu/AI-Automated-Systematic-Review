@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010542",
+ "pmid": "17965633",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c9affb20a595194b398a802715920ded373948bbf4a6e946221d398de7ea9ca6",
+ "abstract_chars": 735,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:45:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns hepatitis C (viral hepatitis), which is explicitly excluded by the selection criteria, and does not address alcoholic liver disease.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 422,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "The record concerns hepatitis C (viral hepatitis), which is explicitly excluded by the selection criteria, and does not address alcoholic liver disease."
+}

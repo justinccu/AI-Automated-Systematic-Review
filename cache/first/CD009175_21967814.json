@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "21967814",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f34e545748bdf85463c02a250ce331127c70385c865f0778d627769c2fd27d40",
+ "abstract_chars": 1702,
+ "latency_s": 1.53,
+ "timestamp": "2026-11-13T22:36:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a mouse model study of diesel exhaust particulates and asthma inflammation, not a study of children with community-acquired pneumonia evaluating symptoms/signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a mouse model study of diesel exhaust particulates and asthma inflammation, not a study of children with community-acquired pneumonia evaluating symptoms/signs for M. pneumoniae diagnosis."
+}

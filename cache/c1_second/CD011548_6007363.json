@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011548",
+ "pmid": "6007363",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7cc17114dc737673229f7dbe6e8b2d4444d35dcbac9249d81caa465980b20738",
+ "abstract_chars": 0,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T02:44:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Title suggests an ultrasound (supersonogram) diagnostic study of cholelithiasis, and without an abstract there is insufficient information to rule out eligibility regarding common bile duct stones and the required reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 372,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "Title suggests an ultrasound (supersonogram) diagnostic study of cholelithiasis, and without an abstract there is insufficient information to rule out eligibility regarding common bile duct stones and the required reference standard."
+}

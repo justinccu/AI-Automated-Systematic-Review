@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009647",
+ "pmid": "16115595",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "683f604129bb75a70f1cc7e4b105aafc17ab13874276d2c1ef3b51d72b564983",
+ "abstract_chars": 2460,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:42:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study measures total body resistance (an index test) against clinical laboratory data for hypovolemia in long-term care residents (mean age 76), plausibly meeting the criteria for older people and a reference standard, so it cannot be ruled out at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 877,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "The study measures total body resistance (an index test) against clinical laboratory data for hypovolemia in long-term care residents (mean age 76), plausibly meeting the criteria for older people and a reference standard, so it cannot be ruled out at title/abstract stage."
+}

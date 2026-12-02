@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012347",
+ "pmid": "11352373",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "26e80a9e3ad578961b9582d62f6b8515d3033c5cb64d1383e7ee211384baf787",
+ "abstract_chars": 1677,
+ "latency_s": 4.61,
+ "timestamp": "2026-11-30T03:04:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial comparing a psychological therapy (CBT) with an education control in COPD patients whose depressive symptoms were measured at baseline, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial comparing a psychological therapy (CBT) with an education control in COPD patients whose depressive symptoms were measured at baseline, meeting the selection criteria."
+}

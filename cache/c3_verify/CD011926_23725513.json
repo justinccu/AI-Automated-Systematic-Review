@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23725513",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c24757912e37ca2f08a254ba7434a72082912b0342a27201dbb05105c20f4609",
+ "abstract_chars": 1608,
+ "latency_s": 21.57,
+ "timestamp": "2026-11-13T23:14:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study characterizes antimicrobial resistance and molecular epidemiology of bacterial isolates rather than evaluating the diagnostic accuracy of a molecular assay against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 810,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study characterizes antimicrobial resistance and molecular epidemiology of bacterial isolates rather than evaluating the diagnostic accuracy of a molecular assay against microbial culture in neonates with suspected sepsis."
+}

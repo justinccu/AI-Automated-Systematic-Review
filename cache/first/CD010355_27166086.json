@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010355",
+ "pmid": "27166086",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2842b5de13cf1c3685252cf521dc93725c5f58d49808f6313cc1809ae40a96f6",
+ "abstract_chars": 1377,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-30T02:31:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares two intraoperative one-lung ventilation strategies during lobectomy, not postoperative NIPPV versus no intervention or conventional respiratory therapy, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 509,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This trial compares two intraoperative one-lung ventilation strategies during lobectomy, not postoperative NIPPV versus no intervention or conventional respiratory therapy, so it does not meet the intervention criterion."
+}

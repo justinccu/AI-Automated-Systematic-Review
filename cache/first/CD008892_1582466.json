@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "1582466",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "11cb90c53fba216cb86367de1ed2a8083f0ca88c34160e230cdb21dd2f41032f",
+ "abstract_chars": 1513,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:35:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates an ELISA for Salmonella typhimurium in experimentally infected chickens, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A in symptomatic humans in endemic areas.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates an ELISA for Salmonella typhimurium in experimentally infected chickens, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A in symptomatic humans in endemic areas."
+}

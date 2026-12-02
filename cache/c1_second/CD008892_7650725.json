@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "7650725",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e4d42fe5f77972a61c0966ea3f154d5ec30c6c1ae888ba5599ba4af6306599b7",
+ "abstract_chars": 1286,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-13T22:39:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates rapid agglutination tests for detecting Salmonella Typhi antigens in symptomatic patients in an endemic setting, which plausibly meets the criteria for RDT diagnostic accuracy studies in enteric fever.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This study evaluates rapid agglutination tests for detecting Salmonella Typhi antigens in symptomatic patients in an endemic setting, which plausibly meets the criteria for RDT diagnostic accuracy studies in enteric fever."
+}

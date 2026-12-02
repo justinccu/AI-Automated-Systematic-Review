@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011134",
+ "pmid": "7318620",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "978f994dd9d58f12bb62b21c44d51e6b2b05b384b33b7e887c3fd4bfacd13957",
+ "abstract_chars": 559,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:46:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Prospective cohort follow-up of post-resection colorectal cancer patients comparing CEA to recurrence detection, potentially yielding 2x2 accuracy data, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 376,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "Prospective cohort follow-up of post-resection colorectal cancer patients comparing CEA to recurrence detection, potentially yielding 2x2 accuracy data, so it plausibly meets the selection criteria."
+}

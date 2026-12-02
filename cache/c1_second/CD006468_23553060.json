@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "23553060",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "88ef144769cb99eb8f0b775221e54a9a1e28fec12a8254101462934d6462b0aa",
+ "abstract_chars": 1571,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:37:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This RCT in cancer patients with a CVC compares heparin versus normal saline (no anticoagulant) for catheter locking, which plausibly assesses benefits/harms of UFH and therefore may meet the anticoagulation selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This RCT in cancer patients with a CVC compares heparin versus normal saline (no anticoagulant) for catheter locking, which plausibly assesses benefits/harms of UFH and therefore may meet the anticoagulation selection criteria."
+}

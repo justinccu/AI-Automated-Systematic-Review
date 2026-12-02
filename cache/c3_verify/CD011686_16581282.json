@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "16581282",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bbc92402807b68909819edc84accdbf02b55a028576714a7eb88290328fc7d24",
+ "abstract_chars": 1755,
+ "latency_s": 9.11,
+ "timestamp": "2026-11-13T23:08:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a spinal tumour (ependymoma metastasis), not a study evaluating the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in children with blunt trauma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 732,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a spinal tumour (ependymoma metastasis), not a study evaluating the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in children with blunt trauma."
+}

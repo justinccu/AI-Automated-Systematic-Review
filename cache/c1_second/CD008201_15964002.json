@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008201",
+ "pmid": "15964002",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "139ca8b1d087db50342be8248d53c7c149775fa94de240e84de1f38c848e6b2d",
+ "abstract_chars": 1142,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:39:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective observational study of pregnant women, not an RCT of a system-wide intervention to increase thromboprophylaxis in hospitalized adult patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 546,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective observational study of pregnant women, not an RCT of a system-wide intervention to increase thromboprophylaxis in hospitalized adult patients."
+}

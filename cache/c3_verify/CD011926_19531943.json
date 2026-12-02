@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19531943",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4f1bb7133b6d478dbe0f63d4ee8077b1fcc49c9731026cdaaa83613b03938c2f",
+ "abstract_chars": 2422,
+ "latency_s": 19.61,
+ "timestamp": "2026-11-13T23:13:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Cross-sectional study evaluating a molecular assay (Gram-specific quantitative PCR) in neonates (preterm infants) with suspected sepsis against microbial culture as the reference standard, meeting all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 844,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "Cross-sectional study evaluating a molecular assay (Gram-specific quantitative PCR) in neonates (preterm infants) with suspected sepsis against microbial culture as the reference standard, meeting all selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "8773033",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1854924ded91061b0fba6feeab731c4c43e433c895d45352a750b71e2eaf4838",
+ "abstract_chars": 737,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:39:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the modified Widal test (a serological assay, not a commercially available rapid diagnostic test) and lacks a Grade 1 or Grade 2 reference standard of blood/bone marrow culture or PCR, so it does not meet the review's criteria for enteric fever RDT accuracy studies.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 450,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the modified Widal test (a serological assay, not a commercially available rapid diagnostic test) and lacks a Grade 1 or Grade 2 reference standard of blood/bone marrow culture or PCR, so it does not meet the review's criteria for enteric fever RDT accuracy studies."
+}

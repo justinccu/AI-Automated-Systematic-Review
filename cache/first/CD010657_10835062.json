@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010657",
+ "pmid": "10835062",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "43c29cbeace05a06aeb4564657c2951611b814e81abfc2c3042e974e6cc5cf09",
+ "abstract_chars": 1562,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-30T02:27:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cohort study in children <19 years with culture-confirmed UTI comparing DMSA scan and ultrasound with VCUG for detecting VUR, matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This is a cohort study in children <19 years with culture-confirmed UTI comparing DMSA scan and ultrasound with VCUG for detecting VUR, matching the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "17149640",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9f308bcf81de33da854f276273ea698001ee2b6f47f8c27698b992f3684f9f5d",
+ "abstract_chars": 1643,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:38:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns the cloning and biochemical characterization of a plant lectin/alpha-amylase inhibitor and does not assess galactomannan detection for diagnosing invasive aspergillosis in immunocompromised patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study concerns the cloning and biochemical characterization of a plant lectin/alpha-amylase inhibitor and does not assess galactomannan detection for diagnosing invasive aspergillosis in immunocompromised patients."
+}

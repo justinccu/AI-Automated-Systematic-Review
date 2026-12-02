@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010019",
+ "pmid": "27213284",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3b1bf30a827e7c27c8f85c208ad506c26e482e4a6d413ef4ce80cc613f310d5",
+ "abstract_chars": 1971,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:43:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective cohort study of thromboprophylaxis after total knee arthroplasty does not compare outpatient versus inpatient treatment of adults with acute pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 633,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This retrospective cohort study of thromboprophylaxis after total knee arthroplasty does not compare outpatient versus inpatient treatment of adults with acute pulmonary embolism."
+}

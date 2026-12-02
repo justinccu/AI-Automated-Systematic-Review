@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012567",
+ "pmid": "12034950",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b3346235c73a1c884435cc68ab44e24deee59fedff248b8ddd5436501f6b7627",
+ "abstract_chars": 1947,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:36:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses FDG PET for detecting malignancy in asymptomatic adnexal masses, not the accuracy of PET/CT or MRI for assessing tumour resectability in women with advanced-stage (III-IV) ovarian cancer scheduled for primary debulking surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 811,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study assesses FDG PET for detecting malignancy in asymptomatic adnexal masses, not the accuracy of PET/CT or MRI for assessing tumour resectability in women with advanced-stage (III-IV) ovarian cancer scheduled for primary debulking surgery."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "23557204",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14ac047e17de2cce7c2a4ecc871ec8dbdc0aba6c2dbd620f2b6b6e31ba98717c",
+ "abstract_chars": 1754,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-30T02:42:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This retrospective study assessed PET/CT diagnostic accuracy for mediastinal/hilar lymph node metastasis in resected NSCLC patients using pathology as reference, reporting per-lymph-node-station sensitivity and specificity, which plausibly meets the cross-sectional accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 646,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This retrospective study assessed PET/CT diagnostic accuracy for mediastinal/hilar lymph node metastasis in resected NSCLC patients using pathology as reference, reporting per-lymph-node-station sensitivity and specificity, which plausibly meets the cross-sectional accuracy criteria."
+}

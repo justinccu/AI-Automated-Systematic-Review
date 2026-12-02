@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005139",
+ "pmid": "27073205",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d0752dd64acef80d68ffb9ab58e0048a96f80a1411c621fc3803a73ee6387317",
+ "abstract_chars": 1608,
+ "latency_s": 4.55,
+ "timestamp": "2026-11-30T02:25:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial (IVAN) comparing ranibizumab versus bevacizumab in patients with neovascular AMD, which meets the selection criteria for comparing anti-VEGF agents against each other.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 983,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial (IVAN) comparing ranibizumab versus bevacizumab in patients with neovascular AMD, which meets the selection criteria for comparing anti-VEGF agents against each other."
+}

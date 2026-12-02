@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "12577501",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e2527ab9529da387b12c862b8e663d0c6ad1e55b8e501208b031dbef6cf21b56",
+ "abstract_chars": 542,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T23:11:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for M. genitalium in pregnant women's vaginal samples to assess association with preterm labor, not molecular assays for diagnosing sepsis in neonates compared with microbial cultures, so it clearly fails the participants and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 489,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for M. genitalium in pregnant women's vaginal samples to assess association with preterm labor, not molecular assays for diagnosing sepsis in neonates compared with microbial cultures, so it clearly fails the participants and index test criteria."
+}

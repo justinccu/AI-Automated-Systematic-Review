@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "22328023",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "367ae337f6eafd99950ee13b661a0a2af05c9c60b64d4ca4e8177d26f24f73c1",
+ "abstract_chars": 1674,
+ "latency_s": 3.04,
+ "timestamp": "2026-11-13T23:16:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical technique case series describing drain amylase only to localize fistula origin, not a study evaluating the diagnostic accuracy of drain fluid amylase at 48+ hours for diagnosing pancreatic leak, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 726,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical technique case series describing drain amylase only to localize fistula origin, not a study evaluating the diagnostic accuracy of drain fluid amylase at 48+ hours for diagnosing pancreatic leak, so it clearly does not meet the selection criteria."
+}

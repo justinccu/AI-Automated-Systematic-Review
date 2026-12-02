@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "29267662",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "954460468f80202d52cd5be2d988b7f4e382f821326f0f6a68ad4c29a40c35da",
+ "abstract_chars": 1472,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:31:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This meta-analysis addresses indirect pulp treatment materials in primary teeth, not cavity liners under Class I/Class II resin-based composite restorations in permanent teeth, so it clearly does not meet the population/intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This meta-analysis addresses indirect pulp treatment materials in primary teeth, not cavity liners under Class I/Class II resin-based composite restorations in permanent teeth, so it clearly does not meet the population/intervention criteria."
+}

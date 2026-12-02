@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "16216321",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7cc3892305858592646434521e2fb18dbb4a16d6b58449eb6b730a64b56b59df",
+ "abstract_chars": 0,
+ "latency_s": 8.76,
+ "timestamp": "2026-11-13T22:58:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract and a title that does not clearly rule out evaluation of sentinel node assessment versus complete inguinofemoral lymphadenectomy in vulval cancer, eligibility cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 384,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "With no abstract and a title that does not clearly rule out evaluation of sentinel node assessment versus complete inguinofemoral lymphadenectomy in vulval cancer, eligibility cannot be excluded at title/abstract screening."
+}

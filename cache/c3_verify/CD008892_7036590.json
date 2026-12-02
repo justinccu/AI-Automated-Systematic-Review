@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "7036590",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fc996c3f6e1aa082c7c6aabae3e99b1ae514b3ea6a34f761d29e4d3278b5cc1a",
+ "abstract_chars": 2152,
+ "latency_s": 5.42,
+ "timestamp": "2026-11-13T22:48:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serodiagnosis of Serratia marcescens infections and antigen cross-reactions, not the diagnostic accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi A in symptomatic patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1086,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serodiagnosis of Serratia marcescens infections and antigen cross-reactions, not the diagnostic accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi A in symptomatic patients in endemic areas."
+}

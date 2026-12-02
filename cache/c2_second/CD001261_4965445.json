@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD001261",
+ "pmid": "4965445",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e170f71d54d8714adc5cfd5d8b7bdd30900b65ed8ec55b2307bc3f2963e75b5a",
+ "abstract_chars": 0,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-30T02:24:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns treatment of existing typhoid/paratyphoid infection with an antibiotic plus vaccine rather than an RCT of vaccines for preventing typhoid fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 270,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record concerns treatment of existing typhoid/paratyphoid infection with an antibiotic plus vaccine rather than an RCT of vaccines for preventing typhoid fever."
+}

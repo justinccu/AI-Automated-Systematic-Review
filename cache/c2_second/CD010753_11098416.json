@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010753",
+ "pmid": "11098416",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d948f65add9bf971de4e56142130b5b54346939f406510566df8ef3790f1baf4",
+ "abstract_chars": 1732,
+ "latency_s": 3.02,
+ "timestamp": "2026-11-30T02:51:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a review of venlafaxine for geriatric depression, not an RCT of adults with a primary diagnosis of insomnia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The record is a review of venlafaxine for geriatric depression, not an RCT of adults with a primary diagnosis of insomnia."
+}

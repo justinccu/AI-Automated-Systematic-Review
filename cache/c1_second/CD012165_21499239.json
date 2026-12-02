@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "21499239",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c14b3707699be92e537da4efef2ae61397ff156e8fea7638cd31081c55bdd0d9",
+ "abstract_chars": 1554,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:47:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines telomere length in ovarian carcinoma histologic subtypes and mortality, not endometrial biomarkers for diagnosing pelvic endometriosis in reproductive-aged women, so it clearly does not meet the review's population, target condition, or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study examines telomere length in ovarian carcinoma histologic subtypes and mortality, not endometrial biomarkers for diagnosing pelvic endometriosis in reproductive-aged women, so it clearly does not meet the review's population, target condition, or index test criteria."
+}

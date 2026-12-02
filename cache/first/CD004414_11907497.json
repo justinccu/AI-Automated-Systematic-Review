@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD004414",
+ "pmid": "11907497",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e132e01d7f7bcc82316655e1903426465cc09e0a1a3e2b06e3e635f87811f85c",
+ "abstract_chars": 1528,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-30T02:23:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial of pimecrolimus for atopic dermatitis in children, not a primary prevention intervention (barrier cream, moisturiser, gloves, or education) for occupational irritant hand dermatitis in at-risk workers.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial of pimecrolimus for atopic dermatitis in children, not a primary prevention intervention (barrier cream, moisturiser, gloves, or education) for occupational irritant hand dermatitis in at-risk workers."
+}

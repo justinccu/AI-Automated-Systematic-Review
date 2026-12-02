@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "19124586",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "701240f2aff310377b5500fb8109cebf9d8a7abc879f67820c583fd8ce226152",
+ "abstract_chars": 2208,
+ "latency_s": 3.54,
+ "timestamp": "2026-11-13T22:46:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory characterization of a monoclonal antibody against Salmonella Typhimurium (a non-typhoidal serovar), not a diagnostic accuracy study of an RDT for S. Typhi or Paratyphi A in febrile patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1008,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory characterization of a monoclonal antibody against Salmonella Typhimurium (a non-typhoidal serovar), not a diagnostic accuracy study of an RDT for S. Typhi or Paratyphi A in febrile patients in endemic areas."
+}

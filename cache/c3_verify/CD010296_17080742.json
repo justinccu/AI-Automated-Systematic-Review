@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "17080742",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "28ff548048bfe9680612d4717f9576e696a0a582452d71ddbf0faf8945c8290b",
+ "abstract_chars": 1602,
+ "latency_s": 2.38,
+ "timestamp": "2026-11-13T22:54:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates echocardiography for prosthetic valve thrombosis, not ultrasound for endoleak detection in patients after EVAR, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 756,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates echocardiography for prosthetic valve thrombosis, not ultrasound for endoleak detection in patients after EVAR, so it clearly fails the population and index test criteria."
+}

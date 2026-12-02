@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD009175",
+ "pmid": "16506088",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ba382ee508395743baf0a4ac9018abe69d4284b49ab9146c39b43324ce041298",
+ "abstract_chars": 935,
+ "latency_s": 4.19,
+ "timestamp": "2026-11-30T01:55:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Prospective study of children with CAP using serology to identify M. pneumoniae; the abstract does not confirm whether clinical symptoms and signs are reported in detail sufficient for 2x2 tables, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 540,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "Prospective study of children with CAP using serology to identify M. pneumoniae; the abstract does not confirm whether clinical symptoms and signs are reported in detail sufficient for 2x2 tables, so it cannot be ruled out at title/abstract screening."
+}

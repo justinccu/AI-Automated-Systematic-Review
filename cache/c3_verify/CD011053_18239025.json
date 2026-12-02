@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "18239025",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "586abadde019aa3e6eb4e48722e66d071f3c3938269b000caf2b4f0180de76d6",
+ "abstract_chars": 805,
+ "latency_s": 5.14,
+ "timestamp": "2026-11-13T23:02:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes fetal dural sinus malformation imaging, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 538,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record describes fetal dural sinus malformation imaging, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria."
+}

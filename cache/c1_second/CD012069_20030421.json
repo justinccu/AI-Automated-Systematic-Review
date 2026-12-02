@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "20030421",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dd86cc7fdc055da98f443446097c1a64fb3b14e9e5bd6706709c808b7274c0d1",
+ "abstract_chars": 1134,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:48:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns atomoxetine rather than methylphenidate, so it does not address the review's intervention of interest.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 606,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "The record concerns atomoxetine rather than methylphenidate, so it does not address the review's intervention of interest."
+}

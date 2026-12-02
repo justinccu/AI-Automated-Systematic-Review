@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010276",
+ "pmid": "11978545",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7eb5f393fa167dba2107bae597938ff15039cb3d39cf885c16c0d98bad29e94b",
+ "abstract_chars": 1000,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-30T02:44:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular immunohistochemistry study of cell cycle proteins in tissue specimens, not a diagnostic test accuracy study of the specified index tests (vital staining, cytology, light-based detection, spectroscopy, or blood/saliva biomarkers) used as adjuncts to clinical examination.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 599,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular immunohistochemistry study of cell cycle proteins in tissue specimens, not a diagnostic test accuracy study of the specified index tests (vital staining, cytology, light-based detection, spectroscopy, or blood/saliva biomarkers) used as adjuncts to clinical examination."
+}

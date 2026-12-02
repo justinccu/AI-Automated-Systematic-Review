@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011436",
+ "pmid": "23101776",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ca6c199f5b25552b9eff511bab528005bf1a71ca84ae8a351936b69ae1d8c453",
+ "abstract_chars": 502,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:33:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of two patients, not a parallel randomized controlled trial, so it clearly fails the study design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 334,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of two patients, not a parallel randomized controlled trial, so it clearly fails the study design criterion."
+}

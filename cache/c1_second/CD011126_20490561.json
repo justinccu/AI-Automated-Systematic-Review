@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "20490561",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "402b3fdbe0f52566540864b04e33db03e8cb6e3fb5c8bbbed90e5ac49f617810",
+ "abstract_chars": 1940,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-13T22:41:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates transabdominal ultrasound and cine MRI for abdominal wall adhesions, not 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference, so it clearly does not meet the population, index test, or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 931,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates transabdominal ultrasound and cine MRI for abdominal wall adhesions, not 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference, so it clearly does not meet the population, index test, or target condition criteria."
+}

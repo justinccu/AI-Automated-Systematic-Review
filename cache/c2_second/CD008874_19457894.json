@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "19457894",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5a03d051ad41cab815b6160d1b13b79964524259d9274429ae16c2423f3b338f",
+ "abstract_chars": 1533,
+ "latency_s": 4.34,
+ "timestamp": "2026-11-30T02:35:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prognostic cohort study examining NMBA avoidance as a risk factor for difficult intubation, not a diagnostic test accuracy study of an airway examination index test against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 837,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a prognostic cohort study examining NMBA avoidance as a risk factor for difficult intubation, not a diagnostic test accuracy study of an airway examination index test against a reference standard."
+}

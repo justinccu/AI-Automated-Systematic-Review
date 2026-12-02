@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012080",
+ "pmid": "11462887",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b993eb5f0d8a1f37a2c2cc50de4e80788021908226b9494562d705913e84ea17",
+ "abstract_chars": 1501,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:35:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test evaluated is a urine antibody test (RAPIRUN), which is not one of the review's index tests (urea breath test, serology, or stool antigen test).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The index test evaluated is a urine antibody test (RAPIRUN), which is not one of the review's index tests (urea breath test, serology, or stool antigen test)."
+}

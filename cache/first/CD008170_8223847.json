@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "8223847",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3085d5bd9f799acea211b0bfb14f9135a9cb8b474b6df559d4cdae421652d889",
+ "abstract_chars": 1355,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:25:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind, active-controlled RCT of 6 months comparing captopril (a RAS inhibitor) with carvedilol (another first-line class) in essential hypertension and reports blood pressure outcomes, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "This is a double-blind, active-controlled RCT of 6 months comparing captopril (a RAS inhibitor) with carvedilol (another first-line class) in essential hypertension and reports blood pressure outcomes, so it plausibly meets the selection criteria."
+}

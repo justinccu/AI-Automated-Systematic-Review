@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26402410",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b1446226440df93826c74cef714347ca4482b50a1af313f4d2f618b36f4b073",
+ "abstract_chars": 689,
+ "latency_s": 51.69,
+ "timestamp": "2026-11-13T23:15:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a genetic association study examining PLD3 variants and amyloid phenotypes, not a diagnostic test accuracy study evaluating florbetapir PET for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a genetic association study examining PLD3 variants and amyloid phenotypes, not a diagnostic test accuracy study evaluating florbetapir PET for predicting progression from MCI to dementia."
+}

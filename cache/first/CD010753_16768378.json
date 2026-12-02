@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "16768378",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1cc9b5543053d57f4621598eddf21355d2d8fcab55d6825d1e8f3df7fffd6bb6",
+ "abstract_chars": 1696,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:32:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not a randomised controlled trial of an antidepressant for adults with insomnia; it studies cholinergic antagonists (scopolamine, mecamylamine) on memory consolidation, not insomnia treatment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is not a randomised controlled trial of an antidepressant for adults with insomnia; it studies cholinergic antagonists (scopolamine, mecamylamine) on memory consolidation, not insomnia treatment."
+}

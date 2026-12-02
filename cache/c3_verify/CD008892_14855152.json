@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "14855152",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "76fcf7fbc76c33a04dfc7a4d23d7ec244d9b79a1a5931fef7d91627ca6a211f2",
+ "abstract_chars": 0,
+ "latency_s": 13.49,
+ "timestamp": "2026-11-13T22:45:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title refers to Vidal's (Widal) reaction, a diagnostic test for typhoid fever, and with no abstract available there is insufficient information to rule out eligibility under the selection criteria, so it should proceed to full-text screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 378,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The title refers to Vidal's (Widal) reaction, a diagnostic test for typhoid fever, and with no abstract available there is insufficient information to rule out eligibility under the selection criteria, so it should proceed to full-text screening."
+}

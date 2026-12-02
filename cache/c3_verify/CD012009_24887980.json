@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "24887980",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b3174249a57ee31c65663754cc98df2b5af140a09eed095bb4106f329a4fd6bd",
+ "abstract_chars": 0,
+ "latency_s": 3.74,
+ "timestamp": "2026-11-13T23:17:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available, the record cannot be clearly ruled out against the criterion of drain-fluid amylase at 48 hours or more for diagnosing pancreatic leak after pancreatic resection, since the full text may report drain-fluid amylase despite the title mentioning serum amylase.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 409,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "With no abstract available, the record cannot be clearly ruled out against the criterion of drain-fluid amylase at 48 hours or more for diagnosing pancreatic leak after pancreatic resection, since the full text may report drain-fluid amylase despite the title mentioning serum amylase."
+}

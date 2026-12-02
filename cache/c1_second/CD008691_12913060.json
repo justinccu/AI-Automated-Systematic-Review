@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "12913060",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "52934d9363fd91da5d828932790c5b8b21caa451ae46bed7c182133b17047b15",
+ "abstract_chars": 1604,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:39:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study of renal transplant candidates compares noninvasive tests (SPECT, dobutamine stress echocardiography) with coronary angiography as reference standard for detecting CAD, meeting the test accuracy selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 606,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This prospective study of renal transplant candidates compares noninvasive tests (SPECT, dobutamine stress echocardiography) with coronary angiography as reference standard for detecting CAD, meeting the test accuracy selection criteria."
+}

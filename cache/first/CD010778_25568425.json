@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010778",
+ "pmid": "25568425",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fcc3ad71a273f008cb810240995c07dea01a496110042502322fd419d8c4091d",
+ "abstract_chars": 1522,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:32:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a diagnostic imaging study of MRI appearances of bone graft after tumour excision, not a comparative evaluation of intralesional treatment versus wide resection for central low-grade chondrosarcoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a diagnostic imaging study of MRI appearances of bone graft after tumour excision, not a comparative evaluation of intralesional treatment versus wide resection for central low-grade chondrosarcoma."
+}

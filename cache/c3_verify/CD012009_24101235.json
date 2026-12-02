@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "24101235",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4077b6c2af57f453af788996f6327918287d84aa50937dbbd4c0526386df9941",
+ "abstract_chars": 1480,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T23:17:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report describing a treatment technique for pancreatic fistula, not a diagnostic test accuracy study of amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 698,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report describing a treatment technique for pancreatic fistula, not a diagnostic test accuracy study of amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

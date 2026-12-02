@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "28070672",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bcae5ae467d7754b60e5793ef1a27494717561461fe2b57bffe25c7840fe9f48",
+ "abstract_chars": 1908,
+ "latency_s": 11.26,
+ "timestamp": "2026-11-13T23:20:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a mechanistic investigation of progranulin deficiency using animal models and ADNI data, not a diagnostic test accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with follow-up for progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 898,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study is a mechanistic investigation of progranulin deficiency using animal models and ADNI data, not a diagnostic test accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with follow-up for progression to dementia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010753",
+ "pmid": "10099032",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef10ea989751f6a3fa99d3b010129e927bd24268ee1716c27e36a3b772305ffa",
+ "abstract_chars": 1672,
+ "latency_s": 4.15,
+ "timestamp": "2026-11-30T02:51:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines tiagabine (an antiepileptic, not an antidepressant) in patients with seizures (not insomnia), so it clearly does not meet the population or intervention criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study examines tiagabine (an antiepileptic, not an antidepressant) in patients with seizures (not insomnia), so it clearly does not meet the population or intervention criteria."
+}

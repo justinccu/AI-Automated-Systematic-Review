@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "1197225",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "09c93da1e9839f072b3350a62cab2ce7fd47e3d34bdb11b58cbd88399faf3e55",
+ "abstract_chars": 0,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T22:57:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns reactive nonspecific polyadenitis rather than sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 381,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record concerns reactive nonspecific polyadenitis rather than sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

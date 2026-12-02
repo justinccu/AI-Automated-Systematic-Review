@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007394",
+ "pmid": "10441484",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d93282d265659375da946bf315dc41f9c27323dfc4d2cea23f2cd7481a851138",
+ "abstract_chars": 1238,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-30T02:38:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes an Aspergillus allergen protein and its IgE binding, not the diagnostic accuracy of galactomannan detection for invasive aspergillosis, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 578,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes an Aspergillus allergen protein and its IgE binding, not the diagnostic accuracy of galactomannan detection for invasive aspergillosis, so it clearly does not meet the review's selection criteria."
+}

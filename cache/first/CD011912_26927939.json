@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011912",
+ "pmid": "26927939",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1fed1be453011c5e13d460473e8711adcbf2696fb33e0d1721c09c7c167331d9",
+ "abstract_chars": 2366,
+ "latency_s": 0.78,
+ "timestamp": "2026-11-30T02:33:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates risk factors for length of stay after Fontan surgery, not the diagnostic accuracy of pulse oximetry screening for critical congenital heart defects in asymptomatic newborns.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 949,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates risk factors for length of stay after Fontan surgery, not the diagnostic accuracy of pulse oximetry screening for critical congenital heart defects in asymptomatic newborns."
+}

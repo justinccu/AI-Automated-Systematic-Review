@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "7038607",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bd883500eed7c7f8ebcc08f12631c82b4f5e5e614a81be44168f00d6e3c22d58",
+ "abstract_chars": 1191,
+ "latency_s": 43.08,
+ "timestamp": "2026-11-13T22:53:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in neonatal rabbits with group B streptococcal infection, not children with community-acquired pneumonia evaluated for Mycoplasma pneumoniae diagnostic accuracy, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in neonatal rabbits with group B streptococcal infection, not children with community-acquired pneumonia evaluated for Mycoplasma pneumoniae diagnostic accuracy, so it clearly fails the population and index test criteria."
+}

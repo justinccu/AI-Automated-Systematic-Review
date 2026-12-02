@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "6782735",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2e3ec58b3e42c256c0780ed1cfcb6afd80f99a27e9233fdb24b71fe62fe8514e",
+ "abstract_chars": 470,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-13T22:52:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses nongonococcal urethritis rather than children/adolescents with community-acquired pneumonia or the diagnostic accuracy of symptoms and signs for M. pneumoniae, clearly failing the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 496,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record addresses nongonococcal urethritis rather than children/adolescents with community-acquired pneumonia or the diagnostic accuracy of symptoms and signs for M. pneumoniae, clearly failing the population and target condition criteria."
+}

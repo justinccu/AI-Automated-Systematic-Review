@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "22393642",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0de776979c4e994707a96dc1d7e7c39b01c4eef51aeaaf1bb7a175cb05761d8b",
+ "abstract_chars": 1403,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:35:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical/epidemiological descriptive study of salmonellosis diagnosed by clinical and serological criteria, not a diagnostic accuracy study of rapid diagnostic tests against a Grade 1 or Grade 2 reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical/epidemiological descriptive study of salmonellosis diagnosed by clinical and serological criteria, not a diagnostic accuracy study of rapid diagnostic tests against a Grade 1 or Grade 2 reference standard."
+}

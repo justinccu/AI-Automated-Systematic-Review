@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009647",
+ "pmid": "18981042",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4e7d9a0aa77ef418105ef99da21be70c4841bcb90c13613b2def1ddeab85bff3",
+ "abstract_chars": 1614,
+ "latency_s": 3.86,
+ "timestamp": "2026-11-30T03:10:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is endurance athletes (marathon runners), not people aged 65 years and over, clearly failing the review's age criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 822,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The study population is endurance athletes (marathon runners), not people aged 65 years and over, clearly failing the review's age criterion."
+}

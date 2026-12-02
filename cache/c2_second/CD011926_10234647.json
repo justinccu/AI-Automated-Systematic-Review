@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "10234647",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cfae4ee92011e7464c8e7c0c8f04e685aa2eae361c23e9cb0e5533b231b84892",
+ "abstract_chars": 602,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T22:42:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for diagnosing viral (coxsackie B4/enterovirus) infection, not bacterial or fungal sepsis, and does not compare against microbial cultures as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 414,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for diagnosing viral (coxsackie B4/enterovirus) infection, not bacterial or fungal sepsis, and does not compare against microbial cultures as the reference standard."
+}

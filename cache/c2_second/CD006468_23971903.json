@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD006468",
+ "pmid": "23971903",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3da64b7cf7e06f11f74e3953b61f7d87da134a0876568f5430fbc9a7a290f9ec",
+ "abstract_chars": 1655,
+ "latency_s": 2.93,
+ "timestamp": "2026-11-30T02:26:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review/case discussion of anticoagulant monitoring pitfalls in coagulopathic patients, not an RCT of anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 682,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review/case discussion of anticoagulant monitoring pitfalls in coagulopathic patients, not an RCT of anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter."
+}

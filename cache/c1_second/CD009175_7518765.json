@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "7518765",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b7db6cab2e5d3f604870282894af675d7e0d72b252ebe05f3ed48fcf38cb66bd",
+ "abstract_chars": 1574,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:40:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an overview of treatment efficacy trials for cefetamet pivoxil in LRTI, not a study of diagnostic accuracy of symptoms and signs for M. pneumoniae, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 717,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is an overview of treatment efficacy trials for cefetamet pivoxil in LRTI, not a study of diagnostic accuracy of symptoms and signs for M. pneumoniae, so it clearly does not meet the review's selection criteria."
+}

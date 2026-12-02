@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008587",
+ "pmid": "24175665",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d52e11bfa44ca95a6c1d4570d2873b71f833faeb6236cb3fba5335fb809c0a7a",
+ "abstract_chars": 1648,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:39:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consisted of women submitted for excisional treatment, not women participating in primary cervical cancer screening who were free of follow-up for previous cytological abnormalities.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 665,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The study population consisted of women submitted for excisional treatment, not women participating in primary cervical cancer screening who were free of follow-up for previous cytological abnormalities."
+}

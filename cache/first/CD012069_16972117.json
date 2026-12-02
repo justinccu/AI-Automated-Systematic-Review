@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "16972117",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "008799f699783dcace4fb7be1a90c8944cd55a0ce1077aa0dfdde3352e40c8ca",
+ "abstract_chars": 1198,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:34:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This RCT compares methylphenidate versus methylphenidate plus behavior therapy, so the methylphenidate arm provides relevant non-randomised/comparative data on methylphenidate in children with ADHD, and no exclusion criterion (e.g., another ADHD drug co-intervention) is clearly met.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "This RCT compares methylphenidate versus methylphenidate plus behavior therapy, so the methylphenidate arm provides relevant non-randomised/comparative data on methylphenidate in children with ADHD, and no exclusion criterion (e.g., another ADHD drug co-intervention) is clearly met."
+}

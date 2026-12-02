@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010632",
+ "pmid": "9503973",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a4a096ffc6f8f769953c070852184762b708b9f273a69cef9a71f61c0389e345",
+ "abstract_chars": 1606,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:32:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of toluene intoxication measuring CBF/CMRO2, not a study of 18F-FDG PET diagnostic accuracy for conversion from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 624,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of toluene intoxication measuring CBF/CMRO2, not a study of 18F-FDG PET diagnostic accuracy for conversion from MCI to dementia."
+}

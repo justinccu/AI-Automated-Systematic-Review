@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007867",
+ "pmid": "10867727",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2c2e6d058da14bb6b813b7e455f6787aa361b2e59e5dafee861e23992f069c1f",
+ "abstract_chars": 1370,
+ "latency_s": 2.99,
+ "timestamp": "2026-11-30T02:28:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares different routes of nutritional support (enteral vs parenteral vs combined) rather than hypocaloric versus normo-/hypercaloric or no nutrition support, and does not appear to be a randomized trial.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 605,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study compares different routes of nutritional support (enteral vs parenteral vs combined) rather than hypocaloric versus normo-/hypercaloric or no nutrition support, and does not appear to be a randomized trial."
+}

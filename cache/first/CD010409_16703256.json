@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "16703256",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4f89542c4d2d80cf6792cba022300c9471654474b5b26c8eac31c62dccb3fbaa",
+ "abstract_chars": 1853,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-13T22:36:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates sentinel node assessment in oral cavity and oropharyngeal cancer, not vulval cancer, so it clearly does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates sentinel node assessment in oral cavity and oropharyngeal cancer, not vulval cancer, so it clearly does not meet the population criterion."
+}

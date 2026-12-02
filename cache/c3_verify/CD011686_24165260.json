@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "24165260",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8587fa05b3a3c729c68a4a850789e9e78b064eb94bde9be7eb6afc0bdc644bd4",
+ "abstract_chars": 1816,
+ "latency_s": 2.96,
+ "timestamp": "2026-11-13T23:10:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates EMS-performed clinical clearance rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which are the index tests required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 704,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates EMS-performed clinical clearance rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which are the index tests required by the selection criteria."
+}

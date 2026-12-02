@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007867",
+ "pmid": "10201801",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee5961eebeccabcb6b36b37505bfc2648acb011451a395ee0bb25b05b8b01548",
+ "abstract_chars": 1959,
+ "latency_s": 3.15,
+ "timestamp": "2026-11-30T02:28:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a cross-sectional study of iron status in healthy rural Chinese women, not a randomized or quasi-randomized controlled trial comparing hypocaloric versus standard nutrition support in critically-ill ICU adults.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 745,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record is a cross-sectional study of iron status in healthy rural Chinese women, not a randomized or quasi-randomized controlled trial comparing hypocaloric versus standard nutrition support in critically-ill ICU adults."
+}

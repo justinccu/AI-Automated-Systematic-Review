@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "19116348",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "32570c1481398664a921b1a10f5f85b369ec2b0f17c036111db93d99796f1dda",
+ "abstract_chars": 844,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-30T02:49:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on genetic typing of GAS isolates from glomerulonephritis outbreaks and does not evaluate the diagnostic accuracy of rapid antigen detection tests compared to throat culture in children with pharyngitis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on genetic typing of GAS isolates from glomerulonephritis outbreaks and does not evaluate the diagnostic accuracy of rapid antigen detection tests compared to throat culture in children with pharyngitis."
+}

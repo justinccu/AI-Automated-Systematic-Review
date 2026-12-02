@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "15150648",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b34ab28b31b4bb5f22b92e67062d1152dbe1a230f3c4124af6b8b9fd66e6847",
+ "abstract_chars": 1017,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:41:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns implant removal after pelvic ring fixation and does not evaluate NEXUS or Canadian C-spine Rule for cervical spine injury in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 479,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study concerns implant removal after pelvic ring fixation and does not evaluate NEXUS or Canadian C-spine Rule for cervical spine injury in children."
+}

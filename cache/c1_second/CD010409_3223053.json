@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "3223053",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e7cb865fb63d1540d3f9d55c9075640698d5bb4403da59f77f16637296e84a73",
+ "abstract_chars": 0,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-13T22:40:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cat-scratch disease, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population or intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 291,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cat-scratch disease, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population or intervention criteria."
+}

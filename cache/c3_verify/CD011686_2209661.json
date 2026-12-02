@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "2209661",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cbd1311a5393cdcdf79d7e1c499bea49ed29d792a80ab77a6ef0666c76df5e09",
+ "abstract_chars": 411,
+ "latency_s": 2.4,
+ "timestamp": "2026-11-13T23:09:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report of a non-traumatic spinal condition does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 432,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This case report of a non-traumatic spinal condition does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients."
+}

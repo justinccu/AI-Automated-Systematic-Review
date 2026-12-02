@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "7120501",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ce68055f41213e5d03b21f07c196a9f3eb3cd7261a32be7a4f79ef413e78437c",
+ "abstract_chars": 889,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:34:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a 17-year-old with narcolepsy, not ADHD, so the participants do not meet the required ADHD diagnosis criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 539,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a 17-year-old with narcolepsy, not ADHD, so the participants do not meet the required ADHD diagnosis criterion."
+}

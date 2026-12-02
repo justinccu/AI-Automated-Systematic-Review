@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010019",
+ "pmid": "28189191",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6e41afc5ec53b5995b53ca1db0ac3dfff8099cc35103b7fe6dccdce0dc00ebd9",
+ "abstract_chars": 1961,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:43:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomised trial of exercise training in pulmonary arterial hypertension, not a comparison of outpatient versus inpatient treatment of low-risk acute pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 650,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a randomised trial of exercise training in pulmonary arterial hypertension, not a comparison of outpatient versus inpatient treatment of low-risk acute pulmonary embolism."
+}

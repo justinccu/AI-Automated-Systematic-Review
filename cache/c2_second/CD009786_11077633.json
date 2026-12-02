@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009786",
+ "pmid": "11077633",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f1a0371ff9e78e2025d26d6b63dd4bfa6bc736bea83c33a4563f14e3e9ed2a81",
+ "abstract_chars": 1867,
+ "latency_s": 3.53,
+ "timestamp": "2026-11-30T02:43:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates adnexal torsion management, not the diagnostic accuracy of laparoscopy for predicting resectability in patients with suspected advanced ovarian cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 663,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates adnexal torsion management, not the diagnostic accuracy of laparoscopy for predicting resectability in patients with suspected advanced ovarian cancer."
+}

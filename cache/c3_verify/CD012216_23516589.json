@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23516589",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5c3fc5a8d9334be11ea26c430fa00140aa6c73255b22d46b30f076b4567cd26e",
+ "abstract_chars": 1759,
+ "latency_s": 2.71,
+ "timestamp": "2026-11-13T23:18:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a cross-sectional comparison of amyloid load across CN, aMCI, and AD groups and does not prospectively evaluate progression from MCI to dementia against a reference standard, so it does not meet the DTA selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 949,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study is a cross-sectional comparison of amyloid load across CN, aMCI, and AD groups and does not prospectively evaluate progression from MCI to dementia against a reference standard, so it does not meet the DTA selection criteria."
+}

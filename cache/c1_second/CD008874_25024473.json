@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "25024473",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ecc4c486306bb853cb92d6ec29c91510729f254d1be6de82131e3acbb796d188",
+ "abstract_chars": 1600,
+ "latency_s": 1.7,
+ "timestamp": "2026-11-30T02:40:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study in adults undergoing laryngoscopy that evaluates the modified Mallampati test and thyromental distance (eligible index tests) against difficult laryngoscopy (eligible reference standard), and although it concerns diabetic patients, the abstract does not establish obvious anatomical airway abnormalities that would clearly exclude them.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study in adults undergoing laryngoscopy that evaluates the modified Mallampati test and thyromental distance (eligible index tests) against difficult laryngoscopy (eligible reference standard), and although it concerns diabetic patients, the abstract does not establish obvious anatomical airway abnormalities that would clearly exclude them."
+}

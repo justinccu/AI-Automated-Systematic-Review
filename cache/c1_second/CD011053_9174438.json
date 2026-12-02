@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "9174438",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e219fa5d064043fe9a0ec11f24ba7d41484287a3bd24b99fe8e62c8a173ece20",
+ "abstract_chars": 0,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:41:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns subchorionic thrombohematoma causing growth retardation and transverse lie, with no indication of pulmonary embolism suspicion or any index test (CTPA, lung scintigraphy, MRA), so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 260,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The title concerns subchorionic thrombohematoma causing growth retardation and transverse lie, with no indication of pulmonary embolism suspicion or any index test (CTPA, lung scintigraphy, MRA), so it clearly does not meet the selection criteria."
+}

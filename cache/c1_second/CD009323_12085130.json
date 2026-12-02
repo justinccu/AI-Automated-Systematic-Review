@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009323",
+ "pmid": "12085130",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bbe84eaa1f7bbfb718f39aa5d48aab53b073f83ef80ad1a13447528f5a6ea1b7",
+ "abstract_chars": 1414,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:41:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report about left-sided gallbladder during cholecystectomy, not a diagnostic accuracy study of laparoscopy for assessing resectability in pancreatic or periampullary cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report about left-sided gallbladder during cholecystectomy, not a diagnostic accuracy study of laparoscopy for assessing resectability in pancreatic or periampullary cancer."
+}

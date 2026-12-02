@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "2900340",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "feff4769eaab595f44c2e5bbba92df9e0a8a5ae23070d4ed3ea991eb57a25243",
+ "abstract_chars": 1368,
+ "latency_s": 2.59,
+ "timestamp": "2026-11-13T22:46:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serological tests for amoebiasis (Entamoeba histolytica), not rapid diagnostic tests for Salmonella Typhi or Paratyphi A infection, so it does not meet the review's selection criteria for enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 589,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serological tests for amoebiasis (Entamoeba histolytica), not rapid diagnostic tests for Salmonella Typhi or Paratyphi A infection, so it does not meet the review's selection criteria for enteric fever RDTs."
+}

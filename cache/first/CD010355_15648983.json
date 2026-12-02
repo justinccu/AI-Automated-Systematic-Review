@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010355",
+ "pmid": "15648983",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2eb610004b756a2389201cf90cfe30334e087616e49ee74da5a2b70e84c6311c",
+ "abstract_chars": 1606,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:31:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates CPAP during intraoperative one-lung ventilation, not NIPPV in the immediate postoperative period after pulmonary resection, so it does not meet the population/intervention/timing criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates CPAP during intraoperative one-lung ventilation, not NIPPV in the immediate postoperative period after pulmonary resection, so it does not meet the population/intervention/timing criteria."
+}

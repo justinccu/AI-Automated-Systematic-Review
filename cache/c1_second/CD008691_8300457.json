@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "8300457",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "73de68b05fe6f38b0a8df9f623a71d5fc1886d0c6defb560feaff234182fca27",
+ "abstract_chars": 973,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:39:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients with known coronary artery disease, not potential kidney transplant recipients, and the reference standard compared is radionuclide angiography rather than coronary angiography.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 487,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients with known coronary artery disease, not potential kidney transplant recipients, and the reference standard compared is radionuclide angiography rather than coronary angiography."
+}

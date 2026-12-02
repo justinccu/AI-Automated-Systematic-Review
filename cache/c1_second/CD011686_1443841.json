@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "1443841",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a3e37e178da7bd042ba4cd5ce36e61b206e28d7e5a4f222c32100fe920010396",
+ "abstract_chars": 1881,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:41:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively derives low-risk criteria (midline tenderness, intoxication, alertness, distracting injury) that are the basis of the NEXUS criteria, evaluating them against cervical-spine radiography in blunt trauma patients, though pediatric status is unclear from the abstract and cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 613,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The study prospectively derives low-risk criteria (midline tenderness, intoxication, alertness, distracting injury) that are the basis of the NEXUS criteria, evaluating them against cervical-spine radiography in blunt trauma patients, though pediatric status is unclear from the abstract and cannot be ruled out."
+}

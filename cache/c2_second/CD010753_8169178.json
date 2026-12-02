@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010753",
+ "pmid": "8169178",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ff66ce13912bc125d2bd861e5218e00f0ddd8163ea21a7333199a6d746438047",
+ "abstract_chars": 1775,
+ "latency_s": 5.86,
+ "timestamp": "2026-11-30T02:52:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is adolescents (ages 13-18) with OCD or depression, not adults with a primary diagnosis of insomnia, and it is an open-label trial rather than an RCT.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study population is adolescents (ages 13-18) with OCD or depression, not adults with a primary diagnosis of insomnia, and it is an open-label trial rather than an RCT."
+}

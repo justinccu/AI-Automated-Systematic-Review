@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "24162711",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "234ee7a8c52644774981ba8831f631deaa02492a3e6c23353e1331675c5a1be9",
+ "abstract_chars": 824,
+ "latency_s": 14.19,
+ "timestamp": "2026-11-13T23:02:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes an esophageal leiomyoma treated by endoscopic submucosal dissection, which is unrelated to the population of women with AUB or subfertility and does not evaluate 2D SIS or 3D SIS for intracavitary uterine lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 792,
+  "completion": 80
+ },
+ "decision": "exclude",
+ "reason": "This record describes an esophageal leiomyoma treated by endoscopic submucosal dissection, which is unrelated to the population of women with AUB or subfertility and does not evaluate 2D SIS or 3D SIS for intracavitary uterine lesions."
+}

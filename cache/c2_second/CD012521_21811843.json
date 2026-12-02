@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012521",
+ "pmid": "21811843",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f1fe0186d1da5fabdb589dabd786a695af193b67adfe54a490c596abae73e0c",
+ "abstract_chars": 1050,
+ "latency_s": 3.56,
+ "timestamp": "2026-11-30T03:05:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a systematic review of social network-based interventions (not SNSs requiring a social profile within a bounded online system) for condom promotion aimed at STI/HIV prevention rather than contraception, and it is not itself an RCT or NRS in women of reproductive age.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 465,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "This is a systematic review of social network-based interventions (not SNSs requiring a social profile within a bounded online system) for condom promotion aimed at STI/HIV prevention rather than contraception, and it is not itself an RCT or NRS in women of reproductive age."
+}

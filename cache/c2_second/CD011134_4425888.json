@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "4425888",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a67073197300739a053946dfa36e02af2ed325ba7a4b684bcbbd2b9d9878559e",
+ "abstract_chars": 622,
+ "latency_s": 10.13,
+ "timestamp": "2026-11-30T02:54:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cohort study of post-resection colorectal cancer patients followed with serial CEA assays against clinical detection of recurrence, which plausibly allows extraction of 2x2 accuracy data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 443,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a cohort study of post-resection colorectal cancer patients followed with serial CEA assays against clinical detection of recurrence, which plausibly allows extraction of 2x2 accuracy data."
+}

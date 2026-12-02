@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010023",
+ "pmid": "8753688",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ade6d7e818123c516c93724cb61a129205aa877dcab24f853adb2d0416363f94",
+ "abstract_chars": 1722,
+ "latency_s": 2.26,
+ "timestamp": "2026-11-30T02:45:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates the accuracy of MRI compared to bone scintigraphy in patients with suspected scaphoid fracture and negative initial radiographs, directly matching the review's population and index tests.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 697,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This study evaluates the accuracy of MRI compared to bone scintigraphy in patients with suspected scaphoid fracture and negative initial radiographs, directly matching the review's population and index tests."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "3329625",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "54986f685ee48ee3ecb82cf98729a515028be29c0c04f941848baff911525875",
+ "abstract_chars": 0,
+ "latency_s": 42.96,
+ "timestamp": "2026-11-13T23:00:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns histiocyte and reticulum cell growth patterns in lymphocytic lymphoma, which clearly does not evaluate sentinel node assessment with traceable agents in women with vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 395,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record concerns histiocyte and reticulum cell growth patterns in lymphocytic lymphoma, which clearly does not evaluate sentinel node assessment with traceable agents in women with vulval cancer as required by the selection criteria."
+}

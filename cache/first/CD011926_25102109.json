@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "25102109",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "203d94209c3ad6cc15e068c8385d29a6b259e308dc8ac2f9fb3917d8ff5258c6",
+ "abstract_chars": 1401,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-13T22:38:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record describes a multiplex real-time PCR assay evaluated against blood culture in preterm infants with late onset sepsis, which plausibly meets the criteria for molecular assay, neonatal participants, and culture reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The record describes a multiplex real-time PCR assay evaluated against blood culture in preterm infants with late onset sepsis, which plausibly meets the criteria for molecular assay, neonatal participants, and culture reference standard."
+}

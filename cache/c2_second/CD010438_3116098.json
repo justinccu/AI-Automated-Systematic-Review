@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010438",
+ "pmid": "3116098",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e8e3f94c1f1c1acc9c28625eec8c70a378e04d1d1386a39321c997d78ae48cb4",
+ "abstract_chars": 1340,
+ "latency_s": 2.65,
+ "timestamp": "2026-11-30T02:49:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns IL-2 production and purification from lymphocytes, not diagnostic accuracy of TEG/ROTEM for trauma-induced coagulopathy in adult trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study concerns IL-2 production and purification from lymphocytes, not diagnostic accuracy of TEG/ROTEM for trauma-induced coagulopathy in adult trauma patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012165",
+ "pmid": "11532483",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "674fa20b09159875ca7ae2378c5280d6cacb2da29e659cb5e52ae52c63b66844",
+ "abstract_chars": 1180,
+ "latency_s": 3.68,
+ "timestamp": "2026-11-30T02:58:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates biomarkers in granulosa cells rather than endometrial biomarkers, so it does not meet the review's index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 610,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates biomarkers in granulosa cells rather than endometrial biomarkers, so it does not meet the review's index test criterion."
+}

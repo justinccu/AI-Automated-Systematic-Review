@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011134",
+ "pmid": "23390833",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "467edd7f713f85ed5e8d5397615e997364d11e5c358cdbc4b231a978dcf6acaa",
+ "abstract_chars": 2043,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:32:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prognostic factors study of preoperative CEA and survival/local recurrence, not a diagnostic test accuracy study of post-resection CEA for detecting recurrence with extractable 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 727,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a prognostic factors study of preoperative CEA and survival/local recurrence, not a diagnostic test accuracy study of post-resection CEA for detecting recurrence with extractable 2x2 data."
+}

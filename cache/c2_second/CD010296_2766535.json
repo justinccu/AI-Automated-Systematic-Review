@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "2766535",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ac20644ca3ea9a76dde197ea58e27a48f534111082fb897d77bab941849f8ae9",
+ "abstract_chars": 1331,
+ "latency_s": 1.83,
+ "timestamp": "2026-11-13T22:53:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates surgical treatment of type A aortic dissection, not diagnostic accuracy of ultrasound for endoleak detection after EVAR.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates surgical treatment of type A aortic dissection, not diagnostic accuracy of ultrasound for endoleak detection after EVAR."
+}

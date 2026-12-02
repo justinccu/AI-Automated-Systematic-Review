@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "2180234",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ada676dc99f9db74e89e1da5230eb2b113ea11fb22211beb2efef9247f814f5",
+ "abstract_chars": 1126,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-30T02:23:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled field trial of Ty21a typhoid vaccine versus placebo in schoolchildren, directly meeting the RCT and comparator criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 466,
+  "completion": 39
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled field trial of Ty21a typhoid vaccine versus placebo in schoolchildren, directly meeting the RCT and comparator criteria."
+}

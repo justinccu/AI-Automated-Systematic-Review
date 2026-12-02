@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "15068402",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "63053672f6267f87f63eaf565321dc6e8ff8ef7a6ed49a5bb5707faec07109ba",
+ "abstract_chars": 2168,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:34:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This RCT comparing methylphenidate with theophylline provides a methylphenidate group and adverse event data (e.g., headaches, dropouts), which the selection criteria explicitly allow as a source of methylphenidate data for this review.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 865,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "This RCT comparing methylphenidate with theophylline provides a methylphenidate group and adverse event data (e.g., headaches, dropouts), which the selection criteria explicitly allow as a source of methylphenidate data for this review."
+}

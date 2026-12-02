@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "16721859",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e54cfc59c9124db5bbe6a3f90ec6e7aec3bab8e9d70127e6dccc316d8240c6cf",
+ "abstract_chars": 902,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-13T22:41:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates CMV DNA detection for congenital CMV infection, not bacterial or fungal sepsis, so it clearly does not meet the review's target condition.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 435,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates CMV DNA detection for congenital CMV infection, not bacterial or fungal sepsis, so it clearly does not meet the review's target condition."
+}

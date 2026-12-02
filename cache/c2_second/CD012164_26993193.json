@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012164",
+ "pmid": "26993193",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "51386c5b2fb96686499b7bcb52e0f85722f733101fee8c1a2b2e6106fd1e7d16",
+ "abstract_chars": 2786,
+ "latency_s": 4.2,
+ "timestamp": "2026-11-30T03:04:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a systematic review, not a randomised controlled trial, so it does not meet the study design criterion (though its reference list could be checked for eligible RCTs).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 785,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a systematic review, not a randomised controlled trial, so it does not meet the study design criterion (though its reference list could be checked for eligible RCTs)."
+}

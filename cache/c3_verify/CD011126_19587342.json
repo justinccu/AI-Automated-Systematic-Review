@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "19587342",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a8dda07f0368f62062bef2860205d1b079ed0c8a47d93ccd679041ce5e66346e",
+ "abstract_chars": 0,
+ "latency_s": 4.6,
+ "timestamp": "2026-11-13T23:05:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns screening for ovarian cancer, which does not involve the target population (women with AUB or subfertility) or the index tests (2D/3D saline infusion sonography) required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 668,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record concerns screening for ovarian cancer, which does not involve the target population (women with AUB or subfertility) or the index tests (2D/3D saline infusion sonography) required by the selection criteria."
+}

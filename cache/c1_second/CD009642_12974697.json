@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "12974697",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d511301483f6287d435d69543b52b54a458c61f25f7d344fb9e5f405d147193",
+ "abstract_chars": 1896,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:42:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates a topical lidocaine-tetracaine peel for local anesthesia, not a continuous perioperative intravenous lidocaine infusion started before incision and continued through surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 791,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates a topical lidocaine-tetracaine peel for local anesthesia, not a continuous perioperative intravenous lidocaine infusion started before incision and continued through surgery."
+}

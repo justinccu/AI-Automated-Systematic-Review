@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD005139",
+ "pmid": "19800611",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7d9a30e78d0163ea4702cafde328d4870ee1247e545763f705187437bdf5e945",
+ "abstract_chars": 2124,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-30T03:09:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial reports only 6-month follow-up, failing the selection criterion that participants must be followed for at least one year.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1114,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The trial reports only 6-month follow-up, failing the selection criterion that participants must be followed for at least one year."
+}

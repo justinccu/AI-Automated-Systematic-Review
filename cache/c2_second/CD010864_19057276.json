@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010864",
+ "pmid": "19057276",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c92c2b5ccba6745997cbb0fa203b9507e2b83e03a8972df0db6f035959624e41",
+ "abstract_chars": 559,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-30T02:53:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of pulmonary tumor embolism, not a cross-sectional diagnostic accuracy study of D-dimer against an accepted reference standard in outpatients with suspected PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 482,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of pulmonary tumor embolism, not a cross-sectional diagnostic accuracy study of D-dimer against an accepted reference standard in outpatients with suspected PE."
+}

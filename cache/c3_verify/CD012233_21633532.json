@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012233",
+ "pmid": "21633532",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3956ed192de2dc9acbceef39af4264a2b681f26ae9060405de057ff63eafd555",
+ "abstract_chars": 1276,
+ "latency_s": 4.61,
+ "timestamp": "2026-11-30T02:16:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study identifies clinical predictors (age, diabetes, polyp size) of neoplastic polyps rather than reporting diagnostic accuracy data (TP/FP/FN/TN) for TAUS or EUS against histopathology, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 839,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study identifies clinical predictors (age, diabetes, polyp size) of neoplastic polyps rather than reporting diagnostic accuracy data (TP/FP/FN/TN) for TAUS or EUS against histopathology, so it clearly does not meet the selection criteria."
+}

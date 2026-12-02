@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011912",
+ "pmid": "15767823",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e7bbfd93326eb4b07efe14dd63c97d438e8a686576415e55e29ff119075fa653",
+ "abstract_chars": 1474,
+ "latency_s": 3.67,
+ "timestamp": "2026-11-30T02:56:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a case report of an 18-year-old postpartum woman with an undiagnosed cardiac defect, not a diagnostic accuracy study of pulse oximetry screening in asymptomatic newborn infants.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 767,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record describes a case report of an 18-year-old postpartum woman with an undiagnosed cardiac defect, not a diagnostic accuracy study of pulse oximetry screening in asymptomatic newborn infants."
+}

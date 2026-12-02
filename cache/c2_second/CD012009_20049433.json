@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "20049433",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b84ded224008fbbb1e76c992435a87368b8e7a25a0a0e62db3d4c3adf00f2558",
+ "abstract_chars": 1732,
+ "latency_s": 2.19,
+ "timestamp": "2026-11-13T23:11:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a surgical technique for duodenal fistula management and does not assess the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 688,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a surgical technique for duodenal fistula management and does not assess the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "2094387",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "54afa5a70375f76b3724fc60d12819b9590080f01c4f04d8afd19f7d609b9313",
+ "abstract_chars": 652,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:35:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive epidemiological/microbiological surveillance report of Salmonella infections without evaluating any rapid diagnostic test against a reference standard, so it clearly does not meet the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 447,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive epidemiological/microbiological surveillance report of Salmonella infections without evaluating any rapid diagnostic test against a reference standard, so it clearly does not meet the review's diagnostic accuracy criteria."
+}

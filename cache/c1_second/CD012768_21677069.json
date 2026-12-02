@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012768",
+ "pmid": "21677069",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7c44fcb0d93bf32d72c0b75326a9d98ded3df9ffa427d6e0fde1fc3c00413a15",
+ "abstract_chars": 767,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:50:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates Xpert on extrapulmonary specimens and reports rifampin resistance detection, which plausibly meets the review's criteria for diagnostic accuracy in presumed extrapulmonary TB.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 506,
+  "completion": 45
+ },
+ "decision": "include",
+ "reason": "The study evaluates Xpert on extrapulmonary specimens and reports rifampin resistance detection, which plausibly meets the review's criteria for diagnostic accuracy in presumed extrapulmonary TB."
+}

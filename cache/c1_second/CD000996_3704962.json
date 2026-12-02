@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "3704962",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6812085d2ee2b549365d5a047cff3ad034cbe0c3db2d6c403268ea25ed1a37d9",
+ "abstract_chars": 1393,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:36:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not an RCT of inhaled corticosteroids in bronchiectasis; it is a study of carcinoembryonic antigen concentrations in various lung diseases, with bronchiectasis only mentioned incidentally.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is not an RCT of inhaled corticosteroids in bronchiectasis; it is a study of carcinoembryonic antigen concentrations in various lung diseases, with bronchiectasis only mentioned incidentally."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "21951567",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ab789ab9b555dba6a4646d4857c163f6157881494aca4fd7ba154937020fd03a",
+ "abstract_chars": 1340,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-30T02:37:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a subgroup analysis of the MARINA and ANCHOR RCTs comparing ranibizumab versus sham in neovascular AMD with at least one year follow-up, thus plausibly meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 791,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a subgroup analysis of the MARINA and ANCHOR RCTs comparing ranibizumab versus sham in neovascular AMD with at least one year follow-up, thus plausibly meeting the review's selection criteria."
+}

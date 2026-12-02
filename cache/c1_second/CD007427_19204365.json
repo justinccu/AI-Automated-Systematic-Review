@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007427",
+ "pmid": "19204365",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "feaefd1f93394fbeb562916bcc9037094d493d943cb1afa7ce9040128ec036ba",
+ "abstract_chars": 1650,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:38:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized trial comparing surgical repair techniques, not a diagnostic test accuracy study evaluating physical tests against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized trial comparing surgical repair techniques, not a diagnostic test accuracy study evaluating physical tests against a reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "18688105",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a2ea1f0ce405641a988542588195a8d3bcc68f23f8bbb67e9d2b395394e98749",
+ "abstract_chars": 5139,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:37:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a clinical guideline on tumescent liposuction and does not address imaging (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1219,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record is a clinical guideline on tumescent liposuction and does not address imaging (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnancy."
+}

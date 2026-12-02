@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD010409",
+ "pmid": "1809872",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ebeee96a6e60aef2a4ad8c459d0e23803d05611d5c949efb9a1d3456d7df50cb",
+ "abstract_chars": 341,
+ "latency_s": 2.66,
+ "timestamp": "2026-11-30T01:55:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns tubercular submandibular lymphadenitis in the cervicofacial region, not sentinel node assessment for groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 398,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns tubercular submandibular lymphadenitis in the cervicofacial region, not sentinel node assessment for groin lymph node metastasis in vulval cancer."
+}

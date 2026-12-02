@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "17223831",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bfc5313e0b0bfb082c49c07472551678644c5d03bebc6530f9ac5e8ceaa9bf23",
+ "abstract_chars": 0,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:27:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a study of the Airway Scope device for difficult intubation, which is not one of the review's index tests (Mallampati, Wilson score, thyromental/sternomental distance, mouth opening, upper lip bite test).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 386,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a study of the Airway Scope device for difficult intubation, which is not one of the review's index tests (Mallampati, Wilson score, thyromental/sternomental distance, mouth opening, upper lip bite test)."
+}

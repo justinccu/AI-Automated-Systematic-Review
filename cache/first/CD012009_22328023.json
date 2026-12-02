@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "22328023",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "60c9c9dc249b6ae6f180c7e8701fa0d678c007fce031ef96aebd11f622799a2f",
+ "abstract_chars": 1674,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:38:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical technique case series without evaluation of diagnostic test accuracy of drain amylase for pancreatic leak, so it does not meet the criterion of being a diagnostic accuracy study.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 606,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical technique case series without evaluation of diagnostic test accuracy of drain amylase for pancreatic leak, so it does not meet the criterion of being a diagnostic accuracy study."
+}

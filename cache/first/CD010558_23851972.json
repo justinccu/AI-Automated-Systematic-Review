@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010558",
+ "pmid": "23851972",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4cc236761eac6845bffb95453df90e9bdb3b35df20d8e283938090c842a18d66",
+ "abstract_chars": 1670,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T02:14:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a mixed methods study of patients' experiences in a trial, not a randomised controlled trial assessing the effectiveness of psychotherapy for treatment-resistant depression.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 653,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a mixed methods study of patients' experiences in a trial, not a randomised controlled trial assessing the effectiveness of psychotherapy for treatment-resistant depression."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009944",
+ "pmid": "22633196",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6fde4e70e694ac72e80fa832a6dec5db7794c7498de78193f7bddf2cdf5afb07",
+ "abstract_chars": 1507,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:30:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates gastric submucosal tumors (not primary gastric carcinoma) and assesses natural history/growth rather than EUS staging accuracy against pathology, so it clearly fails the target condition and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates gastric submucosal tumors (not primary gastric carcinoma) and assesses natural history/growth rather than EUS staging accuracy against pathology, so it clearly fails the target condition and reference standard criteria."
+}

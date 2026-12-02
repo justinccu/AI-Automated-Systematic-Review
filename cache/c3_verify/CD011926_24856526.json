@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "24856526",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "20e53ed83b64728757da6cd77e1dfc75085210bb2b852ea174b9148076a39c43",
+ "abstract_chars": 755,
+ "latency_s": 25.13,
+ "timestamp": "2026-11-13T23:15:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses molecular diagnosis of pertussis (Bordetella species), not molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it clearly fails the target condition and participants criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 493,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record addresses molecular diagnosis of pertussis (Bordetella species), not molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it clearly fails the target condition and participants criteria."
+}

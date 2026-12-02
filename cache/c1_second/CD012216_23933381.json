@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "23933381",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "87438de32f4ea7f94d6894ee478fb70ef94fcac7d7d9bc6d4a12496e9d07ea06",
+ "abstract_chars": 1561,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:42:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of amyloid imaging (11C-PIB and 18F-FDG) without a prospectively defined MCI cohort or DTA data using 18F-florbetapir, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 659,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of amyloid imaging (11C-PIB and 18F-FDG) without a prospectively defined MCI cohort or DTA data using 18F-florbetapir, so it clearly does not meet the selection criteria."
+}

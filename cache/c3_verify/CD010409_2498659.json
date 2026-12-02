@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "2498659",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e5d80725c8b6a74bc0510e96e82f20b861884d45e6aaf494441d55b3a38c4929",
+ "abstract_chars": 0,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-13T22:59:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns alpha-chain disease with immunoproliferative small-intestinal disease and does not involve sentinel node assessment with traceable agents or vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 389,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record concerns alpha-chain disease with immunoproliferative small-intestinal disease and does not involve sentinel node assessment with traceable agents or vulval cancer, so it clearly fails the selection criteria."
+}

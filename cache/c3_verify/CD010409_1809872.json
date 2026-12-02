@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "1809872",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6f642f4228b5f8607b871f04f77adbd4203968063a4c8c8b5af0c443dd1dc2c9",
+ "abstract_chars": 341,
+ "latency_s": 2.31,
+ "timestamp": "2026-11-13T22:58:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a case of tubercular submandibular lymphadenitis, which does not involve women with vulval cancer or sentinel node assessment for groin lymph node metastasis, clearly failing the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 476,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record describes a case of tubercular submandibular lymphadenitis, which does not involve women with vulval cancer or sentinel node assessment for groin lymph node metastasis, clearly failing the population and index test criteria."
+}

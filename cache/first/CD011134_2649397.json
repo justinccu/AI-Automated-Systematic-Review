@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011134",
+ "pmid": "2649397",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "953d8b80cf332f919937acc63980837cd0c59595548b5d9eece3a9fb1915a0aa",
+ "abstract_chars": 1321,
+ "latency_s": 1.63,
+ "timestamp": "2026-11-30T02:32:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study detects free malignant cells in peritoneal washings using CEA antibodies, not blood CEA levels for detecting colorectal cancer recurrence, so it does not address the review's target test and outcome.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study detects free malignant cells in peritoneal washings using CEA antibodies, not blood CEA levels for detecting colorectal cancer recurrence, so it does not address the review's target test and outcome."
+}

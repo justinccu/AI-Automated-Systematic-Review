@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "3107790",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c59541e430c38ae8639934df67e31d4f0ca3b3f3b7415ee6ab5be69220904602",
+ "abstract_chars": 715,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:36:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns patients with acute respiratory tract infection in a rural Canadian village, not prospectively and consecutively recruited children with community-acquired pneumonia, and does not report symptom/sign data for 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 435,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study concerns patients with acute respiratory tract infection in a rural Canadian village, not prospectively and consecutively recruited children with community-acquired pneumonia, and does not report symptom/sign data for 2x2 tables."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "23993464",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ddef8260a2c3a76bb1485a902670dcb7085b4b74e7b34da89317c7d119a0a512",
+ "abstract_chars": 1052,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:32:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT of trazodone (an antidepressant) versus placebo in adults with insomnia, meeting the population, intervention, comparator, and design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 458,
+  "completion": 42
+ },
+ "decision": "include",
+ "reason": "This is an RCT of trazodone (an antidepressant) versus placebo in adults with insomnia, meeting the population, intervention, comparator, and design criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "3561112",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0e523c1dc29d6fb9083b34c6030774a1dd75d8cb8f785e48b7e49216a206b015",
+ "abstract_chars": 0,
+ "latency_s": 3.05,
+ "timestamp": "2026-11-13T23:06:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on surgical treatment (internal fixation) of cervical spinal injuries rather than evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 292,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on surgical treatment (internal fixation) of cervical spinal injuries rather than evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010019",
+ "pmid": "28025931",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "67cda3f84996bcc1f03cbdc9b7692c5f3bc05038b14bb69bcc17a2c42880bb12",
+ "abstract_chars": 3317,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:30:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of clinical trial endpoints in PAH and CTEPH, not a randomised controlled trial comparing outpatient versus inpatient treatment of acute low-risk pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 883,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a review of clinical trial endpoints in PAH and CTEPH, not a randomised controlled trial comparing outpatient versus inpatient treatment of acute low-risk pulmonary embolism."
+}

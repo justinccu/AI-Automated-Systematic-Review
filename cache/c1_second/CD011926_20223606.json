@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "20223606",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "34a2636339baca27284c7199e427162cff042cd14b281f7d1c0e847885b7c9b8",
+ "abstract_chars": 1667,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-13T22:41:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is applied to gastric aspirate specimens rather than blood/sterile-site samples, and the study does not evaluate molecular assays against microbial cultures for diagnosing culture-positive sepsis as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The index test is applied to gastric aspirate specimens rather than blood/sterile-site samples, and the study does not evaluate molecular assays against microbial cultures for diagnosing culture-positive sepsis as required by the selection criteria."
+}

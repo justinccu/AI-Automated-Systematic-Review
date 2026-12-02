@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "17458612",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c8bc89e0fa6e90a43dcc4cb6360b29d93fc5cd3aafe32c85fb2d7dacbeb31e6b",
+ "abstract_chars": 2904,
+ "latency_s": 3.6,
+ "timestamp": "2026-11-13T23:16:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative description of a surgical technique that merely mentions routine drain amylase monitoring, and does not evaluate the diagnostic test accuracy of drain fluid amylase against a reference standard for pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1002,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative description of a surgical technique that merely mentions routine drain amylase monitoring, and does not evaluate the diagnostic test accuracy of drain fluid amylase against a reference standard for pancreatic leak."
+}

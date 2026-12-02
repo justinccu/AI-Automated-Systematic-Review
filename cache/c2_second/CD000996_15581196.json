@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD000996",
+ "pmid": "15581196",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "48d9457ecc522922e0fd98379805edc75962c78ee76c79ac1b50de3483f21796",
+ "abstract_chars": 1343,
+ "latency_s": 3.35,
+ "timestamp": "2026-11-30T02:23:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial comparing inhaled corticosteroids (fluticasone) with placebo in stable bronchiectasis patients, which meets the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial comparing inhaled corticosteroids (fluticasone) with placebo in stable bronchiectasis patients, which meets the review's selection criteria."
+}

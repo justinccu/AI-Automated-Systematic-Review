@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "16021082",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6f6bb4dcb31046471f6cd7a32fa48c1fef8df59a27e589c618e610e8c024f129",
+ "abstract_chars": 1026,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:40:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes deep vein thrombosis characteristics in pregnancy without evaluating CTPA, lung scintigraphy, or MRA for pulmonary embolism diagnosis, so it clearly does not meet the index test criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 445,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study describes deep vein thrombosis characteristics in pregnancy without evaluating CTPA, lung scintigraphy, or MRA for pulmonary embolism diagnosis, so it clearly does not meet the index test criterion."
+}

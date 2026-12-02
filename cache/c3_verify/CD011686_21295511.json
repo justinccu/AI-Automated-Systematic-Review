@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "21295511",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2279245fe2e062d3ee1368cb8d4f19a27d9a19dddd64f7e4c36f30ad7bdb7b57",
+ "abstract_chars": 1218,
+ "latency_s": 1.99,
+ "timestamp": "2026-11-13T23:09:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, focusing instead on the association of cervical kyphosis with whiplash symptoms and prognosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, focusing instead on the association of cervical kyphosis with whiplash symptoms and prognosis."
+}

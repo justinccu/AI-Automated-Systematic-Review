@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "25031133",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79cad0d86854bcb00ddeeb7595f9275d64aea9aaeacf57833c25e4f7ad2cd7cb",
+ "abstract_chars": 1501,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:34:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT comparing methylphenidate versus atomoxetine in children with ADHD, and the review explicitly includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD, with adverse events (weight loss, heart rate) reported.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 770,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is an RCT comparing methylphenidate versus atomoxetine in children with ADHD, and the review explicitly includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions for ADHD, with adverse events (weight loss, heart rate) reported."
+}

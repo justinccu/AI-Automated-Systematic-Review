@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "7157310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "31b917d36c78b800686422339f5e728b4d18198c67503a3b58b5eae530a855ce",
+ "abstract_chars": 0,
+ "latency_s": 2.5,
+ "timestamp": "2026-11-30T02:41:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Title-only record on intestinal endometriosis cannot be ruled out as a diagnostic imaging accuracy study, so insufficient information to exclude.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 380,
+  "completion": 44
+ },
+ "decision": "include",
+ "reason": "Title-only record on intestinal endometriosis cannot be ruled out as a diagnostic imaging accuracy study, so insufficient information to exclude."
+}

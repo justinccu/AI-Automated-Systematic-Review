@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "20817174",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f183c3121335376d18d228fe50d4cb3870377e577fbab32e3657e44a98aebfa1",
+ "abstract_chars": 0,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:41:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is about a uterine cervical diverticulum containing a blood clot, which does not address the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record is about a uterine cervical diverticulum containing a blood clot, which does not address the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference."
+}

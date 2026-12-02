@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011134",
+ "pmid": "6354822",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "39dbaec0d96ab8878abd21ccb4b7f514fc68a12a5ecbb2433ddd2ba1bc5aea8e",
+ "abstract_chars": 1255,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:46:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cohort follow-up study of post-resection colorectal cancer patients that reports sensitivity and specificity of blood CEA for detecting recurrence, so it could plausibly provide extractable 2 x 2 accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a cohort follow-up study of post-resection colorectal cancer patients that reports sensitivity and specificity of blood CEA for detecting recurrence, so it could plausibly provide extractable 2 x 2 accuracy data."
+}

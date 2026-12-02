@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "21837803",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8e5cce3597e16d5ff23cc273bac51c5a7138afdf5d1767e52b767347d65aabbe",
+ "abstract_chars": 1594,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-13T23:13:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children with influenza-like illness and the target condition is respiratory viral infection, not neonates with suspected bacterial or fungal sepsis, so it clearly fails the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 716,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study population is children with influenza-like illness and the target condition is respiratory viral infection, not neonates with suspected bacterial or fungal sepsis, so it clearly fails the participants and target condition criteria."
+}

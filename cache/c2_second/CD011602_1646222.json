@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011602",
+ "pmid": "1646222",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9a38f4d7da96f5f98d1ad2e9450822cfb080d9229e415546958379d788f250e8",
+ "abstract_chars": 970,
+ "latency_s": 3.72,
+ "timestamp": "2026-11-30T02:55:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Animal study (rats) with experimental liver disease, not humans with alcoholic liver disease.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "Animal study (rats) with experimental liver disease, not humans with alcoholic liver disease."
+}

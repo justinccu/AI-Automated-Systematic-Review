@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005253",
+ "pmid": "18046071",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "692112c3ae75fae08fb5b51e7d1bcf208d46434f35fd66bad6498727ecb6b197",
+ "abstract_chars": 1443,
+ "latency_s": 3.56,
+ "timestamp": "2026-11-30T02:25:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of intra-amniotic levothyroxine treatment for fetal goiter, not a randomised or quasi-randomised controlled trial of iodine supplementation in preterm infants.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 571,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of intra-amniotic levothyroxine treatment for fetal goiter, not a randomised or quasi-randomised controlled trial of iodine supplementation in preterm infants."
+}

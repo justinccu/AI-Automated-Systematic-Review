@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009323",
+ "pmid": "15624058",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "15b477837e6bff9b462c94d7df58a632fc764ffb488d2418516b70400c9f78f3",
+ "abstract_chars": 1970,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-30T02:28:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the diagnostic accuracy of MDCT alone for predicting resectability, not diagnostic laparoscopy as an add-on test to CT, so it does not assess the index test under review.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 713,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the diagnostic accuracy of MDCT alone for predicting resectability, not diagnostic laparoscopy as an add-on test to CT, so it does not assess the index test under review."
+}

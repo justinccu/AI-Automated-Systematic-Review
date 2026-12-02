@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "21159408",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fdbb6608ff909633f832dd1ab428ae996a17b451dc8ef86ef62ced77d9991934",
+ "abstract_chars": 1184,
+ "latency_s": 1.66,
+ "timestamp": "2026-11-30T02:40:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively follows an MCI cohort with baseline CSF A\u03b2/t-tau biomarkers and assesses conversion to AD dementia, plausibly meeting the cohort and biomarker criteria, and the abstract does not provide enough detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The study prospectively follows an MCI cohort with baseline CSF A\u03b2/t-tau biomarkers and assesses conversion to AD dementia, plausibly meeting the cohort and biomarker criteria, and the abstract does not provide enough detail to rule it out."
+}

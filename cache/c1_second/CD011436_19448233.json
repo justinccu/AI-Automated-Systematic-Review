@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011436",
+ "pmid": "19448233",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd98a349bdeedac77678c1c8e2c0f1cf8a645b4ef74c9754c20e6c427a757a48",
+ "abstract_chars": 1318,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:46:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a parallel randomized controlled trial in children comparing ultrasound guidance versus nerve stimulation for a peripheral nerve block and reporting success rate, directly matching the review's criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 536,
+  "completion": 43
+ },
+ "decision": "include",
+ "reason": "This is a parallel randomized controlled trial in children comparing ultrasound guidance versus nerve stimulation for a peripheral nerve block and reporting success rate, directly matching the review's criteria."
+}

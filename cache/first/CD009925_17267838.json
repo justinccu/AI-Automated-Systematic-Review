@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009925",
+ "pmid": "17267838",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f1ab310ffc01765dcb80aaa4ec9587f0cf996ae5306a3848977e35cbfbd9ef11",
+ "abstract_chars": 1493,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:29:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates an ultrasound marker (nasal bone length), not maternal serum tests, so it clearly does not meet the criterion of evaluating second trimester serum markers.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 557,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates an ultrasound marker (nasal bone length), not maternal serum tests, so it clearly does not meet the criterion of evaluating second trimester serum markers."
+}

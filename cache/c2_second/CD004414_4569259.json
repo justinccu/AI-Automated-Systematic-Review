@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD004414",
+ "pmid": "4569259",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0a93a40cbd0ca918fffeca9ceceaae00b254594fb3f2e43f1a32232f559fa722",
+ "abstract_chars": 0,
+ "latency_s": 2.71,
+ "timestamp": "2026-11-30T02:24:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a treatment for existing chronic hand eczema rather than primary prevention of occupational irritant hand dermatitis in healthy people, and there is no indication it is an RCT of a preventive intervention.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 307,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record describes a treatment for existing chronic hand eczema rather than primary prevention of occupational irritant hand dermatitis in healthy people, and there is no indication it is an RCT of a preventive intervention."
+}

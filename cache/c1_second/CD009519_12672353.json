@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "12672353",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5664281ba345f303de977d9cf75dcc4345a2a8228669c3ef7b1305ec39965c15",
+ "abstract_chars": 0,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:41:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a defence/commentary on the New York Early Lung Cancer Project rather than a diagnostic accuracy study of integrated PET-CT for mediastinal N2 staging, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 254,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a defence/commentary on the New York Early Lung Cancer Project rather than a diagnostic accuracy study of integrated PET-CT for mediastinal N2 staging, so it clearly does not meet the selection criteria."
+}

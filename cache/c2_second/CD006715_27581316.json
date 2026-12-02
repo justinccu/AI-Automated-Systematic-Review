@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD006715",
+ "pmid": "27581316",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e7338547f8796393c8be272ea81c1675d2c27fe154faf1efe5a73be33a92e73b",
+ "abstract_chars": 1696,
+ "latency_s": 4.05,
+ "timestamp": "2026-11-30T02:27:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves ventriculoperitoneal shunt placement (neurosurgery), not cardiac surgery, and does not examine epidural analgesia, so it clearly fails the population and intervention criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study involves ventriculoperitoneal shunt placement (neurosurgery), not cardiac surgery, and does not examine epidural analgesia, so it clearly fails the population and intervention criteria."
+}

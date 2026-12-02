@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "19138915",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "72c15a6f2cf3e5bbe03d5aa6762f1919a0e3c9a9afa1f0ea981d408337c9cab6",
+ "abstract_chars": 1881,
+ "latency_s": 5.18,
+ "timestamp": "2026-11-30T02:41:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial comparing continuous intraoperative IV lidocaine infusion (started at induction, prior to incision) versus control in adults undergoing laparoscopic cholecystectomy under general anesthesia, assessing postoperative opioid consumption, which plausibly meets the inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 805,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial comparing continuous intraoperative IV lidocaine infusion (started at induction, prior to incision) versus control in adults undergoing laparoscopic cholecystectomy under general anesthesia, assessing postoperative opioid consumption, which plausibly meets the inclusion criteria."
+}

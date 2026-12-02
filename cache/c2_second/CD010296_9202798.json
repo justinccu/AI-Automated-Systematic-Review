@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "9202798",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0aa6abcb427678c072f08fc285aaae739b605533a3bf8414b2287d4a1c350e90",
+ "abstract_chars": 917,
+ "latency_s": 2.23,
+ "timestamp": "2026-11-13T22:54:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not evaluate endoleak detection after EVAR or compare ultrasound with CT, instead studying aortic stiffness and microcirculation in diabetic adolescents.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 473,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record does not evaluate endoleak detection after EVAR or compare ultrasound with CT, instead studying aortic stiffness and microcirculation in diabetic adolescents."
+}

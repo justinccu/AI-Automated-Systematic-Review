@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "23042928",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b2ce3d9ab65a448cd17b8721a2f81e1161f7c587662e299c5365e852be20a3c9",
+ "abstract_chars": 1667,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-13T23:05:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population includes all patients (not restricted to children) and evaluates NEXUS criteria for reducing unnecessary CT imaging rather than diagnostic accuracy against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study population includes all patients (not restricted to children) and evaluates NEXUS criteria for reducing unnecessary CT imaging rather than diagnostic accuracy against a reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009069",
+ "pmid": "26010507",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b57f1fa8998712de19e2788b6657b6e047b028720fed2d7d4c851814e25b6eb",
+ "abstract_chars": 2229,
+ "latency_s": 3.1,
+ "timestamp": "2026-11-30T02:37:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a systematic review of interventions to increase HPV vaccine coverage/uptake, not an RCT comparing prophylactic HPV vaccine efficacy or safety against placebo for preventing cervical precancer or HPV16/18 infection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 690,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a systematic review of interventions to increase HPV vaccine coverage/uptake, not an RCT comparing prophylactic HPV vaccine efficacy or safety against placebo for preventing cervical precancer or HPV16/18 infection."
+}

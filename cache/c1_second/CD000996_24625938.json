@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "24625938",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "61329347a9b8cae416467d98dee1170092a21c30f923da9682e95541f24a1c9f",
+ "abstract_chars": 943,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:36:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of inhaled amphotericin for ABPA, not an RCT of inhaled corticosteroids in bronchiectasis, so it clearly does not meet the intervention/comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 435,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a review of inhaled amphotericin for ABPA, not an RCT of inhaled corticosteroids in bronchiectasis, so it clearly does not meet the intervention/comparison criteria."
+}

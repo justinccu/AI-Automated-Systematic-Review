@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "15129207",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9613bc9e0610523282fa1a72ad095e9ed942c16ead7ab1b6037acd8171a79a1c",
+ "abstract_chars": 1930,
+ "latency_s": 3.4,
+ "timestamp": "2026-11-13T23:08:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a single case report of chiropractic treatment for neuropsychiatric symptoms in a 23-year-old adult, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 722,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record is a single case report of chiropractic treatment for neuropsychiatric symptoms in a 23-year-old adult, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients."
+}

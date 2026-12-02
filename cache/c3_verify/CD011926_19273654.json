@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19273654",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "51ed1c752c85293b2c6a5a0b8ffb80d2e90b82ef6482ff10f4c6466e14600796",
+ "abstract_chars": 0,
+ "latency_s": 17.62,
+ "timestamp": "2026-11-13T23:13:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a molecular assay (multiplex real-time PCR) evaluated for diagnosing late-onset sepsis in newborns, plausibly meeting the index test, participants, and target condition criteria, and the absence of an abstract means it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 381,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "The title indicates a molecular assay (multiplex real-time PCR) evaluated for diagnosing late-onset sepsis in newborns, plausibly meeting the index test, participants, and target condition criteria, and the absence of an abstract means it cannot be ruled out at title/abstract screening."
+}

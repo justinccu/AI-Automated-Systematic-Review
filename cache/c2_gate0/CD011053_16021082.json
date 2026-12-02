@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD011053",
+ "pmid": "16021082",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6f6bb4dcb31046471f6cd7a32fa48c1fef8df59a27e589c618e610e8c024f129",
+ "abstract_chars": 1026,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-30T01:55:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on deep vein thrombosis (DVT) confirmed by ultrasound, not pulmonary embolism (PE) diagnosed with CTPA, lung scintigraphy, or MRA, and thus does not meet the review's selection criteria for index tests or target condition.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 516,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on deep vein thrombosis (DVT) confirmed by ultrasound, not pulmonary embolism (PE) diagnosed with CTPA, lung scintigraphy, or MRA, and thus does not meet the review's selection criteria for index tests or target condition."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012930",
+ "pmid": "23245993",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2634edfbc5cba6217c270d9fe913187334cdc858dd47aea2180fe279de75f643",
+ "abstract_chars": 1517,
+ "latency_s": 9.04,
+ "timestamp": "2026-11-30T03:08:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates short-acting bronchodilators (SABA/SAMA) added to existing LAMA therapy rather than comparing a once-daily LABA/LAMA fixed-dose combination inhaler versus placebo.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates short-acting bronchodilators (SABA/SAMA) added to existing LAMA therapy rather than comparing a once-daily LABA/LAMA fixed-dose combination inhaler versus placebo."
+}

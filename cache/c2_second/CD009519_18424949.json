@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009519",
+ "pmid": "18424949",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b2bcc11631852088b02bc88bdb23ac3ff33b05ab6e709b3b377d01f83cf2b4de",
+ "abstract_chars": 1630,
+ "latency_s": 3.73,
+ "timestamp": "2026-11-30T02:40:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study includes patients with advanced stage IIIa/IIIb NSCLC referred for restaging rather than suspected resectable NSCLC, and uses follow-up (not pathology) as the reference standard in the majority (30/52) of patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study includes patients with advanced stage IIIa/IIIb NSCLC referred for restaging rather than suspected resectable NSCLC, and uses follow-up (not pathology) as the reference standard in the majority (30/52) of patients."
+}

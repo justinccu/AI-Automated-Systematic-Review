@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009642",
+ "pmid": "25447444",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "defa5efc933642a4716d1482affa1350fe11ed1d5c48e57f1c6aef4e464f5d2d",
+ "abstract_chars": 1744,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:29:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This randomized trial compares continuous IV lidocaine infusion (started intraoperatively) versus a no-treatment control in adults undergoing cardiac surgery, matching the review's comparison and population criteria, and the abstract does not rule out that infusion began prior to incision and continued to end of surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "This randomized trial compares continuous IV lidocaine infusion (started intraoperatively) versus a no-treatment control in adults undergoing cardiac surgery, matching the review's comparison and population criteria, and the abstract does not rule out that infusion began prior to incision and continued to end of surgery."
+}

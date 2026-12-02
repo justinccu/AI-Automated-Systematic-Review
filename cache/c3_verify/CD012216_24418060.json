@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24418060",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b2090767d9f015331485f179b23f64756fc7d5c84a910bd6e8c3b29377651387",
+ "abstract_chars": 659,
+ "latency_s": 2.84,
+ "timestamp": "2026-11-13T23:19:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a regulatory/marketing approval summary with no prospectively defined MCI cohort and no diagnostic accuracy data on progression from MCI to dementia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record is a regulatory/marketing approval summary with no prospectively defined MCI cohort and no diagnostic accuracy data on progression from MCI to dementia, so it clearly fails the selection criteria."
+}

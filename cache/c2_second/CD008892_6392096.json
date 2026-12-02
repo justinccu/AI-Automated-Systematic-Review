@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "6392096",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b2cdce1942ebb656da2dc54340ff1babd1d80dba550b9cf3ab7ff76cf74e0bc",
+ "abstract_chars": 0,
+ "latency_s": 3.34,
+ "timestamp": "2026-11-13T22:47:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests a rapid diagnostic test for Salmonella, which could plausibly meet the criteria for detecting Salmonella Typhi or Paratyphi A, and the lack of an abstract means there is insufficient information to rule it out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 303,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The title suggests a rapid diagnostic test for Salmonella, which could plausibly meet the criteria for detecting Salmonella Typhi or Paratyphi A, and the lack of an abstract means there is insufficient information to rule it out."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "18582920",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "42470089d114b84dd3d9d0dace9937a2b700611482813d818d463f46b33e8b92",
+ "abstract_chars": 1527,
+ "latency_s": 38.75,
+ "timestamp": "2026-11-13T22:59:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluated SLNB with preoperative scintigraphy (a traceable agent) against histology from complete inguinofemoral lymphadenectomy in vulvar cancer patients, reporting a false negative rate (1/45 inguinae) indicating data potentially sufficient for two-by-two table construction.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 763,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "The study evaluated SLNB with preoperative scintigraphy (a traceable agent) against histology from complete inguinofemoral lymphadenectomy in vulvar cancer patients, reporting a false negative rate (1/45 inguinae) indicating data potentially sufficient for two-by-two table construction."
+}

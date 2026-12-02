@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19643059",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d84c9b3b29265f709fe2ea2ce6c478da94a9f6c78a455bfc59a2f566e6cf0e1e",
+ "abstract_chars": 470,
+ "latency_s": 4.15,
+ "timestamp": "2026-11-13T23:13:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes the epidemiology of laboratory-confirmed influenza A(H1N1)v cases in Colombia, not molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 478,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record describes the epidemiology of laboratory-confirmed influenza A(H1N1)v cases in Colombia, not molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it clearly fails the population and index test criteria."
+}

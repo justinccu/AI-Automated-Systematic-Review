@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "6166317",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "005c7b39a922eb995fdfa1a189707521ee555bc1a9e3d2162c1ac86cff207b19",
+ "abstract_chars": 896,
+ "latency_s": 3.62,
+ "timestamp": "2026-11-30T02:50:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates immunological cross-reactivity between Klebsiella pneumoniae and vitreous humor antigens in rabbits, which is unrelated to the diagnostic accuracy of rapid antigen detection tests for group A streptococcus in children with pharyngitis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This study investigates immunological cross-reactivity between Klebsiella pneumoniae and vitreous humor antigens in rabbits, which is unrelated to the diagnostic accuracy of rapid antigen detection tests for group A streptococcus in children with pharyngitis."
+}

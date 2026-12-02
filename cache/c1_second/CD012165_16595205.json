@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "16595205",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df353f0ace6527fa9c1b21b7933e2a134c83853f05b0aaf9ade6f2983e12deac",
+ "abstract_chars": 1802,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:47:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study evaluates endometrial biomarker (aromatase and 17betaHSD2 mRNA) expression in women with deep endometriosis versus controls, which is potentially relevant to the review's target condition and biomarker diagnostic accuracy question, and the abstract does not provide enough information to rule out diagnostic accuracy assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "This prospective study evaluates endometrial biomarker (aromatase and 17betaHSD2 mRNA) expression in women with deep endometriosis versus controls, which is potentially relevant to the review's target condition and biomarker diagnostic accuracy question, and the abstract does not provide enough information to rule out diagnostic accuracy assessment."
+}

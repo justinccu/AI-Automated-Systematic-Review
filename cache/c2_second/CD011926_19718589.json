@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "19718589",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "efc9311a39e7527d6eeca96f80aca5488e7f6525aff56f60ae27925b60bc5bc2",
+ "abstract_chars": 485,
+ "latency_s": 9.11,
+ "timestamp": "2026-11-13T23:08:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of congenital CMV infection (a viral infection, not bacterial or fungal sepsis) and does not compare a molecular assay against microbial culture as a reference standard for diagnosing sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 396,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of congenital CMV infection (a viral infection, not bacterial or fungal sepsis) and does not compare a molecular assay against microbial culture as a reference standard for diagnosing sepsis."
+}

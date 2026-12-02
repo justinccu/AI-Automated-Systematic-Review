@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "18040620",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9da921a5caf8546c573f68ab1cb7bbeb120f3898bff6079e29cba8e9fc98b854",
+ "abstract_chars": 1419,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-13T23:16:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses serum amylase and clinical risk factors rather than the diagnostic accuracy of amylase in drain fluid at 48 hours or more, so it fails the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 741,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study assesses serum amylase and clinical risk factors rather than the diagnostic accuracy of amylase in drain fluid at 48 hours or more, so it fails the index test criterion."
+}

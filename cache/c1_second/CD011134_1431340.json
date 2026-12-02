@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011134",
+ "pmid": "1431340",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "21fe51ff1fcd350694473ec2f86d0239d2ed8c0a09090986f55cfbf05149a8d4",
+ "abstract_chars": 843,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:46:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cohort follow-up study of post-resection colorectal cancer patients reporting CEA results with recurrence outcomes, plausibly providing 2x2 accuracy data, and no clear exclusion criterion applies.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 464,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a cohort follow-up study of post-resection colorectal cancer patients reporting CEA results with recurrence outcomes, plausibly providing 2x2 accuracy data, and no clear exclusion criterion applies."
+}

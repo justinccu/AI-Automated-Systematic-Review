@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "19808143",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2bcbc0bc79922fd2f64c466c2fc835d2fad0118ce4d1af5d145480f18bd05c33",
+ "abstract_chars": 2654,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:48:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective, open-label, uncontrolled 12-month extension study of methylphenidate transdermal system in children aged 6-12 with ADHD, a non-randomised design assessing adverse events, thus plausibly meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1007,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is a prospective, open-label, uncontrolled 12-month extension study of methylphenidate transdermal system in children aged 6-12 with ADHD, a non-randomised design assessing adverse events, thus plausibly meeting the review's selection criteria."
+}

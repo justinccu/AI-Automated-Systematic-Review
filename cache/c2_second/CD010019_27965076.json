@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010019",
+ "pmid": "27965076",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "931c405b263ff8e0e8422dcc8af8c8fbae3e52359471ca38aa1ab235c8df58fc",
+ "abstract_chars": 1813,
+ "latency_s": 5.03,
+ "timestamp": "2026-11-30T02:45:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in rabbits examining MRI signal characteristics of a surgical barrier agent after spinal surgery, not a randomised controlled trial of outpatient versus inpatient treatment of adults with low-risk acute pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in rabbits examining MRI signal characteristics of a surgical barrier agent after spinal surgery, not a randomised controlled trial of outpatient versus inpatient treatment of adults with low-risk acute pulmonary embolism."
+}

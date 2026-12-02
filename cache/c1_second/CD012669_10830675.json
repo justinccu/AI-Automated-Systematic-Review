@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012669",
+ "pmid": "10830675",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ce20caa62d0ba1251aa5d1a0ecaa4065177691033f4d42a10a463ce76dd45f33",
+ "abstract_chars": 1652,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:50:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective diagnostic cohort study of pediatric blunt trauma patients reports sensitivity and specificity for bedside ultrasound detecting free fluid using CT/laparotomy as reference, providing 2x2 accuracy data meeting the review's criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This prospective diagnostic cohort study of pediatric blunt trauma patients reports sensitivity and specificity for bedside ultrasound detecting free fluid using CT/laparotomy as reference, providing 2x2 accuracy data meeting the review's criteria."
+}

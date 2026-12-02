@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "17185933",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d1c7965aba1dc476ea2dfb7f144569977e433bf2cdb7a3088f6df19343cf4e5e",
+ "abstract_chars": 1944,
+ "latency_s": 9.14,
+ "timestamp": "2026-11-13T22:50:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of an 18-year-old with erythema multiforme due to Chlamydia pneumoniae, not a prospective consecutive study of children with community-acquired pneumonia reporting symptom/sign data for M. pneumoniae diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 853,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of an 18-year-old with erythema multiforme due to Chlamydia pneumoniae, not a prospective consecutive study of children with community-acquired pneumonia reporting symptom/sign data for M. pneumoniae diagnosis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009591",
+ "pmid": "12596070",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cdbee4ec4547884a8d2225a8e5730aa109ae07f6fedc181b568891578b0be60e",
+ "abstract_chars": 1578,
+ "latency_s": 2.1,
+ "timestamp": "2026-11-30T02:28:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of pulmonary metastases from endometrial stromal sarcoma, not a cross-sectional or RCT study of imaging test accuracy for pelvic/ovarian/DIE endometriosis versus surgical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of pulmonary metastases from endometrial stromal sarcoma, not a cross-sectional or RCT study of imaging test accuracy for pelvic/ovarian/DIE endometriosis versus surgical reference standard."
+}

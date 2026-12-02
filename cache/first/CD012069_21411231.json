@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "21411231",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ad9e3754c3bb9e341971d0a2c4a36e91e96b4b8bd78aeb0431b594ff52d8cd34",
+ "abstract_chars": 1534,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:34:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective non-randomised cohort study of children aged 6-12 with ADHD receiving methylphenidate, matching the review's design, population, and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 688,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "This is a prospective non-randomised cohort study of children aged 6-12 with ADHD receiving methylphenidate, matching the review's design, population, and intervention criteria."
+}

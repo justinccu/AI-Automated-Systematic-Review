@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010023",
+ "pmid": "15577596",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9bdca0c970805ffdcb522228976fe598fac2be00a34345a8e3655d7540b2a6b",
+ "abstract_chars": 1675,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:30:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates CT and bone scintigraphy co-registration in patients with possible wrist/occult fractures, which could plausibly meet the review's criteria for imaging accuracy in suspected scaphoid fractures, and the abstract does not provide enough information to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 621,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The study evaluates CT and bone scintigraphy co-registration in patients with possible wrist/occult fractures, which could plausibly meet the review's criteria for imaging accuracy in suspected scaphoid fractures, and the abstract does not provide enough information to rule it out."
+}

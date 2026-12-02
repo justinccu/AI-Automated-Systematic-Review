@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "20846064",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "32cd820a1514c470216cbae8be82fdb17a4f57edb98852b549b9925e4723a518",
+ "abstract_chars": 1667,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:38:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an economic cost-effectiveness analysis, not a diagnostic test accuracy study reporting HC2 and repeat cytology accuracy against colposcopy/biopsy for CIN2+/CIN3+ in women with ASCUS/LSIL.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 801,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is an economic cost-effectiveness analysis, not a diagnostic test accuracy study reporting HC2 and repeat cytology accuracy against colposcopy/biopsy for CIN2+/CIN3+ in women with ASCUS/LSIL."
+}

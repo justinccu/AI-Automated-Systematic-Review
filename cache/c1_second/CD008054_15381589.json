@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "15381589",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ff6c894cf71aecbbbd7ff6a0212f89f6e680a7fd4fdd32a91e786af10352839",
+ "abstract_chars": 1867,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:38:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey of treatment practices for recurrent respiratory papillomatosis, not a diagnostic accuracy study of HC2 HPV testing versus repeat cytology in women with ASCUS/LSIL, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 824,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a survey of treatment practices for recurrent respiratory papillomatosis, not a diagnostic accuracy study of HC2 HPV testing versus repeat cytology in women with ASCUS/LSIL, so it clearly does not meet the selection criteria."
+}

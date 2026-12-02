@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD007868",
+ "pmid": "15470832",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f62b63183053ecf30cb71b594ae434256614d87ef39abb158d7bae411043828a",
+ "abstract_chars": 2987,
+ "latency_s": 5.33,
+ "timestamp": "2026-11-30T03:09:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised controlled trial comparing toothpastes of different fluoride concentrations (440 vs 1450 ppm F) with follow-up well beyond 1 year, and while this report focuses on fluorosis outcomes, it derives from a linked caries study and could provide relevant adverse-effects data or companion data for the review, so it should not be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1085,
+  "completion": 96
+ },
+ "decision": "include",
+ "reason": "This is a randomised controlled trial comparing toothpastes of different fluoride concentrations (440 vs 1450 ppm F) with follow-up well beyond 1 year, and while this report focuses on fluorosis outcomes, it derives from a linked caries study and could provide relevant adverse-effects data or companion data for the review, so it should not be excluded at title/abstract screening."
+}

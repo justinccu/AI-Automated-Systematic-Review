@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "2258653",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c61c509df95b1a13d1ff914c32373b7f2e58a84a2dcda1ba6a874b3175d1e4ae",
+ "abstract_chars": 1130,
+ "latency_s": 5.2,
+ "timestamp": "2026-11-13T22:47:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of typhoid fever complications and does not evaluate the diagnostic accuracy of a rapid diagnostic test against a reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of typhoid fever complications and does not evaluate the diagnostic accuracy of a rapid diagnostic test against a reference standard, so it clearly does not meet the selection criteria."
+}

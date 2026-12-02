@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "10546844",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4738fe41203bc4beb8ada3f1948199d63b8659ed3535030d7a2fde813be1e2c1",
+ "abstract_chars": 1128,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:15:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares an RDT (ICT Malaria Pf Test) against expert microscopy as reference standard in symptomatic patients self-referring for diagnosis in a P. falciparum endemic area (Thailand), matching the review's population and target condition, though the mixed screening/treated subgroups may need assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 516,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "The study compares an RDT (ICT Malaria Pf Test) against expert microscopy as reference standard in symptomatic patients self-referring for diagnosis in a P. falciparum endemic area (Thailand), matching the review's population and target condition, though the mixed screening/treated subgroups may need assessment."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011515",
+ "pmid": "20583420",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ed3ed2916e1b81b5c747fd9645aeedf4d08183a4bee935b6b54b8229db684393",
+ "abstract_chars": 1773,
+ "latency_s": 0.8,
+ "timestamp": "2026-11-30T02:44:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective case series of neuroendocrine tumours that does not evaluate the diagnostic accuracy of MRI, PET, PET-CT, or EUS for assessing resectability in pancreatic/periampullary cancer patients selected by CT.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 646,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective case series of neuroendocrine tumours that does not evaluate the diagnostic accuracy of MRI, PET, PET-CT, or EUS for assessing resectability in pancreatic/periampullary cancer patients selected by CT."
+}

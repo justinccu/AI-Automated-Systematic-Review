@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "2585215",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4597203ff304b0586429786cc0bf4c50f05148b2fd177e985f9131c850aec1d3",
+ "abstract_chars": 1740,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:41:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns maternal-fetal vitamin K1 transport and coagulation in premature infants, with no evaluation of CTPA, lung scintigraphy, or MRA for pulmonary embolism diagnosis in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study concerns maternal-fetal vitamin K1 transport and coagulation in premature infants, with no evaluation of CTPA, lung scintigraphy, or MRA for pulmonary embolism diagnosis in pregnancy."
+}

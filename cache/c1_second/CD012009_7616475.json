@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "7616475",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8e22924041eed5ce8a2a6ab13ee2374648fac0a1e948ee39740a1813127dc4d6",
+ "abstract_chars": 1605,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:42:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns treatment of pancreatic pseudocysts and does not evaluate amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 628,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This record concerns treatment of pancreatic pseudocysts and does not evaluate amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

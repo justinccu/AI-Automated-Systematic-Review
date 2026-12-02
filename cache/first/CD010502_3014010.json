@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010502",
+ "pmid": "3014010",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c08387e4912b9acec1e20cda6f0531a4924123d2fc0b42a46a72e1d38ade1ef9",
+ "abstract_chars": 840,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:31:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes assay development/comparison of CASPIA methods rather than a diagnostic accuracy study comparing RADT with throat culture in children with pharyngitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 426,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record describes assay development/comparison of CASPIA methods rather than a diagnostic accuracy study comparing RADT with throat culture in children with pharyngitis."
+}

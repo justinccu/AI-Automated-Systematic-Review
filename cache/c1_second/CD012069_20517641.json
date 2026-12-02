@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "20517641",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "04cc0dc1f81f2cb284283beef64b7a9c524e09612e729cde6ea1192b738d7815",
+ "abstract_chars": 1318,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:48:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised trial of methylphenidate versus buspirone in children with ADHD, and the review explicitly includes methylphenidate groups from RCTs comparing methylphenidate with other interventions for ADHD, with side effects reported.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a randomised trial of methylphenidate versus buspirone in children with ADHD, and the review explicitly includes methylphenidate groups from RCTs comparing methylphenidate with other interventions for ADHD, with side effects reported."
+}

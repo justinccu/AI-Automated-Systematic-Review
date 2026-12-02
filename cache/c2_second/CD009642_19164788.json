@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009642",
+ "pmid": "19164788",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "80f5eb30a56f02ce1f62785c831bc0e1388e2bceb110ff0cced70abe2cedd0a9",
+ "abstract_chars": 1828,
+ "latency_s": 3.81,
+ "timestamp": "2026-11-30T02:41:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT of IV lidocaine infusion started perioperatively and continued 48 hours postoperatively versus placebo in adults undergoing cardiac surgery, which plausibly meets the intervention criteria; the focus on cognitive outcomes does not rule out eligibility at title/abstract screening since postoperative pain/recovery outcomes may be reported in the full text.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 87
+ },
+ "decision": "include",
+ "reason": "This is an RCT of IV lidocaine infusion started perioperatively and continued 48 hours postoperatively versus placebo in adults undergoing cardiac surgery, which plausibly meets the intervention criteria; the focus on cognitive outcomes does not rule out eligibility at title/abstract screening since postoperative pain/recovery outcomes may be reported in the full text."
+}

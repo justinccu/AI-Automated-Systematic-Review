@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008686",
+ "pmid": "17443611",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "29c1d617c381cb9038c0088eabff20320b5ee7d35203f88030b8db15c7776d55",
+ "abstract_chars": 2725,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:26:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of lamotrigine for pain treatment, not a diagnostic accuracy study comparing red flags/history and physical examination with imaging for spinal malignancy in LBP patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 810,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a review of lamotrigine for pain treatment, not a diagnostic accuracy study comparing red flags/history and physical examination with imaging for spinal malignancy in LBP patients."
+}

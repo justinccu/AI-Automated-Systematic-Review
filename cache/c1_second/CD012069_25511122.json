@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "25511122",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6bfbdaa2994073bcaff2f300523a9cb1d73f9dfbaed57a9bdbb586ea31e57e20",
+ "abstract_chars": 1730,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:48:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised self-controlled case series of children/adolescents with ADHD prescribed methylphenidate, meeting the design and population criteria, and the abstract does not rule out eligibility (e.g., age range 6-19 years, MPH exposure).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 732,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised self-controlled case series of children/adolescents with ADHD prescribed methylphenidate, meeting the design and population criteria, and the abstract does not rule out eligibility (e.g., age range 6-19 years, MPH exposure)."
+}

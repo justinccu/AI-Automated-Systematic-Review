@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "2008712",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12ac6164032258e3c792b8bc47a0deebd98ee8bd25333b2b34f53d5d06d35b80",
+ "abstract_chars": 1090,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:42:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns adenomyomatosis of the gallbladder, not endometriosis, and does not evaluate imaging for pelvic/ovarian/DIE endometriosis versus surgical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This record concerns adenomyomatosis of the gallbladder, not endometriosis, and does not evaluate imaging for pelvic/ovarian/DIE endometriosis versus surgical reference standard."
+}

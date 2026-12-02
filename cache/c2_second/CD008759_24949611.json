@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008759",
+ "pmid": "24949611",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c6bb019052402508001c43cd933455e3605da9abedc0adcb9d9028297b374ab5",
+ "abstract_chars": 1576,
+ "latency_s": 3.89,
+ "timestamp": "2026-11-30T02:34:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on detecting endogenous heparinoids via anti-Xa activity in patients with acute variceal bleeding, which does not evaluate the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio for oesophageal varices in non-bleeding patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 891,
+  "completion": 85
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on detecting endogenous heparinoids via anti-Xa activity in patients with acute variceal bleeding, which does not evaluate the diagnostic accuracy of platelet count, spleen length, or platelet count-to-spleen length ratio for oesophageal varices in non-bleeding patients."
+}

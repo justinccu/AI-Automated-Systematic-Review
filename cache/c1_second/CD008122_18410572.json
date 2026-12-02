@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "18410572",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3bbaaa047d3dec100e405a855077f918f0d26bb5536720ea5901b3730c8f068f",
+ "abstract_chars": 969,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:15:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns the natural history and management of haemoglobin E beta-thalassaemia, not the diagnostic accuracy of rapid diagnostic tests for P. falciparum malaria compared with microscopy or PCR.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 442,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This record concerns the natural history and management of haemoglobin E beta-thalassaemia, not the diagnostic accuracy of rapid diagnostic tests for P. falciparum malaria compared with microscopy or PCR."
+}

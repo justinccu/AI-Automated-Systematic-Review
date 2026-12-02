@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "16452362",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "30e247976af93821c4f06a2bc25ca4f65dc65f196448550da610104a54773906",
+ "abstract_chars": 2334,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:35:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines breastfeeding duration as a risk factor for respiratory tract infection and does not assess the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 826,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study examines breastfeeding duration as a risk factor for respiratory tract infection and does not assess the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae in children with community-acquired pneumonia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "19750458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "85bb58abecbec0f265abe1e111d8f9392391789232d794986b74ad65e6ba70aa",
+ "abstract_chars": 0,
+ "latency_s": 6.78,
+ "timestamp": "2026-11-13T22:59:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns prostate cancer and endoscopic ultrasound assessment of iliac lymph nodes, which clearly fails the population criterion of women with vulval cancer and the index test criterion of sentinel node assessment with traceable agents.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 394,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record concerns prostate cancer and endoscopic ultrasound assessment of iliac lymph nodes, which clearly fails the population criterion of women with vulval cancer and the index test criterion of sentinel node assessment with traceable agents."
+}

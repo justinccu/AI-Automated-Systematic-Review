@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010558",
+ "pmid": "12823078",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "39bb0db7fe7a0aec382769193936698b9cabd9f820d3aa04be40cadccbde9c18",
+ "abstract_chars": 1739,
+ "latency_s": 3.01,
+ "timestamp": "2026-11-30T02:15:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention is light therapy, not a psychological therapy, and participants were not required to have treatment-resistant depression (light was added at the start of citalopram treatment, not after failed antidepressant response).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The intervention is light therapy, not a psychological therapy, and participants were not required to have treatment-resistant depression (light was added at the start of citalopram treatment, not after failed antidepressant response)."
+}

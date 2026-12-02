@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "8613339",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6da1981e50a8469bda3ded0430f5c3735fe15158930342f9d9dd6cc804050dcd",
+ "abstract_chars": 0,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-13T22:39:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates the Widal reaction (a non-rapid serologic test) in kala-azar, not an enteric fever rapid diagnostic test in febrile patients in endemic areas, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 277,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The title indicates the Widal reaction (a non-rapid serologic test) in kala-azar, not an enteric fever rapid diagnostic test in febrile patients in endemic areas, so it clearly does not meet the review's selection criteria."
+}

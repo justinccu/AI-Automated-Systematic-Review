@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "12161986",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "38e159ba637f29687aa56faa2c44e0427fafd8491e01d704f25b6fe40f9fe4b6",
+ "abstract_chars": 0,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:35:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title is too broad to determine whether the study prospectively recruited children with CAP, confirmed M. pneumoniae, and reported symptoms/signs, so it cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 293,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title is too broad to determine whether the study prospectively recruited children with CAP, confirmed M. pneumoniae, and reported symptoms/signs, so it cannot be ruled out."
+}

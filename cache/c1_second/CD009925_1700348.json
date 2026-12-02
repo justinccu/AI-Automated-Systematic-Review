@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "1700348",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ea7eb8d1d42440524e61b844b50a880bb63bfb3f2e40e1680dfb398a7d8322a9",
+ "abstract_chars": 1732,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:43:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates second trimester maternal serum markers (AFP, hCG, unconjugated estriol) for detecting trisomy 21 (Down's syndrome) with confirmed aneuploidy as reference standard, matching the review's criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study evaluates second trimester maternal serum markers (AFP, hCG, unconjugated estriol) for detecting trisomy 21 (Down's syndrome) with confirmed aneuploidy as reference standard, matching the review's criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "2072937",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f99d2ae769d00cb21da4e46b0bc822c62b0ef445db7e382ca53ac879d13a5078",
+ "abstract_chars": 462,
+ "latency_s": 2.58,
+ "timestamp": "2026-11-13T23:08:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR detection of HIV-1 viral sequences, not molecular assays for bacterial or fungal sepsis in neonates, so it does not meet the participant/condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 396,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR detection of HIV-1 viral sequences, not molecular assays for bacterial or fungal sepsis in neonates, so it does not meet the participant/condition criteria."
+}

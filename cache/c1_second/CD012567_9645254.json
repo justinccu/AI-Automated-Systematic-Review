@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012567",
+ "pmid": "9645254",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b680dc53bcd9e395425fd66faf10a8629a3b51ac81703e50d92e7f309e255d0",
+ "abstract_chars": 431,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:50:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns primary non-Hodgkin lymphoma of the ovary, not epithelial ovarian/fallopian tube/primary peritoneal cancer, and does not evaluate PET/CT or MRI accuracy for tumour resectability.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 395,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record concerns primary non-Hodgkin lymphoma of the ovary, not epithelial ovarian/fallopian tube/primary peritoneal cancer, and does not evaluate PET/CT or MRI accuracy for tumour resectability."
+}

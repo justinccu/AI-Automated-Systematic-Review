@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008018",
+ "pmid": "10785239",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "515c459e94f3eb3ba58565c4ddda3f0ef34d1c646d846ed581171038e5474925",
+ "abstract_chars": 0,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:25:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares gonadotropin dosing regimens in a GnRH agonist flare protocol for poor responders undergoing IVF, not GnRH analogue use to prevent chemotherapy-induced ovarian failure, so it clearly does not meet the review's population/intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 273,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study compares gonadotropin dosing regimens in a GnRH agonist flare protocol for poor responders undergoing IVF, not GnRH analogue use to prevent chemotherapy-induced ovarian failure, so it clearly does not meet the review's population/intervention criteria."
+}

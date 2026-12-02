@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011977",
+ "pmid": "23211814",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d1d57f307244d46d3a595d0449c00e9a32013feb390b1998c1e6e5999aec32c9",
+ "abstract_chars": 1692,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-30T02:33:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational study in 150 healthy young subjects relating macular pigment to visual function, not an RCT comparing blue-light filtering versus non-blue-light filtering IOLs in adults undergoing cataract extraction.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is an observational study in 150 healthy young subjects relating macular pigment to visual function, not an RCT comparing blue-light filtering versus non-blue-light filtering IOLs in adults undergoing cataract extraction."
+}

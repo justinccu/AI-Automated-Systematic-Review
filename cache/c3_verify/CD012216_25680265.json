@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25680265",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b55dd058368dd2312534e3ba982f491096cf5b884da7f79e563628446eff004b",
+ "abstract_chars": 1144,
+ "latency_s": 6.66,
+ "timestamp": "2026-11-13T23:19:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is conducted in APPswePS1-dE9 transgenic mice, not in a prospective human cohort with MCI, so it fails the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 742,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study is conducted in APPswePS1-dE9 transgenic mice, not in a prospective human cohort with MCI, so it fails the population criterion."
+}

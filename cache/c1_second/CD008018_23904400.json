@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008018",
+ "pmid": "23904400",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cf0ff93ec8d48c9ddeacbcd53587ea43465b6a024f50656098308c36be32a623",
+ "abstract_chars": 1653,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:38:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial examining a GnRH analogue (leuprolide acetate) for prevention of chemotherapy-induced ovarian failure in premenopausal breast cancer patients, directly matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial examining a GnRH analogue (leuprolide acetate) for prevention of chemotherapy-induced ovarian failure in premenopausal breast cancer patients, directly matching the review's selection criteria."
+}

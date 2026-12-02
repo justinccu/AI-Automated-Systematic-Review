@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010778",
+ "pmid": "17499034",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fa69be398f718f8270d5ee3205f6f7ef828d7239d43a10ec2e1cb0695f15678a",
+ "abstract_chars": 1447,
+ "latency_s": 0.77,
+ "timestamp": "2026-11-30T02:32:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns reconstruction after resection of malignant tumours, not treatment comparison of central low-grade chondrosarcoma of long bones, so it clearly does not meet the population/intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study concerns reconstruction after resection of malignant tumours, not treatment comparison of central low-grade chondrosarcoma of long bones, so it clearly does not meet the population/intervention criteria."
+}

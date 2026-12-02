@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010864",
+ "pmid": "19143927",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5b95e2cfbef43a9e4283f7f3d4da96c9e94b7a89604ce014d26a53d34822041b",
+ "abstract_chars": 1596,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:46:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates complete venous ultrasound (proximal and distal) rather than the D-dimer test's accuracy, so it does not address the review's index test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates complete venous ultrasound (proximal and distal) rather than the D-dimer test's accuracy, so it does not address the review's index test."
+}

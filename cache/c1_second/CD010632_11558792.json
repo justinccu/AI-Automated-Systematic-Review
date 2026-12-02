@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010632",
+ "pmid": "11558792",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f9b508c170ba9faa9ce1fa3e4adf548645cfbdd873f6bf29ef39d1eebbe29a6",
+ "abstract_chars": 1442,
+ "latency_s": 1.86,
+ "timestamp": "2026-11-30T02:45:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares 18F-FDG PET metabolism between autopsy-confirmed AD and DLB patients rather than evaluating conversion from MCI to dementia, so it does not meet the criterion of assessing diagnostic accuracy for MCI conversion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study compares 18F-FDG PET metabolism between autopsy-confirmed AD and DLB patients rather than evaluating conversion from MCI to dementia, so it does not meet the criterion of assessing diagnostic accuracy for MCI conversion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009044",
+ "pmid": "25562379",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "db810e68712c4543d87edf8b1bdc42b71b241eb57b07cf8cb1ada04e274d0a7c",
+ "abstract_chars": 1984,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:41:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns acute stress disorder (ASD) and PTSD prediction in trauma patients, not autism spectrum disorder diagnostic test accuracy in preschool children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1111,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This record concerns acute stress disorder (ASD) and PTSD prediction in trauma patients, not autism spectrum disorder diagnostic test accuracy in preschool children."
+}

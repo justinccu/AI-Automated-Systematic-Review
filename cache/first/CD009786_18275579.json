@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009786",
+ "pmid": "18275579",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0e0b454789c77a6dd046c886a3ad10bcd05a8de450f22b6c73abd647c29ca8b0",
+ "abstract_chars": 1363,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:29:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates laparoscopic surgery for benign adnexal tumours in post-hysterectomy women, not the diagnostic accuracy of laparoscopy for determining resectability in suspected advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 513,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates laparoscopic surgery for benign adnexal tumours in post-hysterectomy women, not the diagnostic accuracy of laparoscopy for determining resectability in suspected advanced ovarian cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "3417354",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cb6ea68d7b38941a87f7d4349cf94f729789acfa2640858b9fec8ecb2d27ab6f",
+ "abstract_chars": 1555,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:23:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record describes a comparative study of two typhoid vaccines (Ty21a and TAB) in adults, and the abstract does not clarify whether allocation was randomized, so it cannot be ruled out as a non-randomized study.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 529,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The record describes a comparative study of two typhoid vaccines (Ty21a and TAB) in adults, and the abstract does not clarify whether allocation was randomized, so it cannot be ruled out as a non-randomized study."
+}

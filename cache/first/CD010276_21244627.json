@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010276",
+ "pmid": "21244627",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef07604ec7966b7c44bea4df60cd93c8a9e579d3023d3d66e38e4569f1f841bd",
+ "abstract_chars": 2006,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:30:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns traumatic dental injuries during anaesthesia and medico-legal liability, not diagnostic test accuracy for oral cancer or potentially malignant disorders.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This record concerns traumatic dental injuries during anaesthesia and medico-legal liability, not diagnostic test accuracy for oral cancer or potentially malignant disorders."
+}

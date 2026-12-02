@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012165",
+ "pmid": "20045516",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7736ae6e733d51513a090c2498ea0f17a34f4ae3b6bc22016191f63699203c10",
+ "abstract_chars": 300,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-30T02:58:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates endometrial biomarkers in endometriosis patients, plausibly meeting the criteria for diagnostic accuracy of endometrial biomarkers, though details on reference standard and study design are not provided.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 406,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The study evaluates endometrial biomarkers in endometriosis patients, plausibly meeting the criteria for diagnostic accuracy of endometrial biomarkers, though details on reference standard and study design are not provided."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "6476515",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4f0e060ddf727d87ad0022e6304c4fb6cb651c6a1e6a35f9f4d7f71f6128bee9",
+ "abstract_chars": 1129,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T23:10:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates clinical signs/symptoms rather than the accuracy of the NEXUS criteria or Canadian C-spine Rule, and the population is not identified as pediatric, so it clearly fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates clinical signs/symptoms rather than the accuracy of the NEXUS criteria or Canadian C-spine Rule, and the population is not identified as pediatric, so it clearly fails the index test and population criteria."
+}

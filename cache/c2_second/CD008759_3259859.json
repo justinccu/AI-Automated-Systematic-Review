@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008759",
+ "pmid": "3259859",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7140c4399fd0b82814d4908ccedf1971c9cc17584f35e32c782b1444d8e153e0",
+ "abstract_chars": 1776,
+ "latency_s": 3.95,
+ "timestamp": "2026-11-30T02:34:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates surgical and endoscopic treatment outcomes for variceal bleeding in portal vein thrombosis patients, not the diagnostic accuracy of platelet count, spleen length, or their ratio against endoscopy for diagnosing oesophageal varices.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 866,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates surgical and endoscopic treatment outcomes for variceal bleeding in portal vein thrombosis patients, not the diagnostic accuracy of platelet count, spleen length, or their ratio against endoscopy for diagnosing oesophageal varices."
+}

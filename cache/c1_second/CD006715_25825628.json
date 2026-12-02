@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006715",
+ "pmid": "25825628",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5444791fc4a0b0337c3af0ab46de93515fd7813405134358e097fd59452f52d",
+ "abstract_chars": 3070,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:37:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational study of antithrombotic utilization trends in stroke/TIA patients, not an RCT of epidural analgesia in adults undergoing cardiac surgery.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 981,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is an observational study of antithrombotic utilization trends in stroke/TIA patients, not an RCT of epidural analgesia in adults undergoing cardiac surgery."
+}

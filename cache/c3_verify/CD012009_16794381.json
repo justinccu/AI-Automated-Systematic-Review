@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "16794381",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "79ee1237c005c7c471fd78927ead832be0542a0dc93866144d76445ceee872e3",
+ "abstract_chars": 2061,
+ "latency_s": 7.39,
+ "timestamp": "2026-11-13T23:16:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the effect of drain removal timing on postoperative complications rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak, so it does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 881,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the effect of drain removal timing on postoperative complications rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak, so it does not meet the selection criteria."
+}

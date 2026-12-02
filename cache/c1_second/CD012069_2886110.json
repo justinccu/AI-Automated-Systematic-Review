@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "2886110",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4f6927656362304f168f30dd166da3bdcab959c0e699797eab9bb134700d71d1",
+ "abstract_chars": 1281,
+ "latency_s": 1.61,
+ "timestamp": "2026-11-30T02:48:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Participants have schizophrenia, not an ADHD diagnosis, so the study fails the required ADHD population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 31
+ },
+ "decision": "exclude",
+ "reason": "Participants have schizophrenia, not an ADHD diagnosis, so the study fails the required ADHD population criterion."
+}

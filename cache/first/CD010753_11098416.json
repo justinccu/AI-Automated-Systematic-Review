@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010753",
+ "pmid": "11098416",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d948f65add9bf971de4e56142130b5b54346939f406510566df8ef3790f1baf4",
+ "abstract_chars": 1732,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:32:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not an RCT of adults with a primary diagnosis of insomnia; it concerns venlafaxine for geriatric depression, with insomnia only mentioned as a side effect.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 543,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is not an RCT of adults with a primary diagnosis of insomnia; it concerns venlafaxine for geriatric depression, with insomnia only mentioned as a side effect."
+}

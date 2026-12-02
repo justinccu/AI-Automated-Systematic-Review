@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "15096568",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9b652483053861a2751dab4ec591540406271e486dde7c3adcda4be15d5ad387",
+ "abstract_chars": 1554,
+ "latency_s": 2.88,
+ "timestamp": "2026-11-13T23:07:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a molecular assay for detecting respiratory viruses in patients with suspected respiratory infection, not for diagnosing bacterial or fungal sepsis in neonates with microbial cultures as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a molecular assay for detecting respiratory viruses in patients with suspected respiratory infection, not for diagnosing bacterial or fungal sepsis in neonates with microbial cultures as the reference standard."
+}

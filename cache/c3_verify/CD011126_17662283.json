@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "17662283",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b8a274c1d24c38b45fc20617a992093a25bc1fcda681ce5f2b19744aeb529490",
+ "abstract_chars": 1588,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T23:04:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective study of raloxifene's gynecologic and hormonal effects, not a diagnostic test accuracy study evaluating 2D and/or 3D saline infusion sonography against hysteroscopy for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1055,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective study of raloxifene's gynecologic and hormonal effects, not a diagnostic test accuracy study evaluating 2D and/or 3D saline infusion sonography against hysteroscopy for intracavitary lesions."
+}

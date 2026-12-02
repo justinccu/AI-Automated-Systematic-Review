@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006468",
+ "pmid": "22286958",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "31b8a7ada66b2b41d769be8aa9125de284ca8b22ce14c4679bddd082724c79a7",
+ "abstract_chars": 751,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:24:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective prognostic study of D-dimer, not a randomized controlled trial assessing anticoagulation for thromboprophylaxis in cancer patients with central venous catheters.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 390,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective prognostic study of D-dimer, not a randomized controlled trial assessing anticoagulation for thromboprophylaxis in cancer patients with central venous catheters."
+}

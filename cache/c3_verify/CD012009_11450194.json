@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "11450194",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "06b76ff0f04b9ec6ad97ea76c370360dd186d0ec86a4f459e46460f719f26b12",
+ "abstract_chars": 1167,
+ "latency_s": 13.53,
+ "timestamp": "2026-11-13T23:15:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses diagnosis and management of traumatic pancreatic injuries rather than the diagnostic accuracy of drain fluid amylase for pancreatic leak after elective pancreatic resection, so it does not meet the review's population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 637,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record addresses diagnosis and management of traumatic pancreatic injuries rather than the diagnostic accuracy of drain fluid amylase for pancreatic leak after elective pancreatic resection, so it does not meet the review's population and index test criteria."
+}

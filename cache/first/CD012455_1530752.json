@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012455",
+ "pmid": "1530752",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "468bb32ee63af92027de571df3634a80d9268d907c22ce03fcb7ec4d45540ecd",
+ "abstract_chars": 1946,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:35:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial enrolled neonates, not adults over 16 admitted to the ICU, and compared anesthetic/analgesic regimens rather than melatonin versus a comparator for sleep promotion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This trial enrolled neonates, not adults over 16 admitted to the ICU, and compared anesthetic/analgesic regimens rather than melatonin versus a comparator for sleep promotion."
+}

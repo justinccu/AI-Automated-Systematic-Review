@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011571",
+ "pmid": "26357944",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9d75448b4373c9213b7a47562bcaa631e52dbc795703eb0f5e78e4bf1dbeddd0",
+ "abstract_chars": 1666,
+ "latency_s": 7.28,
+ "timestamp": "2026-11-30T02:55:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The intervention (apremilast, a phosphodiesterase 4 inhibitor) is not an antistreptococcal intervention (tonsillectomy or systemic antibiotic treatment) as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The intervention (apremilast, a phosphodiesterase 4 inhibitor) is not an antistreptococcal intervention (tonsillectomy or systemic antibiotic treatment) as required by the selection criteria."
+}

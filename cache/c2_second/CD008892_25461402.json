@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "25461402",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "70e8125ef1c58d366f48122de4369eece1141ec1ad6a3ceec48691851266379b",
+ "abstract_chars": 1478,
+ "latency_s": 2.37,
+ "timestamp": "2026-11-13T22:46:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates methylsulfonylmethane's effect on inflammasome activation in macrophages, not the diagnostic accuracy of rapid tests for detecting Salmonella Typhi or Paratyphi A infection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study investigates methylsulfonylmethane's effect on inflammasome activation in macrophages, not the diagnostic accuracy of rapid tests for detecting Salmonella Typhi or Paratyphi A infection."
+}

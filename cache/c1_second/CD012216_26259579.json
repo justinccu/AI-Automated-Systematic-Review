@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26259579",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee9057985f44f23e7e9c64ce2fc8eba9d284301d6420b4a5bd6a4b6f0d69a5c9",
+ "abstract_chars": 1796,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-13T22:42:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This autoradiography study examines myocardial AL/ATTR amyloid binding in autopsy specimens, not 18F-florbetapir PET for progression from MCI to dementia, so it clearly does not meet the review's population or outcome criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 826,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This autoradiography study examines myocardial AL/ATTR amyloid binding in autopsy specimens, not 18F-florbetapir PET for progression from MCI to dementia, so it clearly does not meet the review's population or outcome criteria."
+}

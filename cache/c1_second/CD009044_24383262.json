@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009044",
+ "pmid": "24383262",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ea8d6fac892579ccac4dd400c5688c7ac9656c4c5a7fd88fc18b64aed7673c4c",
+ "abstract_chars": 1530,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-30T02:41:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the Sensory Profile, which is not one of the six included diagnostic tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS), so it clearly fails the tool criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 871,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the Sensory Profile, which is not one of the six included diagnostic tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS), so it clearly fails the tool criterion."
+}

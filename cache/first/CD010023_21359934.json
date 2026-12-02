@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010023",
+ "pmid": "21359934",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ac1ecd3791178776589a5eaee76db092143072715dc4a339ab807cf7fbee2bd5",
+ "abstract_chars": 1100,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:30:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Prospective study of consecutive patients with clinically suspected scaphoid fracture and negative radiographs evaluating CT accuracy, though the MRI reference standard may need checking against the review's accepted reference standards.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "Prospective study of consecutive patients with clinically suspected scaphoid fracture and negative radiographs evaluating CT accuracy, though the MRI reference standard may need checking against the review's accepted reference standards."
+}

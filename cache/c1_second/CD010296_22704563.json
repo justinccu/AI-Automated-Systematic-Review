@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010296",
+ "pmid": "22704563",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "014850e11be7572422af53e32beb4d35357d32ca56c3e74c4d41bff488e0b514",
+ "abstract_chars": 1739,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:40:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This prospective cohort study evaluates metabolic syndrome and cardiovascular events, not the diagnostic accuracy of ultrasound versus CT for endoleak detection after EVAR.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This prospective cohort study evaluates metabolic syndrome and cardiovascular events, not the diagnostic accuracy of ultrasound versus CT for endoleak detection after EVAR."
+}

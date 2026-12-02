@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008874",
+ "pmid": "12907567",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c80f9da5736a83d61503033346c8bb205dc0aa03e631b5d6b9aff1fddc011475",
+ "abstract_chars": 1700,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-30T02:40:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses an ultrathin bronchoscope for central airway obstruction, not any of the specified airway physical examination index tests (Mallampati, thyromental distance, etc.) for predicting difficult airway management.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study assesses an ultrathin bronchoscope for central airway obstruction, not any of the specified airway physical examination index tests (Mallampati, thyromental distance, etc.) for predicting difficult airway management."
+}

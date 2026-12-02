@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "26402760",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5ef4da2e5dfe94aba9a6b6079243f53030d7ea2cc5936af52b7bba001c2317a7",
+ "abstract_chars": 1725,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:38:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is cognitively healthy older adults, not people with MCI, and it does not assess progression from MCI to dementia against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The study population is cognitively healthy older adults, not people with MCI, and it does not assess progression from MCI to dementia against a reference standard."
+}

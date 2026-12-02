@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009323",
+ "pmid": "11869005",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e2dcf37d189162626347f80a15123ec16649e843b443ce0b39b76e0f097b2e8a",
+ "abstract_chars": 1738,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:41:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on management of incidental gallbladder carcinoma, not a diagnostic accuracy study of laparoscopy in pancreatic/periampullary cancer, and it does not address the review's population or index test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 653,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on management of incidental gallbladder carcinoma, not a diagnostic accuracy study of laparoscopy in pancreatic/periampullary cancer, and it does not address the review's population or index test."
+}

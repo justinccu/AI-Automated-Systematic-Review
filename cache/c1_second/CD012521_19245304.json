@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012521",
+ "pmid": "19245304",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c7d1c7518ca0ca1f507a271b4a2bf981b0042455e2e09df307d5408546b888d9",
+ "abstract_chars": 1416,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:49:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational analysis of sexual partnership characteristics and condom use, not an intervention study using social networking sites, and does not meet the RCT/NRS intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 526,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is an observational analysis of sexual partnership characteristics and condom use, not an intervention study using social networking sites, and does not meet the RCT/NRS intervention criterion."
+}

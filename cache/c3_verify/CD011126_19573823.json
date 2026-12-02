@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "19573823",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "50a954f352dced6c0be0b8d22713427e711de695597832377b7966d51f073248",
+ "abstract_chars": 1163,
+ "latency_s": 4.89,
+ "timestamp": "2026-11-13T23:05:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This cross-sectional study of asymptomatic women aged 45-50 evaluates the prevalence and natural regression of endometrial polyps rather than the diagnostic accuracy of 2D SIS versus 3D SIS (or 3D SIS alone) against hysteroscopy, so it does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 936,
+  "completion": 83
+ },
+ "decision": "exclude",
+ "reason": "This cross-sectional study of asymptomatic women aged 45-50 evaluates the prevalence and natural regression of endometrial polyps rather than the diagnostic accuracy of 2D SIS versus 3D SIS (or 3D SIS alone) against hysteroscopy, so it does not meet the selection criteria."
+}

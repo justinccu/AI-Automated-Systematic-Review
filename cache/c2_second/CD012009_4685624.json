@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "4685624",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3cbb279d783e3f36bd1024e5880cf2014396370f8b1c9eab4835cc0f27087315",
+ "abstract_chars": 667,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T23:12:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes pleural effusion with pancreaticopleural fistula rather than evaluating the diagnostic accuracy of amylase in drain fluid at 48 hours or more for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 443,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This record describes pleural effusion with pancreaticopleural fistula rather than evaluating the diagnostic accuracy of amylase in drain fluid at 48 hours or more for pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "21654700",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "84656f2eec2e3de1d064b5db0b856ccc6f01b3d7bd7ef7ff018696f9cac33b1c",
+ "abstract_chars": 1509,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-13T22:51:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a therapeutic RCT of micronutrient-fortified food in healthy infants and does not prospectively recruit children with community-acquired pneumonia to assess diagnostic accuracy of symptoms/signs against serologically confirmed M. pneumoniae, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 789,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This is a therapeutic RCT of micronutrient-fortified food in healthy infants and does not prospectively recruit children with community-acquired pneumonia to assess diagnostic accuracy of symptoms/signs against serologically confirmed M. pneumoniae, so it clearly fails the selection criteria."
+}

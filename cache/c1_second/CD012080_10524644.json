@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "10524644",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1839de6e542b3fd3c6ea4c0ee699228d4213135f200480de4ae118fe0ff87277",
+ "abstract_chars": 1572,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:48:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a stool antigen test against histology (reference standard) in patients undergoing gastroscopy, matching the review's index test and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 589,
+  "completion": 42
+ },
+ "decision": "include",
+ "reason": "The study evaluates a stool antigen test against histology (reference standard) in patients undergoing gastroscopy, matching the review's index test and reference standard criteria."
+}

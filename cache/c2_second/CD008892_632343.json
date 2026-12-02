@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "632343",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b389d1317bda27811b39f0dcb7739a13ed874bec72588288f93235bdd091eb4",
+ "abstract_chars": 1257,
+ "latency_s": 6.75,
+ "timestamp": "2026-11-13T22:47:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates blood culture methods (reference standard techniques) rather than the diagnostic accuracy of rapid diagnostic tests for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates blood culture methods (reference standard techniques) rather than the diagnostic accuracy of rapid diagnostic tests for enteric fever."
+}

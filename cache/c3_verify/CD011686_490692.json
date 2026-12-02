@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "490692",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2be42f78b41adb10af88ed9d18a6c990c6f77e520a395a344ddca0f84c7191f9",
+ "abstract_chars": 799,
+ "latency_s": 13.65,
+ "timestamp": "2026-11-13T23:10:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This autopsy study of fatal traffic accident victims does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children evaluated for cervical spine injury.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 498,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This autopsy study of fatal traffic accident victims does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children evaluated for cervical spine injury."
+}

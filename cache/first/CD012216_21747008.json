@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "21747008",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "900623690a543efe1c89810b804a307d82127a30daa3d1731597e2c9cd06ce81",
+ "abstract_chars": 2368,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:38:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study includes a prospectively defined MCI cohort imaged with 18F-florbetapir PET, and although the abstract does not report follow-up progression to dementia or a reference standard, this cannot be ruled out from the title/abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 999,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study includes a prospectively defined MCI cohort imaged with 18F-florbetapir PET, and although the abstract does not report follow-up progression to dementia or a reference standard, this cannot be ruled out from the title/abstract alone."
+}

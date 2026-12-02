@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "17908052",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1f0f7e321f7bbff34fadf9a70ab33ef5e9d0ed5d3981be4191e14671adad25df",
+ "abstract_chars": 1815,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:40:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial of Alzhemed in patients with established mild-to-moderate AD, not a diagnostic accuracy study of baseline plasma/CSF Abeta in people with MCI to predict conversion to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 757,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial of Alzhemed in patients with established mild-to-moderate AD, not a diagnostic accuracy study of baseline plasma/CSF Abeta in people with MCI to predict conversion to dementia."
+}

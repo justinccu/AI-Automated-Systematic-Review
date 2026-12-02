@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "19168828",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "350fc3143d08113fb785573949148c83c33c7f4e563a3a16b2a7649caf0dbfe6",
+ "abstract_chars": 574,
+ "latency_s": 4.45,
+ "timestamp": "2026-11-13T23:02:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes congenital schizencephaly and thrombophilia in infants, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 473,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record describes congenital schizencephaly and thrombophilia in infants, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

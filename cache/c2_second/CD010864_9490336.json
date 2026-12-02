@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010864",
+ "pmid": "9490336",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ad631657be428edab315f3ce50b77ad9d503005001d4517f0e00c445a42cade8",
+ "abstract_chars": 0,
+ "latency_s": 3.87,
+ "timestamp": "2026-11-30T02:53:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record lacks an abstract and its title does not provide enough information to rule out relevance to D-dimer testing in pulmonary embolism, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 369,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The record lacks an abstract and its title does not provide enough information to rule out relevance to D-dimer testing in pulmonary embolism, so it cannot be excluded at title/abstract screening."
+}

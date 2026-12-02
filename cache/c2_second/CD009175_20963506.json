@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "20963506",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "794d5edef4f82dc21efbd177f76fd805f2f227827b8139c6076aca0ef9b3edc1",
+ "abstract_chars": 1034,
+ "latency_s": 35.37,
+ "timestamp": "2026-11-13T22:50:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not confirm M. pneumoniae using serology and does not report clinical symptoms and signs in sufficient detail to construct 2 x 2 tables for diagnostic accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study does not confirm M. pneumoniae using serology and does not report clinical symptoms and signs in sufficient detail to construct 2 x 2 tables for diagnostic accuracy."
+}

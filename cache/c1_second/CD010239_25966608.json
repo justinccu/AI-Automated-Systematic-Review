@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010239",
+ "pmid": "25966608",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d4add46a272f2ed399d428bbcc76ce6836c9769d0ef61c3008c58b1f14d7852",
+ "abstract_chars": 1314,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:44:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised trial in preterm infants requiring resuscitation comparing 100% oxygen (higher, FiO2 \u2265 0.4) versus room air (lower, FiO2 < 0.4) titrated to target oxygen saturations, meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "This is a randomised trial in preterm infants requiring resuscitation comparing 100% oxygen (higher, FiO2 \u2265 0.4) versus room air (lower, FiO2 < 0.4) titrated to target oxygen saturations, meeting the selection criteria."
+}

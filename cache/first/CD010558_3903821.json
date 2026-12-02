@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010558",
+ "pmid": "3903821",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bda4bf993ef664be06e33f1d43e6142a29cc97e0570626402fc09772cffea6be",
+ "abstract_chars": 445,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:14:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a double-blind crossover study of lysine vasopressin (a drug), not a randomised controlled trial of a psychological therapy, so it fails the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 449,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a double-blind crossover study of lysine vasopressin (a drug), not a randomised controlled trial of a psychological therapy, so it fails the intervention criterion."
+}

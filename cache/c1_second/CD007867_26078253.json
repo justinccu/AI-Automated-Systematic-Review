@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007867",
+ "pmid": "26078253",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d5f7b0091755c53e3d254605f26cf00136fa9349f5a1e9cafa25257aee02cc7b",
+ "abstract_chars": 2319,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-30T02:38:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a questionnaire survey of physicians' attitudes toward nutrition guidelines, not a randomized or quasi-randomized controlled trial comparing hypocaloric with standard nutrition support.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 958,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a questionnaire survey of physicians' attitudes toward nutrition guidelines, not a randomized or quasi-randomized controlled trial comparing hypocaloric with standard nutrition support."
+}

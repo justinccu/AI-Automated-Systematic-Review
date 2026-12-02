@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "18645168",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fe7a80fe8f11524aedc6f2fa468398fc327cf9c89e009778634b5f745a6a9cf8",
+ "abstract_chars": 0,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-30T02:23:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns IVIG treatment for postvaccination acute disseminated encephalomyelitis, not a randomized or quasi-randomized trial of a typhoid fever vaccine versus another typhoid vaccine or inactive agent.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 226,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record concerns IVIG treatment for postvaccination acute disseminated encephalomyelitis, not a randomized or quasi-randomized trial of a typhoid fever vaccine versus another typhoid vaccine or inactive agent."
+}

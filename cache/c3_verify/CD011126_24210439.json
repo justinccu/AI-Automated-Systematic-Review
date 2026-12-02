@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24210439",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "23840fa0a416b8b635af9518a1ed2fbfe686436231c371fb8d5996aa764599a3",
+ "abstract_chars": 592,
+ "latency_s": 2.6,
+ "timestamp": "2026-11-13T23:06:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pictorial/educational review of infertility imaging (HSG, ultrasound, MRI) and not a diagnostic accuracy study evaluating 2D and/or 3D saline infusion sonography against hysteroscopy as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 795,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a pictorial/educational review of infertility imaging (HSG, ultrasound, MRI) and not a diagnostic accuracy study evaluating 2D and/or 3D saline infusion sonography against hysteroscopy as required by the selection criteria."
+}

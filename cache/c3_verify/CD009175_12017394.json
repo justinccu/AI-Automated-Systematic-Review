@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "12017394",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f6c324b1a85fe4d133a9029907b93bf99cc8cca34522e12b5afeb2b09ba97953",
+ "abstract_chars": 2718,
+ "latency_s": 3.05,
+ "timestamp": "2026-11-13T22:49:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of cefdinir's pharmacology and efficacy, not a prospective consecutive study of children with community-acquired pneumonia reporting clinical symptoms/signs against M. pneumoniae serology in sufficient detail to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 986,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of cefdinir's pharmacology and efficacy, not a prospective consecutive study of children with community-acquired pneumonia reporting clinical symptoms/signs against M. pneumoniae serology in sufficient detail to construct 2x2 tables."
+}

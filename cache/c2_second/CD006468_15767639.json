@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD006468",
+ "pmid": "15767639",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eb886c1551101ae3c5fd706ecac2918c37d7752f509a73f6e97934583f93ecd1",
+ "abstract_chars": 1626,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-30T02:26:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized placebo-controlled trial of warfarin (a vitamin K antagonist) for thromboprophylaxis in cancer patients with central venous catheters, directly meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 718,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This is a randomized placebo-controlled trial of warfarin (a vitamin K antagonist) for thromboprophylaxis in cancer patients with central venous catheters, directly meeting the selection criteria."
+}

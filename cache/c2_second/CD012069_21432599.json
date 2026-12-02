@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "21432599",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cc230c00937f47969c696f96b806d2b13d7d1ff6a5f599e09576626bbaa47d26",
+ "abstract_chars": 1310,
+ "latency_s": 4.61,
+ "timestamp": "2026-11-30T03:00:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT of methylphenidate in children with ADHD, and the review includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions, so adverse event data from the methylphenidate-treated participants could be eligible.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 702,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "This is an RCT of methylphenidate in children with ADHD, and the review includes methylphenidate groups from RCTs assessing methylphenidate versus other interventions, so adverse event data from the methylphenidate-treated participants could be eligible."
+}

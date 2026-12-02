@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "16582539",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "125a2756f64ad457e7ad400c523a7c77620ce531a3e8627d7771d17d7bd7e6fc",
+ "abstract_chars": 2088,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T23:01:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses timing of neonatal brain damage using neuroimaging and biomarkers, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 775,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The record addresses timing of neonatal brain damage using neuroimaging and biomarkers, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients, so it clearly fails the population and index test criteria."
+}

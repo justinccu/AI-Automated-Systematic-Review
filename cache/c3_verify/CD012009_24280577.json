@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "24280577",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "31960d0282ac75781f71f9de6b397814b6c8986a3dec5d2a249152ef1a29412e",
+ "abstract_chars": 1635,
+ "latency_s": 3.83,
+ "timestamp": "2026-11-13T23:17:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serum amylase and other modalities for diagnosing traumatic pancreatic injury in earthquake victims, not amylase in drain fluid for pancreatic leak after pancreatic resection, so it clearly fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 705,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serum amylase and other modalities for diagnosing traumatic pancreatic injury in earthquake victims, not amylase in drain fluid for pancreatic leak after pancreatic resection, so it clearly fails the index test and population criteria."
+}

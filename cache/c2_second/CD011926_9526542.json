@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "9526542",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7623d06d9f31c8d6e517077c6d7b9cf0b19980eaa0cd5cdd93d8a9a7b9d3ad82",
+ "abstract_chars": 1325,
+ "latency_s": 2.83,
+ "timestamp": "2026-11-13T23:10:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes rotavirus strains from fecal specimens rather than evaluating molecular assays for diagnosing bacterial or fungal sepsis in neonates against culture reference standards.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 616,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes rotavirus strains from fecal specimens rather than evaluating molecular assays for diagnosing bacterial or fungal sepsis in neonates against culture reference standards."
+}

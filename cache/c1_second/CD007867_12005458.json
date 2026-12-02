@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007867",
+ "pmid": "12005458",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ae78c35d7f4f576c8e4a52066049ce5dbdcbc9fb4c59b5f80be135899674af4",
+ "abstract_chars": 2173,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:38:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This randomized controlled trial in ICU adults compares early (near-full caloric) enteral feeding versus late/underfeeding (about 20% of requirements initially), which plausibly contrasts hypocaloric with standard nutrition support, so it could meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 806,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This randomized controlled trial in ICU adults compares early (near-full caloric) enteral feeding versus late/underfeeding (about 20% of requirements initially), which plausibly contrasts hypocaloric with standard nutrition support, so it could meet the selection criteria."
+}

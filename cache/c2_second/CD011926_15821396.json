@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "15821396",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ef9f551a355c80834bbf836ef61765661bf76b8779675b8ea4a3dab269891aa5",
+ "abstract_chars": 1638,
+ "latency_s": 2.88,
+ "timestamp": "2026-11-13T23:07:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates breastfeeding practices and HIV transmission risk, not molecular assays for diagnosing neonatal sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates breastfeeding practices and HIV transmission risk, not molecular assays for diagnosing neonatal sepsis."
+}

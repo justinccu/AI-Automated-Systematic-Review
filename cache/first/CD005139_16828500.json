@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "16828500",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "73e7af99d52de9cf4e46cad04693c2fd06e2952fc2e5fa6da1b490664fd3f31b",
+ "abstract_chars": 2288,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-30T02:24:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, sham-controlled trial of pegaptanib for neovascular AMD with follow-up to week 102 (at least one year), meeting the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1073,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This is a randomized, sham-controlled trial of pegaptanib for neovascular AMD with follow-up to week 102 (at least one year), meeting the review's selection criteria."
+}

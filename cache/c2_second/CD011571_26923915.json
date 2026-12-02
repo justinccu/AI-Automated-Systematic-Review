@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011571",
+ "pmid": "26923915",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "38712863c3ce7856f06787f591a5b0e0215a3ba0cfc86da68ba0a5cc252c16e4",
+ "abstract_chars": 1633,
+ "latency_s": 2.95,
+ "timestamp": "2026-11-30T02:55:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of novel oral systemic therapies (JAK inhibitors, PDE4 inhibitors, etc.) for psoriasis, not an RCT of antistreptococcal interventions (tonsillectomy or antibiotics), so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of novel oral systemic therapies (JAK inhibitors, PDE4 inhibitors, etc.) for psoriasis, not an RCT of antistreptococcal interventions (tonsillectomy or antibiotics), so it clearly does not meet the selection criteria."
+}

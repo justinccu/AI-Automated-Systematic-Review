@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009944",
+ "pmid": "17903735",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "163d304dbf417b27f67ae940513900558b1640fd2a816c24f9c47d2069ff1c9b",
+ "abstract_chars": 1779,
+ "latency_s": 3.03,
+ "timestamp": "2026-11-30T03:10:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is gastroesophageal junction adenocarcinoma rather than primary gastric carcinoma, so it clearly fails the target condition criterion (histologically-proven primary carcinoma of the stomach).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 860,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study population is gastroesophageal junction adenocarcinoma rather than primary gastric carcinoma, so it clearly fails the target condition criterion (histologically-proven primary carcinoma of the stomach)."
+}

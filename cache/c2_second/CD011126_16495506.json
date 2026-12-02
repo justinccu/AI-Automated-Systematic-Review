@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "16495506",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b223615d7864d8e4a05a84a7814f91cff24bff3f6b12990f14c33018896a7c56",
+ "abstract_chars": 0,
+ "latency_s": 2.26,
+ "timestamp": "2026-11-13T22:41:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a case report of genitourinary and colonic duplication, which does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a case report of genitourinary and colonic duplication, which does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility."
+}

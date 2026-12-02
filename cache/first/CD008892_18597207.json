@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "18597207",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a1d9c4545c2cb3350c9d7ccea71a142a910c2c695fd028053dde275dc381ddc1",
+ "abstract_chars": 1662,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:35:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of acute myocarditis after typhoid fever with no evaluation of a rapid diagnostic test's accuracy against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of acute myocarditis after typhoid fever with no evaluation of a rapid diagnostic test's accuracy against a reference standard."
+}

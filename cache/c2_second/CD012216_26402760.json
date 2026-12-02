@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26402760",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5ef4da2e5dfe94aba9a6b6079243f53030d7ea2cc5936af52b7bba001c2317a7",
+ "abstract_chars": 1725,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-13T23:14:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is cognitively healthy older adults rather than people with MCI, and it examines associations between amyloid and white matter microstructure rather than diagnostic test accuracy for progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 726,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study population is cognitively healthy older adults rather than people with MCI, and it examines associations between amyloid and white matter microstructure rather than diagnostic test accuracy for progression to dementia."
+}

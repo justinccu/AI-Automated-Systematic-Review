@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009647",
+ "pmid": "22249431",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fa4a7417f857ffa24a5d83b4c28ae6dd5a9d7656e556cdc853fe9f9eb700a94b",
+ "abstract_chars": 1604,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-30T02:42:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study develops a meibum expressibility scale for dry eye, which is unrelated to water-loss dehydration and uses no dehydration reference standard or relevant index test in people aged \u226565 years.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study develops a meibum expressibility scale for dry eye, which is unrelated to water-loss dehydration and uses no dehydration reference standard or relevant index test in people aged \u226565 years."
+}

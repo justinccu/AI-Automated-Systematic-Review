@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24835290",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0aca89154db5e2b80e4716d35f1623a04f9a8ffe27af73d89dbe04010e7428db",
+ "abstract_chars": 1749,
+ "latency_s": 2.68,
+ "timestamp": "2026-11-13T23:06:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns radioguided surgery and perioperative imaging in cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 978,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The record concerns radioguided surgery and perioperative imaging in cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly fails the index test and population criteria."
+}

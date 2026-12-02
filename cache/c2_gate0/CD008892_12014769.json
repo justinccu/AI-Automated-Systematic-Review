@@ -1,0 +1,24 @@
+{
+ "agent": "c2_gate0",
+ "topic": "CD008892",
+ "pmid": "12014769",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "622e44c7c1dcc3aff8fa11e70ff30c633b0c49f642fe7b0715bfb0bb5ea18c32",
+ "abstract_chars": 769,
+ "latency_s": 3.56,
+ "timestamp": "2026-11-30T01:55:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical case series of bacteriologically confirmed typhoid fever cases describing symptoms and outcomes, not a diagnostic accuracy study evaluating an RDT against a reference standard in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 516,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical case series of bacteriologically confirmed typhoid fever cases describing symptoms and outcomes, not a diagnostic accuracy study evaluating an RDT against a reference standard in symptomatic patients."
+}

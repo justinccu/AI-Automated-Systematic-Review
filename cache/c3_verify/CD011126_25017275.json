@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "25017275",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9d77a952e1c010a5c90dfc52cccf1709dcad6fe7fb0c71b56472af75da0c4ea2",
+ "abstract_chars": 1069,
+ "latency_s": 2.25,
+ "timestamp": "2026-11-13T23:06:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This single case report of a cornual epithelioid trophoblastic tumor does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 909,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "This single case report of a cornual epithelioid trophoblastic tumor does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility, so it clearly fails the selection criteria."
+}

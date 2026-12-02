@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "19900632",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "40175165756bbda852111a83371f1c38e6ddc7afc3d7f37e99dfbcd38125bfed",
+ "abstract_chars": 736,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-30T02:38:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns head and neck squamous cell carcinoma and HPV-related oncogenesis, not triage of women with ASCUS/LSIL cervical cytology using HC2 testing versus repeat cytology.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 571,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record concerns head and neck squamous cell carcinoma and HPV-related oncogenesis, not triage of women with ASCUS/LSIL cervical cytology using HC2 testing versus repeat cytology."
+}

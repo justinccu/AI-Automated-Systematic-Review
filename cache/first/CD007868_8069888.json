@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD007868",
+ "pmid": "8069888",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9db55d0afe06cc953a1501812cd95ad9af4d725d8cd6482a02c568c6f62f47bd",
+ "abstract_chars": 1391,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:25:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational study of the relationship between oral hygiene and caries, not a randomised controlled trial comparing fluoride toothpastes of different concentrations.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is an observational study of the relationship between oral hygiene and caries, not a randomised controlled trial comparing fluoride toothpastes of different concentrations."
+}

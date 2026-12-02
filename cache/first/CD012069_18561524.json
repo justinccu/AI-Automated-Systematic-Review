@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "18561524",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "171ee426bb84c21a9e7ddf0bf30839e8557b559c42c78198112af9db8d950256",
+ "abstract_chars": 1008,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:34:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report/series of an 18-year-old with ADHD treated with methylphenidate, a non-randomised design assessing an adverse event, and the abstract does not indicate exclusion criteria such as age \u226520, intellectual disability, or another ADHD drug co-intervention.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a patient report/series of an 18-year-old with ADHD treated with methylphenidate, a non-randomised design assessing an adverse event, and the abstract does not indicate exclusion criteria such as age \u226520, intellectual disability, or another ADHD drug co-intervention."
+}

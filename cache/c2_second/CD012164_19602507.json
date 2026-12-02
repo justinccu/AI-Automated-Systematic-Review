@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012164",
+ "pmid": "19602507",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ac93cb1a6fc3cf6d37ad1162cfc8b64c9180a3eb89dd4aff369b2656deafc95",
+ "abstract_chars": 1058,
+ "latency_s": 3.8,
+ "timestamp": "2026-11-30T03:03:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The ESCHAR trial evaluated superficial vein surgery (saphenofemoral ligation, stripping, phlebectomy) rather than subfascial endoscopic perforator surgery (SEPS), so it does not meet the intervention criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 464,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The ESCHAR trial evaluated superficial vein surgery (saphenofemoral ligation, stripping, phlebectomy) rather than subfascial endoscopic perforator surgery (SEPS), so it does not meet the intervention criterion."
+}

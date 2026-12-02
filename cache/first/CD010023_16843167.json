@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010023",
+ "pmid": "16843167",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4d0aa58c3bc6d26a995133835335861cffc67f6b41a3b9ff2b2d0339304e2353",
+ "abstract_chars": 1333,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:30:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical technique study for correcting distal radius malunions, not a diagnostic accuracy study of CT, MRI, or bone scintigraphy for suspected scaphoid fractures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 571,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical technique study for correcting distal radius malunions, not a diagnostic accuracy study of CT, MRI, or bone scintigraphy for suspected scaphoid fractures."
+}

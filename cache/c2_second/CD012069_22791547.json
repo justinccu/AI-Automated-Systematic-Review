@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "22791547",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1092745776783cd91e9ee29e3373fa70c522693e8a2a32f947507af9b9032b39",
+ "abstract_chars": 911,
+ "latency_s": 4.25,
+ "timestamp": "2026-11-30T03:00:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report/case report of an adverse event (dyskinesia) associated with methylphenidate in a 7-year-old child with ADHD, which fits the included non-randomised study designs (patient reports/series) for assessing adverse events.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 615,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "This is a patient report/case report of an adverse event (dyskinesia) associated with methylphenidate in a 7-year-old child with ADHD, which fits the included non-randomised study designs (patient reports/series) for assessing adverse events."
+}

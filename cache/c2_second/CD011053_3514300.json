@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "3514300",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6dfba4957f0ff177c8bdad3c85920798c8ae4563583f6e876bd47b618ba606b8",
+ "abstract_chars": 199,
+ "latency_s": 4.6,
+ "timestamp": "2026-11-13T23:00:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of inferior vena cava thrombosis (not pulmonary embolism) in a fetus, with no index test (CTPA, lung scintigraphy, or MRA) for PE diagnosis and no consecutive series of pregnant patients suspected of PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 326,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of inferior vena cava thrombosis (not pulmonary embolism) in a fetus, with no index test (CTPA, lung scintigraphy, or MRA) for PE diagnosis and no consecutive series of pregnant patients suspected of PE."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012120",
+ "pmid": "25887834",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "66ee298f3abd8b0fb1be12bfe25744217330ad968edf5b215d9aa6e165f9c400",
+ "abstract_chars": 2116,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-30T01:55:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a literature review of neuromuscular scoliosis management, not an RCT or quasi-RCT of physical exercise training in SMA type 3.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a literature review of neuromuscular scoliosis management, not an RCT or quasi-RCT of physical exercise training in SMA type 3."
+}

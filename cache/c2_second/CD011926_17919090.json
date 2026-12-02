@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "17919090",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7582727000ed731ecff30d2fecf164c76100f7ed3a893d877ddb7c9ea093582b",
+ "abstract_chars": 1649,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T23:07:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates HIV-1 DNA viral load for predicting mother-to-child HIV transmission, not molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it does not match the review's index test or target condition.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates HIV-1 DNA viral load for predicting mother-to-child HIV transmission, not molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it does not match the review's index test or target condition."
+}

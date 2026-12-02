@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005139",
+ "pmid": "26996339",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "583a253a32276ec024463c6eb4a237780a50abafc2e20cb102612986f027643c",
+ "abstract_chars": 2665,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:24:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cohort/secondary analysis of trial data, not a randomized controlled trial comparing anti-VEGF agents versus control or each other, so it fails the RCT selection criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1136,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a cohort/secondary analysis of trial data, not a randomized controlled trial comparing anti-VEGF agents versus control or each other, so it fails the RCT selection criterion."
+}

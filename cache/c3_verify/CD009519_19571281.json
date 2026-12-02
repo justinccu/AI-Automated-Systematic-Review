@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009519",
+ "pmid": "19571281",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6cc08dd004fb9661d9872203d00f09df920bb4e764b864b2f4819a47f401be4e",
+ "abstract_chars": 1804,
+ "latency_s": 2.34,
+ "timestamp": "2026-11-30T03:10:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a randomized trial assessing the clinical effect of PET-CT on futile thoracotomies rather than a cross-sectional diagnostic accuracy study of PET-CT for N2 disease against a pathology reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study is a randomized trial assessing the clinical effect of PET-CT on futile thoracotomies rather than a cross-sectional diagnostic accuracy study of PET-CT for N2 disease against a pathology reference standard."
+}

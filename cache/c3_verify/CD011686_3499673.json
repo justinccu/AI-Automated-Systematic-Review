@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "3499673",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a7e02e319c2b8a5b3b557d300ddc165a376f31707c2f601f5f01130d741410a8",
+ "abstract_chars": 2725,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T23:10:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates craniofacial morphology and associated malformations in maxillonasal dysplasia (Binder's syndrome), not the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 898,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates craniofacial morphology and associated malformations in maxillonasal dysplasia (Binder's syndrome), not the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients."
+}

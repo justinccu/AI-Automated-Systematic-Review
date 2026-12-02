@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010632",
+ "pmid": "19796846",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee25ca83688ea4da1f9fd4fd2a791168daae92fba9d593ba718076e97e9fceeb",
+ "abstract_chars": 1196,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:45:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines FDG PET in pre-symptomatic familial AD mutation carriers, not in people with MCI converting to dementia, so it does not meet the review's population and delayed-verification criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study examines FDG PET in pre-symptomatic familial AD mutation carriers, not in people with MCI converting to dementia, so it does not meet the review's population and delayed-verification criteria."
+}

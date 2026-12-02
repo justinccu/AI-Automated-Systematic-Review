@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008874",
+ "pmid": "9476105",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ed59bcc6dd9dd2c76022cdfee6dd540cb0692123d0c81a16f86ac86915dd1899",
+ "abstract_chars": 1224,
+ "latency_s": 3.4,
+ "timestamp": "2026-11-30T02:36:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of ENT laser surgery patients with pathological findings in the upper aerodigestive tract, which does not meet the criterion of adults without obvious airway abnormalities.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of ENT laser surgery patients with pathological findings in the upper aerodigestive tract, which does not meet the criterion of adults without obvious airway abnormalities."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010753",
+ "pmid": "7491373",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "41fac630c9a3c046a612100b60d2f9f051a930a1b96e0a9d5afdcaddbabd71c6",
+ "abstract_chars": 1093,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-30T02:45:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a secondary analysis of depressed outpatients with sleep disturbance, not a trial of adults with a primary diagnosis of insomnia, so it does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 467,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a secondary analysis of depressed outpatients with sleep disturbance, not a trial of adults with a primary diagnosis of insomnia, so it does not meet the population criterion."
+}

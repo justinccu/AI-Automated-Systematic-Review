@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "25240011",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "16a7d1dc4494f5170ad4cb3aef65432c631d88caf8fde5dc60fa440a44406936",
+ "abstract_chars": 4226,
+ "latency_s": 7.08,
+ "timestamp": "2026-11-13T23:03:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates endometrial thickness as a risk factor for placenta praevia in ART pregnancies, not the diagnostic accuracy of 2D or 3D SIS for intracavitary lesions with hysteroscopy reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1602,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates endometrial thickness as a risk factor for placenta praevia in ART pregnancies, not the diagnostic accuracy of 2D or 3D SIS for intracavitary lesions with hysteroscopy reference standard."
+}

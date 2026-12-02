@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011926",
+ "pmid": "2072937",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f99d2ae769d00cb21da4e46b0bc822c62b0ef445db7e382ca53ac879d13a5078",
+ "abstract_chars": 462,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:38:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record evaluates HIV-1 detection, not molecular assays for bacterial or fungal sepsis in neonates, so it clearly does not meet the participants and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 348,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record evaluates HIV-1 detection, not molecular assays for bacterial or fungal sepsis in neonates, so it clearly does not meet the participants and target condition criteria."
+}

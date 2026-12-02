@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD007427",
+ "pmid": "17560802",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2def3cf66c94e076fefbef5afd198a5840a770b9dcf8c541de4098d837af8e4e",
+ "abstract_chars": 1530,
+ "latency_s": 4.51,
+ "timestamp": "2026-11-30T02:28:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (canine) model study of rotator cuff injury and repair biomechanics, not a diagnostic test accuracy study of physical tests for shoulder impingement in humans.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (canine) model study of rotator cuff injury and repair biomechanics, not a diagnostic test accuracy study of physical tests for shoulder impingement in humans."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first_gate0",
+ "topic": "CD012009",
+ "pmid": "26117433",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dc6ddb3e2bd20f3b1f1848a6e76718466f32fe5c3007bc29085a8b72626211ba",
+ "abstract_chars": 1690,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T01:55:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates amylase in drain fluid for diagnosing pancreatic fistula after distal pancreatectomy, which could plausibly meet the criteria, though the timing (first postoperative day) and whether 48-hour measurements were assessed is unclear from the abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The study evaluates amylase in drain fluid for diagnosing pancreatic fistula after distal pancreatectomy, which could plausibly meet the criteria, though the timing (first postoperative day) and whether 48-hour measurements were assessed is unclear from the abstract."
+}

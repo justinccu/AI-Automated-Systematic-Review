@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012669",
+ "pmid": "18491840",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b4395a8edc6caeec9561c957c6241816f35f3a071aa8f8147a9a52cbde3dace",
+ "abstract_chars": 1426,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:50:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes general handheld ultrasound use after a natural disaster with no diagnostic accuracy data (no 2x2 table) for blunt trauma, so it clearly does not meet the inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study describes general handheld ultrasound use after a natural disaster with no diagnostic accuracy data (no 2x2 table) for blunt trauma, so it clearly does not meet the inclusion criteria."
+}

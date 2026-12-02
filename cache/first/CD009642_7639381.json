@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009642",
+ "pmid": "7639381",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "94ce745984ea0e9fa581bd5328187f4434c5d711cab04ff46a622bf5f63cac78",
+ "abstract_chars": 1766,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:29:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The IV lidocaine in this trial was given only as a bolus or brief infusion 15 minutes before the end of surgery, not started intraoperatively prior to incision and continued until the end of surgery as required.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 787,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The IV lidocaine in this trial was given only as a bolus or brief infusion 15 minutes before the end of surgery, not started intraoperatively prior to incision and continued until the end of surgery as required."
+}

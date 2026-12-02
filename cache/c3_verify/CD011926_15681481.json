@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "15681481",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1387bce3192c237075c11adde0aa911c2193a2f807d642423e3c5101a1129cdb",
+ "abstract_chars": 1790,
+ "latency_s": 17.68,
+ "timestamp": "2026-11-13T23:12:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (16S rRNA PCR with pyrosequencing) against culture identification in neonatal blood samples with suspected sepsis, plausibly meeting the criteria for index test versus reference standard in the target population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (16S rRNA PCR with pyrosequencing) against culture identification in neonatal blood samples with suspected sepsis, plausibly meeting the criteria for index test versus reference standard in the target population."
+}

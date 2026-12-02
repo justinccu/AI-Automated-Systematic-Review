@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23375568",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1a7db2b2fdfc546cb11d2f6316f5a6ac3461ac7e87d0302897dcfe44201ce2da",
+ "abstract_chars": 1179,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-13T23:18:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates the association between hemosiderin deposits and \u03b2-amyloid load rather than the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 775,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study investigates the association between hemosiderin deposits and \u03b2-amyloid load rather than the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia, so it clearly does not meet the review's selection criteria."
+}

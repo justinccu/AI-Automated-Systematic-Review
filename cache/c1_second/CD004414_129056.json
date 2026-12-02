@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD004414",
+ "pmid": "129056",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7465d73681035a0612df3f59734ea24df54a2aa6a649ce076b2d639a77b8e796",
+ "abstract_chars": 1135,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:37:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-blind controlled trial of a protective barrier cream versus placebo in cement workers, matching the review's population (workers at risk of irritant hand dermatitis) and intervention (barrier cream), and the abstract does not clarify whether participants had pre-existing dermatitis or whether allocation was randomised, so it cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 494,
+  "completion": 76
+ },
+ "decision": "include",
+ "reason": "This is a double-blind controlled trial of a protective barrier cream versus placebo in cement workers, matching the review's population (workers at risk of irritant hand dermatitis) and intervention (barrier cream), and the abstract does not clarify whether participants had pre-existing dermatitis or whether allocation was randomised, so it cannot be ruled out."
+}

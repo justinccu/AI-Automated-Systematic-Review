@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "14998189",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0fd8bbb45190532c4a9c4973f0e6d31c452ce74bad99135cd5a77465ff608d82",
+ "abstract_chars": 991,
+ "latency_s": 4.84,
+ "timestamp": "2026-11-13T23:04:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the effect of hormone replacement therapy on endometrial thickness and histology using ultrasound, not the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 929,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the effect of hormone replacement therapy on endometrial thickness and histology using ultrasound, not the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility as required by the selection criteria."
+}

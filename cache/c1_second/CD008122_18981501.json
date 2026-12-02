@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008122",
+ "pmid": "18981501",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c6f30d06d26fd762abe23c859094940dce8e2928d28b7d5f6772823b1cd55503",
+ "abstract_chars": 809,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:15:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates RDTs against microscopy and PCR in 200 patients with uncomplicated malaria in Madagascar, an endemic area, which plausibly meets the selection criteria for symptomatic patients attending ambulatory facilities.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 450,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The study evaluates RDTs against microscopy and PCR in 200 patients with uncomplicated malaria in Madagascar, an endemic area, which plausibly meets the selection criteria for symptomatic patients attending ambulatory facilities."
+}

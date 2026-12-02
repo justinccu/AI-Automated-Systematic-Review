@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009372",
+ "pmid": "16940718",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "50f3d1ed4cfc37894f42d4c01b5d614d4c2f61d313ceae49afc4e768f2daff7b",
+ "abstract_chars": 0,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:41:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns subarachnoid hemorrhage from arterial dissection, not detection of intracranial vascular malformations after intracerebral haemorrhage by CTA/MRA versus IADSA, and provides no abstract indicating relevant diagnostic accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 255,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record concerns subarachnoid hemorrhage from arterial dissection, not detection of intracranial vascular malformations after intracerebral haemorrhage by CTA/MRA versus IADSA, and provides no abstract indicating relevant diagnostic accuracy data."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "15516697",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d81586de649a67aa4b54a259cabdcbd369e69a5677ea3c82a65054c531c60fd5",
+ "abstract_chars": 2067,
+ "latency_s": 1.63,
+ "timestamp": "2026-11-30T02:25:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial compares RAS inhibitors against placebo and against a calcium-channel blocker but does not compare a first-line RAS inhibitor with another first-line antihypertensive drug class as required, and its primary outcome is microalbuminuria rather than morbidity/mortality or blood pressure.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 746,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The trial compares RAS inhibitors against placebo and against a calcium-channel blocker but does not compare a first-line RAS inhibitor with another first-line antihypertensive drug class as required, and its primary outcome is microalbuminuria rather than morbidity/mortality or blood pressure."
+}

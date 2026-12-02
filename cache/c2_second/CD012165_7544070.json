@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012165",
+ "pmid": "7544070",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9b50d0fd59ca211784790b66adaffc3825f6917a45e7e399e02afbd61bc49970",
+ "abstract_chars": 1245,
+ "latency_s": 5.51,
+ "timestamp": "2026-11-30T02:59:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines the origin and immunohistochemical properties of peritoneal fluid cells rather than evaluating the diagnostic accuracy of an endometrial biomarker against a surgical reference standard for endometriosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 585,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study examines the origin and immunohistochemical properties of peritoneal fluid cells rather than evaluating the diagnostic accuracy of an endometrial biomarker against a surgical reference standard for endometriosis."
+}

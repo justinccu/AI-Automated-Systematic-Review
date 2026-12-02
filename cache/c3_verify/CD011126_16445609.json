@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "16445609",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dcc20b3453a92a6e02cdd889828e2a35a0f28d71c673d8703aa61574bf4d4c41",
+ "abstract_chars": 1492,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T23:04:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates predictive models for adnexal masses using grayscale/Doppler ultrasound and biomarkers, which does not meet the criterion of assessing 2D or 3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 965,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates predictive models for adnexal masses using grayscale/Doppler ultrasound and biomarkers, which does not meet the criterion of assessing 2D or 3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as the reference standard."
+}

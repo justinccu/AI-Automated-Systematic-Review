@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008587",
+ "pmid": "19040546",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a399d81ffbdf7fa06b409168b398a7921567df7d36c6e9cb9cf6b0b290c43bef",
+ "abstract_chars": 2222,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:26:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical management guideline for abnormal cytology, not a comparative diagnostic accuracy study of HPV testing versus cytology with verification by reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical management guideline for abnormal cytology, not a comparative diagnostic accuracy study of HPV testing versus cytology with verification by reference standard."
+}

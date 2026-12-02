@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010778",
+ "pmid": "18580374",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1f5ac3b9451bfe65a33ef977648ff282063d2dce54e3198bc08175ae8f29fae6",
+ "abstract_chars": 832,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:45:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of an enchondroma (benign, not central low-grade chondrosarcoma) in a 23-month-old, so it does not evaluate treatment outcomes for central LGCS of long bones.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 476,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of an enchondroma (benign, not central low-grade chondrosarcoma) in a 23-month-old, so it does not evaluate treatment outcomes for central LGCS of long bones."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "23355492",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5860bb919bfd32b90e26f275f4c450d63d58d5d7ed8eb3e8c83d95fa37b7290",
+ "abstract_chars": 1304,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:31:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This appears to be a randomized clinical trial comparing resin-composite restorations with versus without a glass-ionomer liner in deep occlusal (Class I) cavities in permanent teeth, directly matching the review's population, intervention, and comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "This appears to be a randomized clinical trial comparing resin-composite restorations with versus without a glass-ionomer liner in deep occlusal (Class I) cavities in permanent teeth, directly matching the review's population, intervention, and comparison criteria."
+}

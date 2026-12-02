@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "9506270",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8dba3886c9d1a4c19210368db471acb5858acfa531c3cf1bc557f38adcaab866",
+ "abstract_chars": 1245,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-30T02:43:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates maternal serum human chorionic gonadotrophin testing in the second trimester (15-21 weeks) in Down's syndrome pregnancies, which plausibly meets the review's criteria for second trimester serum marker accuracy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 463,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study evaluates maternal serum human chorionic gonadotrophin testing in the second trimester (15-21 weeks) in Down's syndrome pregnancies, which plausibly meets the review's criteria for second trimester serum marker accuracy."
+}

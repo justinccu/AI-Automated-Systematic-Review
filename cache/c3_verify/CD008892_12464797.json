@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "12464797",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "04825011e83d5210e5798590c840b7015ead645db77530701067d11aab4b485f",
+ "abstract_chars": 2177,
+ "latency_s": 3.04,
+ "timestamp": "2026-11-13T22:45:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory mutagenicity study using Salmonella typhimurium strains, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever in symptomatic patients from endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 980,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory mutagenicity study using Salmonella typhimurium strains, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever in symptomatic patients from endemic areas."
+}

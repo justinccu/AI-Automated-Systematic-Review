@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "10095796",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6816e33711b4f4e04eb052e0dd3d6770898615317515b17ea829df90ab65d392",
+ "abstract_chars": 2421,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:38:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Randomized, double-blind, active-controlled trial of at least 6 months comparing an ACE inhibitor (RAS inhibitor) with another first-line antihypertensive class (beta-blocker) in hypertensive patients, with blood pressure outcomes, so it could plausibly meet the criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 894,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "Randomized, double-blind, active-controlled trial of at least 6 months comparing an ACE inhibitor (RAS inhibitor) with another first-line antihypertensive class (beta-blocker) in hypertensive patients, with blood pressure outcomes, so it could plausibly meet the criteria."
+}

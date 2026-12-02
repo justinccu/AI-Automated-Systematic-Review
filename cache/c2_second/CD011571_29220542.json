@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011571",
+ "pmid": "29220542",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ded6c9efd9f5856a86053557292cd57d6c46fd021716451061b97499a85c30cd",
+ "abstract_chars": 2025,
+ "latency_s": 3.44,
+ "timestamp": "2026-11-30T02:55:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates apremilast and etanercept, which are not antistreptococcal interventions (tonsillectomy or systemic antibiotics) as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 847,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates apremilast and etanercept, which are not antistreptococcal interventions (tonsillectomy or systemic antibiotics) as required by the selection criteria."
+}

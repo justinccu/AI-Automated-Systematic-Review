@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008759",
+ "pmid": "4546042",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "18249a1f2d084847eea0b0bf19f1bc930e83ca17afa2f020efce65b91ab394f3",
+ "abstract_chars": 0,
+ "latency_s": 3.73,
+ "timestamp": "2026-11-30T02:34:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a clinical and pathological description of non-cirrhotic portal fibrosis after arsenic poisoning with no mention of platelet count, spleen length, or diagnostic accuracy testing for oesophageal varices, and the absence of an abstract provides no evidence it could meet the diagnostic test accuracy criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 84
+ },
+ "decision": "exclude",
+ "reason": "The record is a clinical and pathological description of non-cirrhotic portal fibrosis after arsenic poisoning with no mention of platelet count, spleen length, or diagnostic accuracy testing for oesophageal varices, and the absence of an abstract provides no evidence it could meet the diagnostic test accuracy criteria."
+}

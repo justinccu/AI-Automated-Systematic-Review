@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "25173426",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4d95861a6e08348294d53b37f78309d6c3765ae9c5ccba103cd288fdebc21103",
+ "abstract_chars": 1057,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T22:47:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological surveillance study measuring typhoid incidence using blood culture, not a diagnostic accuracy study evaluating rapid diagnostic tests for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological surveillance study measuring typhoid incidence using blood culture, not a diagnostic accuracy study evaluating rapid diagnostic tests for enteric fever."
+}

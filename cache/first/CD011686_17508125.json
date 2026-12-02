@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "17508125",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69d67232f48822fcd226bf6f2b361289947055c7d280cf1d064ad81b01fd9e1c",
+ "abstract_chars": 1025,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-13T22:37:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of craniocervical instability in a child with sacral agenesis and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 461,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of craniocervical instability in a child with sacral agenesis and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule."
+}

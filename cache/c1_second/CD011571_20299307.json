@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011571",
+ "pmid": "20299307",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "16cfdefc38ebce7c3e41d68902263ccec56b29abb703c14883bf1b86ff495527",
+ "abstract_chars": 1907,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:46:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised controlled trial of a systemic antibiotic (azithromycin) versus control in clinically diagnosed chronic plaque psoriasis, directly matching the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 623,
+  "completion": 43
+ },
+ "decision": "include",
+ "reason": "This is a randomised controlled trial of a systemic antibiotic (azithromycin) versus control in clinically diagnosed chronic plaque psoriasis, directly matching the review's selection criteria."
+}

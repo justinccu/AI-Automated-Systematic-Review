@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20041158",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2ab0bf1b513a34248b235501beab91d8c61f7fde926f579cb5f47db72536e009",
+ "abstract_chars": 2218,
+ "latency_s": 5.3,
+ "timestamp": "2026-11-13T23:13:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR detection of rhinovirus in respiratory samples from predominantly young children with respiratory illness, not molecular assays for bacterial or fungal sepsis in neonates with suspected sepsis against a culture reference standard, so it clearly fails the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 846,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR detection of rhinovirus in respiratory samples from predominantly young children with respiratory illness, not molecular assays for bacterial or fungal sepsis in neonates with suspected sepsis against a culture reference standard, so it clearly fails the participants and target condition criteria."
+}

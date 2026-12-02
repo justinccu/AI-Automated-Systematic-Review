@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "18978517",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ce1c99a18e53cf841b725855222d3c87cb41d4dc78e0a0c6dcb34094edc87b5b",
+ "abstract_chars": 1407,
+ "latency_s": 2.66,
+ "timestamp": "2026-11-13T23:12:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates molecular detection of human metapneumovirus in infants with acute respiratory illness, not molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates, so it clearly fails the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates molecular detection of human metapneumovirus in infants with acute respiratory illness, not molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates, so it clearly fails the population and target condition criteria."
+}

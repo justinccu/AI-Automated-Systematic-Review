@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012164",
+ "pmid": "27814432",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "afcf797dff09089030003376ca6450144cc619763755cdd99e3ab59e12808b4e",
+ "abstract_chars": 2486,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-30T02:35:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record evaluates pharmacomechanical thrombectomy for iliofemoral DVT, not subfascial endoscopic perforator surgery (SEPS) for venous leg ulcers, so it clearly does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 698,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This record evaluates pharmacomechanical thrombectomy for iliofemoral DVT, not subfascial endoscopic perforator surgery (SEPS) for venous leg ulcers, so it clearly does not meet the intervention criterion."
+}

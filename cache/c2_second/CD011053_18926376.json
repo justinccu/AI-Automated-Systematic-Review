@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "18926376",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "360e3efa4c0b08fc7aa21f7f6fbbcbae23308406d3528ed74c3046829b90eb68",
+ "abstract_chars": 1474,
+ "latency_s": 13.25,
+ "timestamp": "2026-11-13T22:58:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about acquired hemophilia A associated with therapeutic cupping, not about diagnostic imaging for pulmonary embolism in pregnancy, and does not involve any of the index tests (CTPA, lung scintigraphy, or MRA) or the target condition.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "This record is about acquired hemophilia A associated with therapeutic cupping, not about diagnostic imaging for pulmonary embolism in pregnancy, and does not involve any of the index tests (CTPA, lung scintigraphy, or MRA) or the target condition."
+}

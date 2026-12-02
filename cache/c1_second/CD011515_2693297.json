@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011515",
+ "pmid": "2693297",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14438ace1251d0011812342264c3a1329b46fcc5e31c71857621c2bcb089d115",
+ "abstract_chars": 1118,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-30T02:44:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of diagnostic and treatment experience without diagnostic accuracy data for MRI, PET, PET-CT, or EUS as add-on/replacement tests to CT for assessing resectability.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 497,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of diagnostic and treatment experience without diagnostic accuracy data for MRI, PET, PET-CT, or EUS as add-on/replacement tests to CT for assessing resectability."
+}

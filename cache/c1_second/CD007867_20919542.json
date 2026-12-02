@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007867",
+ "pmid": "20919542",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f214e13776989db2b1fc5f272e8684ec363244717e1383e73feacba999e419ae",
+ "abstract_chars": 1644,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-30T02:38:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial compares a hypercaloric fiber-fortified formula plus erythromycin to an isocaloric formula, not hypocaloric versus normo-/hypercaloric or no nutrition support, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 653,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The trial compares a hypercaloric fiber-fortified formula plus erythromycin to an isocaloric formula, not hypocaloric versus normo-/hypercaloric or no nutrition support, so it does not meet the intervention criterion."
+}

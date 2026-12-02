@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011140",
+ "pmid": "17281620",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1362a2db241bbb3e94240c0e5eddb57eefd43c939f3686f68b070370e2fccff5",
+ "abstract_chars": 1200,
+ "latency_s": 5.32,
+ "timestamp": "2026-11-30T01:56:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study (isolated rabbit retina) investigating electrical stimulation parameters for retinal prosthesis development, not a randomized or quasi-randomized controlled trial comparing the implantable miniature telescope versus no IMT in humans with AMD.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 509,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study (isolated rabbit retina) investigating electrical stimulation parameters for retinal prosthesis development, not a randomized or quasi-randomized controlled trial comparing the implantable miniature telescope versus no IMT in humans with AMD."
+}

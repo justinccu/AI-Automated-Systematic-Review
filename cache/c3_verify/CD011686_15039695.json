@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "15039695",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "78db53cda90edd78846964dc459b56bf1d0a727d2f92dead87be83cf56611c3b",
+ "abstract_chars": 1978,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T23:08:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study explicitly recruited alert and stable adult trauma patients, so it fails the review's population criterion of involving children following blunt trauma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 751,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study explicitly recruited alert and stable adult trauma patients, so it fails the review's population criterion of involving children following blunt trauma."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010753",
+ "pmid": "19351799",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abcf1d0ed7a523f4a82092be6ec07322d0b4a41cf5d54a1ba977b5f6cf0ea69c",
+ "abstract_chars": 1438,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-30T02:52:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines the effects of ecstasy (not an antidepressant) in regular ecstasy users (not adults with a primary diagnosis of insomnia) and is not an RCT of antidepressant treatment for insomnia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study examines the effects of ecstasy (not an antidepressant) in regular ecstasy users (not adults with a primary diagnosis of insomnia) and is not an RCT of antidepressant treatment for insomnia."
+}

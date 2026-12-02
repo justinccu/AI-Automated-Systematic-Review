@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "22497944",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3025ee11feff2c1926b938a2c860927df9837fbc3d66b2f4889b7334151ff42a",
+ "abstract_chars": 1304,
+ "latency_s": 2.09,
+ "timestamp": "2026-11-13T23:11:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates drain fluid amylase (including POD 3, which is \u226548 hours) for diagnosing pancreatic fistula after pancreaticoduodenectomy, plausibly meeting the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 636,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "This study evaluates drain fluid amylase (including POD 3, which is \u226548 hours) for diagnosing pancreatic fistula after pancreaticoduodenectomy, plausibly meeting the review's selection criteria."
+}

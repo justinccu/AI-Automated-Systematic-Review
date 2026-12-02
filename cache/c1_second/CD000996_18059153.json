@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD000996",
+ "pmid": "18059153",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8728ca417d4a80fe591a22134bf141aebd4ee791d14265dd4123b84ba7c98bb9",
+ "abstract_chars": 1356,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:36:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of ABPA treated with itraconazole plus ICS, not a randomised controlled trial comparing ICS with placebo or no medication in bronchiectasis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 534,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of ABPA treated with itraconazole plus ICS, not a randomised controlled trial comparing ICS with placebo or no medication in bronchiectasis."
+}

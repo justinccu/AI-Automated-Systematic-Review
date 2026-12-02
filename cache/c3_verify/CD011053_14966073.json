@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "14966073",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "746e73e0eeb89e62c372143630b0bde8cf1e8ecb5bd86875d2e109f29a4a156c",
+ "abstract_chars": 761,
+ "latency_s": 2.23,
+ "timestamp": "2026-11-13T23:01:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes a single pregnant patient with myocardial infarction due to paradoxical embolus and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in a consecutive series of pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 543,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "This case report describes a single pregnant patient with myocardial infarction due to paradoxical embolus and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in a consecutive series of pregnant patients."
+}

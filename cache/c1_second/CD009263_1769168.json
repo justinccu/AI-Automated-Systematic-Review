@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009263",
+ "pmid": "1769168",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "35bc85ef02858e63c65ca168a4dca319f23d3e18fbf3f693d3e941b083a6466c",
+ "abstract_chars": 1170,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:41:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates cerebral blood flow with Xe-133 SPECT in partial epilepsy, not 123I-MIBG or 18F-FDG-PET imaging for neuroblastoma, so it clearly does not meet the review's target condition or index tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 790,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates cerebral blood flow with Xe-133 SPECT in partial epilepsy, not 123I-MIBG or 18F-FDG-PET imaging for neuroblastoma, so it clearly does not meet the review's target condition or index tests."
+}

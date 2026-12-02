@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010632",
+ "pmid": "8648331",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "84f8204458fdb9ce177910d6d4cbbf1f7763370240ca3ed91faec0614fd67227",
+ "abstract_chars": 1927,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-30T02:32:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses SPECT and MRI (not 18F-FDG PET) in patients with established Alzheimer's disease rather than assessing conversion from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 688,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study uses SPECT and MRI (not 18F-FDG PET) in patients with established Alzheimer's disease rather than assessing conversion from MCI to dementia."
+}

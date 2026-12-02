@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "18501549",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a46ffc8d4d2c038bf0a78007928fe0dc165d8ae7e6b90df703719ea01960b214",
+ "abstract_chars": 1051,
+ "latency_s": 1.69,
+ "timestamp": "2026-11-13T22:39:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of enteric fever RDTs (Tubex and Typhidot) in febrile patients in an endemic area (Bangladesh) using blood culture as the reference standard, meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 528,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of enteric fever RDTs (Tubex and Typhidot) in febrile patients in an endemic area (Bangladesh) using blood culture as the reference standard, meeting the selection criteria."
+}

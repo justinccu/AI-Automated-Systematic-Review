@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "17615849",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ff3226c3f58646885dd2060589110cf1b55bee55b33e9fe7d3a0d050d037f13f",
+ "abstract_chars": 896,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:45:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares two RADTs for GAS in a pediatric ambulatory population, and the abstract does not state the reference standard, so throat culture comparison cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 441,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "The study compares two RADTs for GAS in a pediatric ambulatory population, and the abstract does not state the reference standard, so throat culture comparison cannot be ruled out."
+}

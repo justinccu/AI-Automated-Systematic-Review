@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD006468",
+ "pmid": "7893082",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "870f692a6c9d399f59d6236e6e74b61de0a26cea36d11ee93f76e35ffb5e17af",
+ "abstract_chars": 0,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-30T02:37:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns hemostasis disorders in colonic cancer surgery, not anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter, and there is no abstract to suggest it is an RCT meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 254,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The title concerns hemostasis disorders in colonic cancer surgery, not anticoagulation for thromboprophylaxis in people with cancer and a central venous catheter, and there is no abstract to suggest it is an RCT meeting the selection criteria."
+}

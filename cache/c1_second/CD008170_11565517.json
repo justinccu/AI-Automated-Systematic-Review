@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008170",
+ "pmid": "11565517",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1454dc54ce4e776c5acf4dc2f26711794814a63f18d1182ab26fbc649ced493b",
+ "abstract_chars": 2141,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:39:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares irbesartan with amlodipine and placebo in patients with nephropathy due to type 2 diabetes, a population with renal disease rather than general hypertension, and includes a placebo arm, so it does not clearly meet the criterion of an active-controlled comparison of first-line RAS inhibitors versus other first-line antihypertensive classes in people with hypertension.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 84
+ },
+ "decision": "exclude",
+ "reason": "This trial compares irbesartan with amlodipine and placebo in patients with nephropathy due to type 2 diabetes, a population with renal disease rather than general hypertension, and includes a placebo arm, so it does not clearly meet the criterion of an active-controlled comparison of first-line RAS inhibitors versus other first-line antihypertensive classes in people with hypertension."
+}

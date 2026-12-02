@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010632",
+ "pmid": "10893065",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2fbfd247ea47b3bb063704d7866b09abfe3e61fff7dc80c421e1e35fbf576e02",
+ "abstract_chars": 853,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-30T02:45:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of membranous lipodystrophy (Nasu-Hakola disease) with no MCI cohort or assessment of conversion to Alzheimer's disease or other dementias, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of membranous lipodystrophy (Nasu-Hakola disease) with no MCI cohort or assessment of conversion to Alzheimer's disease or other dementias, so it clearly does not meet the selection criteria."
+}

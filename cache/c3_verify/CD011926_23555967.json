@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23555967",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cb4768bf806f7177d371abd3c4edb99e0e855961c38cfdb854717e93f242b5fb",
+ "abstract_chars": 1458,
+ "latency_s": 3.41,
+ "timestamp": "2026-11-13T23:14:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Participants are pregnant women with preterm prelabor rupture of membranes (amniotic fluid testing), not neonates with suspected sepsis, so the record clearly fails the participants criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 711,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "Participants are pregnant women with preterm prelabor rupture of membranes (amniotic fluid testing), not neonates with suspected sepsis, so the record clearly fails the participants criterion."
+}

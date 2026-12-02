@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "7616475",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "363a552d9abc435b4ec2dbca985b09df94a35eed8edb606ed674757c92685135",
+ "abstract_chars": 1605,
+ "latency_s": 2.64,
+ "timestamp": "2026-11-13T23:17:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates therapeutic strategies for pancreatic pseudocysts and does not assess the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 747,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates therapeutic strategies for pancreatic pseudocysts and does not assess the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection, so it clearly fails the selection criteria."
+}

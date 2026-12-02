@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011436",
+ "pmid": "17507247",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5b2eba0937b6007f8560690355d86e9c1e1389ca4fcb590766b75e02b46ab1cc",
+ "abstract_chars": 1133,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T02:46:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a consecutive case series (not a parallel randomized controlled trial) of interscalene catheters in an outpatient setting, and it does not report a pediatric population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 475,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a consecutive case series (not a parallel randomized controlled trial) of interscalene catheters in an outpatient setting, and it does not report a pediatric population."
+}

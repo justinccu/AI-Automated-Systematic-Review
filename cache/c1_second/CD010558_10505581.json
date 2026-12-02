@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "10505581",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1710092f4800cf7e88aa599b2898cf123d148977ed65d9c20a607d918e3d8984",
+ "abstract_chars": 1583,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-30T02:15:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an open-label trial of venlafaxine (an antidepressant drug) with no psychological therapy arm, so it does not meet the comparison criteria for psychological therapies.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 706,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an open-label trial of venlafaxine (an antidepressant drug) with no psychological therapy arm, so it does not meet the comparison criteria for psychological therapies."
+}

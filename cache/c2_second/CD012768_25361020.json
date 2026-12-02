@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012768",
+ "pmid": "25361020",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ecfa3b3592f1279657e0a9f5837234b083862080c363e7d36fab49d3e74aaf96",
+ "abstract_chars": 1788,
+ "latency_s": 4.53,
+ "timestamp": "2026-11-30T03:08:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of Xpert MTB/RIF for lymph node TB (an eligible extrapulmonary site) in children with suspected mycobacterial lymphadenitis, using culture as a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 754,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of Xpert MTB/RIF for lymph node TB (an eligible extrapulmonary site) in children with suspected mycobacterial lymphadenitis, using culture as a reference standard."
+}

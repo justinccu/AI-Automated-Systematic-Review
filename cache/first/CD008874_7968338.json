@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008874",
+ "pmid": "7968338",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "046f322f2525f80b12c256918f411113bbf3d896a96c90642945e42db0b4cd9d",
+ "abstract_chars": 2796,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-30T02:27:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of airway assessment approaches without reporting original diagnostic accuracy data (no 2x2 data or accuracy estimates against a reference standard), so it is not a primary diagnostic test accuracy study.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 862,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of airway assessment approaches without reporting original diagnostic accuracy data (no 2x2 data or accuracy estimates against a reference standard), so it is not a primary diagnostic test accuracy study."
+}

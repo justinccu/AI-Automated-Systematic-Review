@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009925",
+ "pmid": "11530135",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "82aabe4797c6e74896c7544287423ec0ee714c26c1bb6ddfd7b76173c9b80351",
+ "abstract_chars": 2261,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-30T02:43:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of fetal DNA in maternal plasma, not a study evaluating second trimester maternal serum biochemical markers for Down's syndrome detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 679,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of fetal DNA in maternal plasma, not a study evaluating second trimester maternal serum biochemical markers for Down's syndrome detection."
+}

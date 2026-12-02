@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012768",
+ "pmid": "22734954",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be8cd14f7f03f953b4f950bcc1e77db710e62e8781ba7f97ed71bb0aedc65ecf",
+ "abstract_chars": 1205,
+ "latency_s": 4.5,
+ "timestamp": "2026-11-30T03:08:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study evaluating Xpert MTB/RIF for extrapulmonary TB across multiple anatomic sites, directly matching the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study evaluating Xpert MTB/RIF for extrapulmonary TB across multiple anatomic sites, directly matching the review's selection criteria."
+}

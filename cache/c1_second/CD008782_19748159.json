@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "19748159",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e0cd4ed45659e2abb7ac2e502aae3851ed2be2afbbbb6456b20f1b8cdeaabcbf",
+ "abstract_chars": 1130,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-30T02:40:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective MCI cohort with baseline CSF A\u03b242 and follow-up to Alzheimer's disease dementia, potentially providing data to construct 2x2 tables, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 658,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This is a prospective MCI cohort with baseline CSF A\u03b242 and follow-up to Alzheimer's disease dementia, potentially providing data to construct 2x2 tables, so it plausibly meets the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "18479199",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "421957aef6498050756b7c6526d386d8405bc67bf257c4778a13a0501d697c72",
+ "abstract_chars": 1587,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T23:12:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates antimicrobial resistance mechanisms in S. pneumoniae from children with respiratory infections, not the diagnostic accuracy of a molecular assay for sepsis in neonates against microbial culture.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 811,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates antimicrobial resistance mechanisms in S. pneumoniae from children with respiratory infections, not the diagnostic accuracy of a molecular assay for sepsis in neonates against microbial culture."
+}

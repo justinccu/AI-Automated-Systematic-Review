@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "11559666",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "85f8003e84b261c58d852b09760745659814fa3f1ddd8b91ddb34ca3a9bb3131",
+ "abstract_chars": 0,
+ "latency_s": 4.78,
+ "timestamp": "2026-11-13T23:01:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cardiomyopathy caused by systemic inflammation response syndrome, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 361,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cardiomyopathy caused by systemic inflammation response syndrome, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria."
+}

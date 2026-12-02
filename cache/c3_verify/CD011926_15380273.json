@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "15380273",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "88b8c7cd285f0efaea15a462e2dd9b77c9e04896575d3a2e7c4963e814ff4e4c",
+ "abstract_chars": 1038,
+ "latency_s": 34.68,
+ "timestamp": "2026-11-13T23:12:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (real-time PCR) in neonatal blood for detection of GBS sepsis and reports sensitivity/specificity, plausibly against culture, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (real-time PCR) in neonatal blood for detection of GBS sepsis and reports sensitivity/specificity, plausibly against culture, so it cannot be ruled out at title/abstract screening."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011977",
+ "pmid": "22287168",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cad80a529ceeb9fd2ac1b274890e7d85a907c7cc463b3979d365756808ac77bd",
+ "abstract_chars": 1088,
+ "latency_s": 3.67,
+ "timestamp": "2026-11-30T02:57:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares blue-light filtering (orange/yellow-tinted) IOLs with clear non-filtering IOLs in cataract patients, and although the abstract does not explicitly state randomisation, title/abstract screening should include records where the design cannot be ruled out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "The study compares blue-light filtering (orange/yellow-tinted) IOLs with clear non-filtering IOLs in cataract patients, and although the abstract does not explicitly state randomisation, title/abstract screening should include records where the design cannot be ruled out."
+}

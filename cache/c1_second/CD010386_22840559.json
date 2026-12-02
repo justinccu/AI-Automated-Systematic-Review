@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010386",
+ "pmid": "22840559",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2652651f548c65f39de06ee08ade96e9b19214814869f8d44966dbec957ae1a4",
+ "abstract_chars": 1567,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:44:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses the PET ligand (R)-[11C]PK11195 to measure microglial activation, not 11C-PIB-PET, so it does not meet the review's required index test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study uses the PET ligand (R)-[11C]PK11195 to measure microglial activation, not 11C-PIB-PET, so it does not meet the review's required index test."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "11134833",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "865636e8728ca3dfd5890105e6508372ee0b250dd0ee29d75bfa7e90cf13544e",
+ "abstract_chars": 2022,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:47:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates transvaginal hydrolaparoscopy as a diagnostic procedure, not an endometrial biomarker, so it clearly does not meet the review's requirement for endometrial biomarker accuracy studies.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 680,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates transvaginal hydrolaparoscopy as a diagnostic procedure, not an endometrial biomarker, so it clearly does not meet the review's requirement for endometrial biomarker accuracy studies."
+}

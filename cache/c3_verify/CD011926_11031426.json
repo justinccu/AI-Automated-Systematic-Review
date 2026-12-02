@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "11031426",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2b1a925de4f4a877c20f0bf87d12798de07e31419021b8a1672e43b29d8bab7f",
+ "abstract_chars": 0,
+ "latency_s": 2.34,
+ "timestamp": "2026-11-13T23:11:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record's target condition is cytomegalovirus infection, a viral infection, whereas the review requires studies evaluating molecular assays for culture-positive bacterial or fungal sepsis in neonates.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 353,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record's target condition is cytomegalovirus infection, a viral infection, whereas the review requires studies evaluating molecular assays for culture-positive bacterial or fungal sepsis in neonates."
+}

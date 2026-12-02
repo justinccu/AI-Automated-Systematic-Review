@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010276",
+ "pmid": "15288838",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd03a8ecd51b5bec7ddd6518598a9a1cefa81cfb503949c0465fefb954b56731",
+ "abstract_chars": 967,
+ "latency_s": 1.53,
+ "timestamp": "2026-11-30T02:30:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates OralCDx oral cytology against histology for detecting dysplasia and OSCC in patients with clinically evident oral lesions, matching the review's index test and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 577,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "The study evaluates OralCDx oral cytology against histology for detecting dysplasia and OSCC in patients with clinically evident oral lesions, matching the review's index test and target condition criteria."
+}

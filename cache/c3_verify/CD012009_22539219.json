@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "22539219",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9322a1c96f13bce6cb4c19c5efceabe3d2397ab624197caa1e45d5566af0cc81",
+ "abstract_chars": 1717,
+ "latency_s": 4.04,
+ "timestamp": "2026-11-13T23:16:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study measured drain fluid amylase at day 3 (\u226548 hours) after pancreatic resection and classified patients by the ISGPF amylase-based definition of pancreatic fistula, so it plausibly contains diagnostic accuracy data for drain amylase even though the abstract emphasizes lipase.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 777,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "The study measured drain fluid amylase at day 3 (\u226548 hours) after pancreatic resection and classified patients by the ISGPF amylase-based definition of pancreatic fistula, so it plausibly contains diagnostic accuracy data for drain amylase even though the abstract emphasizes lipase."
+}

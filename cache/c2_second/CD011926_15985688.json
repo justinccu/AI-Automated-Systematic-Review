@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "15985688",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "28f3296279e65ba35393462980b81a9ba84681e8defd6465b5750b540dae863f",
+ "abstract_chars": 1513,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-13T23:07:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (PCR-microarray) against blood culture in suspected sepsis cases and explicitly mentions neonatal sepsis, plausibly meeting the criteria for index test, reference standard, and population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 612,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (PCR-microarray) against blood culture in suspected sepsis cases and explicitly mentions neonatal sepsis, plausibly meeting the criteria for index test, reference standard, and population."
+}

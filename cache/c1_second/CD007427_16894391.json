@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007427",
+ "pmid": "16894391",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6a80b3014cc2c567dd3a628c0f913a02c292a2e2e1ddfb3797a673a57a99338d",
+ "abstract_chars": 1295,
+ "latency_s": 1.83,
+ "timestamp": "2026-11-30T02:38:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of metastatic spinal cord compression with no evaluation of physical tests for shoulder impingement or local lesions of bursa, tendon, or labrum against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 551,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of metastatic spinal cord compression with no evaluation of physical tests for shoulder impingement or local lesions of bursa, tendon, or labrum against a reference standard."
+}

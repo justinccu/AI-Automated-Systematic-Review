@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012010",
+ "pmid": "1700676",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "78324c929443e1f08782f600bcfa72ca78858e76b9dc9e33bf1624e51279e9fa",
+ "abstract_chars": 0,
+ "latency_s": 6.13,
+ "timestamp": "2026-11-30T02:57:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests a focus on acute pancreatitis in the context of normal amylase levels, which is relevant to evaluating the diagnostic accuracy of serum amylase, and the lack of an abstract means it cannot be ruled out at this stage.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 377,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "The title suggests a focus on acute pancreatitis in the context of normal amylase levels, which is relevant to evaluating the diagnostic accuracy of serum amylase, and the lack of an abstract means it cannot be ruled out at this stage."
+}

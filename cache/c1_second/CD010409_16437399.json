@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "16437399",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f4ad0888ba8dafebf58500dbd930c4ce9282c3f57104ef85971db693e895ba57",
+ "abstract_chars": 2211,
+ "latency_s": 1.57,
+ "timestamp": "2026-11-13T22:40:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node detection using traceable agents (radiocolloid and blue dye) with histological examination compared against inguinal lymphadenectomy in vulvar cancer patients, and may contain sufficient data for two-by-two tables, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 767,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node detection using traceable agents (radiocolloid and blue dye) with histological examination compared against inguinal lymphadenectomy in vulvar cancer patients, and may contain sufficient data for two-by-two tables, so it plausibly meets the selection criteria."
+}

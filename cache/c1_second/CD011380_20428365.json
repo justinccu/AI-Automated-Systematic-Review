@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011380",
+ "pmid": "20428365",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "31e3c9a994697aa339293b7f19ecea70a210466364b1f0809f3c52250ee76cd7",
+ "abstract_chars": 9547,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:46:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT concerns head lice (pediculosis capitis) treatment with ivermectin, not infantile seborrhoeic dermatitis/cradle cap, so it clearly does not meet the population/condition criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 2814,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This RCT concerns head lice (pediculosis capitis) treatment with ivermectin, not infantile seborrhoeic dermatitis/cradle cap, so it clearly does not meet the population/condition criterion."
+}

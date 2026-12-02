@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD004414",
+ "pmid": "12548256",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ce17bb342ea7f257785639fcb35744734807e98da705b0c49335aa91adef705a",
+ "abstract_chars": 1962,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:37:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an open, non-randomised contralateral comparison study of aloe vera gloves for treating existing occupational dry skin/irritant dermatitis, not a randomised controlled trial of primary prevention in healthy workers.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 699,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is an open, non-randomised contralateral comparison study of aloe vera gloves for treating existing occupational dry skin/irritant dermatitis, not a randomised controlled trial of primary prevention in healthy workers."
+}

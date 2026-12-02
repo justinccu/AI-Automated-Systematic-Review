@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "19434658",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "528826ac107549e2754ce2386aed99e8f303d9c9ef9fcdd6502d2becb9abdaf8",
+ "abstract_chars": 1513,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:42:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase activity for diagnosing pancreatic fistula in patients after pancreatic resection, which could plausibly meet the review's diagnostic accuracy criteria, and the title/abstract do not clearly rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase activity for diagnosing pancreatic fistula in patients after pancreatic resection, which could plausibly meet the review's diagnostic accuracy criteria, and the title/abstract do not clearly rule it out."
+}

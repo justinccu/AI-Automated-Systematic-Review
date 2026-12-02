@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "10798161",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cba1a876409b2c0188654f879b4a3e9b21800c0863f1677043ab9c79261e7c7a",
+ "abstract_chars": 1376,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-13T22:39:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on treatment and etiology of unusual pneumonia pathogens without prospectively and consecutively recruited children with community-acquired pneumonia or 2x2 diagnostic accuracy data on symptoms and signs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 549,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on treatment and etiology of unusual pneumonia pathogens without prospectively and consecutively recruited children with community-acquired pneumonia or 2x2 diagnostic accuracy data on symptoms and signs."
+}

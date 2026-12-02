@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010526",
+ "pmid": "20831133",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "65fe9ca42b7c70ff0716d9b8b8a76ca9e53dd919f49b993ac4386de90b36738b",
+ "abstract_chars": 1426,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-30T02:50:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates direct pulp capping agents (formocresol vs calcium hydroxide) in primary molars restored with stainless steel crowns, not cavity liners under Class I/II resin-based composite restorations in permanent teeth.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates direct pulp capping agents (formocresol vs calcium hydroxide) in primary molars restored with stainless steel crowns, not cavity liners under Class I/II resin-based composite restorations in permanent teeth."
+}

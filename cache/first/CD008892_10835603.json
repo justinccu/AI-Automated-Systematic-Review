@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "10835603",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cac0e80617d65858441ffbfb4d1ca08090b32af4b684ca871396a086fe69a91a",
+ "abstract_chars": 826,
+ "latency_s": 1.57,
+ "timestamp": "2026-11-13T22:35:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a vaccine development/immunogenicity study in mice, not a diagnostic accuracy study of enteric fever RDTs in symptomatic patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 418,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a vaccine development/immunogenicity study in mice, not a diagnostic accuracy study of enteric fever RDTs in symptomatic patients."
+}

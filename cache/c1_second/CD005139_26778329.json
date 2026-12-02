@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD005139",
+ "pmid": "26778329",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee63ee8f72f7822e8ca03eb1817e79f9481fb21ee788809b88bd8ee31230d17d",
+ "abstract_chars": 2173,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-30T02:37:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective cohort analysis within the CATT trial examining angiographic CME as a prognostic marker, not a randomized comparison of anti-VEGF agents versus control or each other reporting the review's outcomes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1067,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective cohort analysis within the CATT trial examining angiographic CME as a prognostic marker, not a randomized comparison of anti-VEGF agents versus control or each other reporting the review's outcomes."
+}

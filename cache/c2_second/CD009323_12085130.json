@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009323",
+ "pmid": "12085130",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bbe84eaa1f7bbfb718f39aa5d48aab53b073f83ef80ad1a13447528f5a6ea1b7",
+ "abstract_chars": 1414,
+ "latency_s": 6.13,
+ "timestamp": "2026-11-30T02:39:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report about an incidental anatomical variant (left-sided gallbladder) found during cholecystectomy for gallstones, not a diagnostic accuracy study of laparoscopy for assessing resectability in pancreatic or periampullary cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a case report about an incidental anatomical variant (left-sided gallbladder) found during cholecystectomy for gallstones, not a diagnostic accuracy study of laparoscopy for assessing resectability in pancreatic or periampullary cancer."
+}

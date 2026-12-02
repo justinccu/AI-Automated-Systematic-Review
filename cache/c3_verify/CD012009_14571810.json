@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "14571810",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1070fdfe8934bcfc116d124a599e7a8e8d1aab305f24642f4ce79d9852a291bb",
+ "abstract_chars": 1373,
+ "latency_s": 3.46,
+ "timestamp": "2026-11-13T23:16:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study uses amylase in drainage fluid to define pancreatic leak after pancreaticoduodenectomy, and the abstract does not provide enough information about timing (48 hours or more) or study design to rule it out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The study uses amylase in drainage fluid to define pancreatic leak after pancreaticoduodenectomy, and the abstract does not provide enough information about timing (48 hours or more) or study design to rule it out."
+}

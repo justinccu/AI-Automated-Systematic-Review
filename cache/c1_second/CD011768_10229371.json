@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011768",
+ "pmid": "10229371",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6154fdd80d6288271c00e0f17c6cf91b9c776fb062b679b10b3867839fb81b58",
+ "abstract_chars": 2187,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:47:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a veterinary study of anthelmintic treatment in beef heifers, not an RCT of an educational intervention for caregivers of infants aged 4-24 months.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 886,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a veterinary study of anthelmintic treatment in beef heifers, not an RCT of an educational intervention for caregivers of infants aged 4-24 months."
+}

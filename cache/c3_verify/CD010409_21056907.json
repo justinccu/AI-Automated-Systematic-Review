@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "21056907",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "18936c982b9c0805f839077be312cf6c29df98d879065ee07ae774b97cb386d8",
+ "abstract_chars": 1701,
+ "latency_s": 2.89,
+ "timestamp": "2026-11-13T22:59:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a traceable agent (ICG fluorescence) for sentinel node assessment in vulvar cancer, and the abstract does not provide enough information to rule out comparison of SLN histology with complete inguinofemoral lymphadenectomy or availability of 2x2 table data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 766,
+  "completion": 76
+ },
+ "decision": "include",
+ "reason": "The study evaluates a traceable agent (ICG fluorescence) for sentinel node assessment in vulvar cancer, and the abstract does not provide enough information to rule out comparison of SLN histology with complete inguinofemoral lymphadenectomy or availability of 2x2 table data."
+}

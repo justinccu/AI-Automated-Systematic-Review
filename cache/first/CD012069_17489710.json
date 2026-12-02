@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "17489710",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9aedd5be8c751308d6a4b3a30f79707182ee3dd3a80953b42c07f6c39a8cc2c",
+ "abstract_chars": 1578,
+ "latency_s": 1.65,
+ "timestamp": "2026-11-30T02:34:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised study of methylphenidate in children with ADHD aged under 20, and the abstract does not report intellectual capacity or other features that would clearly exclude it, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised study of methylphenidate in children with ADHD aged under 20, and the abstract does not report intellectual capacity or other features that would clearly exclude it, so it cannot be ruled out at title/abstract screening."
+}

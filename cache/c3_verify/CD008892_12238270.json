@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "12238270",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f249bd3b5b66f230d79004fcfca3a180f5492bb6cc684403c07a9b8dd52ea195",
+ "abstract_chars": 1388,
+ "latency_s": 4.16,
+ "timestamp": "2026-11-13T22:45:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective epidemiological case series describing clinical characteristics of typhoid fever and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 700,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective epidemiological case series describing clinical characteristics of typhoid fever and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard."
+}

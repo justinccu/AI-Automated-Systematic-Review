@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "4444310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3770ed1fcfd28b1f4ae837922670ab7d487158b92d77e87300a0ea84f2dceebc",
+ "abstract_chars": 0,
+ "latency_s": 39.11,
+ "timestamp": "2026-11-13T22:47:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a study of the Widal serodiagnostic test for typhoid fever diagnosis, and with no abstract available the record cannot be ruled out as a diagnostic accuracy study of an enteric fever test.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 324,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The title indicates a study of the Widal serodiagnostic test for typhoid fever diagnosis, and with no abstract available the record cannot be ruled out as a diagnostic accuracy study of an enteric fever test."
+}

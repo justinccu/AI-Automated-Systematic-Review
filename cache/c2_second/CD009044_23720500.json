@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009044",
+ "pmid": "23720500",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "668224ee4b10c91c56c87b3b31e3bffbf32227fd16bf340b840f933b671ce98d",
+ "abstract_chars": 1178,
+ "latency_s": 4.97,
+ "timestamp": "2026-11-30T02:37:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns atrial septal defect (ASD) closure and migraine, not autism spectrum disorder diagnostic tools, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 878,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study concerns atrial septal defect (ASD) closure and migraine, not autism spectrum disorder diagnostic tools, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012223",
+ "pmid": "19500850",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a2a9db445907a81ae4aa9b000bea6fd28aeaeef3bfc8ebdf5340adb0e1194c43",
+ "abstract_chars": 2386,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:49:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a prospective longitudinal cohort study of optic disc change and visual field progression, not a randomized or quasi-randomized trial of cyclodestructive procedures for refractory glaucoma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 758,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a prospective longitudinal cohort study of optic disc change and visual field progression, not a randomized or quasi-randomized trial of cyclodestructive procedures for refractory glaucoma."
+}

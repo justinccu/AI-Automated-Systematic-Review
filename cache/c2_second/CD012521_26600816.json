@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012521",
+ "pmid": "26600816",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2e0dd73d1d4b68df02ef282a81dd4bbb411cb36d147497be430df6260d4e07cd",
+ "abstract_chars": 3759,
+ "latency_s": 4.4,
+ "timestamp": "2026-11-30T03:06:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational outbreak investigation of syphilis transmission in predominantly men, not an intervention study using social networking sites to promote contraception in women of reproductive age.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1273,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is an observational outbreak investigation of syphilis transmission in predominantly men, not an intervention study using social networking sites to promote contraception in women of reproductive age."
+}

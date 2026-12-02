@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "11361458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d68512722f64cb44dd895052539efa47078b9fb84f254411b98a72af56aa71fa",
+ "abstract_chars": 1532,
+ "latency_s": 21.21,
+ "timestamp": "2026-11-13T23:11:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates HIV-1 infection (via PCR/P24 antigen) in children of HIV-infected mothers, not molecular assays for diagnosing bacterial or fungal sepsis in neonates against microbial cultures, so it fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 763,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates HIV-1 infection (via PCR/P24 antigen) in children of HIV-infected mothers, not molecular assays for diagnosing bacterial or fungal sepsis in neonates against microbial cultures, so it fails the index test and target condition criteria."
+}

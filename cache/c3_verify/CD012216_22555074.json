@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "22555074",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "20dcff6fe18bbe21f307d479895174423990e8dd48224599a17636e69b265790",
+ "abstract_chars": 0,
+ "latency_s": 3.36,
+ "timestamp": "2026-11-13T23:18:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a news announcement about regulatory approval of a radioactive agent rather than a prospective diagnostic test accuracy study of 18F-florbetapir PET in an MCI cohort with clinical follow-up, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 447,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a news announcement about regulatory approval of a radioactive agent rather than a prospective diagnostic test accuracy study of 18F-florbetapir PET in an MCI cohort with clinical follow-up, so it clearly does not meet the selection criteria."
+}

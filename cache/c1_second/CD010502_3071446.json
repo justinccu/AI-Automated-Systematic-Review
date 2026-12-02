@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "3071446",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8d96b1565d29ce12f90ea0d77b08f5c80f091f278c20b299303d4de98ec71815",
+ "abstract_chars": 1506,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-30T02:45:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares an enzyme immunoassay RADT (Visuwell) against throat culture for detecting group A Streptococcus in throat swabs, matching the review's intervention and reference standard, with no information in the title/abstract ruling out a pediatric ambulatory population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 601,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study compares an enzyme immunoassay RADT (Visuwell) against throat culture for detecting group A Streptococcus in throat swabs, matching the review's intervention and reference standard, with no information in the title/abstract ruling out a pediatric ambulatory population."
+}

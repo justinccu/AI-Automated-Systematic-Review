@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "12695634",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dcdae6cf3da69211011a313c3469bfe98c8775db9d9786f2ee10f076db81c8ca",
+ "abstract_chars": 1598,
+ "latency_s": 2.86,
+ "timestamp": "2026-11-13T22:49:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review/discussion of tuberculous pneumonia rather than a prospective consecutive study of children with community-acquired pneumonia confirming M. pneumoniae by serology and reporting symptom/sign data for 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 741,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review/discussion of tuberculous pneumonia rather than a prospective consecutive study of children with community-acquired pneumonia confirming M. pneumoniae by serology and reporting symptom/sign data for 2x2 tables."
+}

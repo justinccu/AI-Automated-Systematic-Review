@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008691",
+ "pmid": "17107672",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c020a8b98f9c4b8339f574502776be372dc37ce361a8dd6e7b93d3751a784c3d",
+ "abstract_chars": 1754,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:39:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro animal electrophysiology study of resveratrol's antiarrhythmic mechanisms, with no cardiac test accuracy comparison against coronary angiography in potential kidney transplant recipients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro animal electrophysiology study of resveratrol's antiarrhythmic mechanisms, with no cardiac test accuracy comparison against coronary angiography in potential kidney transplant recipients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010276",
+ "pmid": "17307587",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "35f7e5d374942b0783bd92c8eaf227b9db4875085cb5776eabf8746d4f9ac8e0",
+ "abstract_chars": 2226,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:44:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a light-based detection device (ViziLite chemiluminescence) as an adjunct to conventional oral examination in patients with oral mucosal lesions, which matches the review's index test and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 762,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study evaluates a light-based detection device (ViziLite chemiluminescence) as an adjunct to conventional oral examination in patients with oral mucosal lesions, which matches the review's index test and population criteria."
+}

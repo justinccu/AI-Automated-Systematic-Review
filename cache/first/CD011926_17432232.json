@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "17432232",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "47d110c675bd847c6b035f1eb9a459a2af618d604d87ac03692cdc55714f98e1",
+ "abstract_chars": 935,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:37:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of herpes simplex CNS infections in children, not a study evaluating a molecular assay against microbial cultures for neonatal sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 411,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of herpes simplex CNS infections in children, not a study evaluating a molecular assay against microbial cultures for neonatal sepsis."
+}

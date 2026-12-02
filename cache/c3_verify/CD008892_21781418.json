@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21781418",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3a76f47432a381b714baba3718f730ce74450f1e61f36e0e44138bc8e67b8742",
+ "abstract_chars": 1127,
+ "latency_s": 8.99,
+ "timestamp": "2026-11-13T22:46:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a commercial RDT (Enterocheck WB) for typhoid fever in 450 patients with suspected typhoid fever, using blood culture as the reference standard (Grade 2), which meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 665,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a commercial RDT (Enterocheck WB) for typhoid fever in 450 patients with suspected typhoid fever, using blood culture as the reference standard (Grade 2), which meets the selection criteria."
+}

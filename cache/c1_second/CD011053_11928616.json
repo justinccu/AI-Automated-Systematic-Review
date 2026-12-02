@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "11928616",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "87c99ff5aa9a148e7fa850543e5fa0219227c863c613a28db57e84bcc3f684d3",
+ "abstract_chars": 2449,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:40:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on interferon treatment of primary myelofibrosis in pregnancy with no mention of pulmonary embolism suspicion or any index test (CTPA, lung scintigraphy, MRA) or reference test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 810,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on interferon treatment of primary myelofibrosis in pregnancy with no mention of pulmonary embolism suspicion or any index test (CTPA, lung scintigraphy, MRA) or reference test."
+}

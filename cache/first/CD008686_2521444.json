@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008686",
+ "pmid": "2521444",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a53f37f07e49a09f96e81cc257b5fbe412012dd690a78a481a22b97fc63bdba4",
+ "abstract_chars": 1145,
+ "latency_s": 1.53,
+ "timestamp": "2026-11-30T02:26:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates clinical criteria (history/physical exam findings) for identifying patients at risk for vertebral cancer among LBP patients, which could plausibly address red flags for spinal malignancy, and the abstract does not clearly rule out comparison with imaging.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 467,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The study evaluates clinical criteria (history/physical exam findings) for identifying patients at risk for vertebral cancer among LBP patients, which could plausibly address red flags for spinal malignancy, and the abstract does not clearly rule out comparison with imaging."
+}

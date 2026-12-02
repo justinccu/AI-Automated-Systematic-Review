@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "2608643",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "914e1038e75a420253fbbc554ea4fe493c63edb6a57a1e582f8e63d9791b879c",
+ "abstract_chars": 1283,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:40:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines stress ulcer prophylaxis and ventilation pneumonia in intensive care patients, not the diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study examines stress ulcer prophylaxis and ventilation pneumonia in intensive care patients, not the diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009694",
+ "pmid": "19890795",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a194f06aaa55f614871749ce46c873185cda421d1f8e997b90d5367795b96bde",
+ "abstract_chars": 1746,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-30T02:42:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on organ donation from a donor with a brain tumor, not a cohort or case series evaluating CT angiography sensitivity against neurological brain death criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 580,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on organ donation from a donor with a brain tumor, not a cohort or case series evaluating CT angiography sensitivity against neurological brain death criteria."
+}

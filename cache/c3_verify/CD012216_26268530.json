@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26268530",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8d43836a888ab75a93a08e023452976977becbef1b36c440a6aa8b9c3df59f98",
+ "abstract_chars": 1048,
+ "latency_s": 9.23,
+ "timestamp": "2026-11-13T23:20:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a GWAS investigating genetic associations (IL1RAP) with longitudinal amyloid accumulation, not a diagnostic test accuracy study evaluating 18F-florbetapir PET against a reference standard (e.g., NINCDS-ADRDA or DSM-IV) for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 84
+ },
+ "decision": "exclude",
+ "reason": "This is a GWAS investigating genetic associations (IL1RAP) with longitudinal amyloid accumulation, not a diagnostic test accuracy study evaluating 18F-florbetapir PET against a reference standard (e.g., NINCDS-ADRDA or DSM-IV) for predicting progression from MCI to dementia."
+}

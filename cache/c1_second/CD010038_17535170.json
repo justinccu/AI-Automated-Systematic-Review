@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010038",
+ "pmid": "17535170",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3444418b18a282e6d433f04cd4b02e82ecef732c14ed946999ba52e669f496a6",
+ "abstract_chars": 951,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:43:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a literature review on intermittent preventive malaria treatment in infants, not an RCT or cluster-RCT of a face-to-face intervention to inform or educate parents about early childhood vaccination.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 452,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a literature review on intermittent preventive malaria treatment in infants, not an RCT or cluster-RCT of a face-to-face intervention to inform or educate parents about early childhood vaccination."
+}

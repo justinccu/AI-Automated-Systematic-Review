@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "17006693",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "72935ff0bd94be736110b176cdfd85fd508066b94615765f2291b94d66dd501a",
+ "abstract_chars": 2300,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:58:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The validation group of 50 squamous vulvar cancer patients underwent sentinel node assessment with traceable agents (radiocolloid/blue dye) followed by complete inguinofemoral lymphadenectomy with histological comparison, providing data sufficient for two-by-two tables as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 896,
+  "completion": 77
+ },
+ "decision": "include",
+ "reason": "The validation group of 50 squamous vulvar cancer patients underwent sentinel node assessment with traceable agents (radiocolloid/blue dye) followed by complete inguinofemoral lymphadenectomy with histological comparison, providing data sufficient for two-by-two tables as required by the selection criteria."
+}

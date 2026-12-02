@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "16123083",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1e56cddc393cc0e0a38587517c65e819abf57ec0493cd11e647a80a465e4c8eb",
+ "abstract_chars": 1430,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-13T23:04:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate 2D or 3D saline infusion sonography for diagnosing focal intracavitary lesions against hysteroscopy, instead assessing 3D power Doppler blood flow as a predictor of IVF pregnancy, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 987,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate 2D or 3D saline infusion sonography for diagnosing focal intracavitary lesions against hysteroscopy, instead assessing 3D power Doppler blood flow as a predictor of IVF pregnancy, so it clearly fails the index test and target condition criteria."
+}

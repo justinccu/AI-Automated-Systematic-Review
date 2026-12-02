@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009925",
+ "pmid": "2968393",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d5d2d468bc1917fe07fca2cc0582b0e19b4a6779ea76a16cafdcd9c7335db351",
+ "abstract_chars": 1018,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-30T02:43:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines factors affecting access to amniocentesis (a reference standard) rather than evaluating the diagnostic accuracy of second trimester maternal serum screening tests for Down's syndrome.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 466,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study examines factors affecting access to amniocentesis (a reference standard) rather than evaluating the diagnostic accuracy of second trimester maternal serum screening tests for Down's syndrome."
+}

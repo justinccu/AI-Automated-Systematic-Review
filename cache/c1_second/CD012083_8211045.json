@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012083",
+ "pmid": "8211045",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "760111cde9268feba128506a0e18108b7031ff0814b33a244b8347f80f581a43",
+ "abstract_chars": 1238,
+ "latency_s": 1.53,
+ "timestamp": "2026-11-30T02:49:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of gastric emptying assessment methods, not a diagnostic accuracy study of ultrasound for gastric tube placement confirmation with X-ray as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 456,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of gastric emptying assessment methods, not a diagnostic accuracy study of ultrasound for gastric tube placement confirmation with X-ray as reference standard."
+}

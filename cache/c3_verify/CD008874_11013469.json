@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008874",
+ "pmid": "11013469",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "86524a94fbc30d3a48f73bc75bd2f58b84615a5ca781d526c5cb8d82f5c2403e",
+ "abstract_chars": 1242,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-30T03:09:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is restricted to diabetic patients, whereas the review's selection criteria require apparently normal adult patients without obvious airway abnormalities or conditions associated with difficult airway management.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 750,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study population is restricted to diabetic patients, whereas the review's selection criteria require apparently normal adult patients without obvious airway abnormalities or conditions associated with difficult airway management."
+}

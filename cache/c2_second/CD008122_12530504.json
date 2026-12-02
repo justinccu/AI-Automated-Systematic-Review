@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008122",
+ "pmid": "12530504",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f1d19eb3914d054276d68752ce879285279c5dd840ee997c52d079ff272e538c",
+ "abstract_chars": 1430,
+ "latency_s": 3.02,
+ "timestamp": "2026-11-30T02:14:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test (acridine orange fluorescence microscopy) is a microscopy technique, not a rapid diagnostic test (RDT) as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 619,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The index test (acridine orange fluorescence microscopy) is a microscopy technique, not a rapid diagnostic test (RDT) as required by the selection criteria."
+}

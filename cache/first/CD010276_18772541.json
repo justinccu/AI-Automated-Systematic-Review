@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010276",
+ "pmid": "18772541",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "590fcaa86ffd299b69268fbe7523dc894f27ddf70cfeffed071e3844b796c390",
+ "abstract_chars": 0,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:30:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns specialized radiographic techniques in dental radiology, which are not among the review's eligible index tests (vital staining, oral cytology, light-based detection/spectroscopy, or blood/saliva analysis).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 304,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record concerns specialized radiographic techniques in dental radiology, which are not among the review's eligible index tests (vital staining, oral cytology, light-based detection/spectroscopy, or blood/saliva analysis)."
+}

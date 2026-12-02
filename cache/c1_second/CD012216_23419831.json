@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "23419831",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "87063f4240a406540a6c662e14b7cab77145690504203aab03fddfd74dfe29ef",
+ "abstract_chars": 1594,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:42:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a genome-wide association study of genetic modulators of amyloid deposition, not a diagnostic test accuracy study assessing progression from MCI to dementia with a clinical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 736,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a genome-wide association study of genetic modulators of amyloid deposition, not a diagnostic test accuracy study assessing progression from MCI to dementia with a clinical reference standard."
+}

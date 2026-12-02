@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "17291246",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "aa20a78f33d7abdd2f1c31305e6d817c116c05d81688675b30e37d81d33af77b",
+ "abstract_chars": 1525,
+ "latency_s": 2.79,
+ "timestamp": "2026-11-13T22:58:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel lymph node mapping with traceable agents (blue dye and Tc-99m radiocolloid) in women with vulvar cancer, reporting detection and false-negative rates against lymphadenectomy, plausibly meeting the criteria for diagnostic accuracy of SLN assessment with data for two-by-two tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 82
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel lymph node mapping with traceable agents (blue dye and Tc-99m radiocolloid) in women with vulvar cancer, reporting detection and false-negative rates against lymphadenectomy, plausibly meeting the criteria for diagnostic accuracy of SLN assessment with data for two-by-two tables."
+}

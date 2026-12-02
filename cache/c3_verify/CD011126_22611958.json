@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "22611958",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f2a1133b2f1064cfaeb644c55960aac92405519209e9bb392c2051f1c032988c",
+ "abstract_chars": 1094,
+ "latency_s": 9.25,
+ "timestamp": "2026-11-13T23:06:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates laparoscopic management of borderline ovarian tumors and does not assess the diagnostic accuracy of 2D SIS or 3D SIS for intracavitary lesions against hysteroscopy, so it clearly fails the index test and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 923,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates laparoscopic management of borderline ovarian tumors and does not assess the diagnostic accuracy of 2D SIS or 3D SIS for intracavitary lesions against hysteroscopy, so it clearly fails the index test and reference standard criteria."
+}

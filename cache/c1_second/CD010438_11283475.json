@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010438",
+ "pmid": "11283475",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a95f34bd821518d07ef3a2ebddb0c217fb077d97293268eb9e37105b9fc2b4a6",
+ "abstract_chars": 2035,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:44:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns extended total gastrectomy for gastric cancer, not TEG/ROTEM diagnostic accuracy for trauma-induced coagulopathy in adult trauma patients with bleeding.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 777,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This record concerns extended total gastrectomy for gastric cancer, not TEG/ROTEM diagnostic accuracy for trauma-induced coagulopathy in adult trauma patients with bleeding."
+}

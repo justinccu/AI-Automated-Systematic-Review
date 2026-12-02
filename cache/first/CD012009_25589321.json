@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "25589321",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5c45f2940d13bdfc98d5b925273ed0d9c7e3848801385108875caf2ceb1072b0",
+ "abstract_chars": 0,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:38:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns pancreatogenic ascites in chronic pancreatitis, not diagnostic accuracy of drain fluid amylase after pancreatic resection, so it clearly does not meet the review's population and test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 285,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record concerns pancreatogenic ascites in chronic pancreatitis, not diagnostic accuracy of drain fluid amylase after pancreatic resection, so it clearly does not meet the review's population and test criteria."
+}

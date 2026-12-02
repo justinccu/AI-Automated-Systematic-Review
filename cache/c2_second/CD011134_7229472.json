@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011134",
+ "pmid": "7229472",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b17187c643029d6c6e23f4feb06aceea41ee981e16327f97a418fa3b512a7627",
+ "abstract_chars": 0,
+ "latency_s": 4.41,
+ "timestamp": "2026-11-30T02:54:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates CEA assays for postoperative detection of recurrent colorectal carcinoma, which plausibly matches the index test and target condition, and with no abstract available the study cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 315,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The title indicates CEA assays for postoperative detection of recurrent colorectal carcinoma, which plausibly matches the index test and target condition, and with no abstract available the study cannot be ruled out at title/abstract screening."
+}

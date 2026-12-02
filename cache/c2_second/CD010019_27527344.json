@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010019",
+ "pmid": "27527344",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4d85a46fd8de60e3f154fb00570b6ad3cab3e9bb7c34f6ac09c4de27374b9d0b",
+ "abstract_chars": 4492,
+ "latency_s": 3.46,
+ "timestamp": "2026-11-30T02:45:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The trial evaluates red blood cell transfusion thresholds after cardiac surgery, not outpatient versus inpatient treatment of low-risk acute pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1248,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The trial evaluates red blood cell transfusion thresholds after cardiac surgery, not outpatient versus inpatient treatment of low-risk acute pulmonary embolism."
+}

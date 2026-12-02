@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009044",
+ "pmid": "21882359",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a7f6ad1e24ac9fa1067a675b819799ce716e08bec84cf507eb8a1c8034fa6f9f",
+ "abstract_chars": 1427,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-30T02:41:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines the factor structure of the Parenting Stress Index-Short Form, not the diagnostic test accuracy of any of the six included tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS), so it clearly fails criterion 1.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 877,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This study examines the factor structure of the Parenting Stress Index-Short Form, not the diagnostic test accuracy of any of the six included tools (ADI-R, GARS, DISCO, 3di, ADOS, CARS), so it clearly fails criterion 1."
+}

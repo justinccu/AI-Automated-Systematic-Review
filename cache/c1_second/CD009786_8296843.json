@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009786",
+ "pmid": "8296843",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "81d67c23bd785c9c6d757d4b148ce1dee357757a424c99a7907ae259da2cedaf",
+ "abstract_chars": 298,
+ "latency_s": 0.76,
+ "timestamp": "2026-11-30T02:43:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns urinary tract injuries during laparoscopically assisted hysterectomy, not the diagnostic accuracy of laparoscopy for determining resectability in advanced ovarian cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 293,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This record concerns urinary tract injuries during laparoscopically assisted hysterectomy, not the diagnostic accuracy of laparoscopy for determining resectability in advanced ovarian cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "21986993",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d7ae2dd4a562a0c0314e6b22a1bf755fefd22bd9b3bee8c64f15c4d5dd22e0bc",
+ "abstract_chars": 2044,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-13T23:02:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a placental proteomics study of preeclampsia and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an eligible reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 794,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The record is a placental proteomics study of preeclampsia and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an eligible reference standard, so it clearly fails the selection criteria."
+}

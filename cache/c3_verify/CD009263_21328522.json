@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009263",
+ "pmid": "21328522",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f462733dd3064ce909a819999510c6b90521b80ff25627f03e70e4a4f50f9214",
+ "abstract_chars": 1546,
+ "latency_s": 3.27,
+ "timestamp": "2026-11-30T03:10:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates 123I-MIBG versus 131I-MIBG Curie scores for predicting survival (prognostic accuracy) rather than diagnostic accuracy for detecting neuroblastoma against a reference standard or comparison with 18F-FDG-PET, so it clearly falls outside the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1169,
+  "completion": 78
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates 123I-MIBG versus 131I-MIBG Curie scores for predicting survival (prognostic accuracy) rather than diagnostic accuracy for detecting neuroblastoma against a reference standard or comparison with 18F-FDG-PET, so it clearly falls outside the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "22152990",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d345148435f8c75a421f90079005a776d38cdda45a0d0e449507e4b22ed39db3",
+ "abstract_chars": 1285,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:35:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This record describes development of a rapid immunochromatographic strip test for detecting Salmonella typhi in human serum, which could plausibly be a prototype enteric fever RDT evaluated in symptomatic patients, and the abstract does not provide enough information to rule out meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "This record describes development of a rapid immunochromatographic strip test for detecting Salmonella typhi in human serum, which could plausibly be a prototype enteric fever RDT evaluated in symptomatic patients, and the abstract does not provide enough information to rule out meeting the selection criteria."
+}

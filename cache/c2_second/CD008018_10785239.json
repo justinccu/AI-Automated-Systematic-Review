@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008018",
+ "pmid": "10785239",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "515c459e94f3eb3ba58565c4ddda3f0ef34d1c646d846ed581171038e5474925",
+ "abstract_chars": 0,
+ "latency_s": 4.11,
+ "timestamp": "2026-11-30T02:29:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns gonadotropin dosing regimens in a GnRH agonist flare protocol for poor responders in assisted reproduction, not GnRH analogues for prevention of chemotherapy-induced ovarian failure in premenopausal women.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 322,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record concerns gonadotropin dosing regimens in a GnRH agonist flare protocol for poor responders in assisted reproduction, not GnRH analogues for prevention of chemotherapy-induced ovarian failure in premenopausal women."
+}

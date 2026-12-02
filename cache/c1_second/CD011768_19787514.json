@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011768",
+ "pmid": "19787514",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "731685f3b779296a91ce6d666d3a672eae07d62d55800e35409b34b72c064aab",
+ "abstract_chars": 1447,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:47:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey of mycotoxin contamination in infant formula, not an RCT of an educational intervention for caregivers' complementary feeding practices.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 625,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a survey of mycotoxin contamination in infant formula, not an RCT of an educational intervention for caregivers' complementary feeding practices."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "22354484",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "520c7d39bca40cb986018687d58a4e660c76dc7c7bf0cbdb517d1b3d4bf8fee9",
+ "abstract_chars": 1734,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:38:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates drain fluid amylase on the first postoperative day (DFA(1)), which does not meet the criterion of amylase measured at 48 hours or more after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates drain fluid amylase on the first postoperative day (DFA(1)), which does not meet the criterion of amylase measured at 48 hours or more after pancreatic resection."
+}

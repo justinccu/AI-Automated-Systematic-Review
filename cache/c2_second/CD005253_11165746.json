@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005253",
+ "pmid": "11165746",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4607db877d865f87d24f838ec076b8171ed10f0e9f69be48a1bc47184ea321c9",
+ "abstract_chars": 1056,
+ "latency_s": 3.82,
+ "timestamp": "2026-11-30T02:25:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of prenatal thyroid hormone treatment for fetal goiter, not a randomised or quasi-randomised controlled trial of iodine supplementation in preterm infants.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 477,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of prenatal thyroid hormone treatment for fetal goiter, not a randomised or quasi-randomised controlled trial of iodine supplementation in preterm infants."
+}

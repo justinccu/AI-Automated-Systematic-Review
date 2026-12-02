@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010038",
+ "pmid": "23524116",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7472c0b6dcfbe0dcb78fbd3deb4faded2e6315176f688c4d5385fad8a93f4a66",
+ "abstract_chars": 1428,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:43:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial of face-to-face perinatal immunization education for expectant mothers, assessing infant vaccination status, knowledge, attitudes, and intention to vaccinate\u2014directly matching the review's population, intervention, and outcomes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 580,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial of face-to-face perinatal immunization education for expectant mothers, assessing infant vaccination status, knowledge, attitudes, and intention to vaccinate\u2014directly matching the review's population, intervention, and outcomes."
+}

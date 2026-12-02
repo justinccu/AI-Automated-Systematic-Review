@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011602",
+ "pmid": "2155699",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "25d958e91271e562131e52153f2ff5ebb62f59328d5b7eafda53f1419a1eb208",
+ "abstract_chars": 1433,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-30T02:46:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This clinicopathologic study of inflammatory pseudotumor of the liver does not evaluate ultrasonography for diagnosing cirrhosis against liver biopsy in people with alcoholic liver disease.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 615,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This clinicopathologic study of inflammatory pseudotumor of the liver does not evaluate ultrasonography for diagnosing cirrhosis against liver biopsy in people with alcoholic liver disease."
+}

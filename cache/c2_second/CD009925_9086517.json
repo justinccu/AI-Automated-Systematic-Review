@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009925",
+ "pmid": "9086517",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "140b46559da273783cdea2c1b61e493eb822b1cf775eee9f21cd13c4da77d002",
+ "abstract_chars": 538,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-30T02:44:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review article about maternal serum screening rather than a primary diagnostic accuracy study comparing serum tests against a reference standard in women at 14-24 weeks gestation.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 381,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a general review article about maternal serum screening rather than a primary diagnostic accuracy study comparing serum tests against a reference standard in women at 14-24 weeks gestation."
+}

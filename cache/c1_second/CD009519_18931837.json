@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "18931837",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be3768c30b7ad29ee6ad260730d650ef45566e6513c44c2fd073498d6d8d3141",
+ "abstract_chars": 1629,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-30T02:42:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates prognosis/recurrence prediction using PET, CT GGO, and CEA, not the diagnostic accuracy of integrated PET-CT for mediastinal N2 staging against pathology.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 678,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates prognosis/recurrence prediction using PET, CT GGO, and CEA, not the diagnostic accuracy of integrated PET-CT for mediastinal N2 staging against pathology."
+}

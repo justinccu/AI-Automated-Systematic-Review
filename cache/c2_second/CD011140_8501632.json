@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011140",
+ "pmid": "8501632",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd4cb55f03a1a1ab385c76bec276dc684ecb03f3207c261752ba7670752cd5fb",
+ "abstract_chars": 728,
+ "latency_s": 3.02,
+ "timestamp": "2026-11-30T01:56:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates biocompatibility of intraocular lenses, not the implantable miniature telescope for end-stage AMD, so it clearly does not meet the intervention/condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 395,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates biocompatibility of intraocular lenses, not the implantable miniature telescope for end-stage AMD, so it clearly does not meet the intervention/condition criteria."
+}

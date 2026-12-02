@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "23548239",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "685d8717bfef8e0773d1ff8f1501ce9212fe40b2aa8a42dc8fdea8c889480a3d",
+ "abstract_chars": 0,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:37:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns surgical management of uterine pyomyoma after cesarean section, not diagnostic accuracy of 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record concerns surgical management of uterine pyomyoma after cesarean section, not diagnostic accuracy of 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility."
+}

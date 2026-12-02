@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "23091252",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8dd008333bf91491b878141297e38b2d964891417481d43a0cb6c7a1f500faf7",
+ "abstract_chars": 465,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:41:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns ovarian torsion, not the diagnosis of focal intracavitary lesions by 3D versus 2D saline infusion sonography with hysteroscopy as reference, so it clearly does not meet the population/index test/reference criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 641,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record concerns ovarian torsion, not the diagnosis of focal intracavitary lesions by 3D versus 2D saline infusion sonography with hysteroscopy as reference, so it clearly does not meet the population/index test/reference criteria."
+}

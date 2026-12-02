@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009591",
+ "pmid": "23883464",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79fa557a144fb2642b537f978eff0f231215c39fedddfe4ead467bb1f12bcca9",
+ "abstract_chars": 2424,
+ "latency_s": 4.95,
+ "timestamp": "2026-11-30T02:41:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates risk factors for endometrial cancer, not the diagnostic accuracy of imaging modalities for endometriosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1035,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The study investigates risk factors for endometrial cancer, not the diagnostic accuracy of imaging modalities for endometriosis."
+}

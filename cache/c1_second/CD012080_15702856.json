@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012080",
+ "pmid": "15702856",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "57de520498cffeb161b32369ad9dd187b2a8ee8b034843de6783ee522dabf0f5",
+ "abstract_chars": 1618,
+ "latency_s": 1.7,
+ "timestamp": "2026-11-30T02:48:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates the 13C-urea breath test (an eligible index test) for H pylori infection, and the abstract does not clearly state an ineligible reference standard or population, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 615,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study evaluates the 13C-urea breath test (an eligible index test) for H pylori infection, and the abstract does not clearly state an ineligible reference standard or population, so it cannot be ruled out at title/abstract screening."
+}

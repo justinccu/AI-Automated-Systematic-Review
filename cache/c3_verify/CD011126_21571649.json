@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "21571649",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "39a9ee31684512dba5d97a8d09c11506e691abb2e9e7c02a1960f62327e3c66d",
+ "abstract_chars": 1195,
+ "latency_s": 2.79,
+ "timestamp": "2026-11-13T23:05:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of CT/MR enhancement patterns and does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly fails the index test and study design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 879,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of CT/MR enhancement patterns and does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly fails the index test and study design criteria."
+}

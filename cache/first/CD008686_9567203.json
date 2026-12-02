@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008686",
+ "pmid": "9567203",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "404b733b78252a0ee9677beb68942e6f52e3602a95ad992fa2232e71afd20ff3",
+ "abstract_chars": 941,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:26:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of low back pain epidemiology and treatment that does not report diagnostic accuracy of red flags compared with imaging for spinal malignancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 394,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of low back pain epidemiology and treatment that does not report diagnostic accuracy of red flags compared with imaging for spinal malignancy."
+}

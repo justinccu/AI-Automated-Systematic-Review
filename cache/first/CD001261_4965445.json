@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "4965445",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e170f71d54d8714adc5cfd5d8b7bdd30900b65ed8ec55b2307bc3f2963e75b5a",
+ "abstract_chars": 0,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:23:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title describes a clinical-epidemiological study of treatment with levomycetin plus vaccine, not a randomized or quasi-randomized controlled trial comparing typhoid vaccines for prevention.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 238,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The title describes a clinical-epidemiological study of treatment with levomycetin plus vaccine, not a randomized or quasi-randomized controlled trial comparing typhoid vaccines for prevention."
+}

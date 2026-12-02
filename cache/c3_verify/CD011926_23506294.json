@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23506294",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6fa596cc774894184b1ae82d1ffc111142d2d160d44684d73cd51bde7b5af518",
+ "abstract_chars": 2055,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-13T23:14:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates children under 5 with acute diarrhea using stool specimens, not neonates with suspected sepsis, so it fails the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 841,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study investigates children under 5 with acute diarrhea using stool specimens, not neonates with suspected sepsis, so it fails the participants and target condition criteria."
+}

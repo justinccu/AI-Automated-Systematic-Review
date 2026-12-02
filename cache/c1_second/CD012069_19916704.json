@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "19916704",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aecaa72e8b7820c2d7a39ada99847588daa38ee703fc41f4db1ecb5a6d62f0cb",
+ "abstract_chars": 2172,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:48:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective open-label non-randomised study of methylphenidate (MTS) in children aged 6-12 with ADHD that reports adverse events, meeting the design, population, and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 879,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a prospective open-label non-randomised study of methylphenidate (MTS) in children aged 6-12 with ADHD that reports adverse events, meeting the design, population, and intervention criteria."
+}

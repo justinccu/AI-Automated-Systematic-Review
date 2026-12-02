@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "21295511",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5abdf52543915321bf5995f5b4f0fcaf6321daae67f8cc06d0d11cef023eee59",
+ "abstract_chars": 1218,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-13T23:05:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the association between cervical kyphosis and symptoms/prognosis after whiplash injury, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 527,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the association between cervical kyphosis and symptoms/prognosis after whiplash injury, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients."
+}

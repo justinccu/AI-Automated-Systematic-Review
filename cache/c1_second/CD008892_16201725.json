@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "16201725",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b5ddfac8cc4f5dc5842fed82b0819625570520e043283d1882d6d8197e648e8d",
+ "abstract_chars": 780,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-13T22:39:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses the Widal/Felix serological tests rather than a rapid diagnostic test for enteric fever, so it does not meet the criterion of evaluating RDTs or prototypes.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 475,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study uses the Widal/Felix serological tests rather than a rapid diagnostic test for enteric fever, so it does not meet the criterion of evaluating RDTs or prototypes."
+}

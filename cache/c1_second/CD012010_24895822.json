@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012010",
+ "pmid": "24895822",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d7e213ea6facd6cbe0e574688470b43249cbaf28d2621369120eabdee046be15",
+ "abstract_chars": 1362,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:47:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates interleukin-12 as a predictor of severity/outcome in already-diagnosed severe acute pancreatitis, not the diagnostic accuracy of serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase for diagnosing acute pancreatitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 742,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates interleukin-12 as a predictor of severity/outcome in already-diagnosed severe acute pancreatitis, not the diagnostic accuracy of serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase for diagnosing acute pancreatitis."
+}

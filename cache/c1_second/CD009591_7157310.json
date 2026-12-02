@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "7157310",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "31b917d36c78b800686422339f5e728b4d18198c67503a3b58b5eae530a855ce",
+ "abstract_chars": 0,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:42:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title suggests intestinal endometriosis, so it cannot be ruled out as a study of imaging diagnosis of endometriotic lesions at a specific intrapelvic anatomical location versus surgical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 335,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title suggests intestinal endometriosis, so it cannot be ruled out as a study of imaging diagnosis of endometriotic lesions at a specific intrapelvic anatomical location versus surgical reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "17128838",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "20f5103f381f5db9ace1c7576a913058edb1fa150fcf264b8dfd9e3fee42c75d",
+ "abstract_chars": 1331,
+ "latency_s": 1.53,
+ "timestamp": "2026-11-13T22:36:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports clinical features of M. pneumoniae in children with CAP and compares positive versus negative cases, potentially allowing construction of 2x2 tables, so it cannot be clearly excluded at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 532,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study reports clinical features of M. pneumoniae in children with CAP and compares positive versus negative cases, potentially allowing construction of 2x2 tables, so it cannot be clearly excluded at title/abstract screening."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "1937594",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "18db861ed0a9ee0ace57a2dabac5e538069431385d11e20a63208266d69e357f",
+ "abstract_chars": 1253,
+ "latency_s": 2.99,
+ "timestamp": "2026-11-13T22:45:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates virulence and enterotoxin production of Salmonella typhimurium isolates, not the diagnostic accuracy of rapid tests for S. Typhi or Paratyphi A in febrile patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study investigates virulence and enterotoxin production of Salmonella typhimurium isolates, not the diagnostic accuracy of rapid tests for S. Typhi or Paratyphi A in febrile patients."
+}

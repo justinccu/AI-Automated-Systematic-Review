@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "22688218",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6a45b29b1af1a750f1a47360d2e65b1b49bfdcce8cc2446253675c061af9678d",
+ "abstract_chars": 1089,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:34:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a non-randomised cohort study of children with ADHD treated with methylphenidate assessing an adverse event (appetite reduction), which plausibly meets the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 618,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "This is a non-randomised cohort study of children with ADHD treated with methylphenidate assessing an adverse event (appetite reduction), which plausibly meets the review's selection criteria."
+}

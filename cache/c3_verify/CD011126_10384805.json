@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "10384805",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a38bf1c0d076b73b83e3836d502c623b1b32acac84c9e8f104a6f747288a23a2",
+ "abstract_chars": 1759,
+ "latency_s": 4.19,
+ "timestamp": "2026-11-13T23:04:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of PCOS pathophysiology and management in adolescents and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1008,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of PCOS pathophysiology and management in adolescents and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria."
+}

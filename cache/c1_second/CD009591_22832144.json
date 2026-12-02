@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009591",
+ "pmid": "22832144",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "96f2c4546100ced91d80890c3ed32268da4bd1d92ec86e41c4e811276e72b803",
+ "abstract_chars": 1293,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:42:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates MRI (an imaging modality) for diagnosing deep infiltrating endometriosis in women with suspected endometriosis, comparing against surgical/histological findings, which plausibly meets the review's target condition and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The study evaluates MRI (an imaging modality) for diagnosing deep infiltrating endometriosis in women with suspected endometriosis, comparing against surgical/histological findings, which plausibly meets the review's target condition and reference standard criteria."
+}

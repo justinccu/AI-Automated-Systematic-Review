@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "6333168",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "963f6b4131e74d8c943d1b0ee6ae81e363c901c1d2f351e3664e55c14ff1ce96",
+ "abstract_chars": 0,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-13T22:50:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a case of Mycoplasma pneumonia presenting as a mediastinal mass, which does not align with the review's focus on community-acquired pneumonia in children and adolescents, nor does it provide data on clinical symptoms and signs for diagnostic accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 336,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record describes a case of Mycoplasma pneumonia presenting as a mediastinal mass, which does not align with the review's focus on community-acquired pneumonia in children and adolescents, nor does it provide data on clinical symptoms and signs for diagnostic accuracy."
+}

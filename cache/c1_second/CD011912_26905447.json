@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011912",
+ "pmid": "26905447",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2390d5cfae5b051bde3fbed6641133b62ed88b02f822bd209001a4e89fc38073",
+ "abstract_chars": 1807,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-30T02:47:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cohort study evaluating diagnostic accuracy of pulse oximetry screening for critical CHD in newborns with echocardiography/clinical follow-up as reference standard, plausibly meeting the population, test, and outcome criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 814,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a cohort study evaluating diagnostic accuracy of pulse oximetry screening for critical CHD in newborns with echocardiography/clinical follow-up as reference standard, plausibly meeting the population, test, and outcome criteria."
+}

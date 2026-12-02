@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009925",
+ "pmid": "16953847",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "afe7205a408d42903ec9810b36f692daef853c223780f43bcd8f871bab26b6e1",
+ "abstract_chars": 0,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:29:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the title alone does not provide enough information to rule out a study of second trimester maternal serum Down's syndrome screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 216,
+  "completion": 40
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the title alone does not provide enough information to rule out a study of second trimester maternal serum Down's syndrome screening."
+}

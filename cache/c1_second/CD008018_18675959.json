@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008018",
+ "pmid": "18675959",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f36afd4f8175e23cc51d38720f6686e070d728a7b46586edd35d30a307959290",
+ "abstract_chars": 1903,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-30T02:38:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective randomized controlled trial of GnRH agonist given before and during chemotherapy to preserve ovarian function in premenopausal breast cancer patients, directly matching the review's RCT and population/intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a prospective randomized controlled trial of GnRH agonist given before and during chemotherapy to preserve ovarian function in premenopausal breast cancer patients, directly matching the review's RCT and population/intervention criteria."
+}

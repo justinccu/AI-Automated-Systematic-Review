@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012120",
+ "pmid": "23809874",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "82ee79da4832a75f8311cbc3d97b04eea7d7d8e5b621847918478c746a96d515",
+ "abstract_chars": 828,
+ "latency_s": 2.67,
+ "timestamp": "2026-11-30T01:56:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational longitudinal study with no intervention, not an RCT or quasi-RCT of physical exercise training as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 519,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an observational longitudinal study with no intervention, not an RCT or quasi-RCT of physical exercise training as required by the selection criteria."
+}

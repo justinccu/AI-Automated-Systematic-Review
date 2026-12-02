@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "21515486",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fc54bd7108904cb652dc146dba9a492b5490d0c90582326468c1081d2e994832",
+ "abstract_chars": 1754,
+ "latency_s": 3.57,
+ "timestamp": "2026-11-13T22:51:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports clinical symptoms and signs in children hospitalized with community-acquired pneumonia with serologically confirmed Mycoplasma pneumoniae, and the abstract does not clearly rule out prospective/consecutive recruitment or the ability to construct 2x2 tables, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 839,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "The study reports clinical symptoms and signs in children hospitalized with community-acquired pneumonia with serologically confirmed Mycoplasma pneumoniae, and the abstract does not clearly rule out prospective/consecutive recruitment or the ability to construct 2x2 tables, so it cannot be excluded at title/abstract screening."
+}

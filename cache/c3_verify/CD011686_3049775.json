@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "3049775",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a1da4ef0745bdf737e744a47133bef99263ba38ee53dd34307dfb55d4540325b",
+ "abstract_chars": 1562,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T23:10:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study explicitly evaluates clinical criteria in adult patients, failing the pediatric population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 34
+ },
+ "decision": "exclude",
+ "reason": "The study explicitly evaluates clinical criteria in adult patients, failing the pediatric population criterion."
+}

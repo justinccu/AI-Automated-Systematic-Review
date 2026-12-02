@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "11704213",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d67a160340841a35d0a6d8281c5e74e4a5166de094346f125d3b15da0494626",
+ "abstract_chars": 853,
+ "latency_s": 2.3,
+ "timestamp": "2026-11-13T22:41:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report focuses on a rare placental anomaly and fetal growth restriction, not on diagnostic accuracy of imaging for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This case report focuses on a rare placental anomaly and fetal growth restriction, not on diagnostic accuracy of imaging for pulmonary embolism in pregnancy."
+}

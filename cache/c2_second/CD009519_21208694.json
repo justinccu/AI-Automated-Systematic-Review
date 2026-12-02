@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009519",
+ "pmid": "21208694",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8f1ffd1451580a0caa3c87cbe01289f5e5e67554880652bc9854d6892ed4e809",
+ "abstract_chars": 0,
+ "latency_s": 3.71,
+ "timestamp": "2026-11-30T02:40:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates this is a case report about an incidental pituitary adenoma finding, not a diagnostic accuracy study of PET-CT for mediastinal lymph node staging in NSCLC.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 294,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The title indicates this is a case report about an incidental pituitary adenoma finding, not a diagnostic accuracy study of PET-CT for mediastinal lymph node staging in NSCLC."
+}

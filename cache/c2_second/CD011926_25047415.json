@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "25047415",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4e14f538d547ac46f22a793145c6d69511c1fb268dc1837ba77bba018bd8b4c1",
+ "abstract_chars": 1614,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T23:09:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (multiplex nested PCR) against blood culture reference standard in a population that includes neonates with suspected candidaemia, meeting the index test, reference standard, and participant criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (multiplex nested PCR) against blood culture reference standard in a population that includes neonates with suspected candidaemia, meeting the index test, reference standard, and participant criteria."
+}

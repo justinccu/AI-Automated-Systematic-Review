@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012567",
+ "pmid": "8893343",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3b037aa0d5f61850c7026bcf4bcf86f14d77858b71f06f5eef91262f8ec6f517",
+ "abstract_chars": 1752,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-30T02:36:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns laparoscopic lymph node staging in gastric and esophageal cancer, not PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study concerns laparoscopic lymph node staging in gastric and esophageal cancer, not PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer."
+}

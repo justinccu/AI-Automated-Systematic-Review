@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009519",
+ "pmid": "22423060",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f59ae4ce6c95a3141474bd2caad5dcc514e20532222b55a2f0b5aaa1f2d7e85d",
+ "abstract_chars": 2352,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:28:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This retrospective study of consecutive resectable NSCLC patients assessed PET/CT mediastinal staging against pathology and reports true/false positive and negative findings, so it plausibly meets the cross-sectional diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 783,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "This retrospective study of consecutive resectable NSCLC patients assessed PET/CT mediastinal staging against pathology and reports true/false positive and negative findings, so it plausibly meets the cross-sectional diagnostic accuracy criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "21299093",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a968943823c54f740bdfe8eb82111516496d55a0c61763e942d861701b7ab974",
+ "abstract_chars": 965,
+ "latency_s": 46.99,
+ "timestamp": "2026-11-13T22:51:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes cytological diagnosis of Penicillium marneffei fungal infection, not the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 569,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This case report describes cytological diagnosis of Penicillium marneffei fungal infection, not the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

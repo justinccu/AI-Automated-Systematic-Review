@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "16307792",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "64c1dd68c1bfca98a2fbfcaacbf6ae167a4180548f3eec57ac28420f96115951",
+ "abstract_chars": 1734,
+ "latency_s": 3.8,
+ "timestamp": "2026-11-13T23:04:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses standard pelvic ultrasound (endometrial echo complex thickness) for detecting type 2 endometrial cancer, not 2D or 3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as the reference standard, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1076,
+  "completion": 83
+ },
+ "decision": "exclude",
+ "reason": "The study assesses standard pelvic ultrasound (endometrial echo complex thickness) for detecting type 2 endometrial cancer, not 2D or 3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as the reference standard, so it clearly fails the index test and target condition criteria."
+}

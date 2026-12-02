@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009020",
+ "pmid": "20510631",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14c96a92bda08be79ef363af7e84965cb6d985506c291c39f73eaf3cbcc623a9",
+ "abstract_chars": 1733,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-30T02:41:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates subscapularis healing after total shoulder arthroplasty in patients with osteoarthritis, not diagnostic accuracy of MRI/MRA/US against surgery for rotator cuff tears, and it excludes the relevant population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 656,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates subscapularis healing after total shoulder arthroplasty in patients with osteoarthritis, not diagnostic accuracy of MRI/MRA/US against surgery for rotator cuff tears, and it excludes the relevant population."
+}

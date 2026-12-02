@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012010",
+ "pmid": "12297762",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0798b1222e04c9d1c3f3752bb1a94e3e3dde0be908b2b6c19f3f839a8cc76db8",
+ "abstract_chars": 1737,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:47:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized placebo-controlled trial of gabexate/somatostatin for prevention of post-ERCP pancreatitis, not a diagnostic test accuracy study of serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase for diagnosing acute pancreatitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized placebo-controlled trial of gabexate/somatostatin for prevention of post-ERCP pancreatitis, not a diagnostic test accuracy study of serum amylase, serum lipase, urinary trypsinogen-2, or urinary amylase for diagnosing acute pancreatitis."
+}

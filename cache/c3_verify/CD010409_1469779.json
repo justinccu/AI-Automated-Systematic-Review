@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "1469779",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "74be6b59300915711a07a00fa11f87f0493a7d2ab682e95c118ba69f4a5bfa8b",
+ "abstract_chars": 0,
+ "latency_s": 59.14,
+ "timestamp": "2026-11-13T22:58:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns multicentric Castleman's disease, not vulval cancer or sentinel node assessment, so it clearly fails the review's population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 384,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record concerns multicentric Castleman's disease, not vulval cancer or sentinel node assessment, so it clearly fails the review's population and index test criteria."
+}

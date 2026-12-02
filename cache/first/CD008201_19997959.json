@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008201",
+ "pmid": "19997959",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "460b5decc3e13e89711cd2358b58c88d9e9e9caad22c0906819a8f0adf6e6fee",
+ "abstract_chars": 1416,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-30T02:26:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a phase I oncology dose-finding trial of motexafin gadolinium plus doxorubicin, not an RCT of a system-wide intervention to increase thromboprophylaxis implementation or reduce VTE in hospitalized at-risk patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a phase I oncology dose-finding trial of motexafin gadolinium plus doxorubicin, not an RCT of a system-wide intervention to increase thromboprophylaxis implementation or reduce VTE in hospitalized at-risk patients."
+}

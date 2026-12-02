@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007867",
+ "pmid": "8486876",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a60f8b0fdf8b918438c50c13b9cf1185cb20b66f07946610314815ae4834f01b",
+ "abstract_chars": 1980,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-30T02:38:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compares two lipid emulsion types (MCT/LCT vs LCT) within parenteral nutrition and does not compare hypocaloric versus normo-/hypercaloric or no nutrition support, so it does not meet the intervention/comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 747,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This trial compares two lipid emulsion types (MCT/LCT vs LCT) within parenteral nutrition and does not compare hypocaloric versus normo-/hypercaloric or no nutrition support, so it does not meet the intervention/comparison criteria."
+}

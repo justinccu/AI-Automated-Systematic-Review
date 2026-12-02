@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005139",
+ "pmid": "19118696",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d7652c9042263ee38b67ec60405ecca90b1230dca064034922a963bbcf3ae59",
+ "abstract_chars": 2585,
+ "latency_s": 3.42,
+ "timestamp": "2026-11-30T02:25:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial comparing ranibizumab versus photodynamic therapy (verteporfin PDT) in patients with neovascular AMD with 2-year follow-up, directly meeting the inclusion criteria of anti-VEGF versus control treatment with at least one year follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1232,
+  "completion": 76
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial comparing ranibizumab versus photodynamic therapy (verteporfin PDT) in patients with neovascular AMD with 2-year follow-up, directly meeting the inclusion criteria of anti-VEGF versus control treatment with at least one year follow-up."
+}

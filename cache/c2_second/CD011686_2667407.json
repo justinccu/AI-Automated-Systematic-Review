@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "2667407",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c707465b2d125c73b7f5ed8bdaee03ab8d496ffadbe46cdebc3b0069c1ee4606",
+ "abstract_chars": 765,
+ "latency_s": 34.35,
+ "timestamp": "2026-11-13T23:06:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates CT as a diagnostic tool rather than the NEXUS criteria or Canadian C-spine Rule, and does not specify a pediatric population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 432,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates CT as a diagnostic tool rather than the NEXUS criteria or Canadian C-spine Rule, and does not specify a pediatric population."
+}

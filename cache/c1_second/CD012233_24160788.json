@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012233",
+ "pmid": "24160788",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e991457ae04a815d12549c367a4bf241f79969fc527d70338b0e5a8f9b47107",
+ "abstract_chars": 1634,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-30T02:15:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective study examines the association between gallbladder polyps and cancer and does not report diagnostic accuracy data (true/false positives and negatives) for TAUS or EUS against the required reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 695,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This retrospective study examines the association between gallbladder polyps and cancer and does not report diagnostic accuracy data (true/false positives and negatives) for TAUS or EUS against the required reference standard."
+}

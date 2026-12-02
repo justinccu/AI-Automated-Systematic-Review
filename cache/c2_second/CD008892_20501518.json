@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "20501518",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8fb3ec888b21f763dafec4600007309a778d162114bd099fcf1698213ab50d2a",
+ "abstract_chars": 1073,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T22:45:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic science study characterizing bacterial O-antigen structures and genetics, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients with suspected enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 579,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a basic science study characterizing bacterial O-antigen structures and genetics, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients with suspected enteric fever."
+}

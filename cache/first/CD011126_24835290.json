@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "24835290",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "637733b34f6f5aca7e70ccf899f3c506a026bb2ab9cd36d975131acd2ee9762a",
+ "abstract_chars": 1749,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:37:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns radioguided surgery and perioperative imaging in cancer, not 3D versus 2D saline infusion sonography for diagnosing intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 855,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This record concerns radioguided surgery and perioperative imaging in cancer, not 3D versus 2D saline infusion sonography for diagnosing intracavitary lesions in women with AUB or subfertility."
+}

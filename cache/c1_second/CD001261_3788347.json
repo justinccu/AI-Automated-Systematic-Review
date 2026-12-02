@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD001261",
+ "pmid": "3788347",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "27c977ef3777733aaa4fed07118b5407d783519ed78c304394432bb083608068",
+ "abstract_chars": 1063,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-30T02:37:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational field study comparing intradermal versus subcutaneous administration during an epidemic, not a randomized or quasi-randomized controlled trial, so it fails the study design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 419,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an observational field study comparing intradermal versus subcutaneous administration during an epidemic, not a randomized or quasi-randomized controlled trial, so it fails the study design criterion."
+}

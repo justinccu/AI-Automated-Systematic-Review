@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010864",
+ "pmid": "8880167",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a1adede7487280903927f316452258254b239d08bd66d5ee2947c745cfd7f8f0",
+ "abstract_chars": 1920,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-30T02:32:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness modelling study, not a cross-sectional diagnostic accuracy study of D-dimer against the specified reference standards.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness modelling study, not a cross-sectional diagnostic accuracy study of D-dimer against the specified reference standards."
+}

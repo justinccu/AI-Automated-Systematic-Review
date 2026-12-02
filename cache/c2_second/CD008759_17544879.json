@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008759",
+ "pmid": "17544879",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "79edfe53cc8a336c46b041119cebb7722b10e72be9eac6c9fa1806cc15ada05e",
+ "abstract_chars": 1773,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-30T02:33:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates the diagnostic accuracy of platelet count (a specified index test) against endoscopy (reference standard) for diagnosing oesophageal varices in patients with chronic liver disease (PBC), excluding those with variceal bleeding.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 875,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This study evaluates the diagnostic accuracy of platelet count (a specified index test) against endoscopy (reference standard) for diagnosing oesophageal varices in patients with chronic liver disease (PBC), excluding those with variceal bleeding."
+}

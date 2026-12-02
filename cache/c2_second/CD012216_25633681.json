@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "25633681",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "682164c7894e15d4a371f3d3cf08305e727c747e799d751e796e31dee82e9f89",
+ "abstract_chars": 1348,
+ "latency_s": 33.8,
+ "timestamp": "2026-11-13T23:14:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares amyloid burden between MCI patients with and without lifetime depression but does not evaluate the diagnostic accuracy of 18F-florbetapir PET for predicting progression to Alzheimer's disease dementia or other dementias.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study compares amyloid burden between MCI patients with and without lifetime depression but does not evaluate the diagnostic accuracy of 18F-florbetapir PET for predicting progression to Alzheimer's disease dementia or other dementias."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012551",
+ "pmid": "20089269",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6c8d3a91b5bb4bd882c04c39e3f4eaa7c77eef6429c175a914e754bd57ddd2aa",
+ "abstract_chars": 1914,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:50:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial evaluates an antibiotic versus placebo for type IV asymptomatic prostatitis with the aim of reducing PSA/prostate cancer confounding, not a non-pharmacological intervention for chronic prostatitis/chronic pelvic pain syndrome.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This trial evaluates an antibiotic versus placebo for type IV asymptomatic prostatitis with the aim of reducing PSA/prostate cancer confounding, not a non-pharmacological intervention for chronic prostatitis/chronic pelvic pain syndrome."
+}

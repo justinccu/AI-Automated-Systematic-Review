@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "19066924",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0a26186429134f24b462f9be350a3cb0acd2baf04297e9a76e75e0bf82c80628",
+ "abstract_chars": 289,
+ "latency_s": 35.79,
+ "timestamp": "2026-11-13T23:05:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of hysteroscopic myomectomy treatment and pregnancy outcome, not a diagnostic test accuracy study evaluating 2D SIS or 3D SIS against hysteroscopy as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of hysteroscopic myomectomy treatment and pregnancy outcome, not a diagnostic test accuracy study evaluating 2D SIS or 3D SIS against hysteroscopy as required by the selection criteria."
+}

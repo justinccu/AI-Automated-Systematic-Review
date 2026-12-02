@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008054",
+ "pmid": "12509094",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dec8964ef5ddc6390ce7b36c60b68ea5120651d95972b39710a09b4e317b2451",
+ "abstract_chars": 867,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:38:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general commentary/review on screening technologies without reporting a primary study of HC2 testing versus repeat cytology in women with ASCUS or LSIL verified by colposcopy and biopsy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a general commentary/review on screening technologies without reporting a primary study of HC2 testing versus repeat cytology in women with ASCUS or LSIL verified by colposcopy and biopsy."
+}

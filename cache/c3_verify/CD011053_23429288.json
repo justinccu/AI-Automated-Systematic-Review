@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "23429288",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1c3d49d2a70154a30641a31ed6743b3f4ebe9c369e461c576641a964e14dcbbe",
+ "abstract_chars": 1529,
+ "latency_s": 10.15,
+ "timestamp": "2026-11-13T23:03:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic science study of CUL1 in trophoblast invasion and pre-eclampsia, involving none of the index tests (CTPA, lung scintigraphy, MRA) or pregnant patients suspected of pulmonary embolism required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "This is a basic science study of CUL1 in trophoblast invasion and pre-eclampsia, involving none of the index tests (CTPA, lung scintigraphy, MRA) or pregnant patients suspected of pulmonary embolism required by the selection criteria."
+}

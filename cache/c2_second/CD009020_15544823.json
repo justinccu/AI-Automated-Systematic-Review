@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009020",
+ "pmid": "15544823",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec60c146fa69a4fd3708dee6fcbf4bdf63b9d4e7932747663fe7b8b5c782871e",
+ "abstract_chars": 513,
+ "latency_s": 5.55,
+ "timestamp": "2026-11-30T02:36:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of diagnosis and treatment of SLAP lesions and biceps injuries, not a prospective diagnostic accuracy study of MRI, MRA or US against arthroscopy/surgery for rotator cuff tears.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 442,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of diagnosis and treatment of SLAP lesions and biceps injuries, not a prospective diagnostic accuracy study of MRI, MRA or US against arthroscopy/surgery for rotator cuff tears."
+}

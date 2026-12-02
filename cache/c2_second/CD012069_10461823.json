@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "10461823",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "39ecf228e636ed27b72b73c62f4ca1e1e5501d78bb513be54b849adc95ec8e8f",
+ "abstract_chars": 885,
+ "latency_s": 4.14,
+ "timestamp": "2026-11-30T02:59:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report (non-randomised design) describing adverse cardiac events during methylphenidate treatment in an adolescent with ADHD, which meets the inclusion criteria for adverse event assessment.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This is a patient report (non-randomised design) describing adverse cardiac events during methylphenidate treatment in an adolescent with ADHD, which meets the inclusion criteria for adverse event assessment."
+}

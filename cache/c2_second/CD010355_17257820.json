@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010355",
+ "pmid": "17257820",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "412cd0aa81833c75b698eaa893b00ad8404242d36f91e4cbc75224602c89ac31",
+ "abstract_chars": 1416,
+ "latency_s": 4.2,
+ "timestamp": "2026-11-30T02:48:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized clinical trial comparing NIPPV (NIPSV) versus standard treatment in lung cancer patients undergoing pulmonary resection (lobectomy), which meets the selection criteria for the review.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This is a randomized clinical trial comparing NIPPV (NIPSV) versus standard treatment in lung cancer patients undergoing pulmonary resection (lobectomy), which meets the selection criteria for the review."
+}

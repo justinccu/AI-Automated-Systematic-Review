@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "9622351",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7cf396d6a700638002f163087d7d5f60aff1d595288f661904a0ebd53b157798",
+ "abstract_chars": 1847,
+ "latency_s": 37.2,
+ "timestamp": "2026-11-13T22:49:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic microbiology study of S. typhimurium genetics and colony morphology, not a diagnostic accuracy study of an enteric fever RDT in symptomatic patients from endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 796,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a basic microbiology study of S. typhimurium genetics and colony morphology, not a diagnostic accuracy study of an enteric fever RDT in symptomatic patients from endemic areas."
+}

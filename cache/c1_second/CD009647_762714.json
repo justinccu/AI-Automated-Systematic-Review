@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009647",
+ "pmid": "762714",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9f0b38fb6d064d266b2abe07ed52f49c6901c3b3e162168556bf48e164ec6bf7",
+ "abstract_chars": 955,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-30T02:42:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about postoperative metabolic and fluid balance changes in 10 hip replacement patients, not diagnostic accuracy of clinical tests for water-loss dehydration in people aged \u226565, and it reports no reference standard/index test comparisons.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 518,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study is about postoperative metabolic and fluid balance changes in 10 hip replacement patients, not diagnostic accuracy of clinical tests for water-loss dehydration in people aged \u226565, and it reports no reference standard/index test comparisons."
+}

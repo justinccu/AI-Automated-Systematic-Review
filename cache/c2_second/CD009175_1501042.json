@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "1501042",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "63d281ed3c6c005a12ff22d7693ac90c42d88b1015997a8110db35612653f1fc",
+ "abstract_chars": 934,
+ "latency_s": 11.24,
+ "timestamp": "2026-11-13T22:48:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of group B streptococcal pneumonia with diaphragmatic hernia, not a prospective study of M. pneumoniae diagnostic accuracy with 2x2 table data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of group B streptococcal pneumonia with diaphragmatic hernia, not a prospective study of M. pneumoniae diagnostic accuracy with 2x2 table data."
+}

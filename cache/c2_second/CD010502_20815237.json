@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010502",
+ "pmid": "20815237",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c288ed0488ae4b2e60aa02fe5e3215024e4243700e059f9da01c474495b42298",
+ "abstract_chars": 833,
+ "latency_s": 4.89,
+ "timestamp": "2026-11-30T02:49:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic science study of streptococcal protein-LDL binding interactions, not a diagnostic accuracy study comparing RADT with throat culture in children with pharyngitis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a basic science study of streptococcal protein-LDL binding interactions, not a diagnostic accuracy study comparing RADT with throat culture in children with pharyngitis."
+}

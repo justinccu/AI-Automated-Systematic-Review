@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010386",
+ "pmid": "22849649",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "108786329822fe29ae524af6d52b6deb603762b87e26e6fa08d45d145b47fe4d",
+ "abstract_chars": 2229,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:31:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses PET/SPECT for computer-aided AD diagnosis in a cross-sectional classification design, not 11C-PIB-PET in an MCI cohort with prospective clinical conversion to dementia as required.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 754,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study uses PET/SPECT for computer-aided AD diagnosis in a cross-sectional classification design, not 11C-PIB-PET in an MCI cohort with prospective clinical conversion to dementia as required."
+}

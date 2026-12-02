@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "24718402",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9117a877e2b75f7f6283dbfbd46da7ecf56cc8fd462cfa64bda1a58bdfdf3b65",
+ "abstract_chars": 2012,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-13T22:37:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MRgFUS treatment of fibroids, not the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 954,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MRgFUS treatment of fibroids, not the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy."
+}

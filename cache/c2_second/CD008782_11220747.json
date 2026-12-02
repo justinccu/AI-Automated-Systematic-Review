@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008782",
+ "pmid": "11220747",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ab766be953104068272dd3b9f7c7cb0a75fcda151c2e95aeb1170f166206278",
+ "abstract_chars": 579,
+ "latency_s": 3.62,
+ "timestamp": "2026-11-30T02:34:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates 14-3-3 protein (not amyloid beta) in CSF for diagnosing Creutzfeldt-Jakob disease in patients who already have dementia, not for predicting conversion from MCI to Alzheimer's or other dementias.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 527,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates 14-3-3 protein (not amyloid beta) in CSF for diagnosing Creutzfeldt-Jakob disease in patients who already have dementia, not for predicting conversion from MCI to Alzheimer's or other dementias."
+}

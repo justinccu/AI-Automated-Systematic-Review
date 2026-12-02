@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "20714004",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e5cc335d6a00e7e3545ce1b702491069ad179a6590c2f9a6d8fadb309b439cf6",
+ "abstract_chars": 1223,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-13T23:08:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on hepatitis C virus infection management in children, not on molecular assays for diagnosing bacterial or fungal sepsis in neonates.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on hepatitis C virus infection management in children, not on molecular assays for diagnosing bacterial or fungal sepsis in neonates."
+}

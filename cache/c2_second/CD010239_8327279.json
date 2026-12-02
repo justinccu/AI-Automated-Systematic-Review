@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010239",
+ "pmid": "8327279",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fbe7a415aeb258885c10c419e2cf63de41e027abc98dfdb065373a4f10513255",
+ "abstract_chars": 1415,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-30T02:47:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates bovine surfactant administration, not the comparison of lower versus higher initial oxygen concentrations titrated to oxygen saturation targets during resuscitation.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 611,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates bovine surfactant administration, not the comparison of lower versus higher initial oxygen concentrations titrated to oxygen saturation targets during resuscitation."
+}

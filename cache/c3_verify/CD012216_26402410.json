@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26402410",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "660193dbae1d2e6b1eb51a1bbc0c45842498839a603aef560d0d9d51f1f934af",
+ "abstract_chars": 689,
+ "latency_s": 9.69,
+ "timestamp": "2026-11-13T23:20:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a genetic association analysis of PLD3 variants with amyloid phenotypes and does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia, failing the index test/DTA objective criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 656,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study is a genetic association analysis of PLD3 variants with amyloid phenotypes and does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia, failing the index test/DTA objective criterion."
+}

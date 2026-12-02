@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "10701614",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9ea668d00d334d8df4e29474df632da000bc1843c15b68f35d18bf82735e6d88",
+ "abstract_chars": 1599,
+ "latency_s": 2.5,
+ "timestamp": "2026-11-13T23:07:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a different six-parameter clinical decision rule in adult blunt trauma patients, not the NEXUS criteria or Canadian C-spine Rule in a pediatric population as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 672,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a different six-parameter clinical decision rule in adult blunt trauma patients, not the NEXUS criteria or Canadian C-spine Rule in a pediatric population as required by the selection criteria."
+}

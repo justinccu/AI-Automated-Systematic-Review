@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD001261",
+ "pmid": "737043",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "40b5171bd8f98091873f34ff39876f2dc0d3a19d9d942f1dc08cb35010034efe",
+ "abstract_chars": 442,
+ "latency_s": 0.72,
+ "timestamp": "2026-11-30T02:23:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative/critical review of therapy and prophylaxis, not a randomized or quasi-randomized controlled trial comparing typhoid vaccines.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 320,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative/critical review of therapy and prophylaxis, not a randomized or quasi-randomized controlled trial comparing typhoid vaccines."
+}

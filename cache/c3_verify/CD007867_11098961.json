@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD007867",
+ "pmid": "11098961",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e5de2d4bbaf9598054f93c598b04d3a2d1a4f89aa592a93589b08796a2a828ff",
+ "abstract_chars": 1794,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-30T03:09:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record does not specify ICU admission, but at title/abstract screening records should be included when there is insufficient information to rule out eligibility, and this RCT of hypocaloric versus standard TPN in hospitalized adults could plausibly include critically-ill ICU patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 808,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "The record does not specify ICU admission, but at title/abstract screening records should be included when there is insufficient information to rule out eligibility, and this RCT of hypocaloric versus standard TPN in hospitalized adults could plausibly include critically-ill ICU patients."
+}

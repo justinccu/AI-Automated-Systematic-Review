@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "22357702",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "415fcac7dd93a16d0f373071647b62121a54728af11c89e511aafcfa0f248536",
+ "abstract_chars": 1832,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:39:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports use of a rapid typhoid antibody test (TUBEX TF) with blood culture confirmation in febrile patients in an endemic area, which could plausibly meet the diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 643,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The study reports use of a rapid typhoid antibody test (TUBEX TF) with blood culture confirmation in febrile patients in an endemic area, which could plausibly meet the diagnostic accuracy criteria."
+}

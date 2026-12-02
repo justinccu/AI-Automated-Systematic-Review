@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012165",
+ "pmid": "2140831",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8c87aae4e86c3b64cff230ecf742928206bdbba5c9ab05b92de9961f723db050",
+ "abstract_chars": 2289,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-30T02:47:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study measures serum gonadotropin bioactivity ratios, not endometrial biomarkers, and does not assess diagnostic accuracy against surgical diagnosis in women suspected of endometriosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1000,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study measures serum gonadotropin bioactivity ratios, not endometrial biomarkers, and does not assess diagnostic accuracy against surgical diagnosis in women suspected of endometriosis."
+}

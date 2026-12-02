@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "15851647",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "50df4c2d4e07158fc26b8809b1c250ac192cc23b38bf168c47a412d32b7edc78",
+ "abstract_chars": 2930,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-30T02:25:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a post hoc analysis of a randomized, double-blinded, active-controlled trial (ALLHAT) comparing a first-line RAS inhibitor (lisinopril) with other first-line antihypertensive classes (amlodipine, chlorthalidone) in hypertensive patients with ~4.9 years follow-up, so it could plausibly meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1061,
+  "completion": 87
+ },
+ "decision": "include",
+ "reason": "This is a post hoc analysis of a randomized, double-blinded, active-controlled trial (ALLHAT) comparing a first-line RAS inhibitor (lisinopril) with other first-line antihypertensive classes (amlodipine, chlorthalidone) in hypertensive patients with ~4.9 years follow-up, so it could plausibly meet the selection criteria."
+}

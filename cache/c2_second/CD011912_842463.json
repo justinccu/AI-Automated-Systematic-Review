@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011912",
+ "pmid": "842463",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "97ce8955f5e116e2b439c2aa6e23a13f50fe8416fa9c4e73f325f7a043c5490a",
+ "abstract_chars": 2084,
+ "latency_s": 2.98,
+ "timestamp": "2026-11-30T02:57:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines bronchopulmonary collateral circulation in patients with known d-transposition of the great arteries, not the diagnostic accuracy of pulse oximetry screening in asymptomatic newborns.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 883,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study examines bronchopulmonary collateral circulation in patients with known d-transposition of the great arteries, not the diagnostic accuracy of pulse oximetry screening in asymptomatic newborns."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD005139",
+ "pmid": "18937801",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "55a8a591e9f226c5b49431b044ce7336879ddc8a0178ed7ec8cbc86c4131177f",
+ "abstract_chars": 1583,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-30T02:25:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a non-randomized consecutive case series with only 6 months of follow-up, failing the RCT requirement and the minimum one-year follow-up criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 954,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a non-randomized consecutive case series with only 6 months of follow-up, failing the RCT requirement and the minimum one-year follow-up criterion."
+}

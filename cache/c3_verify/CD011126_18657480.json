@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "18657480",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8ad5cae050e952c98aa0f9b6c79d731eb575155272658ccaa1b6436e012b9d76",
+ "abstract_chars": 1639,
+ "latency_s": 36.86,
+ "timestamp": "2026-11-13T23:05:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses MR-guided focused ultrasound as a treatment for adenomyosis rather than the diagnostic accuracy of 2D SIS, 3D SIS, or 2D+3D SIS against hysteroscopy, so it fails the index test and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1055,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study assesses MR-guided focused ultrasound as a treatment for adenomyosis rather than the diagnostic accuracy of 2D SIS, 3D SIS, or 2D+3D SIS against hysteroscopy, so it fails the index test and reference standard criteria."
+}

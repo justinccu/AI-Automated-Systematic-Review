@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "14571749",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a2be7ed2d8b09b1157bed6b8aeedbdb253992ab2ff329ef5c41258b9b013468c",
+ "abstract_chars": 1680,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:36:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns esophageal carcinoma, not vulval cancer, and does not evaluate sentinel node assessment against complete inguinofemoral lymphadenectomy, so it clearly fails the population and index/comparator criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study concerns esophageal carcinoma, not vulval cancer, and does not evaluate sentinel node assessment against complete inguinofemoral lymphadenectomy, so it clearly fails the population and index/comparator criteria."
+}

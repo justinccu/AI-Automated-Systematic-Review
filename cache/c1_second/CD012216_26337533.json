@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26337533",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "61c6792e6bb867ad58c39c29c58b53ec2969bee34a346022dc9f0e609ab34cc9",
+ "abstract_chars": 2341,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:42:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a phantom/technical optimization study of image reconstruction conditions, not a diagnostic test accuracy study of 18F-florbetapir PET for progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 907,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a phantom/technical optimization study of image reconstruction conditions, not a diagnostic test accuracy study of 18F-florbetapir PET for progression from MCI to dementia."
+}

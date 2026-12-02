@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "19546768",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "25b623bacb3eb5ab20d5b45493775ed82da8bf1dc0e25aa43861a156ebc270f3",
+ "abstract_chars": 2109,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T23:02:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study is a consecutive series of pregnant patients suspected of pulmonary embolism undergoing index tests (CTPA or ventilation-perfusion), and the abstract does not provide enough information to rule out the use of clinical follow-up or pulmonary angiography as a reference test.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 825,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "The study is a consecutive series of pregnant patients suspected of pulmonary embolism undergoing index tests (CTPA or ventilation-perfusion), and the abstract does not provide enough information to rule out the use of clinical follow-up or pulmonary angiography as a reference test."
+}

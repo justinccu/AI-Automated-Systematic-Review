@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "21284567",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6693fadb7de4e2536cfaf62da36e119ee6b16887d6e9a5c2363c7c55d44bf7ee",
+ "abstract_chars": 1690,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:45:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a rapid test for Pseudomonas aeruginosa, not group A streptococcus, and does not compare RADT with throat culture in children with pharyngitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a rapid test for Pseudomonas aeruginosa, not group A streptococcus, and does not compare RADT with throat culture in children with pharyngitis."
+}

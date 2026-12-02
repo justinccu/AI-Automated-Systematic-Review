@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "21654700",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f78ee6b1e221e217c7f3cbdccdc22aa64fdc26374d0d5ef3d213292c03b00d7c",
+ "abstract_chars": 1509,
+ "latency_s": 3.44,
+ "timestamp": "2026-11-13T22:50:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized controlled trial of micronutrient-fortified food on morbidity in infants, not a diagnostic test accuracy study of clinical symptoms and signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 711,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized controlled trial of micronutrient-fortified food on morbidity in infants, not a diagnostic test accuracy study of clinical symptoms and signs for M. pneumoniae in children with community-acquired pneumonia."
+}

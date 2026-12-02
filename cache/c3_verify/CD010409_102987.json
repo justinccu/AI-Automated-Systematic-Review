@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "102987",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9985a2a4b71c5431ad9c050e25e5edf9e3f471a584f2d578d055fceb3709e77a",
+ "abstract_chars": 0,
+ "latency_s": 2.36,
+ "timestamp": "2026-11-13T22:57:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a breast inspection topic unrelated to sentinel node assessment in vulval cancer, so it clearly fails the review's population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 370,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a breast inspection topic unrelated to sentinel node assessment in vulval cancer, so it clearly fails the review's population and index test criteria."
+}

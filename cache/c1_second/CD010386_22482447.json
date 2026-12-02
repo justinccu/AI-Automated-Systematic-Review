@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010386",
+ "pmid": "22482447",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8d0d4775cdb424b06a614e662cf63a0979c60f56c2d898a1fca4b15098374ca5",
+ "abstract_chars": 1117,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:44:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of cerebral amyloid angiopathy pathogenesis with no MCI cohort, no baseline 11C-PIB-PET, and no diagnostic accuracy data against a dementia reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of cerebral amyloid angiopathy pathogenesis with no MCI cohort, no baseline 11C-PIB-PET, and no diagnostic accuracy data against a dementia reference standard."
+}

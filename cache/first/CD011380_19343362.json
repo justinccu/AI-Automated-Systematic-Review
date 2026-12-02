@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011380",
+ "pmid": "19343362",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2785b76e0c23decdf039f3b709076d95677fb5b697a3bfcfd8160f38ff8a3086",
+ "abstract_chars": 972,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-30T02:32:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This RCT evaluates head louse infestation treatments in participants, not infantile seborrhoeic dermatitis in children aged birth to 24 months.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 491,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This RCT evaluates head louse infestation treatments in participants, not infantile seborrhoeic dermatitis in children aged birth to 24 months."
+}

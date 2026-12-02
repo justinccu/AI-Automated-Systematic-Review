@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "14704811",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "02c0ab22ccb5f50aaeef7dff6679e5289ae81bce874dff752931a0adbbc30f7a",
+ "abstract_chars": 1159,
+ "latency_s": 2.92,
+ "timestamp": "2026-11-13T23:01:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes a congenital intracranial cavernous angioma in an infant, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 611,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "This record describes a congenital intracranial cavernous angioma in an infant, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria."
+}

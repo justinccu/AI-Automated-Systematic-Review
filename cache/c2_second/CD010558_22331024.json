@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010558",
+ "pmid": "22331024",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6dc7e60825a4dd51f6950c2ec14acef366bb8dc7fb20c3d23d56bfa35249e03b",
+ "abstract_chars": 1798,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-30T02:15:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological cohort study of socioeconomic risk factors for depression, not a randomised controlled trial of a psychological therapy for treatment-resistant depression.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 743,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological cohort study of socioeconomic risk factors for depression, not a randomised controlled trial of a psychological therapy for treatment-resistant depression."
+}

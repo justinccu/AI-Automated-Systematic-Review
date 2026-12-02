@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012347",
+ "pmid": "27591157",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ed2775100fb9885df7cef459ddf80536d48b21f3e08c521b12b1e4e9a511f4a",
+ "abstract_chars": 1943,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:35:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised controlled trial in COPD patients with major depression comparing two psychological/behavioral interventions (PID-C vs PSA) with depressive symptoms measured at baseline, plausibly meeting the review's population, intervention, and design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This is a randomised controlled trial in COPD patients with major depression comparing two psychological/behavioral interventions (PID-C vs PSA) with depressive symptoms measured at baseline, plausibly meeting the review's population, intervention, and design criteria."
+}

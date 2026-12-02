@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010632",
+ "pmid": "9605717",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3df91cae8e37bd058624ad5e25d4789295e2712e647e89d9fba21752a11c4e96",
+ "abstract_chars": 1794,
+ "latency_s": 2.27,
+ "timestamp": "2026-11-30T02:51:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines corticobasal degeneration patients (not MCI at baseline) and does not assess 18F-FDG PET accuracy for predicting conversion from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 727,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study examines corticobasal degeneration patients (not MCI at baseline) and does not assess 18F-FDG PET accuracy for predicting conversion from MCI to dementia."
+}

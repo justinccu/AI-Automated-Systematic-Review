@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "13712382",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ea0941ba511834303bdacd98a9ce4f488ed5f5b3fa878ec32d4148663aff40f5",
+ "abstract_chars": 0,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:44:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests a serological study during a typhoid epidemic, which could plausibly evaluate a rapid diagnostic test for enteric fever, and the absence of an abstract means there is insufficient information to rule it out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 312,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The title suggests a serological study during a typhoid epidemic, which could plausibly evaluate a rapid diagnostic test for enteric fever, and the absence of an abstract means there is insufficient information to rule it out."
+}

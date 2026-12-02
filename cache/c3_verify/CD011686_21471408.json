@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "21471408",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f15b580500a4c72be9991f4912c61bf190961ccf4796f85e89836f03d7058c1f",
+ "abstract_chars": 0,
+ "latency_s": 3.67,
+ "timestamp": "2026-11-13T23:09:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a spinal epidural hematoma that does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which the selection criteria require.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 359,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a spinal epidural hematoma that does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which the selection criteria require."
+}

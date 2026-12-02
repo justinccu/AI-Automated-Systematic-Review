@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "19478674",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8f54282ea7e5e7add245918f5ddc79f806db6436f847cdc3a1c95be891e75d83",
+ "abstract_chars": 2173,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:42:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Randomized trial of systemic IV lidocaine versus saline in adults undergoing thoracic surgery assessing postoperative pain and morphine requirements, plausibly meeting the comparison and population criteria though timing of infusion initiation is not fully specified.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "Randomized trial of systemic IV lidocaine versus saline in adults undergoing thoracic surgery assessing postoperative pain and morphine requirements, plausibly meeting the comparison and population criteria though timing of infusion initiation is not fully specified."
+}

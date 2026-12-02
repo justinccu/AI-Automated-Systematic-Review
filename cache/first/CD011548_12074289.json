@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011548",
+ "pmid": "12074289",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bfc5f5096545460f648358ab940fce5f53a5aeaaae63e61b25fe04669a6b08fb",
+ "abstract_chars": 1075,
+ "latency_s": 1.61,
+ "timestamp": "2026-11-30T02:31:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a veterinary case series on cats describing pathogenesis and outcome of extrahepatic biliary obstruction, not a diagnostic accuracy study reporting true/false positives and negatives for ultrasound or liver function tests against the specified reference standard in people suspected of common bile duct stones.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 584,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a veterinary case series on cats describing pathogenesis and outcome of extrahepatic biliary obstruction, not a diagnostic accuracy study reporting true/false positives and negatives for ultrasound or liver function tests against the specified reference standard in people suspected of common bile duct stones."
+}

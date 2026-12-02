@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "12632348",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "426a3489dd3f887c538899c819e4eac007c66fb2b6beb042467b9fc212f3a484",
+ "abstract_chars": 1894,
+ "latency_s": 2.15,
+ "timestamp": "2026-11-13T22:42:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serum amylase/lipase for pancreatic injury in pediatric trauma patients, not amylase in drain fluid for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 723,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serum amylase/lipase for pancreatic injury in pediatric trauma patients, not amylase in drain fluid for pancreatic leak after pancreatic resection."
+}

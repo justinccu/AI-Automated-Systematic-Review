@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "11303262",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9d4ada1774484ff5d0f195a7e014522e1a31b61b01f7fafed518335440cad4d1",
+ "abstract_chars": 1127,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T22:40:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not report data on clinical symptoms and signs in sufficient detail to construct 2 x 2 tables, as the abstract focuses on the prevalence and treatment outcomes of M. pneumoniae and C. pneumoniae infections without mentioning clinical diagnostic accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study does not report data on clinical symptoms and signs in sufficient detail to construct 2 x 2 tables, as the abstract focuses on the prevalence and treatment outcomes of M. pneumoniae and C. pneumoniae infections without mentioning clinical diagnostic accuracy."
+}

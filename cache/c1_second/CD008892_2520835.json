@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "2520835",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d08613732c90ea50414fb8b4c7b42c959f35f429d2e65b80b3d6288f7f918145",
+ "abstract_chars": 1156,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:39:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the Widal agglutination test as a phenotype in children with confirmed typhoid, not a commercially available rapid diagnostic test, and the Widal test is not an RDT under the review's scope.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 519,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the Widal agglutination test as a phenotype in children with confirmed typhoid, not a commercially available rapid diagnostic test, and the Widal test is not an RDT under the review's scope."
+}

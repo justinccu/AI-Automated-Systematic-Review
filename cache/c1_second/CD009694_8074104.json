@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009694",
+ "pmid": "8074104",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5bfb23aa5ad5b4074ee8d450b9a5822bdea193278949f2966a5fe08743a047d2",
+ "abstract_chars": 1354,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T02:42:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report/autopsy study of a traumatic tela choroidea tear, not a case series or cohort study comparing CT angiography with neurological brain death criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 532,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report/autopsy study of a traumatic tela choroidea tear, not a case series or cohort study comparing CT angiography with neurological brain death criteria."
+}

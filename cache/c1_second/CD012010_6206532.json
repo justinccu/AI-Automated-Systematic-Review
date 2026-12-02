@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012010",
+ "pmid": "6206532",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "51d8b21a988cc2121cc90b1b9084cfac308ca9295d16beb69c5ad798a4afcb23",
+ "abstract_chars": 1004,
+ "latency_s": 1.6,
+ "timestamp": "2026-11-30T02:47:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal treatment study that does not evaluate the diagnostic test accuracy of the index tests against a reference standard for diagnosing acute pancreatitis in patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 569,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is an animal treatment study that does not evaluate the diagnostic test accuracy of the index tests against a reference standard for diagnosing acute pancreatitis in patients."
+}

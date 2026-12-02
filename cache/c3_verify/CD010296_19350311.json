@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "19350311",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e948fc05c65faaf3c84b4dac2c2259256058d6db360c6355adefa9075b1498bb",
+ "abstract_chars": 1200,
+ "latency_s": 3.25,
+ "timestamp": "2026-11-13T22:54:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses acute mesenteric ischemia diagnosis, not endoleak detection in patients after EVAR, so it clearly fails the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record addresses acute mesenteric ischemia diagnosis, not endoleak detection in patients after EVAR, so it clearly fails the population and target condition criteria."
+}

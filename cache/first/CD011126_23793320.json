@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "23793320",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "853a20c26c1d9a199dd810552f5e92f7ee2ed9259d7bba17a332e0b12a87383f",
+ "abstract_chars": 0,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:37:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of M\u00fcllerian adenosarcoma with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly does not meet the diagnostic test accuracy study criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of M\u00fcllerian adenosarcoma with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly does not meet the diagnostic test accuracy study criteria."
+}

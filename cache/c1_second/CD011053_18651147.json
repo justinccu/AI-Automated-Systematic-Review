@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "18651147",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7464a1e24668630d238423098f0cc62f674efa3891db0493d5561dcbcb7da208",
+ "abstract_chars": 1365,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:40:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record concerns pregnant patients suspected of PE undergoing CTPA (an index test), and the abstract does not report a reference standard or diagnostic accuracy, so it cannot be clearly ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "The record concerns pregnant patients suspected of PE undergoing CTPA (an index test), and the abstract does not report a reference standard or diagnostic accuracy, so it cannot be clearly ruled out."
+}

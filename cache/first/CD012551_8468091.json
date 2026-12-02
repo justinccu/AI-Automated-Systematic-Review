@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012551",
+ "pmid": "8468091",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "45ca36d18907b51d852cfedb82f479824a133e8e75a7136f7b34f7d57e3eae4e",
+ "abstract_chars": 1587,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-30T02:36:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative literature review on infection and male infertility, not a randomised controlled trial of non-pharmacological interventions in men with CP/CPPS.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 542,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative literature review on infection and male infertility, not a randomised controlled trial of non-pharmacological interventions in men with CP/CPPS."
+}

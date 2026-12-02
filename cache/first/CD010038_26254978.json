@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010038",
+ "pmid": "26254978",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5a8e8992678cccbda85ba020e47519bd1a1dab854f678e440b2dd3f61b7257d4",
+ "abstract_chars": 1802,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-30T02:30:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective cohort study of HPV vaccination delivery systems, not an RCT or cluster-RCT of a face-to-face parent education intervention, and HPV is explicitly excluded from the review's scope.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 721,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective cohort study of HPV vaccination delivery systems, not an RCT or cluster-RCT of a face-to-face parent education intervention, and HPV is explicitly excluded from the review's scope."
+}

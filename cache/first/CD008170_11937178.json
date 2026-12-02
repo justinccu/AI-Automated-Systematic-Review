@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008170",
+ "pmid": "11937178",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dbb6041d7cd7d77dcd5ba1bae289b14fb765904a33901a170be0760d579fef70",
+ "abstract_chars": 1900,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-30T02:25:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a double-masked randomized active-controlled trial in essential hypertension comparing a first-line RAS inhibitor (losartan) with another first-line class (atenolol) over at least 4 years and reporting morbidity/mortality outcomes, meeting all selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This is a double-masked randomized active-controlled trial in essential hypertension comparing a first-line RAS inhibitor (losartan) with another first-line class (atenolol) over at least 4 years and reporting morbidity/mortality outcomes, meeting all selection criteria."
+}

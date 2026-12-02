@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "10548305",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "05cd3e6e497c86269279a76632006037cc44d7a2e6dc397358a26b4a432db497",
+ "abstract_chars": 1081,
+ "latency_s": 7.88,
+ "timestamp": "2026-11-13T22:39:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of commercially available rapid serologic tests (Typhidot and Typhidot-M) in symptomatic children with suspected typhoid fever in an endemic area, using blood culture as the reference standard, which meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of commercially available rapid serologic tests (Typhidot and Typhidot-M) in symptomatic children with suspected typhoid fever in an endemic area, using blood culture as the reference standard, which meets the selection criteria."
+}

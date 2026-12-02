@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "19192665",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "12f99812ca7b73275665f49c12de747848baf6dde9a20131453b4d61f00ef6f0",
+ "abstract_chars": 1169,
+ "latency_s": 9.56,
+ "timestamp": "2026-11-13T22:59:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates diagnostic accuracy of sentinel lymph node assessment (intraoperative frozen section) in vulvar cancer patients and reports sensitivity/specificity data, which plausibly meets the criteria for sentinel node assessment with histological examination compared to reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 633,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The study evaluates diagnostic accuracy of sentinel lymph node assessment (intraoperative frozen section) in vulvar cancer patients and reports sensitivity/specificity data, which plausibly meets the criteria for sentinel node assessment with histological examination compared to reference standard."
+}

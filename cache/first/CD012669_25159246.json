@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012669",
+ "pmid": "25159246",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "11573de93e1d216cc5cf5a8b6e88cc168c81ab1a8ac46548d66db25f955bede7",
+ "abstract_chars": 2315,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-30T02:36:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the association between FAST use and abdominal CT utilization rather than reporting diagnostic accuracy data (2 x 2 table of sensitivity/specificity) against a reference standard, so it does not meet the criterion requiring sufficient information to construct a 2 x 2 table.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 982,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the association between FAST use and abdominal CT utilization rather than reporting diagnostic accuracy data (2 x 2 table of sensitivity/specificity) against a reference standard, so it does not meet the criterion requiring sufficient information to construct a 2 x 2 table."
+}

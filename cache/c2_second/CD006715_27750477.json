@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD006715",
+ "pmid": "27750477",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e86a10b0582cfe82e7ff9dc7b29ad12cf99144957e23a5d8ec4ddb4f0734bf1e",
+ "abstract_chars": 0,
+ "latency_s": 5.69,
+ "timestamp": "2026-11-30T02:27:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes epidural analgesia for labour, not for cardiac surgery, so it clearly does not meet the criterion of adults undergoing cardiac surgery.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 293,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The record describes epidural analgesia for labour, not for cardiac surgery, so it clearly does not meet the criterion of adults undergoing cardiac surgery."
+}

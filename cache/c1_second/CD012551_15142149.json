@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012551",
+ "pmid": "15142149",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "968dfd1766eea01038e473556078868d811e75eae9ba4afcd5f6980bd83ac629",
+ "abstract_chars": 1665,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:50:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Finasteride is a pharmacological intervention, so this trial does not meet the criterion of evaluating non-pharmacological therapies.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "Finasteride is a pharmacological intervention, so this trial does not meet the criterion of evaluating non-pharmacological therapies."
+}

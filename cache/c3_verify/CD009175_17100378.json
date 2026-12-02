@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "17100378",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ee3a8f7b2280aa5869f28b1c94a2ebefe0077fdc46ae035ea11b787c409fdba1",
+ "abstract_chars": 1317,
+ "latency_s": 3.18,
+ "timestamp": "2026-11-13T22:50:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited patients aged >=2 years (including children) with CAP, confirmed M. pneumoniae via serology and/or PCR, and compared clinical presentations between groups, so it plausibly meets the criteria and cannot be ruled out at title/abstract screening despite not explicitly stating consecutive recruitment or extractable pediatric 2x2 data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 88
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited patients aged >=2 years (including children) with CAP, confirmed M. pneumoniae via serology and/or PCR, and compared clinical presentations between groups, so it plausibly meets the criteria and cannot be ruled out at title/abstract screening despite not explicitly stating consecutive recruitment or extractable pediatric 2x2 data."
+}

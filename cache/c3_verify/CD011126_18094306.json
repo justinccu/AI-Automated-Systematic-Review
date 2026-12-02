@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "18094306",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dbdc73bf8acd94ad193c87bf064d60477673241b46b153a30e907fc585bde4dd",
+ "abstract_chars": 766,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-13T23:04:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses cross-sectional imaging of benign renal neoplasms, which does not match the required population (women with AUB or subfertility) or index tests (2D/3D saline infusion sonography for intracavitary uterine lesions).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 819,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The record addresses cross-sectional imaging of benign renal neoplasms, which does not match the required population (women with AUB or subfertility) or index tests (2D/3D saline infusion sonography for intracavitary uterine lesions)."
+}

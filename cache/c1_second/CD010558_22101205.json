@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010558",
+ "pmid": "22101205",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e523a63b155146df959e2d6e29064c80ef5ef5b2b7e47ab5ecef54cdeb2caac3",
+ "abstract_chars": 1566,
+ "latency_s": 1.58,
+ "timestamp": "2026-11-30T02:15:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is an RCT protocol of CBT added to antidepressant medication versus usual care in adults with treatment-resistant depression meeting ICD-10 criteria, matching the review's comparison and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "This is an RCT protocol of CBT added to antidepressant medication versus usual care in adults with treatment-resistant depression meeting ICD-10 criteria, matching the review's comparison and population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "23624444",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f475f54268e553b177be02d4cf59bbf50df1bd092303a532b0993da003783bc4",
+ "abstract_chars": 1081,
+ "latency_s": 9.17,
+ "timestamp": "2026-11-13T23:17:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns pleural fluid amylase for diagnosing pancreaticopleural fistula rather than drain fluid amylase for diagnosing pancreatic leak after pancreatic resection, so it clearly falls outside the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 575,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record concerns pleural fluid amylase for diagnosing pancreaticopleural fistula rather than drain fluid amylase for diagnosing pancreatic leak after pancreatic resection, so it clearly falls outside the selection criteria."
+}

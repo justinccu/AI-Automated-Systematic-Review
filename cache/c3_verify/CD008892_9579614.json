@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "9579614",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "eee87a2db6f0a1ce12fd60f58ce8f6bc3ff95b77ee45a9a8a4043411077daf03",
+ "abstract_chars": 1948,
+ "latency_s": 43.34,
+ "timestamp": "2026-11-13T22:49:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid antibody-based dot-blot ELISA for enteric fever in symptomatic patients in an endemic area (Vietnam) using blood culture as the reference standard, which meets the Grade 2 reference criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 820,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid antibody-based dot-blot ELISA for enteric fever in symptomatic patients in an endemic area (Vietnam) using blood culture as the reference standard, which meets the Grade 2 reference criterion."
+}

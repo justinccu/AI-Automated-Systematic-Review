@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009647",
+ "pmid": "14635559",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fe17513a348d9f40392a4ee7f92068b70caa56a3dc2154bd8f2a01304308efd5",
+ "abstract_chars": 1945,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-30T02:42:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses ACTH stimulation testing for hypoadrenalism in lung cancer patients, not clinical symptoms/signs/tests for water-loss dehydration in people aged \u226565, so it clearly does not meet the review's population and index/reference test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 777,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study assesses ACTH stimulation testing for hypoadrenalism in lung cancer patients, not clinical symptoms/signs/tests for water-loss dehydration in people aged \u226565, so it clearly does not meet the review's population and index/reference test criteria."
+}

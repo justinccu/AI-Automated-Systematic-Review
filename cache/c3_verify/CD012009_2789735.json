@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "2789735",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8fe402575d72e3b15ace91a1f9bd6ef7c99d97fd832e38e32d61fdfa8bf98b5f",
+ "abstract_chars": 981,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-13T23:17:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a pancreatico-colo-cutaneous fistula following hemicolectomy, not a diagnostic accuracy study of drain fluid amylase at 48 hours or more in patients who underwent pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 605,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a pancreatico-colo-cutaneous fistula following hemicolectomy, not a diagnostic accuracy study of drain fluid amylase at 48 hours or more in patients who underwent pancreatic resection."
+}

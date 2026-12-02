@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009647",
+ "pmid": "12853804",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f515946f846a30d23186de9fbdee0bc20464d2655850eb1b4614f2384d71d26d",
+ "abstract_chars": 1511,
+ "latency_s": 5.22,
+ "timestamp": "2026-11-30T03:10:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates AVP physiology and nocturnal polyuria mechanisms, not diagnostic accuracy of clinical symptoms, signs, or tests against a water-loss dehydration reference standard (e.g., serum osmolality \u2265295 mOsm/kg).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 798,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates AVP physiology and nocturnal polyuria mechanisms, not diagnostic accuracy of clinical symptoms, signs, or tests against a water-loss dehydration reference standard (e.g., serum osmolality \u2265295 mOsm/kg)."
+}

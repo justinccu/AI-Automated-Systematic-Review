@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007427",
+ "pmid": "17077728",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "702cfafdb8f1ddfd30eb2a0cdb36236e0f780c5c910f0b1fe026f7c5d26fa33f",
+ "abstract_chars": 1549,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-30T02:38:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of spinal osteoblastoma, not a diagnostic test accuracy study of physical tests for shoulder impingement or associated local lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of spinal osteoblastoma, not a diagnostic test accuracy study of physical tests for shoulder impingement or associated local lesions."
+}

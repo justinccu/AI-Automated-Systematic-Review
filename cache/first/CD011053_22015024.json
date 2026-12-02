@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "22015024",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eeebe577fbfeb878b72660a3d764cdd907ec6d06fa7756f584bf1048a05c4832",
+ "abstract_chars": 1647,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:37:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic physiology study of placental vascular tone in normal placentas, not a diagnostic accuracy study of imaging for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 643,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a basic physiology study of placental vascular tone in normal placentas, not a diagnostic accuracy study of imaging for pulmonary embolism in pregnant patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD007868",
+ "pmid": "25913893",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "902469c7c5cd1fe5e0c603e2765b9ced16aef81d3343aea662feb10cba299720",
+ "abstract_chars": 1412,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:38:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This trial compared a fluoride rinse with a placebo rinse, not fluoride toothpastes of different concentrations or versus non-fluoride toothpaste.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This trial compared a fluoride rinse with a placebo rinse, not fluoride toothpastes of different concentrations or versus non-fluoride toothpaste."
+}

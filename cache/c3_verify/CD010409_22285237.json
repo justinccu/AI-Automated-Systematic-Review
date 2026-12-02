@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "22285237",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0aa24371de91a40ee97b9d56b35068d3c6e8e6aa911c78e0420596bab06959ea",
+ "abstract_chars": 0,
+ "latency_s": 2.16,
+ "timestamp": "2026-11-13T22:59:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is breast cancer, not vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 395,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "The study population is breast cancer, not vulval cancer as required by the selection criteria."
+}

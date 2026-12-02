@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011602",
+ "pmid": "24459644",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4624a143976ee915de9399acc666d6fcae935d9dbe33a2bb20c049721ad669be",
+ "abstract_chars": 1589,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-30T02:46:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates an ultrasonographic scoring system for diagnosing cirrhosis against liver biopsy as reference standard, but the abstract does not specify whether patients had alcoholic liver disease or whether the biopsy-ultrasound interval was within six months, so it cannot be clearly excluded.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 754,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The study evaluates an ultrasonographic scoring system for diagnosing cirrhosis against liver biopsy as reference standard, but the abstract does not specify whether patients had alcoholic liver disease or whether the biopsy-ultrasound interval was within six months, so it cannot be clearly excluded."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010502",
+ "pmid": "15475993",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e7183531d2e83d223907fadb3f9e8a7c839c29c75b7f50f3ab5ce9dd693fd15",
+ "abstract_chars": 1783,
+ "latency_s": 1.57,
+ "timestamp": "2026-11-30T02:44:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns prevention of neonatal group B streptococcus infection, not the diagnostic accuracy of RADT for GAS pharyngitis in children compared with throat culture.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record concerns prevention of neonatal group B streptococcus infection, not the diagnostic accuracy of RADT for GAS pharyngitis in children compared with throat culture."
+}

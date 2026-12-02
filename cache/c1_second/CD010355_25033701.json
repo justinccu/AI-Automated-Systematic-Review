@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010355",
+ "pmid": "25033701",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d92106011a8cbde20586d69c5cd793ad4df387b1b9dfe64480d9b2cf0ba4113",
+ "abstract_chars": 1811,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-30T02:44:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a phase I pilot study using an intraoperative open lung ventilation strategy with each patient as his own control, not a randomised or quasi-randomised trial comparing postoperative NIPPV with no intervention or conventional respiratory therapy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a phase I pilot study using an intraoperative open lung ventilation strategy with each patient as his own control, not a randomised or quasi-randomised trial comparing postoperative NIPPV with no intervention or conventional respiratory therapy."
+}

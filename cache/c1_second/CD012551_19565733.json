@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012551",
+ "pmid": "19565733",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12f281c9a386102b611594428b8b07ce868fd7dbb3c0c089571cdfab2188b6a8",
+ "abstract_chars": 1733,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:50:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomised controlled trial of a non-pharmacological intervention (warm needle moxibustion) in men with chronic non-bacterial prostatitis, which meets the CP/CPPS population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This is a randomised controlled trial of a non-pharmacological intervention (warm needle moxibustion) in men with chronic non-bacterial prostatitis, which meets the CP/CPPS population and intervention criteria."
+}

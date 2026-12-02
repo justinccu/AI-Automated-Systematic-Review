@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008782",
+ "pmid": "14615052",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "733eb6e1ab4504bfc77e7e2655eb6970fe8dd6b8b3bc0112014fe9befc9a8a85",
+ "abstract_chars": 605,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-30T02:26:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports CSF beta-amyloid(1-42) accuracy for detecting incipient AD among patients with MCI, matching the review's target population and biomarker, with sufficient data likely to construct 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 477,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The study reports CSF beta-amyloid(1-42) accuracy for detecting incipient AD among patients with MCI, matching the review's target population and biomarker, with sufficient data likely to construct 2x2 tables."
+}

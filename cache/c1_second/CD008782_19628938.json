@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008782",
+ "pmid": "19628938",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "57ddae47862284749530840ac8e762b6d7537ffe03cf8eb7e9c93ce72cbf6bf9",
+ "abstract_chars": 1308,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-30T02:40:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study prospectively followed an MCI cohort with baseline CSF beta-amyloid(1-42) levels and assessed progression to Alzheimer's disease, plausibly meeting the review's cohort and biomarker criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This study prospectively followed an MCI cohort with baseline CSF beta-amyloid(1-42) levels and assessed progression to Alzheimer's disease, plausibly meeting the review's cohort and biomarker criteria."
+}

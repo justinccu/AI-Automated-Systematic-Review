@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "14711111",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e877ad9aa6b3fde0c85e2dc46f63c7d3f0c201c635cfb8b28c31001ac9b7d3da",
+ "abstract_chars": 512,
+ "latency_s": 2.31,
+ "timestamp": "2026-11-13T23:01:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of intracranial hemorrhage in autoimmune thrombocytopenic purpura and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an eligible reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 474,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of intracranial hemorrhage in autoimmune thrombocytopenic purpura and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an eligible reference standard."
+}

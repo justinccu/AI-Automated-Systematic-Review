@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "8840448",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "081c4d44b440043344455450386e8cd179b9f33fe94cc7266a53077c4220df64",
+ "abstract_chars": 1891,
+ "latency_s": 4.27,
+ "timestamp": "2026-11-13T23:18:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns ERCP/laparoscopic cholecystectomy for gallstones and CBD stones, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 825,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study concerns ERCP/laparoscopic cholecystectomy for gallstones and CBD stones, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

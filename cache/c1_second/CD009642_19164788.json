@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009642",
+ "pmid": "19164788",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "80f5eb30a56f02ce1f62785c831bc0e1388e2bceb110ff0cced70abe2cedd0a9",
+ "abstract_chars": 1828,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-30T02:42:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized, double-blinded, placebo-controlled trial of continuous perioperative IV lidocaine infusion started intraoperatively and continued postoperatively in adults undergoing cardiac surgery, matching the review's comparison and population criteria, with pain/recovery outcomes not ruled out by the abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 633,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a randomized, double-blinded, placebo-controlled trial of continuous perioperative IV lidocaine infusion started intraoperatively and continued postoperatively in adults undergoing cardiac surgery, matching the review's comparison and population criteria, with pain/recovery outcomes not ruled out by the abstract."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008759",
+ "pmid": "21196656",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "51f9f5f09a0bf7d75d3c2958144a946fc4e5529ec6fb7229adc6d18ac63a8be6",
+ "abstract_chars": 1738,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-30T02:40:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Prospective study of cirrhotic patients without variceal bleeding evaluating platelet count and spleen diameter against endoscopy for detecting oesophageal varices, matching the review's population, index tests, and reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 850,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "Prospective study of cirrhotic patients without variceal bleeding evaluating platelet count and spleen diameter against endoscopy for detecting oesophageal varices, matching the review's population, index tests, and reference standard."
+}

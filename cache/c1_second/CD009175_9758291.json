@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "9758291",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6584c2ae474ae1797bbb2d2f3a4745d515cb8e8820a1aefdbc5a726dbd0d9e3e",
+ "abstract_chars": 1480,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:40:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment comparison trial of antibiotics in community-acquired pneumonia that does not address the diagnostic accuracy of symptoms and signs for identifying M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 625,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment comparison trial of antibiotics in community-acquired pneumonia that does not address the diagnostic accuracy of symptoms and signs for identifying M. pneumoniae."
+}

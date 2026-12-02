@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008691",
+ "pmid": "12823672",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "039caaf3f7fc1d241eef918ba89c25a950c65bea68c3e805fdd5399fd394ee78",
+ "abstract_chars": 1690,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-30T02:26:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates prevalence and predictors of renal artery stenosis in CAD patients, not the accuracy of cardiac screening tests against coronary angiography in potential kidney transplant recipients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 560,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates prevalence and predictors of renal artery stenosis in CAD patients, not the accuracy of cardiac screening tests against coronary angiography in potential kidney transplant recipients."
+}

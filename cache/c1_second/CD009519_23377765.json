@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009519",
+ "pmid": "23377765",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "81cdec8f8253f49530c32b27935c56f2d0817e44921e26c096d6ed1148a8e1fd",
+ "abstract_chars": 1767,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:42:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates bone metastases detection using 18F-fluoride PET-CT, FDG PET/CT, and bone scan, not integrated PET-CT for mediastinal N2 staging, so it clearly does not meet the review's target condition and index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 732,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates bone metastases detection using 18F-fluoride PET-CT, FDG PET/CT, and bone scan, not integrated PET-CT for mediastinal N2 staging, so it clearly does not meet the review's target condition and index test criteria."
+}

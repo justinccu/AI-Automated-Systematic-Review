@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012669",
+ "pmid": "21495831",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d16d79435596dd59c474ea83c30de1654827edac97d75aee849b7175d785ba9e",
+ "abstract_chars": 639,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-30T03:07:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report, not a diagnostic cohort study, and cannot provide data to construct a 2x2 table of diagnostic accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 497,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report, not a diagnostic cohort study, and cannot provide data to construct a 2x2 table of diagnostic accuracy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012165",
+ "pmid": "19661147",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9e30103a55432167a0a1a6adf7c83c8e338ab0244d98eaaeec0acf56cd8005da",
+ "abstract_chars": 1728,
+ "latency_s": 4.19,
+ "timestamp": "2026-11-30T03:10:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro cell culture study of disease mechanisms, not a randomised controlled or cross-sectional study of diagnostic accuracy in reproductive-aged women suspected of endometriosis using surgical diagnosis as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 862,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro cell culture study of disease mechanisms, not a randomised controlled or cross-sectional study of diagnostic accuracy in reproductive-aged women suspected of endometriosis using surgical diagnosis as the reference standard."
+}

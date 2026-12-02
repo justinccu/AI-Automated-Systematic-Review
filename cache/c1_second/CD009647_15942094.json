@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009647",
+ "pmid": "15942094",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "44836c0bf1ae09af8f01b04c9d0706df14909fcf62b24f82dad60c110ebfdb3d",
+ "abstract_chars": 904,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-30T02:42:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of amphotericin B-induced nephrogenic diabetes insipidus without diagnostic accuracy data on clinical signs/tests against a reference standard for water-loss dehydration in older people.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 536,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of amphotericin B-induced nephrogenic diabetes insipidus without diagnostic accuracy data on clinical signs/tests against a reference standard for water-loss dehydration in older people."
+}

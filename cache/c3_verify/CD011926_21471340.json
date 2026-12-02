@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "21471340",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c0eb6cd8a71a6f518c37f85b5141d931f5e4493db37f0ec7b261847005b74bf1",
+ "abstract_chars": 1881,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-13T23:13:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (multiplex PCR/SeptiFast) against blood culture in patients with suspected sepsis, and the abstract cannot rule out that neonates are included among the 803 newborns and children studied.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 850,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (multiplex PCR/SeptiFast) against blood culture in patients with suspected sepsis, and the abstract cannot rule out that neonates are included among the 803 newborns and children studied."
+}

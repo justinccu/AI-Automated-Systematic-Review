@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012120",
+ "pmid": "20868338",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2e256811063a6556868871a23902223355d2fd046b6e0c0bfb8c39720755045a",
+ "abstract_chars": 1246,
+ "latency_s": 4.0,
+ "timestamp": "2026-11-30T01:56:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-case report rather than a randomized or quasi-randomized controlled trial, so it does not meet the study design criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a single-case report rather than a randomized or quasi-randomized controlled trial, so it does not meet the study design criterion."
+}

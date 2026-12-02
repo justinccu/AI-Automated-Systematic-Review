@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "8708921",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "63277d9d678eef386979d8131e4e6bf93d3052e0c53cf0df98ce97af5718d167",
+ "abstract_chars": 968,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T22:51:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of primary hyperparathyroidism in an infant and does not assess diagnostic accuracy of clinical symptoms/signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 530,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of primary hyperparathyroidism in an infant and does not assess diagnostic accuracy of clinical symptoms/signs for M. pneumoniae in children with community-acquired pneumonia."
+}

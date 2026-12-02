@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "6868099",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "144e4a4de1e92000057fb56dccf78e943bf138c48b1cc4249a1c9cf74a756c7a",
+ "abstract_chars": 772,
+ "latency_s": 2.64,
+ "timestamp": "2026-11-13T22:48:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Counter immuno-electrophoresis is a laboratory-based antigen/antibody detection assay, not a commercially available rapid diagnostic test or RDT prototype as required by the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 555,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "Counter immuno-electrophoresis is a laboratory-based antigen/antibody detection assay, not a commercially available rapid diagnostic test or RDT prototype as required by the review's selection criteria."
+}

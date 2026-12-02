@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012567",
+ "pmid": "11360764",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "def33116d2f202220814e3bfa2e36773b3c4289464b9cbc24b703d16e88539c8",
+ "abstract_chars": 0,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-30T02:50:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a case report of an ovarian endodermal sinus tumor with mature cystic teratoma diagnosed by CT, which does not address FDG-PET/CT or MRI accuracy for resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 334,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a case report of an ovarian endodermal sinus tumor with mature cystic teratoma diagnosed by CT, which does not address FDG-PET/CT or MRI accuracy for resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer."
+}

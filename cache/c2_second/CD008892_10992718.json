@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "10992718",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6cb993b7f3c3bdee13a8ad17746b6dd98c8372853055a91192aa89c3e7c79568",
+ "abstract_chars": 1317,
+ "latency_s": 6.44,
+ "timestamp": "2026-11-13T22:39:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates blood culture results and antimicrobial susceptibility patterns of Salmonella species, not the diagnostic accuracy of rapid diagnostic tests for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates blood culture results and antimicrobial susceptibility patterns of Salmonella species, not the diagnostic accuracy of rapid diagnostic tests for enteric fever."
+}

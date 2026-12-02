@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012551",
+ "pmid": "15596188",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a2081e33b4ef9340a87ea1a523f24e0760fd98b9a0a2735923f8bab70479eed1",
+ "abstract_chars": 2053,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-30T02:50:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized trial of a non-pharmacological intervention (cooled TUMT) in men with chronic prostatitis/chronic pelvic pain syndrome, meeting the review's inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 724,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a randomized trial of a non-pharmacological intervention (cooled TUMT) in men with chronic prostatitis/chronic pelvic pain syndrome, meeting the review's inclusion criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "14698284",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "02763c467bc8eb974bf5c41fee87d12d357361830c3bb176e1b1be5525b22f54",
+ "abstract_chars": 685,
+ "latency_s": 3.1,
+ "timestamp": "2026-11-13T22:55:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record discusses NK cell and dendritic cell interactions in immunology, with no relation to sentinel node assessment, traceable agents, or vulval cancer diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 436,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This record discusses NK cell and dendritic cell interactions in immunology, with no relation to sentinel node assessment, traceable agents, or vulval cancer diagnosis."
+}

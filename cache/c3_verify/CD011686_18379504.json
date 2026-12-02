@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "18379504",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "18533ff41bfb7c04eb1b2b5b9338c4032f25c03e7a7c94f4b159fc6e344c4d73",
+ "abstract_chars": 661,
+ "latency_s": 2.32,
+ "timestamp": "2026-11-13T23:08:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates evoked potentials in patients with myofascial pain syndrome after natal cervical trauma, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma, so it clearly fails the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 503,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates evoked potentials in patients with myofascial pain syndrome after natal cervical trauma, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma, so it clearly fails the index test criterion."
+}

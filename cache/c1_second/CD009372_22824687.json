@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009372",
+ "pmid": "22824687",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "250d0f4cd0b3e21669792fcf57450c4eef738829ee6f1abaf28ec8cdac1c59da",
+ "abstract_chars": 1900,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-30T02:41:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares CTA with DSA in the same patients with spontaneous intracerebral hemorrhage and reports sensitivity/specificity data that could form contingency tables, meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "The study compares CTA with DSA in the same patients with spontaneous intracerebral hemorrhage and reports sensitivity/specificity data that could form contingency tables, meeting the selection criteria."
+}

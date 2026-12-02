@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010526",
+ "pmid": "12630343",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f193c5655158582d8ee08dc25c8e709011e8ad63265806bb240790e4d3d8c442",
+ "abstract_chars": 3248,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-30T02:31:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns mesenteric cysts in the abdomen and does not address dental cavity liners under Class I/II resin-based composite restorations, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 895,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This record concerns mesenteric cysts in the abdomen and does not address dental cavity liners under Class I/II resin-based composite restorations, so it clearly does not meet the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012069",
+ "pmid": "17415287",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5fe0f11381c3d7a67349df69b4995021cea58f790f00c4645130e6e4bfea30e",
+ "abstract_chars": 1653,
+ "latency_s": 3.56,
+ "timestamp": "2026-11-30T02:59:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a meta-analysis of double-blind placebo-controlled trials focused on efficacy/effect sizes, not a non-randomised study or primary study reporting adverse events of methylphenidate.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 708,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a meta-analysis of double-blind placebo-controlled trials focused on efficacy/effect sizes, not a non-randomised study or primary study reporting adverse events of methylphenidate."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "18461344",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "661456d927068f33ff73f4c6caf2a020265d825ff52e4026a7a05e8616e87af1",
+ "abstract_chars": 0,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-13T23:04:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a case report of uterine rhabdomyosarcoma and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This record is a case report of uterine rhabdomyosarcoma and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria."
+}

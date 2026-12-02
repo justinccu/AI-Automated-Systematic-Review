@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "2072028",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "64075d19f9c231db1a86ee43889367f15349482699368fcce9ae7dae6888c922",
+ "abstract_chars": 398,
+ "latency_s": 3.1,
+ "timestamp": "2026-11-13T22:59:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns Kikuchi's necrotising lymphadenitis presenting as cervical lymphadenopathy, with no evaluation of sentinel node assessment using traceable agents or groin lymph node involvement in vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 459,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The record concerns Kikuchi's necrotising lymphadenitis presenting as cervical lymphadenopathy, with no evaluation of sentinel node assessment using traceable agents or groin lymph node involvement in vulval cancer, so it clearly fails the selection criteria."
+}

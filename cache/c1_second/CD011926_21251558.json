@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "21251558",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d9d885eb4c3ad773ebe32ecc50bd858849373eee7bcc3563835d3caa090760ad",
+ "abstract_chars": 1075,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:41:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record evaluates a 16S rDNA molecular assay against bacterial culture in early-onset neonatal sepsis, plausibly meeting the participants, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 528,
+  "completion": 45
+ },
+ "decision": "include",
+ "reason": "The record evaluates a 16S rDNA molecular assay against bacterial culture in early-onset neonatal sepsis, plausibly meeting the participants, index test, and reference standard criteria."
+}

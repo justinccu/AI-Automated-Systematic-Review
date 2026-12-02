@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "18926044",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b007a92cc4814079ecdc7e14ed2731219ccbf8fe4cd17e791ab40e100d6a91aa",
+ "abstract_chars": 1495,
+ "latency_s": 38.46,
+ "timestamp": "2026-11-13T22:51:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates chest radiography for predicting treatment failure in severe pneumonia and does not assess the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae confirmed by serology.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 716,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates chest radiography for predicting treatment failure in severe pneumonia and does not assess the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae confirmed by serology."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD005253",
+ "pmid": "19419509",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ed1867cdc7120c60cb9b3e015e10f70ad2b5801873e8d322bf50256075b3e282",
+ "abstract_chars": 1656,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:24:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an observational prospective study of postnatal steroid therapy and thyroid hormone levels, not a randomised or quasi-randomised trial of iodine supplementation versus placebo.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 549,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is an observational prospective study of postnatal steroid therapy and thyroid hormone levels, not a randomised or quasi-randomised trial of iodine supplementation versus placebo."
+}

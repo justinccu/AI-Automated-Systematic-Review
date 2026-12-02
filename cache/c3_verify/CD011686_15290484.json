@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "15290484",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f4cf4537c10a9559fc1a59fef27a81c375d687e9791b1caf2f3731a723c6446f",
+ "abstract_chars": 1283,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T23:08:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the diagnostic yield of CT imaging rather than the accuracy of the NEXUS criteria or Canadian C-spine Rule, which are the index tests required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 599,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the diagnostic yield of CT imaging rather than the accuracy of the NEXUS criteria or Canadian C-spine Rule, which are the index tests required by the selection criteria."
+}

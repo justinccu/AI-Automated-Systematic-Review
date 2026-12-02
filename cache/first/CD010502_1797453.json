@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010502",
+ "pmid": "1797453",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "347d45552cac07e32996ad86d39afe4de7dea9fe8e662dbf09c8d16c7ce2caa6",
+ "abstract_chars": 1383,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-30T02:31:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares a RADT (TestPack Plus Strep A immunoassay) with throat culture on blood agar for GAS detection, which plausibly meets the review's diagnostic accuracy comparison criteria, though the pediatric/ambulatory population is not specified in the abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The study compares a RADT (TestPack Plus Strep A immunoassay) with throat culture on blood agar for GAS detection, which plausibly meets the review's diagnostic accuracy comparison criteria, though the pediatric/ambulatory population is not specified in the abstract."
+}

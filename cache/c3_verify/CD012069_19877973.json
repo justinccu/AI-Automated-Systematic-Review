@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012069",
+ "pmid": "19877973",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1b802387f5aafb541cb5de0934f5482b3fb8a4055d6bbfbcecc5e8c48e520c3f",
+ "abstract_chars": 1560,
+ "latency_s": 4.17,
+ "timestamp": "2026-11-30T03:10:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study administers methylphenidate as an adjunct to atomoxetine, and the selection criteria explicitly exclude studies that use another ADHD drug as a co-intervention.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 837,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study administers methylphenidate as an adjunct to atomoxetine, and the selection criteria explicitly exclude studies that use another ADHD drug as a co-intervention."
+}

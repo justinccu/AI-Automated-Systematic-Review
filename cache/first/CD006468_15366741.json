@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD006468",
+ "pmid": "15366741",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f54f87a1a30981d3759046e5bcbc5de994bd955895ea59c7306b4bb24be9d64e",
+ "abstract_chars": 1295,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-30T02:24:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is not an RCT of anticoagulation in people with cancer and a central venous catheter; it examines perioperative thromboprophylaxis after breast cancer surgery without CVCs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is not an RCT of anticoagulation in people with cancer and a central venous catheter; it examines perioperative thromboprophylaxis after breast cancer surgery without CVCs."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "2235713",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6f213ca15f35c141dbeb353c6a50c2ea5e4706d0245342079abbe6e675e953ef",
+ "abstract_chars": 1144,
+ "latency_s": 2.5,
+ "timestamp": "2026-11-13T22:51:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment efficacy study of ceftriaxone in mixed infections, not a diagnostic accuracy study of symptoms and signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 686,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment efficacy study of ceftriaxone in mixed infections, not a diagnostic accuracy study of symptoms and signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly fails the selection criteria."
+}

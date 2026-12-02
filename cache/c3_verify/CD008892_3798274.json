@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "3798274",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b42706f6b8554a144d748652c4de3e20dbe2d87160df5f66d41aa5240ed96688",
+ "abstract_chars": 583,
+ "latency_s": 10.12,
+ "timestamp": "2026-11-13T22:48:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report with no evaluation of a rapid diagnostic test against a Grade 1 or Grade 2 reference standard, so it clearly does not meet the selection criteria for diagnostic accuracy studies of enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 533,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report with no evaluation of a rapid diagnostic test against a Grade 1 or Grade 2 reference standard, so it clearly does not meet the selection criteria for diagnostic accuracy studies of enteric fever RDTs."
+}

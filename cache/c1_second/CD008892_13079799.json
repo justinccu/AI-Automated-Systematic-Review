@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "13079799",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "efdc99dd3dc11b4630c95fa099dc023dd194525fef1c9b76eb96a6e1e23a4bb7",
+ "abstract_chars": 0,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:39:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns serological diagnosis of chronic typhoid carriers, not detection of acute enteric fever in symptomatic febrile patients, so it clearly falls outside the review's target population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 283,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The record concerns serological diagnosis of chronic typhoid carriers, not detection of acute enteric fever in symptomatic febrile patients, so it clearly falls outside the review's target population."
+}

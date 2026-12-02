@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "24492812",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "787f60074407d26f75cd431b35ef1743a9b6534b4f49d14eef3ed96989b1bddc",
+ "abstract_chars": 998,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:41:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cerebrovascular disorders/stroke in pregnancy, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 406,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cerebrovascular disorders/stroke in pregnancy, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism, so it clearly does not meet the review's selection criteria."
+}

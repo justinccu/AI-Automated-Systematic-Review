@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26613793",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68a6c95fab38f3da1de4a3c52b26209f3b10cc7f8e7a284a7b6e7084ca4d8f93",
+ "abstract_chars": 1797,
+ "latency_s": 3.2,
+ "timestamp": "2026-11-13T23:14:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses 18F-florbetapir PET only to stratify aMCI participants by amyloid status and examines FDG-PET correlates of memory, not the diagnostic accuracy of florbetapir PET for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 787,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study uses 18F-florbetapir PET only to stratify aMCI participants by amyloid status and examines FDG-PET correlates of memory, not the diagnostic accuracy of florbetapir PET for predicting progression from MCI to dementia."
+}

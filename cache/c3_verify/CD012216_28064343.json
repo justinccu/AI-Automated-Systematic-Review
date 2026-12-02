@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "28064343",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2f924eb1cefc8ccf60cd043f4e470b540a6e18e3ea123c19892c09e6ec34e086",
+ "abstract_chars": 2248,
+ "latency_s": 8.14,
+ "timestamp": "2026-11-13T23:20:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate progression from a prospectively defined MCI cohort to dementia using a clinical reference standard (e.g., NINCDS-ADRDA/DSM-IV); it assesses reader accuracy of florbetapir PET interpretation against autopsy plaque scores and reader consensus.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 966,
+  "completion": 78
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate progression from a prospectively defined MCI cohort to dementia using a clinical reference standard (e.g., NINCDS-ADRDA/DSM-IV); it assesses reader accuracy of florbetapir PET interpretation against autopsy plaque scores and reader consensus."
+}

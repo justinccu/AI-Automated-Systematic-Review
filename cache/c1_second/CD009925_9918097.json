@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009925",
+ "pmid": "9918097",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c8fdf51b1143945252cc915a856837d057694b48c7fb9f1ec9873c886320d939",
+ "abstract_chars": 0,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:43:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns echocardiographic (fetal heart echogenic foci) findings rather than maternal serum tests, so it clearly does not meet the criterion of evaluating second trimester serum markers for Down's syndrome.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 215,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The title concerns echocardiographic (fetal heart echogenic foci) findings rather than maternal serum tests, so it clearly does not meet the criterion of evaluating second trimester serum markers for Down's syndrome."
+}

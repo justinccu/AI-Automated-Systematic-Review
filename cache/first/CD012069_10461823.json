@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012069",
+ "pmid": "10461823",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "39ecf228e636ed27b72b73c62f4ca1e1e5501d78bb513be54b849adc95ec8e8f",
+ "abstract_chars": 885,
+ "latency_s": 0.86,
+ "timestamp": "2026-11-30T02:34:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a patient report/series of a child with ADHD receiving methylphenidate (slow-release) with cardiac adverse events, meeting the non-randomised design and participant criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "This is a patient report/series of a child with ADHD receiving methylphenidate (slow-release) with cardiac adverse events, meeting the non-randomised design and participant criteria."
+}

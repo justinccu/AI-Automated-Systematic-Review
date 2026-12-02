@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012455",
+ "pmid": "19046786",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "55d51b8192abd965686b624fb3060630df8ed39f99f59b9ecf96054c51c53c16",
+ "abstract_chars": 659,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-30T02:35:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns cardiac resynchronization therapy and ventilation for sleep apnea in heart failure, not melatonin administration to ICU adults, so it clearly does not meet the intervention or population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 423,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record concerns cardiac resynchronization therapy and ventilation for sleep apnea in heart failure, not melatonin administration to ICU adults, so it clearly does not meet the intervention or population criteria."
+}

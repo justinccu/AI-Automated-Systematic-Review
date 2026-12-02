@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009944",
+ "pmid": "1463259",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b98bd20358208202578dd92f4266722601b7a1a0aeda45ce1b378e8690e44666",
+ "abstract_chars": 1510,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-30T02:43:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study compares EUS with histopathology of resected specimens for TNM staging in 29 patients with gastric carcinoma, meeting the minimum sample size and index test/reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 611,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "This study compares EUS with histopathology of resected specimens for TNM staging in 29 patients with gastric carcinoma, meeting the minimum sample size and index test/reference standard criteria."
+}

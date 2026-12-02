@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008054",
+ "pmid": "12385010",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ae30d38c97c6bac0893d4f96ce8b7f6d81e70fe9a01e1f3cb6cd3d5c9d30c24c",
+ "abstract_chars": 1793,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-30T02:29:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of women treated for high-grade CIN being followed for residual disease, not women presenting with ASCUS or LSIL cytology undergoing triage, and it uses SPF(10)-LiPA-PCR rather than the HC2 assay.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 902,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of women treated for high-grade CIN being followed for residual disease, not women presenting with ASCUS or LSIL cytology undergoing triage, and it uses SPF(10)-LiPA-PCR rather than the HC2 assay."
+}

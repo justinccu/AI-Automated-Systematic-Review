@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "19950825",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ed5e6642c344a82c18a7936e59efb997d17de1001e021941ff848c4b574f9717",
+ "abstract_chars": 1311,
+ "latency_s": 2.66,
+ "timestamp": "2026-11-13T23:16:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a surgical technique for preventing pancreatic fistula and does not assess the diagnostic test accuracy of drain fluid amylase against a reference standard for diagnosing pancreatic leak, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a surgical technique for preventing pancreatic fistula and does not assess the diagnostic test accuracy of drain fluid amylase against a reference standard for diagnosing pancreatic leak, so it clearly fails the selection criteria."
+}

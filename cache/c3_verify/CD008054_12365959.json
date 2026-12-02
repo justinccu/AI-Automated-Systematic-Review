@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008054",
+ "pmid": "12365959",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "78632c4092cf936e89ac88b322e5dc95df675d2e0280c31b9d9b9e0dcd6b1129",
+ "abstract_chars": 2788,
+ "latency_s": 4.09,
+ "timestamp": "2026-11-30T03:09:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is an unselected primary screening cohort rather than women presenting with ASCUS or LSIL cytology, so it does not meet the required triage population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1254,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study population is an unselected primary screening cohort rather than women presenting with ASCUS or LSIL cytology, so it does not meet the required triage population criterion."
+}

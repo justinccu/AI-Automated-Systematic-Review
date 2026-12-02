@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008018",
+ "pmid": "26720025",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8d0a54bccef2d1be4f50d178c93ab02da63a9ea5cddc824a414b9064c7c0fb69",
+ "abstract_chars": 2895,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-30T02:38:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a randomized controlled trial of triptorelin (a GnRH analogue) given with chemotherapy to premenopausal women with breast cancer, directly assessing ovarian function and pregnancy outcomes, thus meeting the review's eligibility criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1040,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This is a randomized controlled trial of triptorelin (a GnRH analogue) given with chemotherapy to premenopausal women with breast cancer, directly assessing ovarian function and pregnancy outcomes, thus meeting the review's eligibility criteria."
+}

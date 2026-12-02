@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012069",
+ "pmid": "16019134",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ac07baf08ec856d57c1540d58b61872facbadde2cb541144f97caf177065f4e6",
+ "abstract_chars": 0,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-30T02:48:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a comment/letter on a cytogenetic study without reporting original non-randomised data on adverse events of methylphenidate in children with ADHD, so it does not meet the study design or population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 390,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a comment/letter on a cytogenetic study without reporting original non-randomised data on adverse events of methylphenidate in children with ADHD, so it does not meet the study design or population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "15482774",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "883a6e2364bde061595b6bcc4da6ddb45329f93df8cbd91b97a08308ac087f91",
+ "abstract_chars": 900,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-13T23:01:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report of a non-pregnant OHSS patient with internal jugular vein thrombosis involves neither pregnant patients suspected of pulmonary embolism nor any of the index tests (CTPA, lung scintigraphy, or MRA), so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "This case report of a non-pregnant OHSS patient with internal jugular vein thrombosis involves neither pregnant patients suspected of pulmonary embolism nor any of the index tests (CTPA, lung scintigraphy, or MRA), so it clearly fails the selection criteria."
+}

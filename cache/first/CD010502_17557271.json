@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010502",
+ "pmid": "17557271",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a496155673427a27fbb2788ecf71f2b7a477ec2251aea23dccec1cc8fd273e6",
+ "abstract_chars": 1336,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-30T02:31:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines NAPlr gene sequence and expression in GAS strains, not the diagnostic accuracy of RADT compared with throat culture in children with pharyngitis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 575,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study examines NAPlr gene sequence and expression in GAS strains, not the diagnostic accuracy of RADT compared with throat culture in children with pharyngitis."
+}

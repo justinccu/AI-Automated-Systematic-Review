@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD001261",
+ "pmid": "1727891",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "72138e213bc3bc1acf76bbb26b2e221eb3066d6eb4aad665ba875c80b4941bc0",
+ "abstract_chars": 0,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-30T02:37:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates an immunogenicity study of antibody response to a Ty21a-based hybrid vaccine, not a randomized or quasi-randomized controlled trial assessing vaccine effects on typhoid fever, and no abstract is available to suggest it meets the RCT criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 236,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The title indicates an immunogenicity study of antibody response to a Ty21a-based hybrid vaccine, not a randomized or quasi-randomized controlled trial assessing vaccine effects on typhoid fever, and no abstract is available to suggest it meets the RCT criterion."
+}

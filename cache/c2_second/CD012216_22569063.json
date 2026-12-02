@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "22569063",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d0235b4101934bfd9302fbe2234fc9ed90814c7d36daa58b3eda67e33e7aa5b",
+ "abstract_chars": 1684,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:43:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of healthy adults across the adult lifespan, not individuals with MCI, and the study does not assess diagnostic accuracy for progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 704,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of healthy adults across the adult lifespan, not individuals with MCI, and the study does not assess diagnostic accuracy for progression to dementia."
+}

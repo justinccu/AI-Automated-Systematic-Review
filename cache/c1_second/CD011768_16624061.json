@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011768",
+ "pmid": "16624061",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a27bb47ac442fe1b90a553cddf50fc2bd489b3a25e6fd2aaabd0fae43f8adffc",
+ "abstract_chars": 2368,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-30T02:47:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical study of speech therapy for lingua-apical articulation disorder in children aged 3-8 years, not an RCT of an educational intervention for caregivers' complementary feeding practices in infants under 24 months.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 772,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical study of speech therapy for lingua-apical articulation disorder in children aged 3-8 years, not an RCT of an educational intervention for caregivers' complementary feeding practices in infants under 24 months."
+}

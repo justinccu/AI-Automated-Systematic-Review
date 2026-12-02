@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012567",
+ "pmid": "1987208",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5ddb9b89fadc4b1e7fb8d9b2f3334b702c3b34901a4f4c841e2666649c9bf51",
+ "abstract_chars": 366,
+ "latency_s": 3.73,
+ "timestamp": "2026-11-30T03:07:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on CT findings of primary omental leiomyosarcoma, not on the diagnostic accuracy of PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 428,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on CT findings of primary omental leiomyosarcoma, not on the diagnostic accuracy of PET/CT or MRI for assessing tumour resectability in advanced epithelial ovarian/fallopian tube/primary peritoneal cancer."
+}

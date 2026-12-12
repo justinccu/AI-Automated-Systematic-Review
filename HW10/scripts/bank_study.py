@@ -136,7 +136,15 @@ def guard_value(rows, E, splits, pair):
 
 
 def ranks(x):
-    return np.argsort(np.argsort(x, kind="mergesort"), kind="mergesort").astype(float)
+    """Average ranks (ties share the mean rank), as Spearman's correlation requires; many r values tie at 0."""
+    x = np.asarray(x, float)
+    order = np.argsort(x, kind="mergesort")
+    r = np.empty(len(x))
+    r[order] = np.arange(1, len(x) + 1)
+    for v in np.unique(x):
+        m = x == v
+        r[m] = r[m].mean()
+    return r
 
 
 def spearman(x, y):

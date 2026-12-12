@@ -67,14 +67,14 @@ Bound on the combined escape r; alpha = 0.1; certified = U <= 5%.
 
 | Feature | Spearman | p | Holm p |
 |---|---|---|---|
-| review type (Intervention = 1) | +0.11 | 0.775 | 1.000 |
-| search year | +0.09 | 0.648 | 1.000 |
-| criteria length (words) | +0.21 | 0.148 | 1.000 |
-| log candidates | +0.12 | 0.271 | 1.000 |
-| share of random sample without abstract | -0.10 | 0.372 | 1.000 |
-| first-agent exclusion rate, random sample | -0.06 | 0.558 | 1.000 |
-| C2 disagreement rate, random sample | +0.27 | 0.129 | 1.000 |
-| max cosine to other units | -0.10 | 0.342 | 1.000 |
+| review type (Intervention = 1) | -0.08 | 0.486 | 1.000 |
+| search year | -0.06 | 0.585 | 1.000 |
+| criteria length (words) | +0.07 | 0.523 | 1.000 |
+| log candidates | +0.12 | 0.288 | 1.000 |
+| share of random sample without abstract | -0.09 | 0.425 | 1.000 |
+| first-agent exclusion rate, random sample | -0.11 | 0.329 | 1.000 |
+| C2 disagreement rate, random sample | +0.14 | 0.222 | 1.000 |
+| max cosine to other units | -0.04 | 0.725 | 1.000 |
 
 Leave-one-out MAE: predict mean 6.5 pts; 5-nearest on features 6.3 pts; ridge on features 7.1 pts
 
@@ -82,14 +82,14 @@ Leave-one-out MAE: predict mean 6.5 pts; 5-nearest on features 6.3 pts; ridge on
 
 | Feature | Spearman | p | Holm p |
 |---|---|---|---|
-| review type (Intervention = 1) | +0.06 | 0.785 | 1.000 |
-| search year | +0.10 | 0.516 | 1.000 |
-| criteria length (words) | +0.19 | 0.158 | 1.000 |
-| log candidates | +0.17 | 0.115 | 0.920 |
-| share of random sample without abstract | -0.06 | 0.624 | 1.000 |
-| first-agent exclusion rate, random sample | -0.14 | 0.174 | 1.000 |
-| C2 disagreement rate, random sample | +0.22 | 0.146 | 1.000 |
-| max cosine to other units | -0.07 | 0.521 | 1.000 |
+| review type (Intervention = 1) | -0.05 | 0.675 | 1.000 |
+| search year | -0.03 | 0.785 | 1.000 |
+| criteria length (words) | +0.11 | 0.338 | 1.000 |
+| log candidates | +0.17 | 0.137 | 1.000 |
+| share of random sample without abstract | -0.03 | 0.783 | 1.000 |
+| first-agent exclusion rate, random sample | -0.15 | 0.176 | 1.000 |
+| C2 disagreement rate, random sample | +0.16 | 0.166 | 1.000 |
+| max cosine to other units | -0.02 | 0.823 | 1.000 |
 
 Leave-one-out MAE: predict mean 7.5 pts; 5-nearest on features 6.8 pts; ridge on features 8.1 pts
 

@@ -1,0 +1,125 @@
+{
+ "all 80 (burn-in 20)": {
+  "T": 60,
+  "time_order": {
+   "fixed, growing bank": {
+    "miscoverage": 0.1,
+    "median_U": 0.17272727272727273,
+    "trivial_share": 0.0,
+    "miscoverage_second_half": 0.13333333333333333
+   },
+   "fixed, last 30 reviews": {
+    "miscoverage": 0.1,
+    "median_U": 0.17272727272727273,
+    "trivial_share": 0.0,
+    "miscoverage_second_half": 0.13333333333333333
+   },
+   "ACI gamma 0.01": {
+    "miscoverage": 0.1,
+    "median_U": 0.1702127659574468,
+    "trivial_share": 0.0,
+    "miscoverage_second_half": 0.13333333333333333
+   },
+   "ACI gamma 0.05": {
+    "miscoverage": 0.11666666666666667,
+    "median_U": 0.18282988871224165,
+    "trivial_share": 0.0,
+    "miscoverage_second_half": 0.13333333333333333
+   },
+   "ACI gamma 0.1": {
+    "miscoverage": 0.11666666666666667,
+    "median_U": 0.2222222222222222,
+    "trivial_share": 0.06666666666666667,
+    "miscoverage_second_half": 0.13333333333333333
+   }
+  },
+  "random_orders": {
+   "fixed, growing bank": {
+    "miscoverage": 0.08905000000000002,
+    "median_U": 0.18062944460889918,
+    "trivial_share": 0.0
+   },
+   "fixed, last 30 reviews": {
+    "miscoverage": 0.09209999999999999,
+    "median_U": 0.18152934987927907,
+    "trivial_share": 0.0
+   },
+   "ACI gamma 0.01": {
+    "miscoverage": 0.091,
+    "median_U": 0.17930641855049173,
+    "trivial_share": 0.0
+   },
+   "ACI gamma 0.05": {
+    "miscoverage": 0.0965,
+    "median_U": 0.1778992558382289,
+    "trivial_share": 0.01625
+   },
+   "ACI gamma 0.1": {
+    "miscoverage": 0.09851666666666668,
+    "median_U": 0.18063347814991432,
+    "trivial_share": 0.08326666666666667
+   }
+  },
+  "aci_bound": {
+   "0.01": 1.5166666666666668,
+   "0.05": 0.3166666666666667,
+   "0.1": 0.16666666666666666
+  }
+ },
+ "Intervention 35 (burn-in 10)": {
+  "T": 25,
+  "time_order": {
+   "fixed, growing bank": {
+    "miscoverage": 0.2,
+    "median_U": 0.16666666666666666,
+    "trivial_share": 0.0,
+    "miscoverage_second_half": 0.15384615384615385
+   },
+   "ACI gamma 0.01": {
+    "miscoverage": 0.2,
+    "median_U": 0.16666666666666666,
+    "trivial_share": 0.0,
+    "miscoverage_second_half": 0.15384615384615385
+   },
+   "ACI gamma 0.05": {
+    "miscoverage": 0.16,
+    "median_U": 0.17647058823529413,
+    "trivial_share": 0.24,
+    "miscoverage_second_half": 0.07692307692307693
+   },
+   "ACI gamma 0.1": {
+    "miscoverage": 0.12,
+    "median_U": 0.16666666666666666,
+    "trivial_share": 0.12,
+    "miscoverage_second_half": 0.07692307692307693
+   }
+  },
+  "random_orders": {
+   "fixed, growing bank": {
+    "miscoverage": 0.08012000000000001,
+    "median_U": 0.17764953834123076,
+    "trivial_share": 0.0
+   },
+   "ACI gamma 0.01": {
+    "miscoverage": 0.08068,
+    "median_U": 0.17853321892584018,
+    "trivial_share": 0.0
+   },
+   "ACI gamma 0.05": {
+    "miscoverage": 0.08852000000000002,
+    "median_U": 0.18701211335174178,
+    "trivial_share": 0.04856
+   },
+   "ACI gamma 0.1": {
+    "miscoverage": 0.09480000000000001,
+    "median_U": 0.20385018966334753,
+    "trivial_share": 0.11896000000000001
+   }
+  },
+  "aci_bound": {
+   "0.01": 3.64,
+   "0.05": 0.76,
+   "0.1": 0.4
+  }
+ }
+}

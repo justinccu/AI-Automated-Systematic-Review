@@ -1,0 +1,277 @@
+{
+ "n_units": 37,
+ "pairs": 666,
+ "S1_profile": {
+  "spearman": -0.06045692261835804,
+  "p_one_sided": 0.3324667533246675
+ },
+ "S1_embedding": {
+  "spearman": -0.01440800007126451,
+  "p_one_sided": 0.48565143485651435
+ },
+ "S1_met": false,
+ "features": [
+  {
+   "feature": "P1 include rate first",
+   "spearman_with_r": -0.2923284319983932
+  },
+  {
+   "feature": "P2 include rate c1_second",
+   "spearman_with_r": -0.27876569672930757
+  },
+  {
+   "feature": "P3 include rate c2_second",
+   "spearman_with_r": -0.3031561634539317
+  },
+  {
+   "feature": "P4 disagree first-c2",
+   "spearman_with_r": -0.24924989181965507
+  },
+  {
+   "feature": "P5 disagree first-c1",
+   "spearman_with_r": -0.2136072370691254
+  },
+  {
+   "feature": "P6 not unanimous (3 agents)",
+   "spearman_with_r": -0.2676194795727847
+  },
+  {
+   "feature": "P7 first excl & c2 incl",
+   "spearman_with_r": -0.14427189679644178
+  },
+  {
+   "feature": "P8 first incl & c2 excl",
+   "spearman_with_r": -0.2048337167694476
+  },
+  {
+   "feature": "P9 reason: accuracy/outcome not mentioned",
+   "spearman_with_r": -0.281709727050416
+  },
+  {
+   "feature": "P10 reason: study design",
+   "spearman_with_r": -0.2989860415924468
+  },
+  {
+   "feature": "P11 reason: not primary study",
+   "spearman_with_r": 0.127940117137685
+  },
+  {
+   "feature": "P12 reason: population",
+   "spearman_with_r": 0.42172850552489854
+  },
+  {
+   "feature": "P13 reason: index test/intervention",
+   "spearman_with_r": 0.2981772839498894
+  },
+  {
+   "feature": "P14 no abstract",
+   "spearman_with_r": -0.19513970119974386
+  }
+ ],
+ "examples": {
+  "CD007427": {
+   "r": 0.0,
+   "neighbours": [
+    {
+     "review": "CD007394",
+     "distance": 1.4194998534010521,
+     "r": 0.044444444444444446
+    },
+    {
+     "review": "CD009647",
+     "distance": 1.4265816076537245,
+     "r": 0.23529411764705882
+    },
+    {
+     "review": "CD012083",
+     "distance": 1.9678495274216221,
+     "r": 0.0
+    },
+    {
+     "review": "CD009323",
+     "distance": 2.1423315534215206,
+     "r": 0.0
+    },
+    {
+     "review": "CD008691",
+     "distance": 2.266225830222434,
+     "r": 0.0
+    },
+    {
+     "review": "CD008122",
+     "distance": 2.3862673601476962,
+     "r": 0.0
+    },
+    {
+     "review": "CD009786",
+     "distance": 2.4694233944948714,
+     "r": 0.0
+    },
+    {
+     "review": "CD010632",
+     "distance": 2.5361687324957627,
+     "r": 0.07142857142857142
+    },
+    {
+     "review": "CD008686",
+     "distance": 2.7398968954285956,
+     "r": 0.6666666666666666
+    },
+    {
+     "review": "CD009519",
+     "distance": 3.0343317329247155,
+     "r": 0.08695652173913043
+    },
+    {
+     "review": "CD011515",
+     "distance": 3.1477148377296054,
+     "r": 0.0
+    },
+    {
+     "review": "CD012165",
+     "distance": 3.5600940832260703,
+     "r": 0.1702127659574468
+    },
+    {
+     "review": "CD009372",
+     "distance": 3.660807409163725,
+     "r": 0.0
+    },
+    {
+     "review": "CD010657",
+     "distance": 3.7217177759157254,
+     "r": 0.02857142857142857
+    },
+    {
+     "review": "CD009591",
+     "distance": 3.7459425786853333,
+     "r": 0.0
+    },
+    {
+     "review": "CD010502",
+     "distance": 3.899484606350483,
+     "r": 0.028169014084507043
+    },
+    {
+     "review": "CD011134",
+     "distance": 3.909519553571635,
+     "r": 0.08333333333333333
+    },
+    {
+     "review": "CD008054",
+     "distance": 4.128371816497495,
+     "r": 0.1
+    },
+    {
+     "review": "CD008782",
+     "distance": 4.170848051630781,
+     "r": 0.029411764705882353
+    }
+   ],
+   "U_profile_bank": 0.23529411764705882,
+   "U_all_other_36": 0.23529411764705882
+  },
+  "CD009647": {
+   "r": 0.23529411764705882,
+   "neighbours": [
+    {
+     "review": "CD007427",
+     "distance": 1.4265816076537245,
+     "r": 0.0
+    },
+    {
+     "review": "CD007394",
+     "distance": 2.0187287199751465,
+     "r": 0.044444444444444446
+    },
+    {
+     "review": "CD009323",
+     "distance": 2.108667619823697,
+     "r": 0.0
+    },
+    {
+     "review": "CD009786",
+     "distance": 2.267737410009442,
+     "r": 0.0
+    },
+    {
+     "review": "CD010632",
+     "distance": 2.4586498250393505,
+     "r": 0.07142857142857142
+    },
+    {
+     "review": "CD012083",
+     "distance": 2.4695296649075256,
+     "r": 0.0
+    },
+    {
+     "review": "CD008122",
+     "distance": 2.538055508955661,
+     "r": 0.0
+    },
+    {
+     "review": "CD008691",
+     "distance": 2.5865759352036566,
+     "r": 0.0
+    },
+    {
+     "review": "CD008686",
+     "distance": 2.8159355619607696,
+     "r": 0.6666666666666666
+    },
+    {
+     "review": "CD009519",
+     "distance": 3.012118289212895,
+     "r": 0.08695652173913043
+    },
+    {
+     "review": "CD011515",
+     "distance": 3.07386870746481,
+     "r": 0.0
+    },
+    {
+     "review": "CD009372",
+     "distance": 3.517093952746669,
+     "r": 0.0
+    },
+    {
+     "review": "CD008054",
+     "distance": 3.571092854121601,
+     "r": 0.1
+    },
+    {
+     "review": "CD010502",
+     "distance": 3.7028758583233436,
+     "r": 0.028169014084507043
+    },
+    {
+     "review": "CD009591",
+     "distance": 3.811108474590949,
+     "r": 0.0
+    },
+    {
+     "review": "CD010657",
+     "distance": 3.821193833355929,
+     "r": 0.02857142857142857
+    },
+    {
+     "review": "CD011134",
+     "distance": 3.95502905489404,
+     "r": 0.08333333333333333
+    },
+    {
+     "review": "CD011602",
+     "distance": 4.036435626904267,
+     "r": 0.0
+    },
+    {
+     "review": "CD012165",
+     "distance": 4.140395790247068,
+     "r": 0.1702127659574468
+    }
+   ],
+   "U_profile_bank": 0.1702127659574468,
+   "U_all_other_36": 0.1702127659574468
+  }
+ }
+}

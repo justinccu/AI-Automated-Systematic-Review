@@ -1,5 +1,6 @@
 // Build the T10 slides from the numbers in outputs/ (same palette and helpers as the T8 deck builder).
-// --draft builds only the ticket-04 tracer slide; without it, the 9-slide T10 deck (title + C10.1-C10.5).
+// --draft builds only the ticket-04 tracer slide; --flow the U/coverage flow figure (English + Chinese);
+// without either, the 9-slide T10 deck (title + C10.1-C10.5).
 // Usage: NODE_PATH=<dir with pptxgenjs> PPTX_SKILL=<pptx skill dir> node scripts/build_t10_deck.js --draft
 const path = require("path");
 const pptxgen = require("pptxgenjs");
@@ -7,7 +8,8 @@ const { applyTheme } = require(process.env.PPTX_SKILL + "/scripts/apply_theme.js
 
 const ROOT = path.join(__dirname, "..");
 const DRAFT = process.argv.includes("--draft");
-const OUT = path.join(ROOT, DRAFT ? "outputs/T10_tracer_draft.pptx" : "T10_Slides.pptx");
+const FLOW = process.argv.includes("--flow");
+const OUT = path.join(ROOT, DRAFT ? "outputs/T10_tracer_draft.pptx" : FLOW ? "outputs/U_coverage_flow.pptx" : "T10_Slides.pptx");
 // Python writes NaN for undefined rates; read it as null
 const R = (f) => JSON.parse(require("fs").readFileSync(path.join(ROOT, "outputs", f), "utf8").replace(/\bNaN\b/g, "null"));
 // Same palette as the T7 deck, so the course deck reads as one document.
@@ -382,8 +384,80 @@ function buildDeck() {
   }
 }
 
+// ---------- Flow figure: how U and coverage are computed (time split, pair C2)
+function flowSlide(zh) {
+  const S = R("scores_t10.json"), SP = JSON.parse(require("fs").readFileSync(path.join(ROOT, "data", "splits_t10.json"), "utf8")).time;
+  const rr = (ts) => ts.map((t) => ({ t, r: S[t].pairs.C2.r, b: S[t].pairs.C2.both, n: S[t].pairs.C2.n_ok })).sort((a, b) => a.r - b.r);
+  const cal = rr(SP.calibration), test = rr(SP.test);
+  const K = cal.length, j = Math.ceil((K + 1) * 0.9), U = cal[j - 1].r;
+  const held = test.filter((x) => x.r <= U).length;
+  const L = zh ? {
+    tag: "T10 · U 與覆蓋率怎麼算（時間切分，C2）", title: "用舊 review 算出 U，再到新 review 上檢查",
+    s1: "① Bank：37 篇 ≤2014 review（答案已知）", s1b: "r = 兩個 AI 都漏的納入研究 ÷ 納入研究數；排序",
+    s2: "② 取第 ⌈(K+1)(1−α)⌉ 名", s2b: `⌈(${K}+1) × 0.9⌉ = ${j}  →  第 ${j} 名 = ${cal[j - 1].t}（${cal[j - 1].b}/${cal[j - 1].n}）`,
+    cert: "證書", certb: "新 review 漏放 ≤ U\n機率 ≥ 90%",
+    s3: "③ 測試：43 篇 2015–18", s3b: "答案藏起來；逐篇比較實際 r 與 U",
+    cov: `覆蓋率 = ${held}/${test.length} = ${(100 * held / test.length).toFixed(0)}%（95% CI 88–100%）`,
+    v1: "≥ 90% → 誠實 ✓", v2: `U ${(100 * U).toFixed(1)}% > 5% → 不發證 ✗`, held: "守住", fail: "失守",
+    axisL: "漏放 r", zeros: (n) => `${n} 篇 r = 0`,
+  } : {
+    tag: "T10 · HOW U AND COVERAGE ARE COMPUTED (TIME SPLIT, C2)", title: "Compute U on earlier reviews, check it on later ones",
+    s1: "① Bank: 37 reviews ≤ 2014 (labels known)", s1b: "r = included studies both agents miss ÷ included; sorted",
+    s2: "② Take the ⌈(K+1)(1−α)⌉-th smallest", s2b: `⌈(${K}+1) × 0.9⌉ = ${j}  →  #${j} = ${cal[j - 1].t} (${cal[j - 1].b}/${cal[j - 1].n})`,
+    cert: "Certificate", certb: "new review's r ≤ U\nwith probability ≥ 90%",
+    s3: "③ Test: 43 reviews 2015–18", s3b: "labels hidden; compare each realized r with U",
+    cov: `Coverage = ${held}/${test.length} = ${(100 * held / test.length).toFixed(0)}% (95% CI 88–100%)`,
+    v1: "≥ 90% → honest ✓", v2: `U ${(100 * U).toFixed(1)}% > 5% → not issued ✗`, held: "held", fail: "failed",
+    axisL: "escape r", zeros: (n) => `${n} reviews at r = 0`,
+  };
+  const s = slide(L.tag, L.title);
+  const maxR = 0.7;
+  // strip: dots sorted left to right, height = r; reference line at U
+  function strip(items, x0, y0, w, h, mark) {
+    s.addShape(pres.shapes.LINE, { x: x0, y: y0 + h, w, h: 0, line: { color: HEX.rule, width: 1 }, objectName: oid("axis") });
+    const uy = y0 + h - (U / maxR) * h;
+    s.addShape(pres.shapes.LINE, { x: x0, y: uy, w, h: 0, line: { color: HEX.ink, width: 0.75, dashType: "dash" }, objectName: oid("uline") });
+    text(s, `U ${(100 * U).toFixed(1)}%`, x0 + w + 0.04, uy - 0.1, 0.8, 0.2, { fontSize: 8.5, color: C.text1, bold: true });
+    items.forEach((it, i) => {
+      const cx = x0 + (i + 0.5) * (w / items.length), cy = y0 + h - (it.r / maxR) * h;
+      const hi = mark(it, i);
+      s.addShape(pres.shapes.OVAL, { x: cx - 0.04, y: cy - 0.04, w: 0.08, h: 0.08, fill: { color: hi ? HEX.accent : "8C8C8C" },
+        line: { color: "FFFFFF", width: 0.5 }, objectName: oid("dot") });
+    });
+  }
+  // left: bank
+  panel(s, 0.5, 1.25, 4.15, 3.05);
+  text(s, [{ text: L.s1, options: { bold: true, fontSize: 11, color: C.text1, breakLine: true } },
+    { text: L.s1b, options: { fontSize: 9 } }], 0.62, 1.32, 3.95, 0.5);
+  strip(cal, 0.72, 2.0, 3.3, 1.25, (it, i) => i === j - 1);
+  text(s, L.zeros(cal.filter((x) => x.r === 0).length), 0.72, 3.3, 2.0, 0.2, { fontSize: 8, color: C.accent3 });
+  text(s, [{ text: L.s2, options: { bold: true, fontSize: 10.5, color: C.text1, breakLine: true } },
+    { text: L.s2b, options: { fontSize: 9, fontFace: MONO } }], 0.62, 3.55, 3.95, 0.7);
+  // middle: certificate
+  arrow(s, 4.62, 2.3, 0.35, 0.5, "›");
+  panel(s, 4.95, 1.95, 1.1, 1.55, HEX.accent);
+  text(s, [{ text: L.cert, options: { bold: true, fontSize: 10, color: "FFFFFF", breakLine: true } },
+    { text: `U = ${(100 * U).toFixed(1)}%`, options: { bold: true, fontSize: 15, color: "FFFFFF", breakLine: true } },
+    { text: L.certb.replace("\\n", "\n"), options: { fontSize: 8, color: "FFFFFF" } }], 5.0, 2.05, 1.0, 1.4, { align: "center" });
+  arrow(s, 6.03, 2.3, 0.35, 0.5, "›");
+  // right: test
+  panel(s, 6.35, 1.25, 3.15, 3.05);
+  text(s, [{ text: L.s3, options: { bold: true, fontSize: 11, color: C.text1, breakLine: true } },
+    { text: L.s3b, options: { fontSize: 9 } }], 6.47, 1.32, 2.95, 0.5);
+  strip(test, 6.57, 2.0, 2.2, 1.25, (it) => it.r > U);
+  text(s, L.zeros(test.filter((x) => x.r === 0).length), 6.57, 3.3, 2.0, 0.2, { fontSize: 8, color: C.accent3 });
+  const f = test.find((x) => x.r > U);
+  text(s, `${f.t} ${f.b}/${f.n} = ${(100 * f.r).toFixed(1)}% → ${L.fail}`, 6.47, 3.55, 2.95, 0.25, { fontSize: 9, color: C.accent1, bold: true });
+  text(s, `${held} ${L.held} · 1 ${L.fail}`, 6.47, 3.8, 2.95, 0.25, { fontSize: 9 });
+  // bottom: verdict
+  panel(s, 0.5, 4.45, 9.0, 0.5);
+  text(s, [{ text: L.cov + "   ", options: { bold: true, fontSize: 11, color: C.text1 } },
+    { text: L.v1 + "   ", options: { fontSize: 10.5, color: C.text1 } }, { text: L.v2, options: { fontSize: 10.5, color: C.accent1, bold: true } }],
+    0.65, 4.55, 8.8, 0.32, { valign: "middle" });
+}
+
 (async () => {
-  if (DRAFT) tracerSlide(); else buildDeck();
+  if (DRAFT) tracerSlide(); else if (FLOW) { flowSlide(false); flowSlide(true); } else buildDeck();
   await pres.writeFile({ fileName: OUT });
   await applyTheme(OUT, THEME);
   console.log("wrote", OUT);

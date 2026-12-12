@@ -1,0 +1,1545 @@
+record_id,decision,code,reason
+R1211,E,E2,audio LM numeric claims scored vs instruments; LLM is answerer not judge
+R0091,I,,conformal risk control with guarantees on MLLM outputs
+R1250,I,,aggregates cheap LLM judges robust to correlated errors; admissibility test vs frontier judge
+R0639,M,,AI code review correlated failures; hypotheses + small experiments (position-like)
+R0953,I,,LLM-as-judge agreement with clinical expert judgments
+R0313,I,,conformal confidence for VLM-based decisions (general output certification)
+R0990,I,,calibration and sensitivity experiments on LLM judges without reference
+R1035,E,E4,systematic review of multimodal AI
+R0296,I,,LLM-as-judge metacognitive calibration benchmark
+R0185,I,,LLM-as-judge for clinical summaries validated vs human experts
+R1330,I,,LLM SLR screening accuracy/recall vs reference labels
+R0485,M,,clinical LLM persona effects; calibration measured on triage decisions
+R0416,I,,LLM relevance judges agreement with human assessors in RecSys
+R1130,M,,VLM auto-labelling pipeline; unclear human-reference evaluation
+R0628,E,E2,web agent benchmark
+R1247,M,,validator suite TPR/FPR with intervals; unclear if validators are LLM-based
+R1203,E,E4,position paper on calibration in LLM evaluation
+R1310,E,E2,multi-agent limitation generation
+R0454,M,,agentic LLM query-intent annotation; evaluation vs human labels unclear
+R0107,I,,Bayesian calibration of win rates from LLM evaluators
+R0950,E,E2,LLM trading agent
+R0035,I,,LLM annotators for claim detection with reliability/consistency signals
+R0476,E,E4,survey on LLM-as-a-judge
+R0021,I,,GPT-4 SR screening and extraction vs humans (seed S08)
+R0294,I,,statistical framework modelling LLM-vs-human judgment discrepancies
+R0241,E,E1,general ML responsiveness; not LLM
+R0015,M,,ChatGPT as journal reviewer compared with human reviews; reference unclear
+R0892,E,E2,engineering workflow
+R0073,I,,Trust or Escalate (seed S01)
+R0139,E,E4,systematic review
+R0297,I,,hallucination detection as multiple testing with guarantees
+R0641,E,E4,systematic review and meta-analysis
+R0813,E,E2,conformal fair decoding; generation not judgment
+R0537,I,,LLM judge stability vs native-speaker annotations
+R1283,I,,LLM MT quality annotation agreement with human annotators
+R0452,I,,safety judge selection with Clopper-Pearson CI on unsafe recall
+R0290,E,E2,Korean reasoning RL
+R0299,I,,LLM pseudo-labelling for abstract screening evaluated on recall
+R0693,I,,LLMs in literature screening vs reference
+R1256,I,,LLM evidence-synthesis screening vs expert reference standard
+R1345,E,E2,distillation theory
+R0436,I,,generative MT metric agreement with human ratings
+R0100,E,E5,earlier version of R0482 (ChatGPT scoping-review screening feasibility)
+R0955,E,E4,rapid review
+R1312,E,E2,sensor drift agent framework
+R0586,E,E4,narrative review
+R0007,E,E2,bank statement classification
+R0154,I,,meta-evaluation benchmark for RAG evaluators vs expert annotators
+R0746,E,E2,multi-fidelity bandit theory with LLM proxies
+R0145,I,,Alternative Annotator Test: statistical test to justify LLM annotators
+R1317,E,E2,reward-model training from noisy feedback; does not certify the judge
+R0907,E,E2,RAG prompt-injection evaluation
+R0219,E,E1,RoB inference with transformer reading-comprehension model; not LLM
+R0465,E,E1,cloud scheduling
+R0734,E,E2,clinical LLM answer safety scaling; LLM is answerer
+R0781,E,E4,systematic review of prompt corpora
+R0505,E,E2,counseling dialogue model
+R0094,I,,confidence-calibrated escalation of LLM triage verdicts to analyst tiers
+R0846,E,E4,systematic review
+R0719,I,,conformal abstention with finite-sample correctness guarantees
+R0572,I,,ChatGPT in an SR: screening recall/κ and extraction accuracy vs humans
+R0906,M,,orchestration harness with verifier ensemble whose discrimination is measured
+R0795,E,E4,tertiary review
+R0878,E,E2,multi-agent debate for reasoning accuracy; no certification of judgments
+R1098,E,E2,RAG retrieval method
+R0606,E,E2,generative search model
+R0102,E,E1,transformer RoB model; not LLM
+R0449,E,E3,LLM verifier inside KG pipeline; reliability not measured in abstract
+R0858,M,,pre-registered ablation probing LLM-as-judge validity
+R1053,E,E2,vulnerability benchmark
+R1342,I,,claim-verification agents: wrong-citation errors measured against gold
+R0336,M,,hidden-state verifier of LLM outputs; reference is ground-truth answers
+R0434,E,E2,chargeback multi-agent generation
+R1145,I,,decomposes LLM-judge uncertainty to target expert labels
+R0942,E,E4,narrative review
+R1152,I,,estimator for anchor-judge error correlation in LLM judge panels
+R0935,E,E2,trading testbed
+R1238,I,,IRT-based calibration of LLM relevance judgments
+R0096,I,,JudgeBench: evaluates LLM judges against objective correctness
+R0040,I,,LLM evaluator misalignment with human evaluation; uncertainty-guided ranking
+R0829,E,E2,financial multi-agent demo
+R0207,I,,meta-evaluation of LLM judges vs human experts (legal)
+R0064,E,E1,general conformal prediction; not LLM
+R0509,E,E2,omics agent
+R0263,I,,LLM SR screening with confidence calibration and disagreement analysis
+R1182,I,,correctness criteria for uncertainty estimation judged against human judgments
+R0896,I,,LLM title/abstract screening vs gold standard with FN-penalising loss
+R0463,M,,LLM judge benchmark; no abstract
+R0726,I,,LLM signals for stratified sampling-based accuracy estimation (statistical estimation)
+R0406,I,,LLM-assisted screening recall/precision vs keyword and semantic search
+R0626,I,,selective prediction for LLMs at low target error rates
+R1303,E,E4,survey
+R0026,E,E2,RoB span corpus development
+R0396,E,E1,multilingual pre-trained classifiers; not LLM
+R0985,M,,factorial evaluation with LLM judge plus human raters; judge reliability unclear
+R0243,E,E3,LLM judges compared with embedding metrics only; no human reference
+R1170,M,,aggregation of disagreeing LLM agents addressing correlated errors
+R0809,E,E2,reward-model bias mitigation
+R0364,E,E3,LLM-as-judge used as test oracle; reliability not measured in abstract
+R0180,I,,LLM abstract screening for guideline vs human
+R0947,E,E4,systematic review
+R0447,I,,multiple risk control with finite-sample guarantees for generative outputs
+R0855,I,,prediction-powered inference with LLM judgments + human labels
+R0266,E,E4,systematic review
+R1033,I,,LLMs as graders vs senior surgeons; reliability and variance decomposition
+R1115,I,,AI support across an SR case study; performance vs human review
+R1146,E,E4,systematic review
+R1105,I,,human vs LLM screening: recall and run-to-run consistency
+R0801,E,E2,RAG reproducibility study
+R0455,I,,type-stratified conformal prediction for LLM verdicts in CI/CD
+R1176,I,,LLM RoB (QUIPS) assessment vs human reviewers in SRs
+R1289,I,,deterministic filter inflates inter-judge kappa between LLM judges
+R0395,E,E2,diagram evaluation pipeline; LLM judge only as baseline
+R0610,I,,custom GPT full-text screening; kappa vs duplicate human reviewers
+R0853,I,,audited LLM triage for SR screening; sensitivity CIs; prospective deployment
+R0487,I,,LLM RoB 2 assessment agreement with human reviewers and consistency
+R1206,E,E4,protocol without results
+R0050,I,,GPT-3.5 single-reviewer screening sensitivity/specificity
+R0346,E,E2,financial multi-agent system
+R0680,I,,LLM-judge improvement techniques incl. calibration and escalation measured on RewardBench
+R0512,E,E2,LLM demand forecasting
+R1241,E,E2,distillation
+R0757,I,,confidence estimation for verification-based LLM judges
+R0675,E,E1,protein LM binding prediction; not an LLM judge
+R0279,I,,LLM citation screening sensitivity/specificity across datasets
+R0324,E,E4,position paper on RLVR measurement
+R0513,I,,conformal risk control for RAG hallucination detection under domain shift
+R1162,I,,conformal uncertainty for medical VLM predictions in few-shot transfer
+R0539,I,,LLM assessment of research practices vs three human reviewers; cost-benefit
+R1031,I,,LLM study selection in SRs vs reference decisions
+R1167,M,,LLM annotator validated against human labels vs predictive validity
+R0544,I,,multi-LLM collaboration (voting/debate/adjudication) for SR abstract screening
+R0490,M,,VLM art critique evaluation with calibrated judge tier
+R0400,I,,LLM-as-judge for patch validity with human-in-the-loop rubric; agreement
+R1101,E,E2,bias correction in reasoning
+R1079,E,E4,conceptual framework without evaluation
+R0618,M,,AI-based PRISMA compliance assessment; agreement with humans unclear
+R1171,I,,debiasing LLM judges harms resolution; human-validated benchmark
+R0115,I,,GPT screening for meta-analysis vs human decisions
+R0658,M,,sequential testing for agent version migration; not judge certification
+R0077,E,E4,protocol without results
+R0464,E,E4,review
+R0113,I,,LLM screening tuned to Cochrane sensitivity requirement
+R0445,I,,LLM regulatory data extraction accuracy vs reference
+R1141,E,E2,how-to workflow; no evaluation vs reference
+R0169,E,E5,preprint of R0385 (same SWAR)
+R0688,M,,validity scaling for LLM metacognitive self-report (confidence on errors)
+R0084,I,,risk control for RAG with refusal of low-confidence answers
+R0830,M,,triage signal for LLM translation errors with multi-reference adjudication
+R0214,E,E2,materials entity recognition
+R1133,I,,GPT-5 SLR workflow stages vs consensus human reference
+R0341,E,E2,formal safety for agent code
+R1073,I,,hidden-state selection vs majority voting under correlated errors
+R0568,I,,calibrated LLM evaluator matched to expert judgments for source quality
+R0216,I,,chatbots for SR screening sensitivity/specificity
+R0588,E,E4,mini-review
+R0076,E,E4,systematic review
+R0174,I,,web agent benchmark with LLM judge agreement with humans
+R0579,E,E4,systematic review
+R0392,M,,computational review of human-LLM evidence synthesis (Cochrane); may be secondary
+R0199,E,E2,KG-based evaluation framework for generated tests
+R0924,I,,co-failure ceiling across 67 models with Clopper-Pearson certificate
+R0624,M,,LLM as defensive supervisor detecting adversarial intent; evaluation unclear
+R0592,E,E4,overview
+R0136,E,E4,narrative review
+R0714,I,,conformal prediction intervals for VLM-as-a-judge
+R0002,M,,no abstract; title suggests automated peer review evaluation
+R0033,I,,introspective planning with conformal guarantees for LLM uncertainty
+R1270,I,,verifier ensemble failures in multi-agent proof search measured
+R0523,I,,judge-aware ranking estimating judge reliability without labels
+R0367,I,,LLM screening tool validated on 17 meta-analyses; sensitivity with CI
+R0170,I,,multilingual meta-evaluation of LLM judges vs human judgments
+R1138,I,,generative-process diversity predicts correlated failure across LMs
+R1111,I,,multi-stage SR benchmark for LLM screening and extraction vs annotations
+R0704,I,,LLM-as-judge calibration against expert evaluation
+R0736,E,E2,grounded QA model training; judge only used for filtering
+R1208,E,E4,protocol for LLM-assisted RoB study (no results)
+R0848,E,E4,protocol without results
+R0327,I,,human-LLM collaborative screening verifying LLM positives; reliability vs standard
+R0542,E,E2,intrusion detection with causal graph
+R1058,I,,meta-evaluation of audio-LLM judges vs trained linguist raters
+R0229,I,,LLM screening tool vs gold-standard SR database
+R0258,I,,SR title-abstract screening benchmark across 9 LLMs
+R1217,I,,LLM ensemble screening across 10 human-annotated SRs; stopping rules
+R0314,I,,LLM retrieval and screening system evaluated vs reference SRs
+R0557,I,,filtered prediction-powered inference with heterogeneous predictions
+R0615,I,,LLM-as-judge marking validity vs human markers across formats
+R0261,E,E4,review paper
+R0504,I,,medical LLM abstention benchmark with conformal prediction
+R1023,I,,conformal deferral for medical VLMs under clinical shift
+R1192,E,E2,agent gym generation
+R1085,E,E2,evaluation of a sports AI product from public info
+R0153,I,,ChatGPT conducting SR tasks vs human-conducted review
+R1239,M,,multi-agent echo chambers reinforcing shared errors; mechanism study
+R0233,I,,four LLMs citation screening sensitivity/specificity, consistency, cost
+R0750,M,,causal intervention verifier with abstain verdicts; not judgment reliability
+R0466,I,,risk-bounded score calibration for multilingual LLM-as-a-judge (no abstract; title explicit)
+R0061,M,,safety refusal benchmark; may include judge-human agreement
+R0065,I,,conformal uncertainty with correctness coverage guarantees for LLMs
+R0847,I,,fine-tuned LLM abstract screening vs two experts
+R0902,E,E2,OOD rejection for LLM services; not judgments
+R1254,M,,LLM text-mining for database; validation vs manual unclear
+R1263,I,,localized conformal safety monitoring over VLM predictions
+R0510,E,E2,time-series agent
+R0901,I,,meta-evaluation dataset for LLM-judge critiques of agent trajectories
+R0980,M,,AI-assisted SR of biologics; may report AI vs human agreement
+R0662,E,E2,traffic signal control
+R0637,M,,claim-level verification with NLI and human-in-the-loop; evaluation unclear
+R0805,E,E3,uses calibrated LLM judge panel as metric; judge reliability not central
+R0733,I,,adaptive conformal semantic entropy for LLM uncertainty
+R0499,E,E2,privacy reasoning agent
+R0864,E,E2,prompt firewall
+R0500,E,E2,paper comprehension benchmark
+R1114,E,E2,agent diagnostic evaluation framework
+R0851,I,,LLM-as-judge vs human-annotated intervention points
+R0291,M,,LLM explanations evaluated; possibly LLM judge vs human
+R0209,I,,improving LLM-judge accuracy on human preference data
+R1212,M,,reference-instance divergence in LLM judges; human validation unclear
+R1010,E,E2,music recommender
+R0543,I,,LLM safety judges audited on 6642 human-verified labels under shift
+R0141,E,E1,general conformal novelty detection; not LLM
+R0723,I,,calibrating LLM essay scoring vs annotated scores
+R0404,M,,LLM-assisted meta-analysis with human validation of outputs
+R0083,M,,human-AI co-annotation of incivility; LLM agreement likely
+R0372,E,E2,multi-agent debate incentives for reasoning
+R0176,I,,custom GPT-4 extraction and RoB vs human SRs
+R0498,I,,predicting when to trust VLM outputs via independent verification
+R0422,I,,calibrated aggregation for thinking LLM-as-judge vs human preferences
+R0879,E,E2,Lean formalization workflow
+R0802,M,,multi-stakeholder LLM judge weighting noise
+R0210,M,,research agent benchmark with LLM reviewer judge; judge validation unclear
+R1340,M,,adversarial contracts for LLM output quality; single-judge bias argued
+R0986,E,E2,scenario generation
+R0200,E,E2,clinical documentation workflow
+R0667,E,E2,mobile agent benchmark
+R0221,I,,cost-optimal mix of autorater and human rater for unbiased evaluation
+R1271,E,E2,patient simulation risk framework
+R0285,I,,LLM vs human reliability on ROBUST-RCT bias assessment
+R0663,M,,screening tool; evaluation vs human decisions unclear
+R1253,E,E2,LLM decision aid rated by clinicians (LLM not judge)
+R0414,I,,bias-corrected LLM-judge evaluation with CIs using calibration labels
+R0472,M,,multi-axis evaluation framework with uncertainty; human validation unclear
+R0743,I,,polarity of criteria affects LLM screening errors vs Cochrane labels
+R0386,M,,LLM-as-judge for EHR summaries vs PDSQI; possible duplicate of R0185
+R1296,M,,tool-calling ethics benchmark with calibrated reasoning judge
+R0360,M,,meta-evaluation of metrics on literary QA; LLM judges possibly included
+R0429,E,E2,benchmark gap discovery
+R1329,E,E2,LLM decision model calibration for routing replies
+R0857,I,,rubric-faithful LLM grading evaluated vs marks
+R0103,E,E1,encoder-decoder KG extraction; not LLM judge
+R0286,I,,AI vs human extraction consistency; hallucination vs interpretation
+R0437,E,E4,protocol for overview of reviews
+R0591,I,,LLMs on SR tasks accuracy and reliability over time vs human
+R1279,E,E3,embedding prefilter vs LLM judge labels; judge itself not validated
+R0144,E,E4,systematic review
+R0775,E,E4,survey
+R0389,I,,dual-model LLM ensemble screening sensitivity across domains
+R0321,I,,MLLM video judge agreement with human judgments
+R0964,I,,abstention with provable error-rate guarantees for LLM QA
+R0494,M,,user-proxy benchmark using LLM-judge metrics; judge validation unclear
+R0640,M,,misinformation detector uncertainty calibration; LLM role unclear
+R0778,I,,rubric-based LLM judges for code preference vs human preference
+R0932,E,E2,MCP architecture patterns
+R0825,I,,Elicit data extraction vs human gold standard
+R0974,E,E3,persona steering; calibrated judge used as metric
+R1346,M,,auditing framework for first-aid retrieval; validation unclear
+R0045,E,E1,geo-entity linking with embeddings; not LLM judge
+R0238,I,,LLM vs ensemble citation screening across three reviews
+R0754,E,E3,SAE features; LLM judge panel used as metric
+R0117,E,E4,survey
+R1043,M,,LLM colonoscopy assistant correctness rated; judge use unclear
+R0028,E,E5,preprint of R0050 (GPT-3.5 screening sensitivity/specificity)
+R0254,E,E5,duplicate version of R0367 (Synthesa AI validation)
+R1015,M,,selective financial forecasting with calibrated abstention
+R1294,I,,label-free rubric clarification raises judge consensus but not human agreement
+R0650,I,,ChatGPT full-text screening vs human reviewers
+R0385,I,,LLM-assisted data extraction SWAR with blinded adjudicators (journal version)
+R0133,E,E4,systematic review of LLM screening
+R0619,I,,robustness of conformal factuality for RAG
+R1026,E,E2,agentic payments framework
+R0930,I,,meta-evaluation of LLM-as-judge rubric verification in agentic scenarios
+R0004,M,,no abstract; title only
+R0918,E,E1,image blur gate; not LLM
+R0957,I,,online safety monitor with verifier signal threshold via risk control
+R0034,I,,Conformal Factuality (seed S04)
+R0462,E,E2,LLM gate for RL trading
+R0683,I,,conformal prediction sets and transitivity for LLM judge reliability
+R1117,M,,LLM article-quality scores and topic bias; human comparison unclear
+R0518,E,E4,scoping review
+R0489,I,,confidence estimation robustness for LLM answers
+R0686,E,E2,robot imitation failure detection
+R0710,I,,LLM-as-judge feature extraction for SJT scoring vs human scores
+R0617,E,E5,duplicate of R0285 (ROBUST-RCT LLM feasibility)
+R0371,E,E4,systematic review
+R0183,M,,benchmark meta-evaluation with human and LLM evaluators
+R0355,I,,LLM screening of databases vs Cochrane RCT filter; sensitivity
+R0282,I,,overconfidence in LLM-as-judge and confidence-driven solution
+R0230,E,E2,marketing content generation
+R0941,I,,LLM literature feature extraction diagnostic accuracy vs reference
+R0558,E,E2,AV intrusion detection
+R0779,E,E4,review and conceptual framework
+R0741,M,,reliability of evaluation methods for non-English code comments
+R0330,E,E2,LLM fingerprinting
+R0481,I,,personality-conditioned LLM relevance judges and confidence calibration
+R0044,I,,LLM-based evaluators of reasoning steps validated
+R0549,E,E4,systematic review
+R0524,I,,dependence-aware aggregation of LLM judges (Ising models)
+R0792,I,,prover-verifier deliberation for selective prediction
+R0877,E,E2,privacy leakage budgets for agents
+R0899,E,E4,systematic review (LLM screening as method only)
+R0027,E,E4,commentary on systematic searching
+R1024,I,,judge specialization vs deferral with error-bound coverage
+R1016,I,,group-conditional conformal risk control for selective prediction
+R0811,I,,multilingual LLM-as-judge reliability study
+R1215,I,,calibrated decision model as alignment-failure detector benchmarked
+R0213,E,E2,human-AI planning
+R0548,M,,LLM item-difficulty estimates vs IRT parameters (calibration of judgments)
+R0057,E,E2,token bias in reasoning
+R1083,E,E2,federated privacy
+R0235,I,,conditional conformal factuality for RAG response quality
+R1299,I,,calibration of in-context classification
+R0669,I,,sensitivity of LLM confidence scores to fine-tuning
+R0850,I,,inter-LLM consensus vs human alignment geometric test
+R1091,M,,cascade with LLM verifier; reliability measured vs labels likely
+R0681,M,,PAC conformal filtering of biased LLM evaluator scores in search
+R1213,I,,calibrating LLM judges onto shared scale vs human ratings
+R0838,I,,conformal benchmark of uncertainty in compressed LLMs
+R0703,I,,conformal coverage collapse under continual fine-tuning (drift)
+R1134,I,,LLM consistency and performance on five SR tasks
+R0086,I,,calibration to mitigate LLM-judge bias
+R0697,E,E4,systematic review
+R0383,M,,LLM-as-judge empathy ratings compared to human evaluations
+R0755,I,,ChatGPT-5 modes vs human researchers replicating SRs
+R0999,E,E2,coding agent routing
+R0298,E,E2,LLM predicting social norms (answerer)
+R1047,E,E2,agent framework
+R0630,E,E3,GPT-4o judge used for error taxonomy; not validated
+R0914,E,E2,AI text detection adaptation
+R1153,E,E4,structured review
+R1095,I,,label-free calibration of multilingual LLM judge rank reversal
+R1172,E,E1,handwriting recognition metric
+R0072,E,E4,survey
+R0927,I,,when conformal risk control can certify structured LLM outputs
+R1000,I,,same-provider judges vs clinician reference change apparent safety
+R0018,I,,position-bias calibration of LLM evaluators vs human
+R0197,I,,conformal FPR bounds for machine-text detection
+R0112,I,,human-calibrated automated testing of generative models
+R0256,I,,LLM-as-judge for query parsing validated against human
+R0009,I,,GPT/GPT-4 paper screening vs human decisions
+R0418,E,E2,trading benchmark
+R1205,I,,confidence-based accept-or-escalate decision judge with blinded human adjudication
+R0520,E,E2,speculative reasoning speed-up with confidence-gated verification
+R0412,M,,LLM theme classification agreement with humans; MCQ generation focus
+R1348,M,,inter-rater agreement among LLM judges (no abstract)
+R0302,I,,calibration and conformal risk-controlled refusal for LLMs
+R0473,E,E4,meta-analysis
+R0468,E,E2,agent authorization tests; no judgment certification
+R0657,E,E2,distillation
+R0538,I,,uncertainty calibration with risk control for GUI grounding outputs
+R1278,I,,calibrated escalation to human reviewers with safety guarantee under adaptation
+R0128,I,,certified safe generation via claim-based guardrails with guarantees
+R1029,M,,RAG LLM clinical answers rated; judge use unclear
+R0717,M,,conformal risk control with LLM judge panel signal for hazard screening
+R0580,E,E4,systematic review
+R0161,I,,LLM-as-judge limits without human grounding vs expert answers
+R0613,E,E4,systematic review and meta-analysis
+R0123,I,,human-response-guided evaluation improves judge agreement with humans
+R0782,I,,five LLMs vs gold standard for low-prevalence SR screening
+R0125,M,,Monte-Carlo evaluation with statistical guarantees for LLM bias tests
+R0776,I,,joint risk calibration for cascaded RAG with certified thresholds
+R0423,I,,sequential testing to give verifier scores false-alarm control
+R0378,I,,LLM/RAG hybrid literature screening vs reference
+R0165,M,,MAS failure taxonomy with LLM annotator validated vs humans
+R0676,I,,meta-evaluation of LLM-as-judge for mental support (title explicit; no abstract)
+R0242,I,,Bayesian GLM framework to assess autograder bias
+R0961,E,E2,agent compiler with conformal guards; not judgment certification
+R0397,I,,compact LLMs title/abstract screening accuracy vs reference
+R0780,E,E2,claim verification protocol format; no evaluation
+R0172,I,,chatbots vs experts across SR steps
+R0376,I,,inferred thinking traces improve LLM rater agreement with humans
+R0708,E,E4,review
+R0451,E,E4,systematic review and meta-analysis
+R0790,M,,invariance probe of image-text evaluators incl. LLM judge
+R0037,I,,GPT-4 ROBINS-I RoB agreement with human reviewers
+R0933,E,E2,uncertainty-aware decision making for tutoring/peer review scores
+R1165,I,,capability-dependent judge biases and multi-judge calibration
+R1096,I,,auditing cross-domain recalibration of LLM judges (transfer/drift)
+R0427,M,,conformal ICL for classification efficiency
+R0554,E,E4,protocol for systematic review
+R0651,I,,adaptive stopping with formal coverage guarantees for multi-turn LLMs
+R1055,E,E2,language quality evaluation framework
+R1344,I,,selective auditing of AI decisions with verifier score and expert consultation
+R0054,I,,LLMs as evaluators of recommendation explanations vs human labels
+R0014,I,,ChatEval multi-agent debate evaluators vs human judgments
+R1235,I,,version-dependent LLM-judge error vs expert labels (drift across updates)
+R0164,I,,GPT-3.5 vs GPT-4 Turbo screening sensitivity/specificity
+R0079,I,,LLM abstract screening sensitivity/specificity comparison
+R0661,M,,benchmark from dialogues; alignment with human judgments
+R1194,E,E4,systematic review
+R1197,E,E2,post-editing framework
+R0874,I,,supervised ML vs LLM title-abstract screening on labeled data
+R0438,I,,benchmarking code LLM-as-judge with calibration
+R0295,E,E4,systematic review and meta-analysis
+R0949,M,,CLIP-based verifier for VLM answers; post-hoc reliability
+R1057,M,,function-calling benchmark; LLM judgments validated via execution
+R0517,E,E5,other version of R0855 (PRECISE PPI ranking estimation)
+R1305,I,,biases of typed decision models as judges vs LLM judges
+R0768,I,,anytime-valid selective risk control for LLM deployments
+R1191,I,,error dependence among LLM judges; effective number of independent judges
+R1036,E,E2,multi-agent harness benchmark
+R0022,I,,JudgeLM fine-tuned judges with agreement analysis
+R0845,I,,error prediction via UQ disentangling ambiguity
+R1228,I,,two confidence-gated LLM judges agreement for pseudo-labels vs expert annotations
+R0020,I,,selective prediction with self-evaluation for LLMs
+R0977,I,,ChatGPT-o3 RoB 2 vs original authors and masked human panel
+R0885,I,,confidence estimation for medical VLM safe deferral
+R1302,E,E2,agent maturity model
+R0770,I,,LLM therapy recommendations evaluated by specialists and an LLM judge
+R0884,I,,full agreement across three LLM families for SR screening
+R1207,E,E4,scoping review
+R0280,E,E4,systematic review
+R0694,I,,adversarial cross-model critic; cross-family review for correlated blind spots
+R0727,I,,subgroup-calibrated selective prediction for compact VLMs
+R0636,E,E2,MCQ option generation
+R0480,E,E2,RAG chunk quality study
+R1017,I,,state-dependent error correlations in committees of LLM voters
+R0826,I,,Elicit SR workflow vs traditional review
+R0998,M,,layered hallucination oversight; faithfulness judge evaluation unclear
+R0777,I,,cross-model auditing of LLM judges; same vs different-family auditor
+R0441,E,E2,reasoning training
+R0344,I,,high-confidence upper bounds for tool-selection safety (statistical certification)
+R1119,I,,LLM judges miss omissions in clinical notes; benchmark vs answer key
+R0025,I,,ChatGPT RoB 2 reliability vs Cochrane reviewers
+R0304,I,,batch size effects on LLM screening vs Cochrane gold standard
+R0629,E,E2,narrative similarity personas
+R0611,E,E1,VAE-SPN reasoning; not LLM judge
+R0565,M,,provable hallucination mitigation with calibrated abstention
+R0976,I,,rubric LLM citation verifiers vs gold labels
+R0989,I,,conformal risk control for per-domain retrieval contamination
+R0114,E,E2,LLM deprescribing pipeline (answerer)
+R0971,I,,selective prediction for text-to-SQL incl. LLM judge verification
+R0074,E,E2,3D scene editing
+R1257,E,E2,RL post-training using conformal reward ranges
+R0965,E,E2,battery data curation
+R0774,I,,meta-evaluation of LLM judges for deep research agents
+R1267,E,E3,quantization study; LLM judge used with human verification as metric
+R0620,M,,LLM evaluators fine-tuned on institutional traces; human reference unclear
+R1321,I,,multi-agent SR screening/extraction vs expert data
+R0571,I,,custom GPT question vetting vs two educators
+R0503,M,,AI-human alignment of LLM decisions vs survey data
+R0267,I,,conformal selective prediction for MLLM VQA
+R1042,E,E2,pathology foundation model
+R0005,I,,prediction-powered AI model evaluation on a budget (title; no abstract)
+R0616,I,,LLM-human agreement mirrors human-human agreement in dialect evaluation
+R0187,I,,conformal prediction sets for LVLM VQA
+R0484,E,E4,review
+R0915,I,,audio LLM judges vs human with calibration failures
+R0841,M,,risk-conscious VLM decision making with selective prediction
+R0405,I,,LLM screening accuracy/sensitivity vs human rater
+R0325,I,,bootstrapped conformal risk control for ship/abstain/escalate
+R0459,M,,contamination detection with statistical guarantees (no abstract)
+R0332,I,,reference-free LLM-as-judge rating stability and calibration
+R0992,I,,agent self-assessment vs human judgments and performance
+R0803,E,E2,RL reward design
+R0016,I,,LLM-based evaluators calibrated against 20K human judgments
+R0584,E,E4,scoping review
+R0461,E,E2,V2X trust management
+R1032,E,E1,log anomaly detection; not LLM
+R0978,M,,LLM event tagging with reliability shown; human validation unclear
+R1131,E,E2,self-hosted LLM post-training
+R0105,I,,error patterns correlated across LLMs; taxonomy by error correlation
+R0089,I,,self-rationalization improves judge calibration vs human scores
+R0059,I,,fairer preferences improve LLM judgment alignment with humans
+R0665,I,,AI vs human raters in RCT RoB assessment
+R0353,E,E2,training-data identification with conformal FDR; not judgment
+R0319,I,,design failures in LLM-judge benchmarks; psychometric validity
+R0910,E,E4,systematic review
+R0566,I,,collaborative LLM screening (conflict resolution) vs human reviewers
+R0182,I,,MAP estimation of LLM ensemble judgment accuracy with conformal stopping
+R0041,I,,ChatGPT screening performance vs reviewers in radiology SRs
+R0388,E,E2,motion planning with conformal sets
+R0670,I,,JARVIS AI-reviewer screening tool performance
+R1275,E,E4,systematization of methods (review)
+R0602,I,,uncertainty reliability of VLM early action anticipation
+R1259,I,,auditing LLM judges against 45k worker ratings: order vs scale
+R1277,M,,spatial reasoning faithfulness benchmark with LLM judge; judge validation unclear
+R0450,M,,LLM-assisted SLR methodology; evaluation vs human unclear
+R0047,I,,Bayesian prediction-powered inference for LLM judges
+R0514,E,E2,self-verification for deep research agents (performance)
+R0311,I,,conformal uncertainty benchmarking of 18 VLMs
+R0287,I,,framework for LLM-as-judge meta-evaluation metrics
+R0812,M,,human-grounded validation of persona behavior; calibration of LLM evaluation
+R0479,E,E4,systematic review
+R0769,E,E1,conformal predictor robustness; general ML
+R0959,I,,LLM evaluator vs five clinicians for patient-facing agent
+R0822,E,E2,scaling-law estimation
+R1308,I,,LLMs for snowballing reference screening vs labeled benchmark
+R0496,I,,entropy-based hallucination detection for video VLMs
+R1338,M,,safety rubrics to raise consistency across automated judges
+R0699,M,,agent evaluation DAG with calibrated LLM judge; validation unclear
+R0687,I,,token vs verbalized confidence calibration in MLLMs
+R1309,I,,regression-based meta-evaluation of metrics and LLM judges vs humans
+R0236,I,,conformal probing of LLM truthfulness
+R1266,I,,paraphrase-aware conformal prediction for LLM UQ
+R0370,E,E3,mention detection; human-calibrated judge used as metric
+R0574,I,,validity of LLM resume screening decisions against ground truth
+R0446,E,E4,protocol without results
+R1320,I,,fact-checking review comments; LLM and decision-model checkers vs labels
+R0082,I,,GroUSE meta-evaluation of judge calibration and discrimination
+R1272,M,,conformal self-verification for web agents agreeing with judge
+R0585,I,,monoculture/excess agreement among models depends on null model
+R0707,I,,rule-based LLM screening vs three-reviewer consensus
+R0231,E,E2,interactive tool to define judge criteria
+R0760,E,E2,safety benchmark
+R0917,E,E2,chemical LM RL
+R0205,I,,conformal coherent factuality for LM reasoning
+R1090,M,,LLM-as-judge for 5G diagnostics; dependable framework claimed
+R0867,E,E2,benchmark generation
+R0601,I,,LLM extraction pipeline vs human researchers
+R0196,I,,LLMs identifying RCTs for screening
+R1039,E,E4,structured synthesis
+R0819,I,,cheap judges vs frontier agreement with human proof grades
+R0943,I,,human-LLM disagreement to repair judge blind spots
+R0737,I,,policy invariance reliability tests for LLM safety judges
+R0897,E,E1,CNN classifier selective prediction; not LLM
+R0362,E,E2,financial sample generation
+R0097,I,,limits of debiasing LLM-as-judge with few labels
+R1151,I,,statistical substitutability of LLM twins via prediction-powered inference
+R0008,I,,selective prediction evaluation for language models
+R1054,E,E1,protein interaction predictor reliability; not LLM
+R1025,E,E4,survey of UQ
+R0578,M,,therapy chatbot evaluation with automated CTRS scoring; validation vs clinicians unclear
+R0150,E,E4,position paper
+R1037,I,,quorum of LLM verifiers vs single judge for hallucination detection
+R0744,M,,ensemble of LLM judges with perturbation validation of behavioural scoring
+R0417,E,E2,LLM-verifier convergence theorem for formal verification loop
+R0477,I,,ChatGPT-5 RoB accuracy and agreement with human experts
+R0095,E,E2,alignment with wrong-over-wrong preferences
+R0783,E,E2,benchmark decontamination with conformal guarantees
+R1169,I,,selective updating and correlated failures across LLMs in scientific workflows
+R1328,I,,rubric vs judge effects on LLM judge pass rates vs human labels
+R0308,E,E1,rule-based screening automation; not LLM decisions
+R0583,E,E2,cultural benchmark
+R0623,I,,GPT configurations for SLR screening vs human gold standard
+R1154,E,E2,procedural conformance evaluation framework
+R0804,E,E3,distillation audit using LLM judge as instrument
+R1099,I,,LLM judges for voice agents: reliability, calibration vs human
+R0055,I,,stratified prediction-powered inference for LM evaluation
+R0192,I,,multiple LLMs for meta-analysis screening; recall vs manual
+R1041,I,,prompt-based LLM screening evaluated on three meta-analyses
+R0671,M,,rubric-guided AI feedback for human code evaluation reproducibility
+R1223,E,E3,ASR benchmark; calibrated LLM judge used as metric
+R0842,E,E4,systematic review and meta-analysis
+R0692,E,E2,LLM clinical support quality evaluation
+R1149,M,,two-agent proxy selection with separate quality assessor; expert review
+R0823,E,E2,auditing framework tool
+R1237,E,E2,robot safety with VLM predictions + conformal
+R0288,E,E2,financial MLLM benchmark
+R0036,I,,meta-evaluation of automatic evaluation incl. LLM judges vs humans
+R0063,I,,TrialMind pipeline for SR search/screening/extraction vs human
+R0135,I,,GPT-4o zero-shot annotation vs human expert labels
+R0148,I,,trained LLM judge with human-labeled meta-evaluation
+R1313,I,,calibration and deferral for prompt-injection detectors incl LLM judge under shift
+R0156,I,,conformal factuality guarantee for LVLMs
+R0839,E,E2,assessment management system
+R0821,I,,PPI library for debiased LLM-as-judge estimates
+R0647,E,E2,permit-to-work AI
+R0402,I,,recommendations for evaluating LLM screening performance metrics
+R0373,E,E2,MLLM driving decisions benchmark
+R0334,I,,LLM-as-judge for code retrieval vs human annotation
+R0140,I,,ML and GPT screening performance across SR datasets
+R0875,E,E3,story generation; human-calibrated judge as metric
+R0729,I,,auxiliary uncertainty signals for LLM SR screening
+R0217,E,E1,IndoBERT essay scoring; not LLM judge
+R1158,M,,LLM-as-judge for XAI explanations; human validation unclear
+R1180,E,E2,humor ranking shared task
+R1193,E,E2,personality-tuned social agents
+R0863,I,,sycophantic praise framework vs human annotations beats generic judges
+R1087,E,E3,personalization benchmark; LLM judge as one lens
+R1007,E,E4,scoping review
+R0247,E,E4,rapid review and evidence map
+R0656,M,,LLM council aggregating independent answers; judged by rubric judge
+R1262,E,E2,formal assurance framework without evaluation
+R0220,I,,Correlated Errors in LLMs (seed S02)
+R1129,E,E4,protocol
+R0393,I,,confidence-to-care escalation with calibration and selective prediction
+R0534,I,,custom GPT extraction and prognosis appraisal vs expert reviewers
+R1082,M,,semantic evaluator vs LLM judges for jailbreak evaluation vs humans
+R0264,I,,LLM citation screening in scoping review vs human
+R0179,I,,AgentRewardBench: LLM judges vs expert trajectory labels
+R0763,I,,learned confidence estimator for Trust-or-Escalate style agreement guarantees
+R0080,I,,zero/few-shot LLM RoB2 assessment vs reference
+R1297,I,,training-free short-answer scoring agreement (QWK) with teachers
+R0929,E,E3,diversity metrics; human-calibrated LLM judge used as instrument
+R0348,M,,LLM screening tool; evaluation vs human unclear
+R1260,E,E2,radiology multi-agent decision support
+R0685,E,E4,RCT protocol without results
+R0766,E,E2,dissemination evaluation model
+R1166,I,,validity of LLM-as-judge gate vs verifiable reward
+R0747,M,,LLM data correction with conformal reliability control
+R1236,I,,limits of LLM confidence for error discrimination
+R0682,I,,accuracy-correlation effect between LLM and human forecasts
+R0306,E,E2,domain LLM fine-tuning
+R1222,E,E2,verification layer architecture pilot
+R0522,I,,Noisy but Valid: hypothesis testing with imperfect judges and human calibration set
+R0067,I,,confidence intervals for IR evaluation with LLM relevance labels
+R0905,I,,LLM screening vs manual review in hepatology SRs
+R1094,I,,robust conformal sets for LLM-judge traffic shift
+R1188,E,E2,claim-level discourse representation
+R0224,I,,otto-SR (seed S07) end-to-end SR vs dual human workflow
+R0312,I,,automated GPT-4o/o3 data extraction vs human extraction
+R0859,I,,LLM judges under-use non-directional verdicts in fact verification
+R1155,E,E2,frozen machine rater to study reviewer preference drift
+R0281,I,,automated review of LLM tutor feedback validated with expert annotations
+R0912,E,E4,systematic review
+R0204,I,,multi-LLM clinical trial extraction agreement
+R1150,E,E4,synthesis of 230 publications
+R0260,E,E2,watermark detection with conformal FPR in education
+R1226,I,,label-efficient certification under evaluator drift reusing past audits
+R0493,I,,evidence-grounded LLM judge calibrated to human score boundaries
+R0715,I,,agreement-gated stress test for LLM judges of investment rationales
+R0837,E,E2,regional knowledge benchmark
+R0502,I,,dialogic deference shifts LLM judge verdicts
+R0038,I,,conformal uncertainty-aware evaluation of VLMs
+R0257,E,E2,credit assessment model
+R0946,I,,multi-LLM clinical trial data extraction with inter-model kappa
+R0501,E,E2,neuro-symbolic alignment architecture
+R0979,E,E4,protocol
+R0833,E,E2,policy-to-rule translation
+R1163,I,,tone shifts LLM relevance judge severity vs human annotators
+R1044,E,E2,tutoring agent benchmark
+R1144,E,E2,agent risk awareness evaluation
+R0923,I,,error correlation among LLM forecasting agents; effective independent forecasters
+R1157,I,,LLM pipeline screening and parameter extraction vs human SR
+R0483,I,,inference corrections (Rogan-Gladen vs PPI) for noisy LLM judges
+R0237,I,,GPT-4o screening in a living systematic review vs human reviewers
+R0526,I,,human-LLM agreement in VC SR screening with gold standard
+R0564,E,E2,methodological analysis of gamification studies
+R0190,E,E2,conversational recommender
+R1127,M,,cross-domain test-time scaling with conformal component
+R0430,M,,evaluator test-time learning; agreement with references
+R1184,I,,conformal prediction for VLM accessibility assessment vs field truth
+R1063,M,,graph-structured rubrics for LLM judges; human agreement likely
+R0111,E,E4,survey
+R0137,E,E5,other version of R0420 (LEC)
+R0712,E,E2,safety behaviour analysis from human labels
+R1135,I,,LLM judge calibrated against execution for patch evaluation; limits of judge
+R1178,I,,LLM-judge calibration ledgers vs human dispositions
+R0970,E,E2,robot grasping
+R0582,E,E4,systematic review
+R0891,M,,rubric framework to align LLM judges with physicians; validation likely
+R1295,E,E2,benchmark audit layer
+R0827,E,E2,hallucination mitigation via soft prompts
+R0835,I,,meta-evaluation of LLM judges for long-form outputs
+R0212,I,,simplex perspective on judge epistemic uncertainty without gold scores
+R0753,I,,multimodal LLM raters central tendency bias vs clinical scores
+R0993,E,E2,memory benchmark
+R0876,E,E2,dialogue progress metric
+R0160,I,,conformal correctness coverage for medical MCQA
+R0709,E,E4,protocol for systematic review
+R0944,I,,LLM raters vs physician annotations: agreement, bias, abstention
+R0869,M,,expert rubrics with LLM-judge calibration for RLVR
+R0908,E,E4,systematic review
+R0570,E,E2,Bayesian PEFT calibration (general fine-tuning)
+R0081,E,E4,LLM-assisted systematic review
+R0379,I,,LLM numeric data extraction accuracy for meta-analysis
+R1050,M,,e-value hypothesis certification for LLM-proposed hypotheses
+R0638,I,,rubric-level meta-evaluation benchmark for LLM judges
+R0973,E,E4,systematic review with AI cross-validation as aside
+R1287,E,E2,self-improvement selection noise
+R0916,E,E2,multi-agent RAG assessment efficiency
+R0983,E,E2,symbolic validation of LLM I/O
+R0881,M,,agent self-assessment calibration bonus in RL
+R1337,I,,prediction-blind LLM verifier ranking stance errors for human review
+R0276,I,,conformal p-values for MCQA risk control
+R0784,I,,GPT-5 as third reviewer in dual human full-text screening
+R0652,I,,three LLM judges validated vs humans auditing citation support
+R0752,I,,calibrated full judge panel vs curated judges with labels
+R1106,I,,fine-tuned LLM raters vs expert psychologists
+R0013,I,,selective generation with FDR control via entailment
+R0347,E,E2,trading agent
+R0495,E,E2,agent memory
+R0488,I,,meta-evaluation of MT metrics incl LLM judges vs human scores
+R0425,E,E3,compression benchmark; jury agreement only among LLMs
+R1304,E,E2,fault diagnosis agents
+R0866,E,E2,customer support agent framework
+R1245,I,,correlation-aware auditing of repeated verifier calls
+R0343,E,E1,code smell detection; not LLM judge
+R0134,M,,shared task including LLM-as-judge with human annotations
+R0259,I,,RAG evaluation protocol combining human and LLM-judge annotations
+R0573,I,,consensus is not verification; polling amplifies shared misconceptions
+R0274,I,,LLM ROB of cohort studies vs expert gold standard
+R1100,E,E2,Bayesian RAG evaluation model
+R0178,I,,search-augmented evaluation vs over-accepting LLM judges
+R0716,E,E3,personalization evaluation; LLM judge one lens
+R0062,I,,human-LLM evaluator agreement on multilingual data
+R0339,I,,combining LLMs enhances screening sensitivity (title; no abstract)
+R0789,E,E2,faith guidance asymmetries
+R0361,M,,AI-aided search and screening to last relevant paper; evaluation vs human
+R1004,E,E1,correlated agreement blindness in non-LLM ensembles (RF/kNN)
+R0215,I,,conformal arbitrage with risk-controlled guardian escalation
+R1285,I,,reliability of LLM judges for entity alignment
+R0888,I,,budgeted conformal evidence acquisition for VLM claims
+R1189,I,,LLM screening in interdisciplinary reviews vs human decisions
+R1281,I,,LLM screening performance trend over model generations
+R0695,I,,confidence-weighted voting LLM classification vs human reviewers
+R0772,I,,temperature variation vs model diversity in error structure
+R1232,E,E2,5G control decision frameworks
+R0098,I,,label-free calibration of LLM judge selection bias
+R0345,M,,multi-agent debate controller with calibration
+R0748,I,,LLM grader interrater agreement (QWK) with human scorers
+R0691,I,,dual-LLM data extraction accuracy and agreement vs gold standard
+R0338,E,E2,RLAIF fine-tuning
+R0563,E,E2,reward model via backward inference
+R0023,I,,meta-prompts for DTA screening validated externally
+R1243,E,E2,LLM-guided scheduling with calibrated confidence
+R0411,M,,moderation filter trained on LLM-judge labels; judge validation unclear
+R0952,M,,multi-model competition with weighted scoring for extraction
+R0470,E,E2,video QA frame selection
+R1327,E,E4,systematic review
+R0301,I,,ChatGPT-4o RoB 2 vs Cochrane authors
+R0728,E,E2,wound localisation pipeline
+R0127,E,E2,FX trading
+R1022,E,E2,ad pricing
+R0147,I,,small judge model evaluated across OOD benchmarks of human preference
+R0762,E,E2,hallucination reduction via DPO
+R0240,I,,AI tools as second reviewers for data extraction vs humans
+R1244,E,E2,voice agent benchmark
+R0966,I,,LLM-as-a-verifier continuous scores; verification accuracy
+R1128,E,E2,tail risk ensemble with conformal calibration
+R0820,I,,multi-agent LLM oracles vs single model on resolved questions
+R0270,I,,internal representations improve judge alignment with human
+R0456,I,,conformal evidence-bounded control for VLM hallucination
+R0273,E,E4,systematic review comparing Abstrackr and GPT
+R1185,I,,selective risk control via self-questioning abstention
+R0788,I,,required LLM-judge reliability to retire skills; judge error rates
+R0337,E,E3,CUA benchmark; judge agreement 93.75% reported as validation only
+R0275,M,,agent-as-judge task completion; human agreement likely
+R1045,M,,tool-augmented evaluation where LLM judges fail to detect errors
+R1070,I,,LLM screening agent with prospective performance estimation
+R1220,I,,LLM judge validation under sparse human overlap
+R0581,I,,uncertainty-aware VLM verifier calibration for policy steering
+R0453,I,,audit of automated risk evaluators vs human annotation
+R0159,I,,conformal language modelling with ASP for guaranteed correctness
+R1074,I,,semi-supervised conditional evaluation with cheap judge signals
+R0793,I,,adversarial style manipulation of LLM judges
+R0605,E,E2,SR collection dataset (no LLM evaluation)
+R0420,I,,LEC selection-conditioned risk control
+R0359,E,E2,retrieval method
+R0787,E,E2,agent self-evolution
+R0706,E,E4,framework/review of hallucinations
+R0226,I,,calibrated lower bounds on time-to-unsafe-sampling
+R0475,M,,LLM screening desktop app; performance evaluation unclear
+R1341,I,,correlated failures of AI approval monitors; fail-prone sets
+R0181,I,,ChatGPT evidence screening vs human reviewers in environmental SR
+R1126,E,E4,systematic review
+R0413,I,,LLM screening with next-token likelihood calibration for 99% sensitivity
+R0506,M,,calibrated abstention for cross-cultural QA (deterministic scorers)
+R0673,I,,AI data extraction vs trained human coders
+R0742,I,,conformal survival bounds for multi-turn evaluation budget
+R1067,E,E2,acceptance testing framework
+R0340,E,E2,legal simulation
+R1339,I,,optimal circuits of noisy LLM classifiers; accuracy limits
+R0519,M,,human-aligned evaluation framework QQJ
+R0443,E,E4,systematic review
+R0333,E,E2,supply chain hallucination position
+R1187,I,,retrieve-then-verify evidence support for LLM medical information
+R0232,E,E2,stochastic-dominance evaluation of generated text
+R1298,E,E3,agent team simulation; LLM judge as component
+R0886,I,,LLM screening and variable extraction vs manual
+R0909,E,E2,inference-time spec learning
+R0507,M,,adaptive testing with LLM-judge scores and uncertainty-aware ranking
+R0090,I,,meta-evaluation of 25 LLM evaluators on human-annotated data
+R0071,I,,Claude 2 RoB 2 assessment vs reference
+R0085,E,E4,systematic review
+R0354,E,E2,inference-time safety alignment
+R0600,E,E2,RAG generator benchmark
+R0467,E,E2,LoRA fine-tuning
+R0700,M,,conformal cascading for LLM routing quality constraints
+R0919,I,,jailbreak judge calibration vs human labels and adversarial robustness
+R0253,I,,probabilistic soundness guarantees for reasoning steps verification
+R0532,E,E4,scoping review
+R1248,I,,disagreement-guided human-in-the-loop judge panel
+R1077,E,E2,self-rewarding RL
+R0511,I,,GPT-5 evaluator vs expert human MT judgments
+R0913,E,E4,systematic review
+R0357,E,E2,speculative decoding compression
+R0121,I,,small evaluator correlation with human scores
+R0900,I,,label-free doubt signals for abstention vs labelled training
+R0309,E,E2,interactive evaluation tool
+R0632,I,,conformal selective prediction with general risk control
+R1210,E,E2,leaderboard selection sensitivity
+R0391,I,,framework to validate LLM relevance judgments vs human
+R0075,E,E4,systematic review
+R1300,E,E2,cell-language model
+R0110,E,E2,travel planning agent evaluation
+R0903,E,E4,systematic review and meta-analysis
+R0335,I,,genAI extraction accuracy vs human-extracted SR data
+R0109,I,,LLM-as-judge toxicity consistency across dialects vs humans
+R1002,E,E2,patent workflow case study
+R0255,I,,LLM meta-analysis extraction benchmark incl. RoB
+R1336,I,,MLLM judges for embodied video vs human annotations
+R0614,E,E2,invisible failures in human-AI interactions
+R1333,I,,auditing conformal prediction for LMs under inference-time model shift
+R0545,E,E2,robot coordination with conformal
+R0222,I,,ChatGPT vs human ROB and engagement classification agreement
+R1288,I,,two-stage screening pipeline vs three human reviewers (PABAK, AC1)
+R0377,I,,LLM confidence interval calibration; conformal adjustment
+R0066,I,,LLM citation screening sensitivity/specificity
+R0920,I,,UQ benchmark for computer-use agents (rejection/calibration)
+R0003,E,E7,no abstract; creativity evaluation framework title
+R0786,E,E2,causal conformal inference
+R0659,M,,deterministic metrics approximating LLM judges; human agreement evaluated?
+R0722,E,E2,delegation safety framework
+R0684,E,E2,parallel reasoning architecture
+R0528,I,,LLM-human hybrid annotation routing with PAC error guarantees
+R0120,E,E4,position paper
+R1109,I,,LLM relevance judges vs 3048 human judgments (Portuguese legal IR)
+R0168,E,E4,survey
+R0149,E,E2,LLM ensemble routing RL
+R0553,M,,procedure generation scoring with validated judge
+R0968,E,E2,public health RAG
+R1265,E,E4,bibliometric study
+R0031,E,E2,self-rewarding training
+R0868,I,,conformal safety layer for medical summarization flags
+R0740,I,,conformal error attribution in multi-agent traces
+R0175,M,,AI horizon scanning tools; relevance vs human
+R1252,I,,evidence-first quality gate with judge meta-evaluation and beta-binomial risk
+R0996,I,,three-agent LLM judge reliability vs human experts and trust calibration
+R0791,E,E2,compliance monitoring framework
+R1001,E,E2,SFT data procurement gating
+R0433,E,E2,machine unlearning risk control
+R1332,M,,claim-level verification vs LLM judges for anomaly explanations
+R1009,E,E2,search agent reward design
+R0621,E,E1,neural TTS evaluators; not LLM
+R0010,I,,MT-Bench / Chatbot Arena (seed S03)
+R1068,E,E2,accounting system
+R0765,I,,prompt engineering effect on LLM RoB accuracy vs reference
+R1103,I,,localize-then-decide guarantees for LLM judgment agreement with humans
+R0398,M,,adversarial evaluation pipeline with calibrated multi-judge consensus; judge accuracy reported
+R0138,I,,meta-evaluation standards of LLM evaluators (title; no abstract)
+R0366,E,E2,edge-cloud conformal cascade (general predictors)
+R0293,I,,auditable full-text screening with LLM judgment vs baselines
+R0972,I,,LLM auto-labeller for living evidence base vs human reviewers
+R0303,M,,audit framework for deep research citations; automated pipelines
+R1216,E,E2,chest X-ray classification model
+R1018,E,E4,scoping review
+R0195,I,,LLM PICOS summaries effect on screening accuracy (human-AI)
+R0807,E,E2,ChatGPT-generated review accuracy (generation)
+R0994,I,,graph-structured conformal prediction for scientific reasoning validity
+R0607,I,,LLM failure-rate certification via constrained MLE with judge + human labels
+R1301,I,,multicalibration to mitigate LLM-judge biases
+R0043,I,,conformal abstention with hallucination-rate guarantees
+R0318,I,,LEADS foundation model for SR tasks with user study vs experts
+R0268,E,E1,satellite poverty prediction debiasing; not LLM
+R1104,I,,correlated hiring biases across LLMs (monoculture)
+R0342,I,,statistical certification of catastrophic risk in conversations
+R1218,I,,position-debiased LLM judges calibrated to human preferences
+R0751,I,,hierarchical Bayesian vs Neural-ODE calibration of LLM judge scores
+R0146,I,,LLM data extraction for education SRs vs human coders
+R0088,I,,six LLMs abstract screening diagnostic accuracy
+R0108,I,,custom GPT data extraction evaluation vs reference
+R1306,I,,judge choice alters jailbreak ASR; reconstruction-game evaluator
+R1124,E,E1,BERT ensemble screening (comparator LLM chatbots secondary)
+R0987,I,,answer-paired meta-evaluation of LLM judges incl. self-leniency
+R0660,I,,multi-stage validation of LLM clinical extraction incl. judge-LLM and expert review
+R0832,E,E2,financial term comprehension
+R0529,E,E2,misalignment bias-variance scaling
+R0552,I,,confounder-aware aggregation of correlated LLM judges
+R0390,I,,conformal fine-tuning of LLM planners with help requests
+R1196,M,,confidence scoring and abstention for multi-hop retrieval incl LLM-judge pipelines
+R0046,M,,GPT-4-as-judge evaluating feedback; judge validation vs humans?
+R0587,I,,conformal risk control for LLM medical entity extraction
+R0315,I,,conformal uncertainty to measure classifier bias in moderation
+R1069,I,,four-axis trustworthiness benchmark for LLM-as-judge incl calibration
+R1318,I,,uncertainty-aware weak-to-strong escalation for computer-use agents
+R0870,I,,selective prediction for hallucination detection under label scarcity
+R0871,E,E2,discharge note generation
+R0223,I,,benchmarking DSL vs PPI debiasing of LLM annotations
+R0547,I,,calibrated multilingual LLM judge with abstention
+R1251,E,E2,diffusion LM sampling
+R0104,I,,LLM ensembles for abstract screening on Cochrane issue
+R0758,I,,social-desirability bias in LLM annotators vs gold labels
+R1201,E,E2,AI text detection benchmark
+R0967,I,,uncertainty estimation for abstention across 22 languages
+R0954,E,E2,IaC security review agent
+R0749,E,E1,empirical Bayes rebiasing (general statistics)
+R0560,E,E4,unifying framework/review of rubric-based judges
+R0382,E,E2,agent continual learning
+R1249,I,,active preference learning with biased LLM judges and calibration
+R0087,E,E4,survey
+R0177,I,,pre-trained screening model vs LLMs on SR screening
+R1347,E,E2,robot segmentation uncertainty
+R0960,I,,discrepancy patterns between LLMs and human reviewers in screening
+R0815,I,,nine judges give two effective votes; correlated errors in LLM panels
+R0419,I,,GenAI vs human reviewers classifying literature
+R0720,I,,LLM screening tool ranking with recall evaluation
+R1012,I,,local LLMs screening Cochrane urology reviews
+R1186,I,,formally calibrated LLM judge for inference-optimization quality
+R0834,M,,enterprise evaluation framework calibrated against expert judgment
+R1011,E,E2,domain benchmark
+R1331,E,E2,adversarial robustness monoculture (attack transfer)
+R0497,I,,LLM RCT data extraction vs validated SRs
+R0158,I,,robustness meta-evaluation of LLM safety judges
+R0421,I,,calibrating LLM probabilities for target recall in SR screening (title)
+R1322,I,,conformal weighting of uncertain rubric judgments
+R0163,M,,prompt guide for LLM screening with case study
+R1315,E,E4,SoK systematization
+R0320,E,E2,geospatial model discovery
+R1234,E,E2,robot task maps
+R0690,E,E1,small non-LLM judge models for decentralized inference
+R0808,I,,LLM confidence miscalibration in radiology explanations vs accuracy
+R0486,I,,LLM performance predictors for escalation in human-AI moderation
+R0831,E,E2,jailbreak benchmark
+R0562,I,,selective conformal pairwise LLM judging with error-rate control
+R1268,E,E2,dialogue benchmark
+R0653,I,,GPT-5/Gemini screening for PJI review
+R0471,E,E4,systematic review
+R0368,I,,ProfBench expert rubrics and LLM judges vs human experts
+R1148,I,,empirical comparison of jailbreak evaluators vs expert labels
+R0206,I,,entropy-based calibration of LLM judges with human preferences
+R0882,E,E2,radiology RAG system
+R0352,I,,54 LLM judges vs human agreement (kappa)
+R1132,I,,conformal factuality guarantees for LVLMs via introspection
+R1060,I,,benchmarking LLM judges for mobile agents vs human annotations
+R0576,E,E2,ML screening tutorial
+R1292,E,E2,fraud detection with verifiers
+R0810,E,E1,semi-supervised testing by betting (general)
+R0369,E,E2,LLM opinion dynamics
+R0725,E,E4,systematic review
+R0409,M,,conformal context filtering for RAG with LLM scoring
+R0893,I,,generator-evaluator self-consistency vs physician-validated mistakes
+R1227,I,,conformal factuality for multi-hop RAG
+R0764,E,E2,clinical LLM pipeline
+R0155,I,,prompt templates for LLM SR screening accuracy
+R0883,I,,language-switching invariance of LLM judges
+R0521,I,,efficient LLM evaluation with valid CIs (active inference)
+R0696,I,,AI-as-a-judge consistency vs clinician ratings
+R0228,E,E2,RAG competition
+R0060,I,,Judging the Judges (seed S06)
+R1229,I,,reliability and calibration of decision models vs LLM judges for agent security
+R1160,I,,dual-threshold conformal deferral for alert triage
+R1274,I,,whether stacked LLM gates fail independently
+R0012,I,,TRAQ conformal guarantees for RAG QA
+R1284,E,E2,3D segmentation conformal
+R0674,E,E2,long-horizon agent diagnosis
+R1221,I,,multi-agent scaling under conditional independence; plurality limits
+R0326,E,E1,general conformal prediction method
+R0761,M,,prompting recipe lifting LLM judge accuracy on JudgeBench
+R0773,E,E2,KG extraction framework
+R1242,I,,acoustic shortcuts in speech LLM judges with human calibration
+R1233,I,,certified selective automation of agent evaluation with clustered bootstrap
+R0349,I,,auto-prompt ensemble with confidence for LLM judge reliability
+R1084,I,,answer-level trust selection for VLM quantitative predictions
+R0840,I,,LLM judges fail to detect false success in agents vs ground truth
+R1280,I,,labeling problem in hallucination detection benchmarks (LLM labelers)
+R1062,I,,asymptotic risk calibration for selective QA
+R1255,E,E2,robustness thesis (adversarial inputs)
+R0666,I,,conformal social choice for act-vs-escalate after multi-agent debate
+R1014,I,,conformal cascade with distribution-free accuracy guarantees
+R1246,E,E3,sycophancy study; LLM judges used for labelling
+R1311,E,E1,EEG classifier deferral; LLM only renders report
+R0860,E,E2,efficient model selection bandit
+R1204,E,E2,postoperative QA pipelines
+R0608,E,E2,medical dialogue benchmark
+R1198,E,E2,UQ tutorial with LLM-assessed content
+R0142,I,,ChatGPT-4o as second rater for data extraction vs human reference
+R0323,E,E2,taxonomy discovery
+R0271,E,E4,review of agent-as-a-judge
+R0428,M,,semantic joins with guarantees (LLM predicate evaluation)
+R0491,E,E2,safe tool use
+R0984,M,,agentic abstention benchmark (calibrated abstain)
+R0284,I,,ChatGPT vs human experts credibility assessment reliability
+R0017,I,,AutoCalibrate aligning LLM evaluators with human preferences
+R1324,E,E4,systematic review and meta-analysis
+R0234,M,,VLM vulnerability scoring with two judge LLMs
+R0152,I,,learned conformal abstention policies for LLMs/VLMs
+R0806,M,,calibrated collective oversight for agents with guarantees
+R0262,E,E4,protocol without results
+R1108,I,,multi-expert conformal risk control for pairwise LLM judging
+R0407,E,E2,medical benchmark (judge calibrated as instrument)
+R0569,I,,LLM-as-a-jury reliability without human labels
+R0701,E,E2,QA system with refusal
+R0555,I,,independent LLM evaluator ensemble aligned with human judgments
+R1113,I,,pre-registered rater-effects audit of LLM essay judges incl version instability
+R0735,I,,human experts vs LLM detecting dark patterns
+R0678,I,,adaptive conformal prediction for LLM factuality
+R1323,E,E7,no abstract (essay)
+R0556,E,E2,patient simulation risk framework
+R0188,E,E4,systematic review of GenAI in evidence synthesis
+R1013,I,,role-stratified conformal risk control for tool-call fields
+R0794,E,E2,RAG information system
+R1089,I,,LLM-as-judge for drug discovery agent aligned with human experts
+R0679,I,,calibrate-then-delegate cascades with risk guarantees for safety monitoring
+R0432,I,,LLM weak classifier ensemble for citation screening recall
+R0796,I,,stability of LLM judges vs bar examiners
+R1107,E,E4,systematic review
+R1139,I,,correlated LLM agents create non-diversifiable risk floor
+R0394,I,,fragility of UQ methods for MCQ
+R0426,E,E2,Bayesian uncertainty in small QA models
+R0365,I,,research agents fooling LLM reviewers; calibrated error guarantees
+R0130,E,E5,duplicate of R0003 (no abstract)
+R0593,I,,conformal UQ benchmark for RAG
+R0435,I,,ChatGPT abstract screening with structured criteria vs humans
+R0030,I,,zero-shot LLM screening with recall-threshold calibration
+R0310,I,,LLM-as-judge inter-rater reliability metrics for legal RAG
+R1164,E,E2,mental-health dialogue quality comparison
+R0997,I,,judge-dependent safety gains: scoring judge changes conclusions
+R0664,I,,same-model self-verification as confidence signal for selective prediction
+R0612,E,E2,safety ticket verification algorithm
+R1112,E,E2,human-centred cultural evaluation
+R0536,E,E4,systematic review and meta-analysis
+R1110,E,E4,scoping review of conformal prediction for LLMs (snowball source)
+R0039,I,,fine-tuned judges vs GPT-4 generalizability and fairness
+R0122,I,,benchmark of reward models in RAG vs human preference
+R0126,E,E4,seminar description
+R0634,I,,fine-tuned small LLM for SR screening vs human ratings
+R0167,E,E2,framing bias in generated articles
+R0116,E,E4,survey
+R0739,M,,source attribution evaluation for deep research reports
+R0058,I,,LLM-as-personalized-judge low agreement with human ground truth
+R1088,I,,stopping and routing LLM judge panels with audit set (copies vs complements)
+R0203,E,E2,safety benchmark
+R0702,E,E2,oral exam assistant
+R1137,E,E2,memory diagnostic framework
+R0654,E,E4,scoping review of LLM-as-judge in healthcare (snowball source)
+R0854,I,,post-decision manipulability of LLM judges
+R0609,E,E2,release quality gates
+R0251,E,E2,trading simulation
+R0594,I,,VLM visibility benchmark with abstention and confidence
+R1097,E,E2,Verilog reranking
+R0577,E,E2,agent caching
+R0049,I,,devil's advocate multi-agent evaluator vs human judgments
+R0895,M,,explanatory abstention for sub-agents
+R1076,E,E4,systematic review (no AI evaluation)
+R0598,I,,provably bias-bounded LLM judges
+R0797,I,,agreement metrics for LLM-as-judge validation
+R1319,M,,mental health rubrics with LLM judges; clinician validation?
+R1027,I,,ensemble dispersion of 16 models gives fewer than two voices
+R0767,E,E2,privacy guardrails
+R0245,I,,Claude data extraction accuracy in scoping review
+R0873,I,,LLM judge recall of real defects vs exhaustive human review
+R0948,I,,multi-judge consensus and calibration for RAG hallucination detection
+R0442,I,,edge-cloud-expert cascade with misalignment guarantees
+R0648,E,E3,humor leaderboard using LLM judges
+R0828,I,,finite-calibration regime map for LLM judge panels
+R0078,I,,3-layer GPT screening sensitivity vs human
+R0934,I,,two-family LLM judge agreement with human majority for formalization faithfulness
+R0646,I,,correlated errors limit majority voting; decorrelation attempts fail
+R0718,E,E2,reading assistant audit
+R0193,E,E4,systematic review and network meta-analysis
+R0252,E,E2,adversarial attacks on MLLM moderation
+R0635,I,,cross-model disagreement as label-free correctness signal
+R0048,I,,conformal alignment: guarantees on which outputs meet human criterion
+R0482,I,,chatbot scoping-review screening vs human decisions (journal version)
+R1081,M,,evolving evaluator operators from blind spots
+R0118,I,,GPT-4 Review Copilot screening vs human decisions
+R0032,E,E4,systematic review
+R1125,E,E2,human confidence-accuracy profiling
+R0527,E,E4,scoping review
+R1181,I,,clinician-calibrated benchmark; frozen judge agreement with clinicians
+R1175,I,,local LLM judges consistent but not agreeing with human ratings
+R0129,I,,ChatGPT/DeepSeek vs human full-text screening (title; no abstract)
+R0525,E,E2,ethical stance framing
+R0535,I,,head-to-head LLM RoB-2 accuracy with meta-reanalysis impact
+R0331,I,,correctness models: self-knowledge no better than other LLM
+R0645,I,,LUMEN SR pipeline cost and quality vs human
+R0597,I,,meta-evaluation benchmark of judge models for instruction following
+R0131,E,E4,review of evaluation methods
+R0567,M,,fairness of conformal prediction with LLM-in-the-loop evaluator approximating humans
+R0643,I,,four LLMs RoB assessment preregistered validation vs experts
+R1290,E,E4,living rapid review of AI tools for evidence synthesis (snowball source)
+R1078,I,,judge-retrieve-or-abstain with provable risk guarantees
+R0380,I,,RAG-LLM NOS quality assessment vs manual review
+R0730,E,E3,prompt bank labelled by five-model consensus (no human reference)
+R0124,I,,semantic variability need not imply error for UQ
+R1174,E,E2,text-to-Cypher refinement
+R0351,M,,factorized LLM judges for agent GPA validated on benchmarks
+R0894,I,,LLM-human screening disagreements qualitative analysis (kappa 0.52-0.77)
+R1219,I,,LLM RoB 2 accuracy vs Cochrane reviews
+R0541,I,,conformal prediction for VLM report drafting confidence
+R0208,I,,adaptive prediction-powered autoeval with reliability guarantees
+R0272,M,,automated network meta-analysis framework; validation vs manual?
+R1334,E,E2,navigation with conformal
+R0604,E,E3,UML generation evaluated with LLM-as-judge plus metrics
+R0440,I,,LLM abstract screening calibration and actor-critic configurations
+R0575,I,,risk-aware calibrated routing with misrouting guarantees
+R0225,E,E2,programming language for agents
+R0444,E,E2,temporal constraints for agents
+R1093,M,,cross-model formal consensus for RTL correctness triage
+R0322,E,E2,cascade distillation
+R0721,E,E2,prompt injection attacks
+R0056,I,,enhanced conformal methods for LLM validity guarantees
+R0374,E,E2,child abuse detection framework
+R0836,I,,local LLM screening pipeline benchmarked against three SRs
+R0677,I,,515 prompts for LLM screening vs gold-standard MA/SRs
+R0931,I,,LLM multilingual screening bias vs English benchmark
+R0191,E,E4,systematic review
+R1199,E,E2,in-car assistant evaluation
+R0474,I,,answer instability as label-free uncertainty signal
+R0439,I,,linear probes for calibrated LLM judge uncertainty
+R0194,I,,GPT-4 screening validation vs three reviewers
+R0561,E,E4,protocol
+R1286,I,,shared inputs create correlated choices among reasoning agents
+R1080,I,,decomposing wrong-consensus agreement in self-consistency
+R0246,E,E4,systematic review
+R0911,I,,confidence engine for LLM field extraction deferral
+R1269,M,,remote sensing agents accepting incorrect tool observations
+R1064,E,E2,LLM serving
+R1161,E,E4,systematic review
+R0363,E,E3,creative diversity with calibrated judge as instrument
+R0958,M,,scalable moral sensitivity evaluation avoiding LLM judge
+R1314,I,,LLM extraction failure modes and confidence calibration vs gold
+R0852,E,E4,structured review
+R1159,I,,auditing production LLM judge vs human gold (kappa 0.04)
+R0951,M,,literature review agents evaluated by experts; automatic evaluator alignment?
+R0540,I,,benchmarking LLM judges for extraction evaluation vs human
+R0358,M,,fine-tuned rubric grader consistency
+R0705,E,E2,web agent benchmark
+R0384,E,E2,jailbreak with meta-optimized judges
+R0625,M,,dialect bias with LLM-as-judge validated by humans
+R0785,I,,hybrid expert-LLM screening workflow accuracy
+R0162,I,,lightweight voting of LLM judges with human evaluation
+R0849,I,,conformal prediction for LLM mortality predictions
+R1092,E,E4,survey
+R1225,E,E2,multi-agent coordination
+R0559,I,,behavioural consistency as uncertainty signal for agents with selective prediction
+R0799,I,,LLM-as-reviewer calibration and divergence from human reviewers
+R0381,E,E4,systematic review
+R0329,M,,mental health crisis handling with LLM-judge annotations vs clinicians?
+R0283,E,E2,reference-free personalisation evaluation framework
+R1059,I,,one debate round erases disagreement that verification needs
+R0448,E,E2,technical RAG with hallucination risk control (system)
+R1086,I,,consensus-risk diagnostic for judge panels using FN-only correlation
+R1276,E,E2,patient QA agent system
+R0042,I,,multilingual meta-evaluation of LLM evaluators vs humans
+R0991,I,,protocol-level shortcuts in audio LLM judges
+R0387,I,,ASReview vs GPT-4o screening vs manual
+R0926,M,,reproducing conformal fairness thresholding for LLM recommendation
+R0099,I,,multilingual meta-evaluation benchmark for LLM judges and reward models
+R1116,I,,LLM-human agreement on creativity evaluation; ensembling/debate no gain
+R0093,I,,Agent-as-a-Judge vs human evaluators on DevAI
+R0356,E,E2,posterior-constrained reasoning
+R0401,I,,semantic triangulation to decorrelate model errors in code verification
+R0070,M,,value evaluator framework alignment with human labels
+R0818,M,,CoT LLM PIO summarization for screening with human-in-the-loop
+R1121,M,,abstention-aware state-grounded dialogue evaluation
+R0143,I,,conformal prediction for VLM scene recognition
+R0478,I,,agentic AI full-text screening performance for SR
+R0940,E,E2,trading framework
+R0689,I,,validity screen for LLM confidence signals predicts selective prediction
+R0889,E,E2,post-hoc code operators
+R0424,E,E2,medical dialogue benchmark
+R1065,E,E2,legal/economic model of oversight
+R0316,I,,verification dynamics of LLM generative verifiers
+R0350,I,,metric (incl LLM) reliability vs human judgments in Indian languages
+R1240,E,E2,misinformation verification complexity benchmark
+R1020,E,E1,disclosure measurement system; not LLM judge
+R0249,I,,GPT-4o support judgments vs human judges at TREC RAG
+R0668,I,,conformal risk-controlled GUI agent safeguarding
+R0922,I,,bias blind spots in VLM-as-a-judge
+R0622,I,,noise-response calibration test for LLM judges
+R0672,I,,hidden measurement error from judge choice causes CI under-coverage
+R0975,M,,pre-execution LLM judge gating with cost-aware evaluation
+R1046,E,E2,VLM post-training for arbitration
+R1168,I,,verbalized confidence for LLM-as-judge calibration
+R0053,I,,GPT-3.5 SR screening vs expert reviews
+R0724,M,,Persian claim verification with LLM verifier audited by humans
+R0711,E,E2,3D editing interface
+R0106,E,E4,survey
+R0151,E,E5,earlier version of R0610 (custom GPT full-text screening)
+R0798,E,E2,data elicitation protocol
+R0218,E,E2,unlearning evaluation
+R1214,E,E2,code knowledge graph
+R1316,I,,physician-calibrated LLM judge for second opinions
+R0403,I,,LLM CONSORT adherence vs gold standard
+R1066,I,,task-level benchmarking of LLM systems vs expert reference for evidence synthesis
+R0305,I,,three-LLM screening workflow for HCC guidelines
+R0800,I,,LLM verifier for citation hallucinations benchmarked
+R0844,I,,conformal prediction to model LLM vs human annotator variation
+R1040,E,E2,portfolio sizing
+R0627,I,,AI agent extraction equivalence with human meta-analysis data
+R0278,M,,dynamic evaluation with calibrated judge 90% expert agreement
+R0328,E,E2,machine-text detection with statistical guarantees
+R0856,E,E2,telecom SWE benchmark
+R0173,M,,multi-agent LLM judge design; human alignment
+R0596,I,,benchmarking LLM judges for CoT faithfulness with known errors
+R1034,E,E4,systematic review
+R0269,E,E2,educational hints
+R0969,E,E2,oracle placement in agent swarm consensus (theory)
+R0457,I,,unsafe directional commitment of LLM judges (title; companion of R0859)
+R1264,M,,conformal reward intervals for proxy rewards in self-evolution
+R0277,I,,conformal sets for black-box MCQA with coverage guarantees
+R1008,E,E2,disclosure analysis tool
+R1177,E,E1,risk gate on sentence representations; not LLM judgment
+R1195,E,E2,enterprise evaluation system
+R0642,E,E2,expert benchmark
+R0011,I,,KnowNo conformal uncertainty for LLM planners asking for help
+R0317,I,,conformal prediction intervals for LLM-as-judge scores
+R0732,E,E2,collaborative behaviour evaluation
+R0550,I,,OntoGPT extraction vs human-extracted data for evidence synthesis
+R1209,E,E2,risk dashboard
+R0092,I,,LLM screening sensitivity/specificity in thoracic surgery meta-analyses
+R0248,E,E1,transformer paraphrase models with conformal; not LLM
+R0508,I,,LLM judges reasoning over audio cues vs human annotations
+R0408,E,E5,other version of R0277 (frequency-based PE conformal MCQA)
+R0171,I,,Llama 3 and GPT-4o mini screening vs human reviewers
+R1120,I,,conformal p-values for risk-aware MCQA
+R1190,E,E2,prompt complexity index
+R0925,E,E2,hardware schematic benchmark
+R0001,E,E7,no abstract (survey title)
+R0189,E,E4,survey
+R0029,E,E5,other version of R0055 (stratified PPI)
+R1325,E,E2,industrial inspection agent
+R0300,I,,token-entropy conformal prediction for LLMs
+R0843,E,E2,MoE routing risk control
+R0399,E,E2,system-aware LLM arena
+R0198,E,E2,LLM investing backtests
+R0759,E,E4,methodology proposal without evaluation
+R1293,I,,recalibrating LLM judge with ground-truth labels before RL (envelope sampling)
+R0546,E,E2,network automation
+R0132,E,E2,RAG architectures
+R1282,I,,homogenization in multi-agent systems reinforces shared failures
+R1291,I,,Bayesian meta-evaluation of conflicting human and LLM judgments
+R0375,I,,multi-judge learned aggregation approximating human preferences
+R0928,E,E2,medical RAG benchmark
+R0531,E,E4,systematic review
+R1056,E,E2,economic model
+R0898,E,E2,remote sensing classification
+R0202,E,E2,fund benchmark
+R0938,E,E2,GUI agent report
+R0649,E,E2,visualization agent benchmark
+R0595,I,,local LLM abstract screening with blind adjudication of discordant cases
+R0069,I,,EvalBiasBench meta-evaluation of judge biases
+R1143,E,E3,RAG knowledge base evaluation via LLM judge as instrument
+R0890,M,,VLM judges for time series forecasting vs human preference
+R1019,I,,small LLM zero-shot essay scoring vs human scores with CIs
+R1048,E,E2,wearable sensing
+R0956,E,E2,inference advisor
+R0995,I,,Auto-Judge resource for meta-evaluating LLM judges vs human
+R0533,E,E4,perspective
+R0410,I,,conformal prediction and verification of LLM EHR extractions
+R0738,I,,bias and uncertainty in LLM-as-judge estimation; calibration stability
+R1003,E,E3,ASR pipeline; judge validated only as instrument
+R1071,I,,distance-aware calibration of LLM judges for auditing
+R0939,E,E2,IoT governance pipeline
+R1224,E,E2,safety facts across interfaces
+R0307,E,E4,protocol
+R0068,E,E4,systematic review and meta-analysis
+R0019,I,,LLMBar meta-evaluation of LLM evaluators on instruction following
+R0551,E,E2,malicious prompt detection ensemble
+R0603,E,E2,value investing framework
+R0415,I,,ChatGPT-4o RoB 2 and extraction vs human reviewers
+R0887,E,E2,visual grounding
+R1261,I,,non-generative decision model vs LLMs for SR screening vs human reference
+R0981,I,,reliability of citation-faithfulness verifiers; negative agreement 0.27-0.30
+R1028,E,E2,agent security framework
+R1123,I,,LLMs identifying EQ-5D articles vs reference
+R0631,I,,LLM judges vs developer preferences in code evaluation
+R0824,I,,rubrics as measurement specs audited for judge reliability vs human preferences
+R1147,I,,conformal intervals across multiple LLM judges
+R0515,M,,alignment increases numerical bias in evaluator LLMs
+R1118,E,E4,systematic review and meta-analysis
+R0962,E,E2,RL prompt adaptation
+R0936,E,E2,certified speculative execution
+R0250,M,,ensemble LLM evaluators with conformal prediction for ambiguity detection
+R0469,I,,human vs LLM judges for multi-party dialogue: evaluation gap
+R0988,E,E2,delayed ground truth forecasting
+R0292,I,,LLM-as-judge alignment with human privacy perceptions
+R0963,E,E2,semantic caching
+R0880,I,,conformal Elo from uncertain LLM judgments vs human
+R1343,M,,PR verification measurement with LM judge evaluated vs labelled PRs
+R1072,E,E2,search/recommendation layer
+R0101,I,,ChatGPT 4 screening accuracy for published SR
+R0265,E,E3,dialectical reasoning scored by two LLM evaluators
+R0460,E,E3,LLM-judged synthetic annotation for dataset creation
+R1179,E,E4,protocol
+R0052,I,,Framework CoT prompting LLM screening across ten SRs
+R1061,E,E2,economics of liability under model monoculture (theory, no evaluation)
+R1051,E,E2,conformal grounding for video
+R0982,E,E2,influence policies
+R1156,I,,LLM judges weakly discriminate failure causes in agent attribution
+R0861,E,E2,auditing dataset curation
+R0530,I,,IRT diagnostic of LLM-judge reliability incl human alignment
+R1075,E,E4,survey
+R0816,I,,personalized satisfaction evaluator meta-evaluated vs human annotations
+R1335,M,,evidence-grounded depression assessment benchmark with calibrated references
+R1230,I,,decision model calibration and selective prediction on medical benchmarks
+R1038,E,E2,malicious URL detection
+R0872,E,E2,ecosystem mapping pipeline
+R0239,I,,LitBench: zero-shot LLM judges vs human-labelled story comparisons
+R1021,I,,calibrated LLM-as-judge for merge conflict resolutions
+R1136,E,E2,agent system reliability localisation
+R1200,I,,calibrated inference over LLM judges; false positives at high agreement
+R0817,I,,PPI across many tasks for AI evaluation
+R0186,I,,GPT screening in environmental SR vs human
+R0865,E,E2,interaction governance
+R0945,E,E4,systematic review
+R0745,E,E1,confidence sequences (general statistics)
+R0756,E,E2,LLM advertising dataset
+R0051,E,E1,GPU oversubscription
+R0633,E,E2,enterprise agent safety framework
+R1183,E,E2,web app generation benchmark
+R0289,E,E5,earlier version of R0544 (multi-LLM screening collaboration)
+R0937,I,,ChatGPT vs SVM for DTA review study identification
+R0590,E,E4,systematic review of LLMs for SR tasks (snowball source)
+R0599,E,E2,domain generalization
+R1102,E,E2,skill retrieval
+R1142,I,,seven LLMs headache-research screening accuracy and reliability
+R0184,I,,design-based supervised learning correcting AI labeling errors
+R0698,E,E4,systematic review
+R0157,E,E2,risk stratification network with conformal
+R1307,I,,local LLM screening evaluation and explanation
+R1052,I,,evaluator ensembles under reward hacking: common-mode error not identifiable
+R0771,M,,SPRT governor with LLM judge consensus score
+R0731,I,,VLM judges vs expert design evaluations with equivalence testing
+R0713,I,,meta-evaluation of summarization metrics and LLM evaluators vs humans
+R0516,E,E2,scheduling
+R0814,I,,conformal certification of reasoning trace prefixes
+R0431,I,,causal judge evaluation: calibrated surrogates with oracle audits
+R0644,I,,multiple-prediction-powered inference for LLM evaluation
+R1005,M,,inter-verifier disagreement in clinical reasoning evaluation (no abstract)
+R0024,I,,GPTscreenR scoping-review screening vs human consensus
+R0921,M,,binary-question evaluation with calibrated scores
+R0201,I,,LLM screening and RoB vs Cochrane data
+R0589,I,,LLM inter-model correlation exceeds alignment with experts
+R0227,E,E2,MCP security study
+R0166,E,E2,detecting LLM-generated reviews
+R1258,M,,LLM-assisted literature synthesis case demonstrations
+R0006,E,E7,no abstract (copyright framework title)
+R0492,M,,entropy traces as proxies for domain-level quality monitoring under drift
+R0904,E,E2,music generation
+R1202,I,,calibrated small decision model vs LLM judge for scam screening
+R1006,I,,traffic-aware conformal prediction for LLM intrusion detection under attack
+R1122,E,E2,formalization distillation
+R1173,M,,LLM judges for patent drafting; reliability vs experts?
+R0862,I,,LLM safety judges rigid priors; steerability to safety definitions
+R1140,I,,first-token readout distorts LLM judge position bias
+R1273,M,,hard-budget allocation for conformal time-to-event evaluation
+R1231,E,E2,audio hallucination benchmark
+R0458,I,,agreement-aware multi-judge pipeline with triage vs human judgments
+R0211,E,E2,think-aloud evaluation framework
+R1326,E,E3,chatbot failure taxonomy applied with human-calibrated judge
+R1049,I,,mitigating LLM judge scoring bias
+R1030,I,,hybrid verification judge meta-evaluated vs reference judgments
+R0655,E,E2,trial eligibility matching (clinical, not SR)
+R0244,I,,LLM-as-judge calibrated against human expert assessment of RAG answers
+R0119,I,,LLM/RAG screening vs Rayyan on completed SR (Vitamin D and falls)
+R1349,I,,black-box uncertainty quantification for LLM-as-a-judge
+R1350,E,E4,position paper on LLM annotation reliability
+R1351,I,,grading scale effects on human-LLM judge alignment (ICC)
+R1352,E,E2,automated review generation
+R1353,M,,LLM peer-review of forecasts; reliability vs expert survey unclear
+R1354,I,,perspectives plus pilot on LLM relevance judgments vs human
+R1355,I,,psychometric analysis of LLM vs human judging difficulty
+R1356,I,,calibrating certainty expressions of humans and LMs
+R1357,E,E2,ASR transcript conversion
+R1358,M,,peer-review framework for evaluation (no abstract)
+R1359,E,E4,review of LLM-as-judge practice in ACL papers
+R1360,I,,LLM safety evaluators: self-consistency, human alignment, artifacts
+R1361,I,,LLMs vs human reviewers grading conference abstracts
+R1362,I,,auditing automated agent evaluation vs human annotation (kappa)
+R1363,I,,Metric Match: estimating judge reliability from limited annotations
+R1364,I,,recalibrating LLM evaluator token-count bias vs human preferences
+R1365,E,E2,earnings call report generation
+R1366,I,,likelihood bias in LLM evaluators and mitigation
+R1367,I,,Prometheus open evaluator correlation with human/GPT-4
+R1368,I,,self-inconsistency (intra-rater reliability) of LLM judges
+R1369,I,,LLMs not yet human-level evaluators for summarization
+R1370,I,,Judge Reliability Harness stress tests
+R1371,E,E2,annotation schema diagnostics (human annotators)
+R1372,I,,LLMs vs human annotators inter-rater reliability in content analysis
+R1373,E,E2,agent memory
+R1374,E,E5,other version of R1383 (Reference-Guided Verdict)
+R1375,I,,position bias in LLM evaluators and calibration
+R1376,I,,G-Eval correlation with human judgments
+R1377,E,E2,question generation
+R1378,E,E4,design recommendations (human-centred) for LLM-as-judge
+R1379,I,,LLM judges on math reasoning vs verifiable correctness
+R1380,E,E4,workflow proposal for LLM content analysis
+R1381,I,,LLM annotation system validated for consistency and accuracy
+R1382,E,E2,security awareness of LLMs
+R1383,I,,multiple LLM judges for free-form QA vs human
+R1384,E,E2,comparative capability evaluation
+R1385,E,E2,ML pipeline engineering lessons
+R1386,I,,LLMs detecting label errors vs expert annotations
+R1387,E,E2,course evaluation platform
+R1388,I,,JuStRank benchmarking LLM judges for system ranking
+R1389,E,E2,LLM news credibility ratings (answerer)
+R1390,E,E2,answer engine user study
+R1391,E,E2,generative agent reviewers simulation
+R1392,I,,LLM harmful-content detection vs human verdicts
+R1393,E,E2,reasoning data synthesis
+R1394,I,,ChatGPT/Bard reliability vs expert raters
+R1395,M,,LLM interview analysis pipeline validated vs human
+R1396,M,,theory benchmark with LLM evaluation system vs human
+R1397,E,E2,polymer benchmark
+R1398,E,E2,manual test verification generation
+R1399,I,,MLLM-as-a-judge benchmark vs human preferences
+R1400,I,,judgement biases of human vs LLM judges
+R1401,I,,JUDGE-BENCH: LLMs replicating human annotations across 20 tasks
+R1402,I,,R-Judge benchmarking LLM safety risk judgments
+R1403,I,,LLM evaluators inconsistent and biased (SummEval)
+R1404,I,,LLM-as-judge vs SMEs in expert knowledge tasks
+R1405,I,,panel of diverse LLM judges vs single judge vs human
+R1406,I,,LLM short-answer grading vs human
+R1407,I,,systematic evaluation of LLM judges in alignment tasks
+R1408,I,,cognitive bias benchmark for LLM evaluators
+R1409,I,,quantifying self-preference bias in LLM judges
+R1410,I,,cost-aware majority voting of LLM annotators with confidence
+R1411,E,E2,interactive prompt evaluation tool
+R1412,E,E4,position paper on validity of LLM judges
+R1413,M,,LLM-based user simulator evaluation for CRS; validity vs human?
+R1414,M,,Branch-Solve-Merge improving LLM evaluation agreement
+R1415,E,E4,primer for social-science LLM research
+R1416,I,,evaluation biases of crowd, expert and LLM judges
+R1417,I,,peer rank and discussion for LLM evaluators vs human
+R1418,I,,LLM evaluators confusing quality criteria
+R1419,E,E4,survey
+R1420,I,,scalable meta-evaluation of LLM evaluators via agent debate
+R1421,M,,LLM evaluating requirement quality vs experts?
+R1422,I,,LLMs as argument quality annotators vs humans
+R1423,M,,long text benchmark with checklist LLM evaluation vs human
+R1424,I,,ReaLMistake: LLMs detecting errors in LLM responses vs human labels
+R1425,M,,GPT-4 assignment evaluator in course; student acceptance
+R1426,M,,LLM as semantic judge for segmentation reliability
+R1427,M,,long-form medical QA benchmark with expert annotations and LLM judges
+R1428,I,,LLMs evaluating multilingual toxicity vs human annotations
+R1429,E,E2,evaluation framework with experts
+R1430,I,,what LLM judges and reward models can and cannot do
+R1431,I,,human-LLM collaborative evaluation
+R1432,M,,RAG health chatbot evaluation with LLM and human evaluators
+R1433,M,,LLMEval comparing evaluator types and scoring
+R1434,I,,LLMs as evaluators for code summarization vs human
+R1435,I,,CriticEval evaluating LLM critique ability with human references
+R1436,E,E2,web-enabled LLM misuse
+R1437,I,,LLM automatic grading vs human expert grading on exams
+R1438,E,E2,compound QA benchmark
+R1439,M,,LLM question generation and assessment evaluated by humans
+R1440,E,E2,robotics diagnosis
+R1441,I,,LLM grading RDF triples vs human evaluations
+R1442,I,,LLM explanation ratings vs human aspect-wise ratings
+R1443,I,,peer-review based LLM evaluator vs human
+R1444,I,,LLM vs human credibility judgments under decoy effect
+R1445,I,,in-context annotator reliability estimation
+R1446,E,E2,expert error schema for scholarly QA (human evaluation)
+R1447,M,,LLMs as automated aligners for VLM benchmarking; human validation?
+R1448,E,E2,SRS generation
+R1449,M,,in-car assistant assessment with LLM; validation unclear
+R1450,E,E2,shopping agent benchmark
+R1451,I,,LLM evaluation of personalized text vs human judgments
+R1452,I,,batch-wise LLM evaluation vs human
+R1453,M,,LLM evaluating synthesis integrity
+R1454,E,E2,code search benchmark
+R1455,M,,synthetic LLM relevance judgments test collection vs human
+R1456,I,,LLM vs human qualitative classification of reviews
+R1457,I,,prompt terms affect LLM relevance evaluation vs human
+R1458,M,,LLM-as-qualitative-judge error analysis vs human
+R1459,E,E2,Reddit AI rules
+R1460,I,,uncertainty/stability of LLM evaluators
+R1461,E,E2,counseling dataset
+R1462,I,,LLMs as evaluators of bug report summaries vs human
+R1463,E,E2,document processing system
+R1464,I,,claim-level self-verification and uncertainty calibration
+R1465,E,E5,other version of R1475 (position bias study; no abstract)
+R1466,E,E2,individual preference alignment
+R1467,I,,listener-aware finetuning for confidence calibration
+R1468,I,,DHP benchmark discernment of LLM NLG evaluators
+R1469,M,,AlignBench with LLM judge validated vs humans?
+R1470,E,E2,LLM prediction benchmark (answerer)
+R1471,E,E2,program synthesis with oracles
+R1472,M,,LLM evaluation of dictionary sentences
+R1473,I,,conformal prediction for LLM MCQA
+R1474,M,,automated alignment evaluation for autoformalization
+R1475,I,,systematic study of position bias in LLM judges
+R1476,I,,self-detection of LLM output trustworthiness
+R1477,E,E4,survey
+R1478,E,E2,acceptance-test evaluation protocol
+R1479,E,E2,position bias in multilingual LLM inputs (not judgments)
+R1480,I,,conformal prediction to prune LLM decision options
+R1481,I,,reliability of multilingual LLM-as-a-judge
+R1482,I,,validating LLM-generated evaluators against human preferences
+R1483,I,,self-consistency and inter-scale consistency of LLM evaluators
+R1484,E,E4,evaluation guidelines
+R1485,E,E2,LLM risk analysis (answerer)
+R1486,I,,LLMs as factual inconsistency detectors vs benchmarks/human
+R1487,M,,logical consistency of LLMs (no abstract)
+R1488,M,,EvalAssist user study on human-LLM judgment alignment
+R1489,E,E2,LLM node labelling
+R1490,I,,bias-aware rating system combining human and LLM judgments
+R1491,E,E2,grammar explanation generation
+R1492,M,,outcome supervision pitfalls; automated process evaluators vs annotations
+R1493,E,E2,conformal interpretability of agents
+R1494,E,E2,career interests of LLMs
+R1495,E,E2,climate knowledge evaluation
+R1496,I,,prompt injection attack against LLM-as-a-judge
+R1497,I,,LLM judges' adherence to evaluation instructions vs human
+R1498,E,E2,digital twin persona
+R1499,E,E4,survey
+R1500,I,,benchmarking LLMs via conformal uncertainty quantification
+R1501,E,E2,scientific QA benchmark
+R1502,E,E2,benchmark-free evaluation
+R1503,I,,hierarchical criteria decomposition aligning evaluators with humans
+R1504,M,,multi-agent LLM response evaluation for preference data vs human?
+R1505,I,,Grade Score: order bias and consistency of LLM judges
+R1506,I,,LLM agreement on creativity evaluation vs oracle
+R1507,I,,self-taught evaluators without human labels; benchmarked
+R1508,E,E2,3D printing control
+R1509,E,E1,grammar error correction tagger
+R1510,E,E2,cybersecurity benchmark
+R1511,E,E2,staged evaluation workflow design
+R1512,M,,LLM property suggestions vs expert curators
+R1513,I,,calibration gap between model and human confidence
+R1514,E,E2,tool-augmented incomplete conditions
+R1515,E,E2,IT ops benchmark
+R1516,E,E2,inductive reasoning priors
+R1517,I,,unassessable quality: LLM evaluator failure on closed-ended examples
+R1518,I,,uncertainty decomposition for LLMs via input clarification
+R1519,M,,multi-turn benchmark with GPT-4 judge validated vs humans
+R1520,E,E2,values benchmark
+R1521,E,E2,control engineering benchmark
+R1522,I,,confidence-controlled early exit with conformal guarantees
+R1523,M,,LLM-as-judge for validation testsuites accuracy
+R1524,E,E2,safety toolkit
+R1525,E,E4,survey
+R1526,I,,certifying counterfactual bias with high-confidence bounds
+R1527,E,E2,AI misuse risk control
+R1528,I,,conformal prediction sets for LLM next-token prediction
+R1529,E,E2,ChatGPT content detection
+R1530,E,E2,legal benchmark
+R1531,E,E1,conformal partial label learning (general ML)
+R1532,E,E1,calibration and conformal prediction (general classifiers)
+R1533,E,E1,federated conformal prediction
+R1534,I,,divide-conquer consistency evaluator vs human judgments
+R1535,E,E2,conformal unlearning
+R1536,E,E2,facet generation
+R1537,E,E2,feature engineering benchmark
+R1538,E,E1,cost-sensitive conformal with human abstention (tabular ML)
+R1539,E,E2,counseling simulation
+R1540,I,,conformal prediction for generative models via missing mass
+R1541,I,,selective conformal risk control (general, applies to judgments)
+R1542,E,E1,conformal prediction in high-energy physics
+R1543,E,E4,review
+R1544,E,E1,conformal sets with limited false positives (pre-LLM general; 2022)

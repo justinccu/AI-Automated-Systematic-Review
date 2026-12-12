@@ -1,0 +1,72 @@
+{
+  "FA1": {
+    "identified": 6217,
+    "removed_by_filter": 5358,
+    "kept": 859
+  },
+  "FB1": {
+    "identified": 2745,
+    "removed_by_filter": 2437,
+    "kept": 308
+  },
+  "SN1": {
+    "identified": 199,
+    "removed_by_filter": 0,
+    "kept": 199
+  },
+  "T5pool": {
+    "identified": 1977,
+    "removed_by_filter": 1959,
+    "kept": 18
+  },
+  "after_filter_total": 1384,
+  "duplicates_removed": 36,
+  "records_to_screen": 1544,
+  "title_abstract_screening": {
+    "screened": 1544,
+    "include": 740,
+    "maybe": 185,
+    "exclude": 619,
+    "exclude_by_code": {
+      "E2": 388,
+      "E4": 143,
+      "E1": 41,
+      "E5": 14,
+      "E3": 29,
+      "E7": 4
+    }
+  },
+  "A1": {
+    "identified": 249,
+    "already_in_records": 53,
+    "new": 196
+  },
+  "capture_recapture": {
+    "qualified_S2side": 808,
+    "qualified_Asta": 166,
+    "overlap": 49,
+    "N_hat": 2737,
+    "assumption": "independent sources; violated because Asta searches the S2 corpus, so N_hat is likely an underestimate"
+  },
+  "title_abstract_screening_final": {
+    "screened": 1544,
+    "include": 808,
+    "maybe": 241,
+    "exclude": 495,
+    "exclude_by_code": {
+      "E4": 143,
+      "E2": 282,
+      "E1": 42,
+      "E5": 14,
+      "E3": 10,
+      "E7": 4
+    },
+    "note": "AI screen (700-char abstracts) -> blind check (kappa 0.37) -> adjudication of 10 -> full-abstract re-screen of 254 E2/E3 records with certification terms after char 700 (110 changed) -> 8 consistency fixes (rule v1.4)"
+  },
+  "capture_recapture_final": {
+    "S2side": 918,
+    "Asta": 181,
+    "overlap": 50,
+    "N_hat": 3323
+  }
+}

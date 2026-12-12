@@ -1,0 +1,11 @@
+# Semantic Scholar and Asta exports carry publishers' abstracts: not redistributed.
+# Rebuild with scripts/s2_search.py, scripts/build_records.py and scripts/merge_asta.py
+raw_exports/
+records_dedup.csv
+papers.json
+asta/A1.json
+# paper PDFs and their extracted full text; rebuild with scripts/fetch_fulltext.py
+papers/
+fulltext_txt/
+# course handout
+Task-T7.pdf

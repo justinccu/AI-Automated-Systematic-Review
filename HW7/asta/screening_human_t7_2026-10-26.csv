@@ -1,0 +1,94 @@
+"record_id","human_decision","human_exclusion_code","human_note","decided_at","seconds_spent"
+"R0798","E","","","2026-10-26T05:58:10.180Z","62"
+"R1539","E","","","2026-10-26T05:58:31.605Z","21"
+"R1068","E","","","2026-10-26T05:58:43.146Z","12"
+"R0363","I","","","2026-10-26T05:58:54.464Z","11"
+"R1446","E","","第 0 步（基本篩選）：通過。主題涉及 LLM，屬於一手實證研究（質性主題分析與情境訪談），且為 2022 年後的近期論文。
+第 1 步（LLM 角色是否為做判斷）：否 → 選 E。
+角色分析：在這篇論文中，LLM 扮演的是「被評估的對象」（負責在學術問答系統中生成答案、執行搜尋與摘要），而「做判斷（evaluator / judge）」的角色完全是由人類領域專家（practicing scientists）來擔任。研究團隊是與人類專家合作建立了一套人工評估錯誤的分類架構（Error Schema），用來協助人類專家抓出 LLM 問答的錯誤。
+例外條件檢查：雖然摘要提到了「testing LLM reliability（測試 LLM 可靠度）」，但這篇論文做的是人類質性評估架構與策略研究，並未提出任何可自動化套用到 LLM Judge 的統計或演算法可靠度保證方法（如 conformal prediction、calibration 或錯誤相關性量測）。因此直接於第 1 步排除。","2026-10-26T05:59:06.012Z","12"
+"R0289","I","","第 0 步（基本篩選）：通過。主題使用多個 LLM（multi-LLM），屬於一手實證實驗研究（注意：這篇是「用 LLM 協助做 SR 篩選的方法研究」，本身不是二次文獻的 SR），且為 2022 年後的近期論文（雖然測試資料集名稱有 2019，但研究本身使用的是近期的 LLM）。
+第 1 步（LLM 角色是否為做判斷）：是。LLM 在這裡扮演 screener（篩選者） 以及 adjudicator / judge（裁決者），負責對系統性文獻回顧（SR）的標題與摘要進行篩選與優先級排序判斷。完全符合第 1 步舉例的「用 LLM 幫忙篩選 systematic review 的摘要」。
+第 2 步（是否有量測 Judge 的可靠度）：是 → 選 I。研究使用了標準 benchmark（CLEF eHealth 2019 TAR，即具有人類專家篩選的黃金標準答案），並對照人類納入結果量測了 MAP、Recall@k%、WSS@95% 等指標，同時探討了不同模型的多樣性（model diversity）與多模型協作策略。這完全符合 a. 對照人類量錯誤率或一致性（recall 等指標），也直接對應速查表中的第一條：「比較 LLM 篩選 SR 摘要和人類審查者的結果 → I」。","2026-10-26T05:59:44.963Z","39"
+"R0628","I","","第 0 步（基本篩選）：通過。主題使用多模態與大型語言模型（Multimodal AI agents / LLM），屬於一手實證與 Benchmark 建構研究，且為 2022 年後的近期論文。
+第 1 步（LLM 角色是否為做判斷）：是。論文除了評估 Web Agents 之外，專門開發了一個新的自動化評估方法 Ego2WebJudge（LLM-as-a-Judge），用來對 Agent 的任務執行結果下判斷與評分。
+第 2 步（是否有量測 Judge 的可靠度）：是 → 選 I。摘要明確指出他們量測了 Ego2WebJudge 與人類判斷的一致性（achieves approximately 84% agreement with human judgment），並與現有評估方法進行比較。這完全符合 a. 對照人類量錯誤率或一致性（一致率）。","2026-10-26T06:00:05.378Z","20"
+"R1188","I","","第 0 步（排除條件）：不成立。論文使用當代大型語言模型（LLMs），且建立新的 benchmark 進行實證評估，屬於一手研究。
+第 1 步（角色是不是「做判斷」）：是。LLM 在此擔任 annotator / classifier，對社群媒體健康影片中的主張（atomic claims）進行主題分類（thematic categorization）、立場預測（stance prediction）與多維度語用屬性標註（pragmatic profiling）。
+第 2 步（有沒有量測可靠度）：符合 a（對照人類量錯誤率或一致性）。作者建立了包含 1,191 個由人工標註（manually annotated claims）組成的 benchmark，並以此作為標準來評估（evaluate）目前 LLM 在自動標註與分類任務上的表現。因此選 I。","2026-10-26T06:01:36.095Z","65"
+"R0330","E","","第 0 步（排除條件）：不成立。論文研究對象為大型語言模型（LLMs），且為實證研究。
+第 1 步（角色是不是「做判斷」）：不是。在這篇論文中，LLM 是「被檢測的對象」（用來測試模型血統 / provenance detection 與模型指紋識別），而不是擔任 judge、evaluator、annotator 或 screener 去對其他項目下判斷。
+補充說明（例外條款檢視）：雖然摘要中提到「with statistical guarantees（具統計保證）」，但這個統計保證是用於「驗證某模型是否衍生自另一基礎模型」的指紋檢測程序（verification procedure），並非為一般 LLM 的輸出內容提供可靠度保證（如 conformal prediction），也無法套用到 LLM-as-a-judge 的場景。因此不符合第 1 步，直接判定為 E。","2026-10-26T06:01:54.678Z","19"
+"R0045","E","","第 0 步（排除條件）：成立（不是 LLM）。作者在摘要中明確指出，基於 LLM 的方法對於大規模資料集來說太昂貴（""LLM-based, which are too expensive for large-scale datasets""），因此他們提出的方法是將真實世界地點表示為「標註地名的平均嵌入向量（averaged embeddings）」。這屬於輕量級的嵌入模型（如傳統詞向量或 BERT 類型的 encoder），而非生成式大型語言模型（LLM）。
+補充說明：即便該方法有提供「透過可解釋的信心分數進行選擇性預測（selective prediction via an interpretable confidence score，類似 abstention）」，但因為其核心方法本身不是針對 LLM，在第 0 步即應排除，故選 E。","2026-10-26T06:02:35.063Z","40"
+"R1428","I","","第 0 步（排除條件）：不成立。論文研究對象為大型與小型語言模型（LLMs / SLMs），且為建立新資料集（RTP-LX）並進行實證評估的一手研究。
+第 1 步（角色是不是「做判斷」）：是。LLM 在此擔任 evaluator / judge，負責偵測與評估多語言情境下的有害內容及毒性程度（""evaluate 10 S/LLMs on their ability to detect toxic content""、""scoring holistically the toxicity of a prompt""）。
+第 2 步（有沒有量測可靠度）：符合 a（對照人類量錯誤率或一致性）。論文建立了由人類標註（human-annotated）的語料庫作為標準，並明確量測 LLM 評分與人類評審（human judges）之間的準確率（accuracy）與一致性（agreement with human judges），屬於典型的 LLM-as-a-judge 可靠度研究，故選 I。","2026-10-26T06:03:23.328Z","48"
+"R0616","I","","第 0 步（排除條件）：不成立。論文研究對象為大型語言模型（LLMs），且為探討英語方言生成與評估的一手實證研究。
+第 1 步（角色是不是「做判斷」）：是。論文明確探討了 LLM-as-a-judge 的表現（用來評估英語方言生成內容的品質）。
+第 2 步（有沒有量測可靠度）：符合 a（對照人類量錯誤率或一致性）。作者直接量測了 LLM 與人類的一致性（LLM-human agreement） 以及準確率（accuracy），並將其與人類彼此間的一致性（human-human agreement）進行對照分析。這正是典型的「LLM-as-a-judge 對照人類標註的可靠度與偏誤研究」，故選 I。","2026-10-26T06:03:37.528Z","14"
+"R0008","E","","第 0 步（排除條件：不是 LLM / 2022 年以前）：成立。
+年份與模型類型：這篇論文（Selective-LAMA）實際發表於 2021 年（EACL 2021），且文中評估的「neural language models」結合 LAMA probe（克漏字填空 zero-shot cloze-style QA），在當時主要是針對 BERT、RoBERTa、ALBERT 等預訓練 Masked Language Models (MLMs)，而非當代的生成式大型語言模型（LLMs）。
+僅看摘要的線索：摘要中完全沒有出現「LLM / Large Language Models」，而是使用較早期的術語「neural language models」與「LAMA probe（BERT 時代用來測試知識儲存量的經典填空基準）」。因此這屬於規則第 0 步的「不是 LLM（BERT 等模型）」以及「2022 年以前」。
+第 1 & 2 步（若不排除時的參考）：這篇研究的核心是 Selective Prediction（選擇性預測 / 信心評估與過濾可疑預測，即 abstention），符合第 1 步的例外條款與第 2 步的 c（信心或保證）。但因為它在第 0 步的模型類型與年份條件上就已經不符，所以應優先排除選 E。","2026-10-26T06:04:30.878Z","53"
+"R0021","I","","第 0 步（排除條件）：不成立。論文研究對象為 GPT-4（LLM），且是一項評估 GPT-4 在系統性文獻回顧（Systematic Review）流程中表現的實證研究，並非二次文獻本身。
+第 1 步（角色是不是「做判斷」）：是。GPT-4 在此擔任 screener / reviewer，負責對系統性文獻回顧的標題與摘要進行篩選（title/abstract screening）以及全文審查（full-text review）。這完全符合規則第 1 步舉例的「用 GPT-4 幫忙篩選 systematic review 的摘要」。
+第 2 步（有沒有量測可靠度）：符合 a（對照人類量錯誤率或一致性）。研究明確將 GPT-4 的篩選表現與人類審查者（evaluated against humans）進行對照，量測其準確率（accuracy）並進一步校正機率一致性（chance agreement，即 κ 係數所處理的問題），完全吻合常見情況速查中的「比較 LLM 篩選 SR 摘要和人類審查者的結果 → I」。","2026-10-26T06:05:25.178Z","54"
+"R0994","I","","第 0 步（排除條件）：不成立。論文研究對象為當代大型語言模型（包含 GPT-4、DeepSeek-R1 等），且為提出新方法並在多個基準上進行實驗的一手研究。
+第 1 步（角色是不是「做判斷」）：是（同時符合正則與例外條款）。
+例外條款：論文將 Conformal Prediction（共形預測） 用於科學推理生成，為 LLM 輸出的正確性與有效性提供統計保證（formal conformal coverage guarantees），完全符合規則第 1 步的例外條款與常見情況速查中的「Conformal prediction 用在 LLM 問答 → I」。
+做判斷（Verifier）：框架中也包含即時驗證機制（real-time validation），對分解出的原子推理單元進行事實性與物理定律正確性的判斷與檢驗。
+第 2 步（有沒有量測可靠度）：符合 c（信心或保證）。方法明確提供了 conformal coverage guarantees（在 α=0.10 信心水準下的正式共形覆蓋率統計保證），因此選 I。","2026-10-26T06:05:44.778Z","20"
+"R0970","E","","第 0 步（排除條件）：不成立。論文使用了視覺語言模型（Vision-Language Models, VLMs），屬於多模態大型語言模型範疇，且為一手實證研究。
+第 1 步（角色是不是「做判斷」）：不是。這是一篇機器人抓取控制（Robotic Grasping）的系統論文。VLM 在此僅作為感知模組的一部分，用來在視覺輸入中標出危險部位並隔離出安全抓取區域（visual grounding / segmentation），接著由生成式抓取模型預測機械手臂的抓取姿態。這屬於應用系統與動作生成/決策（類似規則中提到的交易系統、RAG 系統或 agent 系統），並非讓 LLM 擔任 judge、evaluator、annotator 或 screener。
+補充說明（字眼陷阱檢視）：摘要中雖然出現了「geometrically conformal grasps」，但這裡的 conformal 是幾何學上的「保角／貼合物體表面幾何形狀」之意，並不是統計學上的共形預測（Conformal Prediction），也沒有為 LLM 輸出提供統計保證或量測 VLM 對照人類的可靠度。因此選 E。","2026-10-26T06:06:35.945Z","51"
+"R0909","E","","第 0 步（排除條件）：不成立。論文研究對象為大型語言模型（LLMs），且為提出新方法並與 DPO 進行比較的實證研究。
+第 1 步（角色是不是「做判斷」）：不是。這篇論文的核心是推論階段的模型對齊與提示詞優化（Inference-time alignment / Prompt optimization）。方法利用少量的偏好配對（preference judgments）自動編譯出自然語言規格（specifications / prompts），目的是引導 LLM 生成更符合人類偏好的回答（""the responses generated based on the compiled specifications""），而非讓 LLM 擔任 judge、evaluator 或 annotator 去評分或篩選其他項目。
+補充說明：也沒有為 LLM 的輸出提供統計可靠度保證（如 conformal prediction）或分析錯誤相關性，因此不符合第 1 步，直接判定為 E。","2026-10-26T06:07:14.645Z","39"
+"R1491","I","","第 0 步（排除條件）：不成立。論文研究對象為 GPT-4 Turbo、Llama-2 等大型語言模型（LLMs），且為建立新資料集並進行實證評估的一手研究。
+第 1 步（角色是不是「做判斷」）：是。LLM 在此執行語法錯誤訂正與解釋（Grammatical Error Correction & Explanation, GEC/GEE），實質上扮演了語言學習中的 grader / evaluator / reviewer（批改者與錯誤檢驗者），需要判斷輸入的孟加拉語句子是否有語法錯誤、屬於何種錯誤規則，並給出訂正與回饋。(註：如果您的篩選標準將「語法訂正與產生解釋」視為單純的「文字生成任務（Text Generation）」，而非對項目下判斷的 Judge/Annotator，那這篇就會偏向 E；但在一般文獻回顧中，自動批改與錯誤診斷通常歸類於 Evaluator/Grader，因此若有疑慮也可按「拿不準就選 M」處理。)
+第 2 步（有沒有量測可靠度）：符合 a（對照人類量錯誤率或一致性）。研究明確將多種 LLM 的表現與人類專家（assessed against human experts for performance comparison）進行對照評估，並探討了全自動部署的限制與人工介入（manual checks）的必要性，故選 I。","2026-10-26T06:07:41.678Z","27"
+"R1279","I","","第 0 步（排除條件）：不成立。論文明確使用了前沿大型語言模型作為評審（frontier LLM judge），且為一手實證研究（儘管同時探討了輕量級 embedding 預過濾器，但核心包含了 LLM judge 的標註與評估）。
+第 1 步（角色是不是「做判斷」）：是。LLM 在此擔任 judge / annotator，負責對 10,000 則社群網路貼文與留言進行安全性與惡意意圖判斷（assigning a binary safety verdict, severity level, malicious intent taxonomy labels, and OWASP AI risk codes）。
+第 2 步（有沒有量測可靠度）：符合 a（對照人類量錯誤率或一致性）。研究明確找了兩位人類標註者（human annotators，彼此間 Cohen's κ=0.823），並量測了人類裁定標籤與 LLM judge 評分間的一致性（Cohen's κ=0.578）。這完全符合第 2 步 a 項的「和人類專家或標註者比較（κ、一致率）」，因此選 I。","2026-10-26T06:07:57.045Z","15"
+"R0462","E","","第 0 步（排除條件）：不成立。論文研究對象包含大型語言模型（LLM），且為一手實證研究。
+第 1 步（角色是不是「做判斷」）：這是一篇典型的 LLM 交易系統（Portfolio Trading） 論文（對應常見情況速查中的「LLM 交易系統 → E」）。雖然作者將 LLM 設計為強化學習交易策略上的「風險審計閥門（auditing gate / verifier）」，看似有審查交易決策的角色，但實質上它是整個交易決策管線（trading pipeline）的一部分。
+第 2 步（有沒有量測可靠度）：完全沒有（不符合 a、b、c 任一項）。
+論文評估的指標全都是下游金融交易績效（累積報酬率 cumulative return、最大回撤 maximum drawdown、Sharpe ratio），完全沒有對照人類專家（a）、沒有量測不同模型的錯誤相關性（b），也沒有為 LLM 判斷提供統計保證或 calibration（c）。
+更關鍵的是，摘要倒數第二句坦言：「在目前的離線備援實驗中，LLM 閥門與基於規則（rule-based）的閥門在數值上是完全相同的，這意味著觀察到的收益完全歸因於確定性的風險控制（deterministic risk control）」。也就是說，該實驗甚至還沒有真正驗證出 LLM 本身的判斷可靠度。因此選 E。","2026-10-26T06:08:12.928Z","16"
+"R1441","I","","第 0 步（排除條件）：不成立。論文研究對象為大型語言模型（LLMs），且為測試 12 種 LLM 配置的一手實證研究。
+第 1 步（角色是不是「做判斷」）：是。LLM 在此明確擔任 grader / validator / evaluator（""LLMs can serve as graders for RDF data""、""LLMs as semantic validators""），負責對知識圖譜中的 RDF 三元組（subject, predicate, object）品質進行李克特量表（Likert-scale）評分。
+第 2 步（有沒有量測可靠度）：符合 a（對照人類量錯誤率或一致性）。研究將 LLM 的評分與人類專家評估（human evaluations / expert assessments / human annotators）進行對照，並使用統計相關係數（Spearman 與 Kendall Tau）量化 LLM 與人類專家評分之間的一致性，完全符合第 2 步 a 項的「和人類評分的相關係數」，因此選 I。","2026-10-26T06:08:30.312Z","17"
+"R1398","E","","第 0 步（排除條件）：不成立。論文研究對象為 Mistral-7B、Phi-3、Gemini-1.5-flash、GPT-3.5-turbo 等大型語言模型（LLMs），且為一手實證研究。
+第 1 步（角色是不是「做判斷」）：不是。
+字眼陷阱說明：標題與摘要中的「manual test verifications」在軟體工程（手動測試）領域中，指的是測試案例裡用來描述「預期結果／檢查點」的文字說明（例如：當測試人員點擊按鈕後，應檢查畫面是否顯示成功訊息）。
+在這篇論文中，LLM 的任務是根據測試步驟去「生成（produce / generate）」這些檢查點的文字描述（""use of LLMs to produce verifications for manual tests""、""generate verifications for manual test steps""），這屬於內容生成任務（Text / Test Case Generation），而不是讓 LLM 擔任 judge 或 verifier 去判斷某個系統或回答的對錯。
+補充說明：摘要中提到的「agreement level among professional testers（專業測試人員的一致性／認同度）」，是由人類測試員擔任評審去評估 LLM 生成出來的文字好不好用，角色與 LLM-as-a-judge 完全相反。另外，論文也沒有提供統計可靠度保證方法（如 conformal prediction），因此在第 1 步即判定為 E。","2026-10-26T06:09:10.262Z","40"
+"R1038","I","","第 0 步（排除條件）：不成立。論文研究對象包含大型語言模型（LLM），且為提出新系統（ARGUS）並在大規模資料集上進行評估的一手實證研究。
+第 1 步（角色是不是「做判斷」）：是。LLM 在此擔任惡意網址篩選系統（screening system）中的 輔助裁決者（auxiliary adjudication / judge / screener），在預算限制下被調用來協助判斷 URL 是否為惡意（""auxiliary adjudication""、""budgeted probe and LLM selection""）。同時，系統結合了共形預測來控制風險，也符合例外條款的精神。
+第 2 步（有沒有量測可靠度）：符合 c（信心或保證）。論文在判斷框架中明確採用了 類別條件共形預測（class conditional conformal prediction），為篩選與裁決結果提供風險控制與統計保證（risk-controlled / controlling risk）。因此選 I。","2026-10-26T06:09:28.022Z","18"
+"R0696","I","","第 0 步（排除條件）：不成立。論文研究對象為新一代大型語言模型（GPT-5.0、Gemini-3.0、DeepSeek-V3 等），且為一手實證研究。
+第 1 步（角色是不是「做判斷」）：是。論文除了評估各模型回答口腔健康問題的表現外，核心研究目標之一便是檢視 「AI-as-a-Judge」框架（由 3 個 AI judges 對其他模型的回答進行獨立評分）。這完全符合規則第 1 步中的「用 LLM 評分其他模型的回答」。
+第 2 步（有沒有量測可靠度）：符合 a（對照人類量錯誤率或一致性）。研究將 3 個 AI judges 的評分與 2 位人類臨床專家（clinicians / human experts） 的評分進行對照，並透過組內相關係數（ICC）量化了 AI judges 內部的一致性（ICC = 0.538）以及人類與 AI 評分間的一致性（Human–AI consistency, ICC = 0.215）與評分偏誤（較嚴格的給分傾向）。這屬於典型的「LLM-as-a-judge 對照人類標註的可靠度與偏誤研究」，故選 I。","2026-10-26T06:10:40.331Z","72"
+"R0805","M","","第 0 步（排除條件）：不成立。論文研究對象為大型語言模型（LLM）與個人化 Agent 記憶系統，且為一手實證研究。
+第 1 步（角色是不是「做判斷」）：有（作為評估工具）。這篇論文的主軸雖然是提出一種個人化記憶與行為規格壓縮方法（Behavioral Specification），但在實驗評估階段，作者使用了 「5 個 LLM 組成的評審團（a calibrated 5-judge LLM panel）」 來對系統的行為預測結果打分數。
+第 2 步（有沒有量測可靠度）：摘要資訊不足，需看全文確認（故選 M）。
+偏向 E 的跡象：這很接近常見情況速查中的「新的 agent 系統，只拿 LLM judge 打分數 → E（沒量 judge 本身的可靠度）」。
+必須選 M 的關鍵：摘要中明確寫到這個 5-judge LLM panel 是經過 「校準的（calibrated）」。在規則第 2 步中，a（對照人類標註） 與 c（calibration / 信心校正） 都是入選 I 的條件。光憑這句摘要，無法確定作者所謂的「calibrated」是指：
+有對照人類標註資料來驗證並報告這個 5-judge panel 的一致性／可靠度，或對其進行統計上的信心校準（若全文有報告這些數據 → I）；
+還是單純只調整了提示詞（prompt tuning）就拿來當打分工具，並未量測 judge 本身的可靠度（若是如此 → E）。","2026-10-26T06:11:45.864Z","66"
+"R0634","I","","第 0 步（排除條件）：不成立。論文研究對象為 1.2B 參數的開源權重大型語言模型（open-weight LLM），且這是一篇「微調並測試 LLM 在系統性文獻回顧篩選上表現」的一手實證研究（而非二次文獻本身）。
+第 1 步（角色是不是「做判斷」）：是。LLM 在此明確擔任 screener，負責在系統性文獻回顧中對標題與摘要進行納入／排除的篩選判斷（title and abstract screening）。
+第 2 步（有沒有量測可靠度）：符合 a（對照人類量錯誤率或一致性）。研究將微調後 LLM 的篩選結果與人類編碼員（human coder，標註了超過 8,500 篇文獻）進行對照，並明確報告了與人類的一致率（86.40% agreement with the human coder）、真陽性率（91.18% true positive rate，即 sensitivity / recall）與真陰性率（86.38% true negative rate，即 specificity）。這完全符合常見情況速查中的「比較 LLM 篩選 SR 摘要和人類審查者的結果 → I」。","2026-10-26T06:12:52.899Z","67"
+"R1516","E","","第 0 步（排除條件）：不成立。論文研究對象為三個大型語言模型（LLMs），且為探討模型先驗知識（model priors）與上下文範例對歸納推理影響的一手實證研究。
+第 1 步（角色是不是「做判斷」）：不是。在這篇論文中，LLM 的任務是根據上下文範例進行歸納推理並「生成假設（hypothesis generation）」，屬於內容／規則生成與一般推理機制探討，並非擔任 judge、evaluator、annotator 或 screener 去對特定項目下判斷。
+補充說明：論文也沒有提出為一般 LLM 輸出提供統計可靠度保證的方法（如 conformal prediction、calibration）或量測模型間的錯誤相關性（correlated errors），因此在第 1 步即判定為 E。","2026-10-26T06:14:12.631Z","80"
+"R1337","I","","第 0 步（排除條件）：不成立。論文研究對象為大型語言模型（包含 base LLMs 與 LLM verifier），且為提出新框架並在多個基準上進行評估的一手實證研究。
+第 1 步（角色是不是「做判斷」）：是。LLM 在此明確擔任 verifier / evaluator / judge（""a fixed LLM verifier assigns ordinal evidence scores to all candidate stance labels""），負責評估各候選立場標籤的證據強度，以抓出基礎模型可能出錯的高風險預測。同時，基礎 LLM 本身也在執行立場分類（stance classification / annotation）的判斷任務。
+第 2 步（有沒有量測可靠度）：符合 c（信心或保證）與 a（對照人類標註量錯誤率）。
+符合 c（abstention 或交給人處理 / 信心評估）：B-CARE 的核心目的就是計算比較風險分數（comparative risk score），用於選擇性預測（selective prediction, E-AURC）以及在有限預算下優先篩選出高風險樣本交由人工審查（human-review budgets / review effectiveness），完全吻合第 2 步 c 項的「abstention 或交給人處理」。
+符合 a（對照標準量錯誤率）：研究在 4 個立場基準資料集（human-labeled benchmarks）上，量測了該 LLM verifier 識別錯誤的能力（AUROC、AUPRC、ErrorCapture）。因此選 I。","2026-10-26T06:16:00.714Z","108"
+"R0936","I","","第 0 步（排除條件）：不成立。論文研究對象包含大型語言模型（LLMs），且為提出新系統並進行實證評估的一手研究。
+第 1 步（角色是不是「做判斷」）：是（符合例外條款）。論文提出了「Certificate-Gated Prefix Acceptance (CGPA)」系統，利用一個受信任的驗證器與共形校準（conformally calibrated value boundary）來為不信任的 AI 代理（包含六個異質的凍結 LLM）之多步驟草稿／輸出提供安全與可行性保證（""a trusted verifier rejects constraint-violating transitions exactly, a conformally calibrated value boundary gates...""）。這完全符合規則第 1 步的例外條款：「為一般 LLM 輸出提供可靠度保證，且方法可以直接套用到 judge」。
+第 2 步（有沒有量測可靠度）：符合 c（信心或保證）。研究明確採用了共形校準（conformally calibrated）與統計保證（guarantees that never change），將 regret 降至極低並提供嚴格的統計覆蓋／安全保證，完全吻合第 2 步 c 項的「conformal、統計保證」。因此選 I。","2026-10-26T06:16:19.214Z","18"
+"R1070","I","","","2026-10-26T06:17:09.066Z","50"

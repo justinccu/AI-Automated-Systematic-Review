@@ -1,0 +1,306 @@
+\documentclass[11pt]{article}
+\usepackage{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+
+\newcommand{\U}{U}
+\newcommand{\pct}{\%}
+
+\title{Certifying AI Screening for a New Systematic Review Without Labels}
+
+\author{Chen-Han Chin \\
+  University of Illinois Urbana-Champaign \\
+  \texttt{chenhan9@illinois.edu}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Large language models (LLMs) can screen titles and abstracts for systematic reviews (SRs), often as a pair in which a second LLM acts as an independent reviewer. For a new SR, no labels show how many eligible studies the pair will lose or whether its errors are independent. We build a certifier that evaluates a screening pair for a new SR without labels from it, using a bank of completed Cochrane reviews: it bounds each agent's misses, the pair's \emph{escape} (eligible studies both agents exclude, lost for good) and the second agent's independence as a rescue ratio. On 80 held-out CLEF TAR reviews and 13 pairs (5 real, 8 simulated), the certifier decides correctly in 89.9\% of 2,180 decisions, and its bound holds on 98\% of later reviews, where an independence baseline holds on 67\%. No current pair is certifiable at 5\%: in the primary pair, shared misses are 8.2 times the independent rate and the second agent makes 0.32 of independent rescues. Label-free features fail to tailor the bank, and learned matching stays valid only when cross-fitted. Exploratory anchor checks and adaptive conformal inference partly address shift. The guarantee holds over reviews, not for any single review.
+\end{abstract}
+
+\section{Introduction}
+
+Systematic reviews (SRs) underpin clinical guidelines, and screening thousands of retrieved records is their most labour-intensive step. LLM screeners are fast, but a user's trust in them is slow: an SR author must know how many eligible studies the automation will lose. Cochrane requires two independent reviewers for screening \citep{mecir}, and a natural design is to pair two LLMs. Yet LLMs make correlated errors \citep{kim2025correlated}, and a study that both screeners exclude never reaches full-text review: a shared miss is permanent.
+
+A survey of 32 studies on trust in AI reviewers and verifiers (our earlier work, summarised in \S\ref{sec:related}) found two gaps. First, every finite-sample guarantee was estimated \emph{inside} the review it certifies, which needs expert labels for each new review. Second, no guarantee corrected for dependence between stacked checks.
+
+We ask the certification question directly. \textbf{Before a second screener is put to work on a new review, can we certify its error rate and its independence from the first screener, with no labels from that review?} Our key observation is that error and dependence are properties of the \emph{agent pair}. They can therefore be measured on many completed reviews, which already carry expert decisions, and transferred to a new review through an exchangeability argument over reviews.
+
+\paragraph{Contributions.}
+(1)~A three-part certificate (\S\ref{sec:method}): per-agent miss bounds $U_1,U_2$; a pair escape bound $U$; and a rescue ratio $R$ with a lower confidence bound and no fixed threshold. Expected escape is bounded by conformal risk control.
+(2)~A pre-registered evaluation on 80 held-out reviews and 13 pairs of known quality showing that the certifier admits good pairs and rejects bad ones (89.9\% correct) and that its bound transfers to later reviews (98\%), unlike common baselines (\S\ref{sec:results}).
+(3)~Evidence on why current pairs fail: misses come from the shared input rather than the shared model.
+(4)~An improvement study of bank tailoring (\S\ref{sec:improve}): label-free features do not find reviews with similar escape; learned matching must be cross-fitted to remain valid; and three label-free error estimators from the literature fail for this rare-class error, for a reason that an identifiability result explains.
+(5)~Two safeguards for shift (anchor studies; adaptive conformal inference) and an explicit list of what the certificate does not guarantee (\S\ref{sec:conclusion}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig/pipeline.pdf}
+\caption{The certifier. Bounds are computed on a bank of completed reviews and issued before the new review is screened; completed reviews feed back into the bank.}
+\label{fig:pipeline}
+\end{figure*}
+
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{LLM screening for SRs.} Retrospective studies validate LLM screeners against completed reviews by recall and work saved \citep{cai2025llmselect,nykvist2025gpt,huotala2025aisysrev,pirani2026validation,cao2025ottosr}. They show that a tool would have reproduced past decisions, but give no guarantee for a new review.
+
+\paragraph{Certified stopping in technology-assisted review.} The closest statistical work certifies recall of a single screening process: a hypergeometric stopping test \citep{callaghan2020stopping} and the QBCB rule \citep{lewis2021certifying} both need a random labelled sample from the review itself; calibrated thresholds for zero-shot LLM screeners \citep{wang2024zeroshot} give no finite-sample guarantee. None addresses two screeners or their dependence. Table~\ref{tab:prior} positions our certifier.
+
+\paragraph{LLM judges with guarantees.} Trust or Escalate \citep{jung2025trust} gives PAC-style guarantees of agreement with humans for selectively trusted judges, using labels from the same distribution and no dependence correction. Calibration can collapse silently under model updates \citep{shihab2026continual}.
+
+\paragraph{Correlated errors.} LLMs agree when wrong far more than chance \citep{kim2025correlated,bradley2024madness}, correlated models produce systemic exclusion \citep{bone2026monocultural}, and debate erases the disagreement verification needs \citep{yang2026unanimity}. These works measure dependence but do not feed it into a guarantee.
+
+\paragraph{Conformal inference.} We build on split conformal prediction \citep{vovk2005algorithmic,lei2018distribution} and conformal risk control \citep{angelopoulos2024crc}. Covariate-shift weighting \citep{tibshirani2019covariate} requires features that predict the outcome; exact conditional coverage is impossible without assumptions \citep{barber2021limits}; cross-fitting costs a factor of two in $\alpha$ \citep{barber2021jackknife}; adaptive conformal inference handles drift in the long run \citep{gibbs2021aci}.
+
+\paragraph{Label-free performance estimation.} ATC \citep{garg2022atc}, generalisation disagreement \citep{jiang2022gde} and agreement-on-the-line \citep{baek2022aline} estimate accuracy under shift from unlabeled data. We test them in \S\ref{sec:labelfree}.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{2.15cm}p{1.75cm}p{1.35cm}p{1.45cm}}
+\toprule
+Work & Guarantee & Labels on new review & Dependence \\
+\midrule
+\citet{lewis2021certifying} & recall $\geq t$ w.p.\ $1-\alpha$ & random sample & one screener \\
+\citet{callaghan2020stopping} & stopping test & random sample & one screener \\
+\citet{wang2024zeroshot} & none (threshold) & none & one screener \\
+\citet{jung2025trust} & PAC agreement & same-distribution set & not corrected \\
+\textbf{Ours} & review-level bound on error, escape, rescue & \textbf{none} & certified (ratio $R$) \\
+\bottomrule
+\end{tabular}
+\caption{Closest prior work.}
+\label{tab:prior}
+\end{table}
+
+\section{Problem Setup}
+\label{sec:setup}
+
+\paragraph{Pair and escape.} A review has eligibility criteria and a set of retrieved records. Two agents screen each record from its title and abstract; under the standard OR rule a record reaches full text if either agent includes it. The expert label is final inclusion in the published review. For review $k$ with $n_k$ included studies, let $x_{1k}$ and $x_{2k}$ be the included studies each agent excludes and $b_k$ those both exclude. We define the per-agent miss rates $e_{jk}=x_{jk}/n_k$, the \textbf{escape} $r_k=b_k/n_k$, and the \textbf{rescues} $x_{1k}-b_k$. We certify escape rather than overall error because false inclusions cost reading time, whereas escaped studies are lost. Because studies whose eligibility only the full text shows are lost all the same, the primary target counts all included studies; a secondary, post-hoc target restricted to studies whose eligibility is visible in the abstract is reported beside it, never in its place.
+
+\paragraph{What a certificate states.} Two policy parameters are fixed before results are seen: the tolerance $\tau$ (5\%) and the share of reviews allowed to exceed the bound, $\alpha$ (0.1). A pair certificate states $P(r_{\text{new}}\leq U)\geq 1-\alpha$ and is issued if $U\leq\tau$.
+
+\paragraph{Assumption.} The guarantee holds if the new review and the bank reviews are exchangeable: drawn from the same population of reviews. We state this as an assumption, not a guarantee. It cannot be checked without labels: \citet[Prop.~1]{garg2022atc} show that accuracy on a new distribution is identifiable from unlabeled data only if $p(y\mid x)$ is, and here $y$ also depends on how a review team applies its criteria, which is not in $x$ (\S\ref{sec:shared}).
+
+\section{The Certifier}
+\label{sec:method}
+
+\paragraph{Bank rules.} (R1) The bank uses the same agents, models, prompts (checked by prompt hash) and temperatures. (R2) It uses the same task and label definition. (R3) It contains every eligible completed review, with $K\geq 30$; it is not filtered by similarity (\S\ref{sec:improve}). Given a bank, coverage follows $\mathrm{Beta}(k, K-k+1)$ with $k=\lceil (K+1)(1-\alpha)\rceil$, so $P(\text{coverage}<80\%)$ is 10.7\% at $K=10$ but 0.6\% at $K=79$. (R4) Completed reviews join the bank and coverage is monitored.
+
+\paragraph{Three-part certificate.}
+\emph{Pair:} $U$ is the $\lceil (K+1)(1-\alpha)\rceil$-th smallest $r_k$ (split conformal).
+\emph{Single agent:} $U_1$ and $U_2$ are the same bound on $e_{1k}$ and $e_{2k}$ at $\alpha/2$ each (Bonferroni). A single-agent certificate says one agent suffices, which halves cost and avoids the false inclusions of the union.
+\emph{Independence:}
+\begin{equation}
+R=\frac{\sum_k (x_{1k}-b_k)}{\sum_k x_{1k}(1-e_{2k})},
+\end{equation}
+the observed rescues over the rescues an independent second agent with the same per-review miss rate would make. $R=1$ means independence and $R=0$ an echo. Because the expectation is taken within each review, reviews that are hard for both agents do not masquerade as dependence. We report $R$ with a one-sided 95\% lower bound from a review bootstrap and set no threshold, leaving the review team to apply its own. The raw share of misses rescued is not used because it also depends on the second agent's accuracy. $R$ relates to the usual lift $P(\text{both})/(e_1e_2)$ through the identity $P(\text{both wrong})=(e_1+e_2-D)/2$, where $D$ is the disagreement rate.
+\emph{Decision:} the pair is safe if $U\leq\tau$; one agent suffices if $U_1$ or $U_2\leq\tau$; otherwise no certificate is issued. Every bound depends only on the bank, so the certificate is issued before the new review is screened.
+
+\paragraph{Worked example.} With the 37 reviews published up to 2014 as the bank and $\alpha=0.1$, $\lceil 38\times0.9\rceil=35$, so $U$ is the 35th smallest of the 37 escapes, 23.5\%: a later review loses at most 23.5\% of its included studies with probability at least 90\%. Since $23.5\%>\tau$, no pair certificate is issued. The 43 later reviews then reveal whether the promise held (\S\ref{sec:results}).
+
+\paragraph{How much is lost.} The probability of exceeding $U$ ignores the size of the loss. Conformal risk control \citep[Thm.~1]{angelopoulos2024crc} with loss $r\in[0,1]$ gives $E[r_{\text{new}}]\leq E[(\sum_k r_k+1)/(K+1)]$, in expectation over the bank; the same argument with the indicator loss $\mathbb{1}[r>\tau]$ gives $P(r_{\text{new}}>\tau)\leq E[(\#\{r_k>\tau\}+1)/(K+1)]$. We also report the excess $r-U$ on failures.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig/venn_strip.pdf}
+\caption{(a) Who misses what for C2: shared misses are 8.2 times their independent expectation. (b) Escape per review (orange: above $U$); $U$ from all 80 reviews is 17.3\%, far above $\tau=5\%$.}
+\label{fig:venn}
+\end{figure*}
+
+\section{Experimental Setup}
+\label{sec:setup2}
+
+\paragraph{Data.} We use CLEF TAR 2017--2019 \citep{kanoulas2017clef,kanoulas2018clef,kanoulas2019clef}, which pairs 120 Cochrane reviews with their Boolean-search candidates and expert decisions. After removing 10 development reviews, reviews of other types, reviews without included studies and all but one member of each overlap group (Jaccard $\geq 0.5$ or $\geq 10$ shared eligible studies), 80 held-out reviews remain (45 diagnostic test accuracy, DTA; 35 Intervention). Criteria are the OBJECTIVES and SELECTION CRITERIA of each review's abstract. Agents screen all 1,896 finally included studies plus 50 random candidates per review (5,777 distinct records).
+
+\paragraph{Agents and pairs.} The first agent is DeepSeek (\texttt{deepseek-flash}, temperature 0); second agents are DeepSeek at temperature 0.6, Kimi (\texttt{kimi-k3}) blind, and Kimi as a verifier that sees the first decision. All use one prompt with an ``include if plausibly eligible'' instruction. The five real pairs are DeepSeek$\to$Kimi (C2, primary), DeepSeek$\to$DeepSeek-2 (C1), DeepSeek$\to$Kimi-verify (C3), Kimi$\to$DeepSeek and an OR pair. Eight simulated pairs keep the real first agent and draw the second: it misses with probability $q$ where the first missed and $s$ elsewhere ($q=s$ independent; $q>s$ dependent; $q=1,s=0$ echo), optionally with a stronger first agent that keeps each real miss with probability 0.3.
+
+\paragraph{Protocol and splits.} Analyses were pre-registered before any held-out call, and again before each improvement round; deviations are logged (Appendix~\ref{app:repro}). Splits are frozen by hash: time (37 reviews up to 2014 $\to$ 43 later), type (45 DTA $\to$ 35 Intervention), within-type time, 200 random splits and leave-one-review-out.
+
+\paragraph{Baselines and metrics.} Baselines are: deploy always; a $\kappa$-agreement rule; the independence product $e_1e_2$; a pooled item-level binomial CI; Dawid--Skene; and a 60-label audit inside the new review. Metrics are coverage of later reviews (Clopper--Pearson CI), unsafe certificates issued, median $U$, admit/reject accuracy against held-out truth (a pair is \emph{truly admissible} if at least 90\% of test reviews meet the certified quantity at $\tau$), and $R$ with positive and negative controls.
+
+\section{Results: Does the Certifier Work?}
+\label{sec:results}
+
+\subsection{It admits good pairs and rejects bad ones}
+Table~\ref{tab:pairs} scores 2,180 admit/reject decisions across 13 pairs and all splits. The certifier is correct in 89.9\%: 741 correct admissions, 1,218 correct rejections, 52 wrong admissions (6.6\% of admissions) and 169 wrong rejections (18.6\% of admissible cases). Errors concentrate on borderline pairs whose test reviews sit near the 90\% line. Strong and medium independent pairs are admitted in 95--100\% of runs; dependent, strongly dependent and echo pairs are rejected in all runs; real pairs are rejected in 259 of 260 runs (the exception is one random split for the OR pair).
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+Pair (random splits) & Med.\ $U$ & Admissible & Admitted \\
+\midrule
+5 real pairs & 16--20\% & 0\% & 0--2\% \\
+Sim.\ indep., strong ($q{=}s{=}.03$) & 0.0\% & 100\% & 100\% \\
+Sim.\ indep., medium ($.10$) & 1.7\% & 100\% & 98\% \\
+Sim.\ indep., weak ($.30$) & 6.4\% & 53\% & 26\% \\
+Sim.\ dependent ($q{=}.5,s{=}.03$) & 10.0\% & 4\% & 0\% \\
+Sim.\ strongly dep.\ / echo & 20\% & 0\% & 0\% \\
+Strong first + independent & 0.0\% & 100\% & 100\% \\
+Strong first + echo & 8.3\% & 34\% & 8\% \\
+\midrule
+All runs, all splits & \multicolumn{3}{r}{correct 89.9\% (1,959 / 2,180)} \\
+\bottomrule
+\end{tabular}
+\caption{The certifier on pairs of known quality. Admissible = at least 90\% of test reviews meet the certified quantity at $\tau=5\%$.}
+\label{tab:pairs}
+\end{table*}
+
+\subsection{Its bound transfers to later reviews}
+Table~\ref{tab:baselines} compares the C2 certificate with the baselines. Built from 37 earlier reviews, $U=23.5\%$ covers 42 of 43 later reviews (98\%, CI 88--100\%) and issues no unsafe certificate. Built from DTA reviews, it covers 34 of 35 Intervention reviews (97\%). The independence product, the standard way to combine two checkers, certifies every review at about 0.6\% and is wrong on 11 of 43; Dawid--Skene does the same; a $\kappa$ rule trusts 39 reviews, 9 of them unsafe. A 60-label audit inside the review never certifies: with zero observed misses its 95\% bound is still 95\%.
+
+Table~\ref{tab:splits} shows that the bound behaves alike for all three real pairs: about 90\% on average over 200 random splits and 97--100\% on the time, type and within-DTA splits. The one exception is the within-Intervention time split, where 10 early reviews certify 25 later ones at 76--84\%; we return to it in \S\ref{sec:improve}.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Split & bank $\to$ test & C1 & C2 & C3 \\
+\midrule
+Time & 37 $\to$ 43 & 98\% & 98\% & 98\% \\
+Type (DTA $\to$ Int.) & 45 $\to$ 35 & 97\% & 97\% & 97\% \\
+Time within DTA & 35 $\to$ 10 & 100\% & 100\% & 100\% \\
+Time within Int. & 10 $\to$ 25 & 80\% & 76\% & 84\% \\
+200 random & 40 $\to$ 40 & 89.9\% & 90.1\% & 89.8\% \\
+\bottomrule
+\end{tabular}
+\caption{Coverage of $U$ on held-out reviews, by split and pair (random: mean over splits; 64--69\% of random splits reach 90\%).}
+\label{tab:splits}
+\end{table}
+
+We also tested exchangeability directly by comparing bank and test escapes: their distributions do not differ (KS permutation $p\geq0.38$ across splits, with low power), even though label-free agent profiles separate the sides (type AUC 0.97, time 0.75).
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lll}
+\toprule
+Method (C2) & Time split (43) & Type split (35) \\
+\midrule
+\textbf{Ours ($U$)} & \textbf{98\%}, $U$ 23.5\%, 0 unsafe & \textbf{97\%}, $U$ 22.2\% \\
+Deploy always & 11 unsafe deployed & 9 unsafe \\
+$\kappa$ rule & trusts 39, 9 unsafe & trusts 32, 7 unsafe \\
+Indep.\ $e_1e_2$ & 67\%; certifies 11 unsafe & 69\%; 9 unsafe \\
+Pooled item CI & 74\%, no certificate & 77\% \\
+Dawid--Skene & 67\%; certifies 11 unsafe & 69\%; 9 unsafe \\
+60-label audit & bound 95\%, never certifies & same \\
+\bottomrule
+\end{tabular}
+\caption{Coverage of held-out reviews (share with $r\leq$ bound) and unsafe certificates (bound $\leq5\%$ but $r>5\%$).}
+\label{tab:baselines}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig/banks.pdf}
+\caption{Bank size versus similarity. (a) A large bank of the other review type covers 97\% of new reviews. (b) A small bank of the same type covers 76\% (orange: above $U$). Random 10/25 splits average 91\% and only about 10\% fall this low, and later Intervention reviews are harder (mean escape 4.8\% against 2.4\%), so drift contributes as well as size.}
+\label{fig:banks}
+\end{figure*}
+
+\subsection{Every real pair is dependent, and why}
+\label{sec:shared}
+Figure~\ref{fig:venn}a decomposes C2's misses over the 1,896 included studies. DeepSeek misses 7.4\% and Kimi 9.1\%; both miss 5.5\% (105 studies), against 0.68\% under independence, a lift of 8.2 (95\% CI 6.2--11.7). The identity holds exactly: $(7.44+9.12-5.49)/2=5.54\%$. The rescue ratio is $R=0.32$ [0.21, 0.42], lower bound 0.23: Kimi rescues a third of what an independent agent would. Other pairs agree: $R=0.22$ for DeepSeek at two temperatures, 0.12 for the verifier that sees the first decision, and 0.46 for Kimi$\to$DeepSeek. The controls behave as they should: simulated independent pairs give $R=1.01$, echo pairs 0, and a within-review shuffle 1.00.
+
+An error analysis of the 105 shared misses (AI-assisted and post hoc) attributes 50 to evidence only in the full text, 26 to reviews applying their criteria more broadly than stated, 20 to companion reports of an included trial, 6 to genuine agent errors and 3 to missing abstracts. All 105 had passed Cochrane's human title/abstract screening, so the agents are stricter than human screeners. Misses cluster: they fall in 30 of 80 reviews, and five reviews hold 52\% of them. A same-model second agent ($R=0.22$) is barely worse than a cross-family one (0.32): dependence comes from the shared input, not the shared model.
+
+
+\subsection{How much is lost}
+For expected escape, the risk-control bound from the 37-review bank is 7.8\% against 4.4\% observed on later reviews, and it holds on every fixed split. The only time-split failure (CD007868) exceeds $U$ by 9.8 points, about 0.3 of a study, because it has three included studies. A study-level pooled bound fails (7.3\% observed against a naive bound of 5.4\% and a cluster bootstrap of 5.9\%), so pooling over studies requires cluster-aware bounds. With all 80 reviews, $P(r_{\text{new}}>5\%)\leq 25.9\%$: about one review in four would lose more than 5\% of its studies. To certify C2 a team would have to accept $\alpha\approx0.3$ ($U$ is 23.5\%, 17.3\%, 9.1\% and 4.0\% at $\alpha=0.05$, 0.1, 0.2 and 0.3). On the secondary abstract-visible target, $U=0\%$ with 91\% coverage, reported beside the primary target and never in its place, since full-text-only studies are still lost.
+
+\subsection{Cost and human effort}
+Building a bank costs 5,777 calls per agent for 80 reviews, about \$16 in total, and needs no expert time beyond the decisions completed reviews already contain; the new review needs none. The alternative of certifying inside each review is far more expensive: to bound a pair's escape at 5\% with zero observed misses, an audit must find about 59 included studies, which takes a median of 6,041 expert labels (IQR 2,290--20,413), about 50 expert hours per review. This is the cost the certifier removes.
+
+\section{Improvement: Can the Bank Be Tailored?}
+\label{sec:improve}
+
+The certificate holds over reviews, not for a given review. The natural improvement is to build, for each new review, a bank of reviews whose escape resembles its own. We ran two pre-registered rounds, each from idea to protocol to evaluation to revision, then added two safeguards (Table~\ref{tab:improve}).
+
+\paragraph{Round 1: agent-behaviour profiles.} Fourteen label-free features describe how three blind agents behave on a review's 50 random candidates (include rates, disagreements, stated exclusion reasons, missing abstracts). The pre-registered test failed: profile distance does not track escape differences ($\rho=-0.06$, $p=0.33$), and the 19 profile-nearest reviews miss 4 of 43 later reviews against 1 for the full bank. Agents are as unanimous on hard reviews as on safe ones (95.5\% against 95.6\%).
+
+\paragraph{Round 2: what a review demands of a screener.} Sixteen features describe the papers a screener must read (title length and style, trial acronyms, secondary-report wording, abstract length and structure, results reported in the abstract, stated design, publication types, evidence age) and the review (year, type, size), computed on complete records and frozen before outcomes were read. Leaving each review out, single-feature matching and ridge regression on escape rank (matching the 30 bank reviews nearest in predicted rank) found no signal: out-of-sample $\rho=-0.18$ ($p=0.82$), the maximal ridge penalty was chosen in all 80 folds, and no feature matched closer than random banks after Holm correction.
+
+The round exposed a pitfall. Matching on a score fitted to the bank's own escapes selects bank reviews by outcome: in-sample $\rho=+0.33$ against $-0.18$ out of sample. Reviews predicted to be low-risk received $U=10.5\%$ but coverage of only 80\%. Cross-fitting the score (5 folds, so no bank review is scored by a model trained on its own escape) restored coverage to 90.0\% (87.5\% and 92.5\% in the two halves) but left $U$ at the all-bank value of 17.3\%. A tailored bank is valid only when matched out of sample, and useful only when features predict escape; ours do not, at 80 reviews where only strong signals ($\rho\gtrsim0.28$) are detectable.
+
+\paragraph{Safeguard 1: anchor studies.} Test equating uses anchor items shared across forms. Review teams often know a few studies that must be included before screening. We flag a review if both agents miss any of $k$ anchors, simulated as random included studies, and certify unflagged reviews with a Mondrian bound over bank reviews flagged by the same rule. At $k=5$ the flag catches 43\% of unsafe reviews with 12\% false alarms, unflagged coverage is 91\% and $U$ drops from 18.1\% to 16.7\%. At $k=10$ it catches 64\% with 20\% false alarms, and $U$ drops to 11.1\%. Anchors work where features fail because misses cluster within reviews, and a missed anchor reveals a review's practice. Our pre-stated usefulness criterion (sensitivity $\geq50\%$ at $k=5$) was not met.
+
+\paragraph{Safeguard 2: adaptive conformal inference (ACI).} Within Intervention reviews, earlier reviews certify later ones poorly. In time order with a growing bank, fixed $\alpha$ misses 20\% of 25 later reviews, a rate only 4.2\% of random orders reach, which confirms drift. ACI \citep{gibbs2021aci} with step $\gamma=0.1$ lowers miscoverage to 12\% by withholding the certificate for 12\% of reviews. Over all 80 reviews in time order, fixed $\alpha$ already misses 10.0\% and ACI adds nothing. Its guarantee is long-run and loose at these lengths ($\pm0.40$ over 25 reviews).
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{p{2.35cm}p{4.85cm}}
+\toprule
+Iteration & Result \\
+\midrule
+R1 behaviour profiles & $\rho=-0.06$ ($p=.33$); no gain \\
+R2 paper features & LOO $\rho=-0.18$ ($p=.82$); no gain \\
+R2 in-sample matching & low-risk half $U$ 10.5\%, coverage 80\% \\
+R2 cross-fitted & coverage 90.0\%, $U$ 17.3\% \\
+Anchors, $k=5$ / 10 & sens.\ 43 / 64\%, false alarm 12 / 20\%; coverage 91 / 92\% \\
+ACI, Intervention & miscoverage 20\%$\to$12\%; 12\% withheld \\
+\bottomrule
+\end{tabular}
+\caption{Improvement iterations (C2). LOO = leave one review out.}
+\label{tab:improve}
+\end{table}
+
+
+\subsection{Label-free error estimators}
+\label{sec:labelfree}
+Three methods estimate accuracy under shift without target labels. We checked their premises on the bank. Disagreement between two DeepSeek runs is 0.24 of their error rate (95\% CI 0.19--0.30), far below the 0.7--1.3 band reported by \citet{jiang2022gde}: LLM runs repeat their own mistakes. Agreement-on-the-line \citep{baek2022aline} with three agents predicts pooled accuracy on later reviews well (mean error 0.43 points against 1.17 for assuming no shift), but is worse than no-shift review by review (8.59 against 6.98), because agreement (96--98\%) sits far above accuracy (89--93\%) and the line must be extrapolated. ATC \citep{garg2022atc} needs confidence scores our agents do not give. All three estimate overall accuracy, whereas escape is a rare class: on random candidates DeepSeek makes 367 false inclusions and 9 escapes. ATC's Proposition~1 explains why shared misses resist every label-free method: they arise where $p(y\mid x)$ changes with the review team.
+
+\section{Discussion}
+\paragraph{What a certificate means in practice.} The certificate answers a deployment question before any screening: \emph{if this pair screens a review like those in the bank, how much can be lost, and is the second agent a real check?} For C2 the answer is that about one review in four would lose more than 5\% of its studies and that the second agent provides a third of an independent check. That verdict is informative even though it is negative: it tells a review team to keep a human second reviewer.
+
+\paragraph{Why a second LLM is not a second check.} Shared misses come from the input both agents read. Ninety-one per cent of them involve information outside the abstract, and every one of them was kept by the human screeners who read the same title and abstract. A second agent that reads different evidence (a trial registry entry, the full-text methods), or one tuned to keep uncertain records as humans do, is the change most likely to raise $R$. The certifier, with its controls, is the instrument to test such changes.
+
+\paragraph{Why tailoring failed.} Label-free signals see what the agents see. Hard reviews are hard for reasons the agents cannot see, chiefly team practice, so features of agent behaviour or of the candidate pool carry no out-of-sample signal at our scale. Signals that use a few labels (anchors) or delayed labels (ACI) succeed where label-free ones fail, which matches the identifiability argument of \S\ref{sec:setup}.
+
+\section{Conclusion}
+\label{sec:conclusion}
+A screening pair can be certified before it screens, with no labels from the new review. Bounds over completed reviews certify each agent's misses, the pair's shared misses and the second agent's independence, and they decide correctly for about nine in ten pairs of known quality while transferring to later reviews where common baselines fail. Applied to current LLM pairs, the certifier correctly refuses: a second LLM is not a second check, because both read the same abstract. Under exchangeability over reviews, the certificate guarantees coverage over reviews, expected escape and a calibrated degree of independence. It does \emph{not} guarantee any single review; exchangeability itself can only be monitored; reviews outside Cochrane, after 2018 or screened by new model versions are untested; the single-agent certificate was never triggered by our agents; and studies whose eligibility only the full text reveals remain beyond any title/abstract screener. Tailoring the bank needs features that predict escape, and matching must be fitted out of sample; until such features exist, a large eligible bank with anchors and adaptive $\alpha$ is the safer design.
+
+\section*{Limitations}
+The evidence comes from one collection (CLEF TAR: Cochrane reviews up to 2018) and 80 held-out reviews, 50 of them with zero escape, so only strong feature signals are detectable and coverage CIs are wide (88--100\% for 42/43). The error-analysis categories are AI-assisted judgments from titles, agent reasons and abstract length, not full-text adjudication. The anchor, cross-fitting and ACI analyses were added after the pre-registered rounds and are exploratory; anchors were random included studies, whereas real anchors may be easier to find. Providers may change models behind the same name, so reusing a bank requires a drift check (before the held-out run, a drift check on 100 development records found 100/100 agreement for DeepSeek and 94/100 for Kimi with earlier decisions). We did not test a human second reviewer. Exclusion-reason features of the candidate pool and per-study models of escape remain untested. A rank-tie error in an earlier analysis (a feature correlation reported as $+0.27$ is $+0.14$) was corrected; no conclusion changed.
+
+\section*{Ethics Statement}
+We use public benchmark data without personal information. The main risk of this work is misplaced trust in automated screening; the certificate is designed to make that risk explicit, and its negative verdict on current pairs should discourage replacing a human second reviewer with a second LLM.
+
+\bibliography{references}
+
+\appendix
+
+\section{Reproducibility}
+\label{app:repro}
+\paragraph{Models and prompts.} DeepSeek \texttt{deepseek-flash} (temperature 0 and 0.6) and Kimi \texttt{kimi-k3} (fixed temperature), with thinking disabled and at most 300 output tokens. The system prompt is: ``You are screening records for a Cochrane systematic review of [diagnostic test accuracy | interventions]. Decide from the record's title and abstract only. This is title/abstract screening: include any record that could plausibly meet the review's selection criteria, or where the title and abstract do not give enough information to rule it out; exclude only records that clearly do not meet the criteria.'' The user message contains the review title, objectives and selection criteria, the record's title and abstract, and a request for JSON with a decision and a one-sentence reason. Each call is cached with the SHA-256 of its messages; before T11 analyses we rebuilt every prompt from code and matched all 5,889 $\times$ 3 cached hashes.
+
+\paragraph{Data and splits.} \texttt{data/units\_t10.json} (80 reviews, included studies, 50 random candidates per review, seed 2026); \texttt{data/splits\_t10.json} (frozen, SHA-256 \texttt{eb31891c\dots6917}); round-2 features frozen in \texttt{outputs/t11\_r2\_features.json} (SHA-256 \texttt{e4b823a7cbc2\dots}).
+
+\paragraph{Cost.} One 80-review bank needs 5,777 calls per agent: DeepSeek about 3.6M prompt and 0.29M completion tokens per agent (about \$1 for two agents) and Kimi 3.9M and 0.34M (about \$14.4). Expert time on the new review is zero.
+
+\paragraph{Code.} \texttt{github.com/justinccu/AI-Automated-Systematic-Review}. Scripts map to results: \texttt{certify\_t10.py} and \texttt{baselines.py} (Tables~\ref{tab:baselines}), \texttt{pair\_range.py} (Table~\ref{tab:pairs}), \texttt{rescue\_ratio.py}, \texttt{loss\_size.py}, \texttt{exchangeability.py}, \texttt{profile\_bank.py}, \texttt{paper\_features.py}, \texttt{round2\_eval.py}, \texttt{round2\_crossfit.py}, \texttt{anchor\_check.py}, \texttt{aci\_sim.py}, \texttt{gde\_check.py}, \texttt{agl\_check.py} and \texttt{paper\_figures.py}. All T11 analyses run from the cache without API calls (each under one minute).
+
+\section{Pre-registration and Deviations}
+The T10 protocol fixed agents, splits, the certificate and success criteria before any held-out call. The T11 protocol added the profile bank (round 1) and was revised after the T10 feedback into steps A--E: pairs of known quality, the rescue ratio, the three-part certificate, direct exchangeability tests and loss size. Round 2 was pre-registered in four versions before any outcome was read; its features were frozen by hash. Every deviation and post-hoc analysis is logged with its date in \texttt{PROTOCOL\_T11.md}.
+
+\section{Derivations}
+\paragraph{Identity.} For binary decisions, disagreement equals ``exactly one wrong'', so $D=(e_1-b)+(e_2-b)$ and $b=(e_1+e_2-D)/2$.
+\paragraph{Coverage given a bank.} With $K$ exchangeable scores and $U$ the $k$-th smallest, $P(r_{\text{new}}\leq U\mid\text{bank})\sim\mathrm{Beta}(k,K-k+1)$ for continuous scores (ties only increase coverage), whose mean is $k/(K+1)\geq1-\alpha$.
+\paragraph{Exceedance bound.} By exchangeability of the $K+1$ reviews, $P(r_{\text{new}}>\tau)=E[\#\{\text{all}\ r>\tau\}]/(K+1)\leq E[(\#\{r_k>\tau\}+1)/(K+1)]$, the bounded-loss case of conformal risk control.
+
+\end{document}

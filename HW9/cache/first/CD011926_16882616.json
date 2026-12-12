@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "16882616",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8b3afe7d5f5cae173dd8feec948d74b5be8414134b4b48208e98eb2bfd7da8a5",
+ "abstract_chars": 1058,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:37:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report describing two clinical cases of fungemia, not a study evaluating the diagnostic accuracy of a molecular assay against microbial culture as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 474,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a case report describing two clinical cases of fungemia, not a study evaluating the diagnostic accuracy of a molecular assay against microbial culture as required by the selection criteria."
+}

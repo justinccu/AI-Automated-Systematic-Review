@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "12674153",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c911c2b1296eb7b61cf9eb57c7470e624dc0e1c26fbdca3126c6ea9b172e775b",
+ "abstract_chars": 439,
+ "latency_s": 3.11,
+ "timestamp": "2026-11-13T23:01:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of cerebral venous sinus thrombosis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an appropriate reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 459,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of cerebral venous sinus thrombosis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an appropriate reference standard."
+}

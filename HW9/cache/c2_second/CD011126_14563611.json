@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "14563611",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5d89ff549a5b435ce10f2697270bc86d5fca84d882cbf8999865cc8974c0042",
+ "abstract_chars": 1786,
+ "latency_s": 4.09,
+ "timestamp": "2026-11-13T22:41:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a review of endometrial surveillance strategies for women on tamoxifen and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 969,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record is a review of endometrial surveillance strategies for women on tamoxifen and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility."
+}

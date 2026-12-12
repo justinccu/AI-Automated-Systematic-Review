@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "18378492",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ed71a683c3ac0a620553689cb37a3706540c9985dce52c08ddacc1f378611f8f",
+ "abstract_chars": 1323,
+ "latency_s": 12.08,
+ "timestamp": "2026-11-13T23:12:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a PCR assay for human bocavirus (a virus) in respiratory specimens from patients with respiratory infections, not for bacterial or fungal sepsis in neonates, so it clearly fails the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 685,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a PCR assay for human bocavirus (a virus) in respiratory specimens from patients with respiratory infections, not for bacterial or fungal sepsis in neonates, so it clearly fails the participants and target condition criteria."
+}

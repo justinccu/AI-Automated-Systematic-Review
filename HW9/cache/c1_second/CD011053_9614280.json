@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "9614280",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b58e02d8752a5576589cc83cee192f9f3bbddf4830bb72a5f4e8cc4f722f6452",
+ "abstract_chars": 459,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:41:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns in utero fetal intraventricular hemorrhage in a quadruplet pregnancy and does not evaluate imaging tests for pulmonary embolism diagnosis in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 333,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns in utero fetal intraventricular hemorrhage in a quadruplet pregnancy and does not evaluate imaging tests for pulmonary embolism diagnosis in pregnant patients."
+}

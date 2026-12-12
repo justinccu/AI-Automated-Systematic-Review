@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "18502502",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c1aa90073bc5ed1b1a944a9e309298d126e018a93c55d7580ee24a84dc78f7ef",
+ "abstract_chars": 2020,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-13T23:02:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This animal study of pre-eclampsia pathophysiology does not involve pregnant patients suspected of pulmonary embolism or any of the index tests (CTPA, lung scintigraphy, MRA) for PE diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 822,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This animal study of pre-eclampsia pathophysiology does not involve pregnant patients suspected of pulmonary embolism or any of the index tests (CTPA, lung scintigraphy, MRA) for PE diagnosis."
+}

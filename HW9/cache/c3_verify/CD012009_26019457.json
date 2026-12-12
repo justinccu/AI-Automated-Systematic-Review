@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "26019457",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e1b70eac46db1dcb14287da55c467cd787483cceb2d0adbcf1bf46f70036acc4",
+ "abstract_chars": 2401,
+ "latency_s": 3.69,
+ "timestamp": "2026-11-13T23:17:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study assesses the diagnostic accuracy of drain fluid amylase on POD3 (\u226548 hours) against ISGPF-defined pancreatic fistula in patients after pancreaticoduodenectomy, meeting the review's index test, timing, population, and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1032,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "The study assesses the diagnostic accuracy of drain fluid amylase on POD3 (\u226548 hours) against ISGPF-defined pancreatic fistula in patients after pancreaticoduodenectomy, meeting the review's index test, timing, population, and target condition criteria."
+}

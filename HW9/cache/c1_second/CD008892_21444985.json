@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "21444985",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5654037637281e695e55ff71d8040d79d0c314e7da9828c557c411627a65691d",
+ "abstract_chars": 1532,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:39:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates TUBEX-TF and Typhidot RDTs against culture-confirmed typhoid in febrile patients, which could plausibly meet the criteria for diagnostic accuracy studies of enteric fever RDTs in endemic areas.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The study evaluates TUBEX-TF and Typhidot RDTs against culture-confirmed typhoid in febrile patients, which could plausibly meet the criteria for diagnostic accuracy studies of enteric fever RDTs in endemic areas."
+}

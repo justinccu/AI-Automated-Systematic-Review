@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "9951977",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7833f70ba059159ff5d46082683dfcb4c5a929f223b0603f460a07c948c33fec",
+ "abstract_chars": 1358,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-13T23:15:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates HIV-1 PCR assays for diagnosing HIV infection in HIV-exposed infants, not molecular assays for bacterial or fungal sepsis in neonates with suspected sepsis, so it fails the index test and participants criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 718,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates HIV-1 PCR assays for diagnosing HIV infection in HIV-exposed infants, not molecular assays for bacterial or fungal sepsis in neonates with suspected sepsis, so it fails the index test and participants criteria."
+}

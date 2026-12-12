@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "8455222",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "099586d6bd69f1518f99fa4054ddd173a2b1828677a93780521b02f52766bcd3",
+ "abstract_chars": 0,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-13T23:00:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns fetal inferior vena cava thrombus imaging, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 293,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record concerns fetal inferior vena cava thrombus imaging, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

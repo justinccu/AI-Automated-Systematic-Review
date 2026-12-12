@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25226550",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b498756645e29c7fab339887eb03173e61986a70e519a1feb924bd85a87021c0",
+ "abstract_chars": 2431,
+ "latency_s": 6.78,
+ "timestamp": "2026-11-13T23:19:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes two individual clinical cases (TBI/CTE/FTD), not a prospectively defined cohort of people with MCI followed for progression to dementia, so it fails the population and study design selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1039,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record describes two individual clinical cases (TBI/CTE/FTD), not a prospectively defined cohort of people with MCI followed for progression to dementia, so it fails the population and study design selection criteria."
+}

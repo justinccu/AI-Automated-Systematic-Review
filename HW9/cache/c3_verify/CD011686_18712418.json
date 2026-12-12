@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "18712418",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "75b3aa96a79d7a65a7e4302bfc2c024669168a9dde701a98d551091646818f81",
+ "abstract_chars": 420,
+ "latency_s": 20.36,
+ "timestamp": "2026-11-13T23:09:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns spinal cord compression due to Scheuermann's disease rather than evaluating the diagnostic accuracy of NEXUS or Canadian C-spine Rule in children with blunt trauma, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 448,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns spinal cord compression due to Scheuermann's disease rather than evaluating the diagnostic accuracy of NEXUS or Canadian C-spine Rule in children with blunt trauma, so it clearly fails the selection criteria."
+}

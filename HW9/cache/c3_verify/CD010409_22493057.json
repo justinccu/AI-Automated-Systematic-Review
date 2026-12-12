@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "22493057",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "55a78c67b1c85549e7a6579b0c5b29104fc6d9724c6b2dd840a86b442f0dd9cb",
+ "abstract_chars": 1293,
+ "latency_s": 2.92,
+ "timestamp": "2026-11-13T22:59:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes proton beam therapy for bronchial mucoepidermoid carcinoma, which does not involve sentinel node assessment or vulval cancer, thus failing to meet the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record describes proton beam therapy for bronchial mucoepidermoid carcinoma, which does not involve sentinel node assessment or vulval cancer, thus failing to meet the review's selection criteria."
+}

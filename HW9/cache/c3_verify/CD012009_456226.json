@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "456226",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2d156de5a9d07317f9b28ab618eef51660b9f9fb16039668cbba21e833af495b",
+ "abstract_chars": 947,
+ "latency_s": 2.3,
+ "timestamp": "2026-11-13T23:17:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a pancreatic duct arteriovenous fistula and does not evaluate the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 567,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a pancreatic duct arteriovenous fistula and does not evaluate the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

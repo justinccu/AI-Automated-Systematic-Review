@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "18461344",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bacc4dbe34067c5fa02a56f0014f99f9d2430bf5237abd78d89ff003e9888b78",
+ "abstract_chars": 0,
+ "latency_s": 8.52,
+ "timestamp": "2026-11-13T23:01:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a rare uterine malignancy (rhabdomyosarcoma) and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 610,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a rare uterine malignancy (rhabdomyosarcoma) and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility."
+}

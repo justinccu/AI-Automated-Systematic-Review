@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "22009522",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7bacd14ff59e050f8b793ffba79132e05d4f55b8451738d6e268da7311cecb78",
+ "abstract_chars": 1298,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-13T22:40:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates multivariable models for predicting late pre-eclampsia, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 520,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates multivariable models for predicting late pre-eclampsia, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy."
+}

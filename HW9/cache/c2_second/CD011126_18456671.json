@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "18456671",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cbf5019f58e297bfa83273a970fc6fee83d6504b2c2aa4887b75675e21b68c02",
+ "abstract_chars": 1573,
+ "latency_s": 7.15,
+ "timestamp": "2026-11-13T23:01:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates 3D ultrasound predictors of ovarian response in assisted reproduction, not the diagnostic accuracy of 3D SIS versus 2D SIS for intracavitary lesions with hysteroscopy as reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 954,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates 3D ultrasound predictors of ovarian response in assisted reproduction, not the diagnostic accuracy of 3D SIS versus 2D SIS for intracavitary lesions with hysteroscopy as reference standard."
+}

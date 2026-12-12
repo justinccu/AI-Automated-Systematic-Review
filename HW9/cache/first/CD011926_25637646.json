@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "25637646",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "49908f59f7d8901371e1764ee32438896342761a9ea1cf9f3893cca220ef9331",
+ "abstract_chars": 1088,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:38:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates rotavirus/enterovirus detection in neonates with seizures and white matter injury, not molecular assays for diagnosis of culture-positive bacterial or fungal sepsis against microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 465,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates rotavirus/enterovirus detection in neonates with seizures and white matter injury, not molecular assays for diagnosis of culture-positive bacterial or fungal sepsis against microbial cultures."
+}

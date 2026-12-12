@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "22569063",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d0235b4101934bfd9302fbe2234fc9ed90814c7d36daa58b3eda67e33e7aa5b",
+ "abstract_chars": 1684,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-13T22:42:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses 18F-florbetapir PET in healthy adults across the lifespan to examine amyloid effects on fMRI neural function, not a prospectively defined MCI cohort with progression to dementia as the reference standard outcome.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study uses 18F-florbetapir PET in healthy adults across the lifespan to examine amyloid effects on fMRI neural function, not a prospectively defined MCI cohort with progression to dementia as the reference standard outcome."
+}

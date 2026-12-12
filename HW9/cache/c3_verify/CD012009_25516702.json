@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "25516702",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7b9aa39b945a2ea793811a2a1fc217d16462982f5d8c292340258db7f0a1c27e",
+ "abstract_chars": 1822,
+ "latency_s": 3.34,
+ "timestamp": "2026-11-13T23:17:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a surgical technique for common bile duct stones in patients who did not undergo pancreatic resection, and it does not assess the diagnostic accuracy of drain fluid amylase for pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 767,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a surgical technique for common bile duct stones in patients who did not undergo pancreatic resection, and it does not assess the diagnostic accuracy of drain fluid amylase for pancreatic leak."
+}

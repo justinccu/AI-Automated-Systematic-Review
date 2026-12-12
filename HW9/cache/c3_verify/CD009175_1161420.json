@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "1161420",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "092c29a423308649e457858526c6af6d3f294044b6e8ed05039fae89ea03bfef",
+ "abstract_chars": 0,
+ "latency_s": 4.62,
+ "timestamp": "2026-11-13T22:49:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a study of blood catalase activity (a laboratory biomarker, not clinical symptoms/signs) comparing healthy children and pneumonia patients, with no indication of M. pneumoniae confirmation or 2x2 diagnostic accuracy data, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 412,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a study of blood catalase activity (a laboratory biomarker, not clinical symptoms/signs) comparing healthy children and pneumonia patients, with no indication of M. pneumoniae confirmation or 2x2 diagnostic accuracy data, so it clearly does not meet the selection criteria."
+}

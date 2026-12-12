@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "25461402",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "81c7cfa138bc41dce3ce299defdcb6d94f8a239024444ee6ad25ee50303ffd97",
+ "abstract_chars": 1478,
+ "latency_s": 2.28,
+ "timestamp": "2026-11-13T22:47:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic science study of MSM and inflammasome activation in macrophages, not a diagnostic accuracy study of enteric fever RDTs in febrile patients from endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 721,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a basic science study of MSM and inflammasome activation in macrophages, not a diagnostic accuracy study of enteric fever RDTs in febrile patients from endemic areas."
+}

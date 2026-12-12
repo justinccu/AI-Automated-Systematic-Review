@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "7574135",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aae3d341876c4654f198d1a95cbe590e6b38fa612bc39a4881701f88911c9048",
+ "abstract_chars": 982,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:41:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report/discussion of an odontoid fracture in a single infant and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 425,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report/discussion of an odontoid fracture in a single infant and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule."
+}

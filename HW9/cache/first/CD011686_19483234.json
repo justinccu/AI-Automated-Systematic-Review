@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "19483234",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d176922e2e88a41bdd6eb5b8177611eb82e0d9b9f890ab0e1885dcbf497fde90",
+ "abstract_chars": 1026,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:37:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes a classification of odontoid fractures and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 458,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This record describes a classification of odontoid fractures and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "5037470",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d6ddf37b950229644e714bcaf86c5b3b921f799069b2b8d09bb4ceb56d8011ec",
+ "abstract_chars": 0,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:40:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates malignant melanoma treatment and prognosis, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 285,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The title indicates malignant melanoma treatment and prognosis, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population and intervention criteria."
+}

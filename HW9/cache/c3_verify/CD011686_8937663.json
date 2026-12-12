@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "8937663",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a23fc823787a7000f178ca2ea4410d8c6b695438c7724e17e129f5004306eef3",
+ "abstract_chars": 810,
+ "latency_s": 3.38,
+ "timestamp": "2026-11-13T23:11:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines diving biomechanics and cervical spine injury risk in children but does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule against any reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 502,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study examines diving biomechanics and cervical spine injury risk in children but does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule against any reference standard."
+}

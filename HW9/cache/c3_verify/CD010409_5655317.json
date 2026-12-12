@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "5655317",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5c2f6c0f4ae9810966a71cc007e641ee68bd83a550c9419e0c8c5032a2935328",
+ "abstract_chars": 0,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-13T23:00:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns rheumatoid lymphadenopathy, which clearly does not involve sentinel node assessment with traceable agents in women with vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 376,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record concerns rheumatoid lymphadenopathy, which clearly does not involve sentinel node assessment with traceable agents in women with vulval cancer as required by the selection criteria."
+}

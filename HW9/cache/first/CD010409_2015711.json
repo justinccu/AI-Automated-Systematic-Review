@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "2015711",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b22901a5b5f25c4aa9396697440c3ae24ad7434d73d01e93c917c912f7793c2d",
+ "abstract_chars": 1767,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:36:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns thyroid autoantibody synthesis in SCID mice and does not evaluate sentinel node assessment or groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 654,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study concerns thyroid autoantibody synthesis in SCID mice and does not evaluate sentinel node assessment or groin lymph node metastasis in vulval cancer."
+}

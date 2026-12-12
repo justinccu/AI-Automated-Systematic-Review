@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "7555163",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7fd2b9be7a03c9bedb09c351e174af98d1433a34a1d7ef6f39c23a187e0195ec",
+ "abstract_chars": 1983,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:40:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective study of adult patients evaluating blood cultures, not a prospective consecutive study of children with CAP assessing clinical symptoms/signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 708,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective study of adult patients evaluating blood cultures, not a prospective consecutive study of children with CAP assessing clinical symptoms/signs for M. pneumoniae diagnosis."
+}

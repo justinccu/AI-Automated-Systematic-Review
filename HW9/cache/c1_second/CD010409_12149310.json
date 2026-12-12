@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "12149310",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "977a49476eb4596aa1256ef84b0bb9c3b8dc1e17d850e532acf65994c9126d33",
+ "abstract_chars": 0,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-13T22:40:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a melanoma patient and PET scan findings, not sentinel node assessment in vulval cancer, so it clearly does not meet the population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 304,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a melanoma patient and PET scan findings, not sentinel node assessment in vulval cancer, so it clearly does not meet the population or index test criteria."
+}

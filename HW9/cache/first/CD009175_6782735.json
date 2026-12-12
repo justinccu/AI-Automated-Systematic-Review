@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "6782735",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cc7e1b313e0c49abdc651727343ce07ab9c638ac87c1a3d817f47631d11d1b73",
+ "abstract_chars": 470,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:36:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns nongonococcal urethritis in adults, not children with community-acquired pneumonia or Mycoplasma pneumoniae diagnostic accuracy, so it clearly fails the population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 379,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This record concerns nongonococcal urethritis in adults, not children with community-acquired pneumonia or Mycoplasma pneumoniae diagnostic accuracy, so it clearly fails the population and target condition criteria."
+}

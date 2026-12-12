@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "2584844",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "772143d9de096922c13627f3b26b6203cab1b3a98a2cfa194cea1689e5d2d448",
+ "abstract_chars": 458,
+ "latency_s": 4.4,
+ "timestamp": "2026-11-13T23:03:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The abstract describes a narrative review of diagnostic approaches and treatment recommendations rather than a consecutive series of pregnant patients undergoing an index test (CTPA, lung scintigraphy, or MRA) with a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 455,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The abstract describes a narrative review of diagnostic approaches and treatment recommendations rather than a consecutive series of pregnant patients undergoing an index test (CTPA, lung scintigraphy, or MRA) with a reference standard, so it clearly fails the selection criteria."
+}

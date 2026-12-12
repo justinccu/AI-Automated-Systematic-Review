@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "19288143",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c52532f8ec08e506eaa44368d2e51b85d97f88929b005d84b620ee2556ad076",
+ "abstract_chars": 1409,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:37:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an anatomic imaging study of vertebral artery and bone structure in subjects without pathology, not an evaluation of NEXUS or Canadian C-spine Rule accuracy in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 629,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is an anatomic imaging study of vertebral artery and bone structure in subjects without pathology, not an evaluation of NEXUS or Canadian C-spine Rule accuracy in pediatric blunt trauma."
+}

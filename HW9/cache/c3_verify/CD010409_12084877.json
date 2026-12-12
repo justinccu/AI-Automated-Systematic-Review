@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "12084877",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "612020cbac62ca5b812450869a452e99e0a5c1a9784a8984b758f373c64c779e",
+ "abstract_chars": 2011,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T22:57:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates chemokine expression in inflammatory myopathies and does not evaluate sentinel node assessment for diagnosing groin lymph node metastasis in vulval cancer, failing the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 826,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study investigates chemokine expression in inflammatory myopathies and does not evaluate sentinel node assessment for diagnosing groin lymph node metastasis in vulval cancer, failing the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "21848482",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2a371e33313f00a51507fde8d2bc1f946430cd30ae96e16a62a33dc01079f37c",
+ "abstract_chars": 1227,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-13T23:02:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates uterine artery Doppler and serum markers for pre-eclampsia screening, which does not involve the required index tests (CTPA, lung scintigraphy, or MRA) or the target condition (pulmonary embolism) specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates uterine artery Doppler and serum markers for pre-eclampsia screening, which does not involve the required index tests (CTPA, lung scintigraphy, or MRA) or the target condition (pulmonary embolism) specified in the selection criteria."
+}

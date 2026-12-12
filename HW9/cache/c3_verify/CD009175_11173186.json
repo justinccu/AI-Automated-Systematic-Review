@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11173186",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0e727dd5fd565d767337435ba07bd15e42bb66be8ff15e0330f10bda11a1bac0",
+ "abstract_chars": 916,
+ "latency_s": 5.61,
+ "timestamp": "2026-11-13T22:49:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the diagnostic accuracy of a PCR assay and serological tests, not clinical symptoms and signs, and reports no data on symptoms or signs to construct 2x2 tables as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the diagnostic accuracy of a PCR assay and serological tests, not clinical symptoms and signs, and reports no data on symptoms or signs to construct 2x2 tables as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "18212351",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4cf2eea5a5ff24675125972cbc8851a217542ff56d5a41302d81ae7c5c4b87b0",
+ "abstract_chars": 1273,
+ "latency_s": 15.47,
+ "timestamp": "2026-11-13T23:02:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a basic science study of placental vascular physiology and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record is a basic science study of placental vascular physiology and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria."
+}

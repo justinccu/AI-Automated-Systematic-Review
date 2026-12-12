@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "17761477",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8e48043b078191afd0ee117ab26ecf70937c7509cd16e8eb7d28a0d849df46ba",
+ "abstract_chars": 1668,
+ "latency_s": 6.94,
+ "timestamp": "2026-11-13T22:45:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates laboratory immunoassays (SDS-PAGE/immunoblotting and ELISA) rather than a rapid diagnostic test, and the study population (reference sera submitted to a UK reference laboratory) is not clearly febrile patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 726,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates laboratory immunoassays (SDS-PAGE/immunoblotting and ELISA) rather than a rapid diagnostic test, and the study population (reference sera submitted to a UK reference laboratory) is not clearly febrile patients in endemic areas."
+}

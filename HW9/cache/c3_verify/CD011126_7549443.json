@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "7549443",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ff0a96c8a48908a1af344a864cbdbfbb37d57509ee9993f00e106a65e072f40b",
+ "abstract_chars": 665,
+ "latency_s": 7.43,
+ "timestamp": "2026-11-13T23:07:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case series on drug-induced myopia measured with ocular A-scan ultrasonography, not a diagnostic accuracy study of 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility, so it clearly fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 809,
+  "completion": 80
+ },
+ "decision": "exclude",
+ "reason": "The record is a case series on drug-induced myopia measured with ocular A-scan ultrasonography, not a diagnostic accuracy study of 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility, so it clearly fails the index test and population criteria."
+}

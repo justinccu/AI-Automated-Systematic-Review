@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "20049433",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b84ded224008fbbb1e76c992435a87368b8e7a25a0a0e62db3d4c3adf00f2558",
+ "abstract_chars": 1732,
+ "latency_s": 1.72,
+ "timestamp": "2026-11-13T22:38:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns T-tube duodenocholangiostomy for duodenal fistula management, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study concerns T-tube duodenocholangiostomy for duodenal fistula management, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

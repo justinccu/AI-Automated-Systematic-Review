@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD008892",
+ "pmid": "6610497",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "442a8b8c0741e1d5d491f97e83b1b8e979ac7eb0465396983d7692a9f016f4b8",
+ "abstract_chars": 705,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:38:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a rapid diagnostic kit for cerebrospinal meningitis, not an enteric fever RDT for Salmonella Typhi or Paratyphi A, so it clearly does not meet the review's target condition.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 400,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a rapid diagnostic kit for cerebrospinal meningitis, not an enteric fever RDT for Salmonella Typhi or Paratyphi A, so it clearly does not meet the review's target condition."
+}

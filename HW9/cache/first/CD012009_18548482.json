@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "18548482",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9e511659ba8456d0f1d4a7986aadf9c30becab5ebd6b1486d33e30dd02d60a6d",
+ "abstract_chars": 1384,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-13T22:38:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study measured drain amylase on postoperative days 2 and 3 in patients after pancreaticoduodenectomy and reported pancreatic fistula outcomes, so it could plausibly contain diagnostic accuracy data for drain amylase at \u226548 hours and cannot be ruled out from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study measured drain amylase on postoperative days 2 and 3 in patients after pancreaticoduodenectomy and reported pancreatic fistula outcomes, so it could plausibly contain diagnostic accuracy data for drain amylase at \u226548 hours and cannot be ruled out from the title/abstract."
+}

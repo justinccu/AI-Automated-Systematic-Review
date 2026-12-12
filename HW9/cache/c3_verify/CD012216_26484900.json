@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26484900",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d2a786dac0e5f648ef681441770b0b4f501f780766dc9552fd8322ec95c174b2",
+ "abstract_chars": 2094,
+ "latency_s": 299.33,
+ "timestamp": "2026-11-13T23:25:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines cross-sectional associations between neuropsychiatric symptoms and amyloid uptake rather than evaluating the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia at follow-up, so it does not meet the review's DTA selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1100,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The study examines cross-sectional associations between neuropsychiatric symptoms and amyloid uptake rather than evaluating the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia at follow-up, so it does not meet the review's DTA selection criteria."
+}

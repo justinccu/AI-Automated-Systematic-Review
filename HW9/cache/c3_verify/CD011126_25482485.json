@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "25482485",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "45f5789242c88d125a6722dec63e8939e2437f90ae7553c5421c8b013f741887",
+ "abstract_chars": 849,
+ "latency_s": 19.81,
+ "timestamp": "2026-11-13T23:07:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses uterine positional displacement from probe pressure in a phantom and a healthy volunteer, not the diagnostic accuracy of 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 837,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study assesses uterine positional displacement from probe pressure in a phantom and a healthy volunteer, not the diagnostic accuracy of 2D/3D saline infusion sonography against hysteroscopy in women with AUB or subfertility."
+}

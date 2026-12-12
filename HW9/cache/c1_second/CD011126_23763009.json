@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "23763009",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b3cb1dedd0b5437eeea553cf4e722ebdaba815320994410b054b8b31ea492d99",
+ "abstract_chars": 1358,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:41:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective case series of translocated IUDs does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for diagnosing focal intracavitary lesions, so it clearly does not meet the index test, reference standard, or population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 851,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This retrospective case series of translocated IUDs does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for diagnosing focal intracavitary lesions, so it clearly does not meet the index test, reference standard, or population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "4237428",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3590186f1379f05a967ebdd2eef6841f2476f4611cc2fc25dedbf3d7ed3ea4db",
+ "abstract_chars": 0,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-13T22:41:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a study of spinal cord compression in Morquio-Brailsford's disease, not an evaluation of NEXUS criteria or the Canadian C-spine Rule in children following blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 260,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a study of spinal cord compression in Morquio-Brailsford's disease, not an evaluation of NEXUS criteria or the Canadian C-spine Rule in children following blunt trauma."
+}

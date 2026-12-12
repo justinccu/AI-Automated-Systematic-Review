@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "22779692",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3d4111afac9ed5fa8caf3d0a470383fbcaa68c7fb472dfc47906960ec7deccee",
+ "abstract_chars": 1634,
+ "latency_s": 40.84,
+ "timestamp": "2026-11-13T23:14:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children under 14 years with acute respiratory infections, not neonates with suspected sepsis, and it does not evaluate molecular assays against microbial cultures for diagnosing bacterial or fungal sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 714,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study population is children under 14 years with acute respiratory infections, not neonates with suspected sepsis, and it does not evaluate molecular assays against microbial cultures for diagnosing bacterial or fungal sepsis."
+}

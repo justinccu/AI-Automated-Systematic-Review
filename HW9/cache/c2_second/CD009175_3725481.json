@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "3725481",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e5cfab8493eee8fd2ae84d73fa851ee03a0e061327b2b2bf2bc42468dba0634",
+ "abstract_chars": 872,
+ "latency_s": 2.37,
+ "timestamp": "2026-11-13T22:50:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of Weber-Christian syndrome, not a prospective study of children with community-acquired pneumonia assessing diagnostic accuracy of symptoms and signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 501,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of Weber-Christian syndrome, not a prospective study of children with community-acquired pneumonia assessing diagnostic accuracy of symptoms and signs for M. pneumoniae."
+}

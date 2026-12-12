@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "1902504",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e949fc8ad22526d5dbc030c555d8c8f095295275b109618c7c3e1d5680710cc4",
+ "abstract_chars": 0,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T22:49:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests a study of Mycoplasma pneumoniae detection in patients with respiratory symptoms, but with no abstract available it is impossible to rule out that it meets the selection criteria regarding clinical symptoms/signs in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 343,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The title suggests a study of Mycoplasma pneumoniae detection in patients with respiratory symptoms, but with no abstract available it is impossible to rule out that it meets the selection criteria regarding clinical symptoms/signs in children with community-acquired pneumonia."
+}

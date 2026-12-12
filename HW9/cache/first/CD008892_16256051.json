@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "16256051",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "829f50a11cc67461c0249d0bcbaadb7dd5834e6cde0a54ef47880e59f7a2f3b4",
+ "abstract_chars": 1934,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-13T22:35:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological and antibiotic susceptibility study of typhoid cases, not a diagnostic accuracy study of rapid diagnostic tests, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 665,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological and antibiotic susceptibility study of typhoid cases, not a diagnostic accuracy study of rapid diagnostic tests, so it clearly does not meet the review's selection criteria."
+}

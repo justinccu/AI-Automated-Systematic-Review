@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "20187736",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "87457744fec6c6ffaf2c03719254da84d3aa49cc19683570a21499963afa071f",
+ "abstract_chars": 1606,
+ "latency_s": 3.59,
+ "timestamp": "2026-11-13T23:09:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates wheelchair training effects on physical capacity in able-bodied adults, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule for cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates wheelchair training effects on physical capacity in able-bodied adults, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule for cervical spine injury in pediatric blunt trauma patients."
+}

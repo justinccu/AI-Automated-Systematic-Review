@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "16123083",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6da6d03b0b123c39153f7c8cf4f61985929bea40598589ef2cb1c8fb52a215d0",
+ "abstract_chars": 1430,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:41:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates 3D power Doppler endometrial/subendometrial blood flow for predicting IVF pregnancy, not the diagnostic accuracy of 3D SIS versus 2D SIS for focal intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 838,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates 3D power Doppler endometrial/subendometrial blood flow for predicting IVF pregnancy, not the diagnostic accuracy of 3D SIS versus 2D SIS for focal intracavitary lesions with hysteroscopy as reference."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26233262",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8e4913dd7fc4d21420fa0ffcf6af137876dc8d4ef71b369cd338a6029dbe1296",
+ "abstract_chars": 1826,
+ "latency_s": 23.26,
+ "timestamp": "2026-11-13T23:14:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is cognitively normal older adults, not people with MCI, and it does not evaluate progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 831,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study population is cognitively normal older adults, not people with MCI, and it does not evaluate progression from MCI to dementia."
+}

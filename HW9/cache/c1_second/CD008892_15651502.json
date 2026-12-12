@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "15651502",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9076e3ddc0d10a8ee102d71e505ec73c976bd165c37fc61e2b7dcc1b0dea7736",
+ "abstract_chars": 776,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:39:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Salmonella typhimurium gonarthritis (not typhoid/paratyphoid enteric fever) with no evaluation of a rapid diagnostic test's accuracy, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 439,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Salmonella typhimurium gonarthritis (not typhoid/paratyphoid enteric fever) with no evaluation of a rapid diagnostic test's accuracy, so it clearly does not meet the review's selection criteria."
+}

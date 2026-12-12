@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "25579809",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "66e82042ac9adb6a42239fc678b431d01b61ed0de4b0207b545b69dcf16c4a34",
+ "abstract_chars": 1578,
+ "latency_s": 4.12,
+ "timestamp": "2026-11-13T23:17:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase concentration at day 2 (\u226548 hours) for diagnosing/predicting pancreatic fistula in patients after pancreaticoduodenectomy (a pancreatic resection, not total pancreatectomy), matching the review's index test, target condition, and population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 779,
+  "completion": 76
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase concentration at day 2 (\u226548 hours) for diagnosing/predicting pancreatic fistula in patients after pancreaticoduodenectomy (a pancreatic resection, not total pancreatectomy), matching the review's index test, target condition, and population."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "21433167",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2087c741507b473fbbb6434123e59a3cf873f01bc929cc58cc80a7dfca5ce14a",
+ "abstract_chars": 2016,
+ "latency_s": 54.84,
+ "timestamp": "2026-11-13T23:02:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates 2D and 3D transvaginal ultrasound (TVS) for adenomyosis, not saline infusion sonography (SIS), and the target condition is adenomyosis rather than focal intracavitary lesions with hysteroscopy as reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1105,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates 2D and 3D transvaginal ultrasound (TVS) for adenomyosis, not saline infusion sonography (SIS), and the target condition is adenomyosis rather than focal intracavitary lesions with hysteroscopy as reference standard."
+}

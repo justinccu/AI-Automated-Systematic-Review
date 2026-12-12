@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "3905273",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4fd624bd1d41434b61890e21470baa2e416ef5898fc5273ed2c42d842040b915",
+ "abstract_chars": 1260,
+ "latency_s": 2.9,
+ "timestamp": "2026-11-13T23:03:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general monograph on pulmonary embolism, not a consecutive series of pregnant patients suspected of PE who underwent CTPA, lung scintigraphy, or MRA with clinical follow-up or pulmonary angiography as reference test.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 606,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a general monograph on pulmonary embolism, not a consecutive series of pregnant patients suspected of PE who underwent CTPA, lung scintigraphy, or MRA with clinical follow-up or pulmonary angiography as reference test."
+}

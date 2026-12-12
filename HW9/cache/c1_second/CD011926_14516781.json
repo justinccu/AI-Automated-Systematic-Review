@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "14516781",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e7de36e417948e2441e5f6ac3629c25c2068d53f1a2e41b7d7ddbdf246ae15b3",
+ "abstract_chars": 1273,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:41:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses in situ hybridization on autopsy lung tissue to assess association with bronchopulmonary dysplasia, not to evaluate a molecular assay's diagnostic accuracy against microbial cultures for sepsis in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 527,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study uses in situ hybridization on autopsy lung tissue to assess association with bronchopulmonary dysplasia, not to evaluate a molecular assay's diagnostic accuracy against microbial cultures for sepsis in neonates with suspected sepsis."
+}

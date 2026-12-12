@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "22753905",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ccc7cb92e7588e6e0fed3b7482caa77cb88223cbff103aef4db4e2664a7a5584",
+ "abstract_chars": 1373,
+ "latency_s": 2.92,
+ "timestamp": "2026-11-13T22:59:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates sentinel lymph node biopsy with histological examination against complete inguinofemoral lymphadenectomy in women with vulvar cancer, reporting sensitivity and false-negative rates that allow construction of two-by-two tables, meeting the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 722,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This study evaluates sentinel lymph node biopsy with histological examination against complete inguinofemoral lymphadenectomy in women with vulvar cancer, reporting sensitivity and false-negative rates that allow construction of two-by-two tables, meeting the review's diagnostic accuracy criteria."
+}

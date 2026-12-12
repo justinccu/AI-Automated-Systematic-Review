@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "3812400",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ae87b15e37670cd599b1fdf4f95b867d47320e46e1e3fbc2f64308ef3bd1e07d",
+ "abstract_chars": 0,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-13T23:10:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses CT imaging of congenital muscular torticollis, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 350,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record addresses CT imaging of congenital muscular torticollis, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients, so it clearly fails the selection criteria."
+}

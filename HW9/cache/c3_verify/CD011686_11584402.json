@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "11584402",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0a0fd43a7e81813d923428e11766747255970c752c087b9ff6ad3d78601d3437",
+ "abstract_chars": 1565,
+ "latency_s": 2.14,
+ "timestamp": "2026-11-13T23:07:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which is required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 699,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which is required by the selection criteria."
+}

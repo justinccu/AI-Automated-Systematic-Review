@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "9514955",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "07117c144c6443f404945e3d474afe05f0e4abaeb8fa5f57f69bd08a8ddaf655",
+ "abstract_chars": 1046,
+ "latency_s": 5.29,
+ "timestamp": "2026-11-13T23:01:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a basic immunology investigation of beta 7 integrin expression in apoptotic lymphocytes from macaque monkeys and does not evaluate sentinel node assessment with traceable agents or involve women with vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 620,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study is a basic immunology investigation of beta 7 integrin expression in apoptotic lymphocytes from macaque monkeys and does not evaluate sentinel node assessment with traceable agents or involve women with vulval cancer, so it clearly fails the selection criteria."
+}

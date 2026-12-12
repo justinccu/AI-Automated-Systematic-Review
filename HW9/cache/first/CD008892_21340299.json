@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "21340299",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9089f7524aec7cdbce9b8f29701ca188d5a6a6878651272bf782c7b7ae0446d",
+ "abstract_chars": 1818,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:35:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a commercial enteric fever RDT (Typhidot M) validated against blood culture in febrile children in an endemic setting, plausibly meeting the review's population and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 880,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a commercial enteric fever RDT (Typhidot M) validated against blood culture in febrile children in an endemic setting, plausibly meeting the review's population and reference standard criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "10878046",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "de47b1a2f71c742732f43b2b2d7bf8d5ec9455f66230fddc924b1916a93d86f7",
+ "abstract_chars": 1607,
+ "latency_s": 8.54,
+ "timestamp": "2026-11-13T23:11:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares a molecular assay (16S rRNA gene PCR) against microbial culture (BACTEC 9240) in neonates with suspected sepsis, meeting the index test, reference standard, and participant criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study compares a molecular assay (16S rRNA gene PCR) against microbial culture (BACTEC 9240) in neonates with suspected sepsis, meeting the index test, reference standard, and participant criteria."
+}

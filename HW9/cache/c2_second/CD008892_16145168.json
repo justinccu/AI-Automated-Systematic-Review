@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "16145168",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b00d80d9d7d0a69f3726429af1a97370cefcb1c38a36742926a227875effa850",
+ "abstract_chars": 275,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-13T22:45:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a serological ELISA using paired serum samples, which is not a rapid diagnostic test (RDT) for enteric fever as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 367,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record describes a serological ELISA using paired serum samples, which is not a rapid diagnostic test (RDT) for enteric fever as required by the selection criteria."
+}

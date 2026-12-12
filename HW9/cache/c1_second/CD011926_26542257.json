@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "26542257",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "473784e9fddd461046f6bda7e19ca2566a033a179417f7cc37bef1f8737f51d8",
+ "abstract_chars": 1348,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-13T22:41:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates DMBT1 expression in neonatal gastrointestinal diseases using immunohistochemistry and in situ hybridization, not a molecular assay for diagnosing culture-positive sepsis against microbial cultures as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 518,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates DMBT1 expression in neonatal gastrointestinal diseases using immunohistochemistry and in situ hybridization, not a molecular assay for diagnosing culture-positive sepsis against microbial cultures as required by the selection criteria."
+}

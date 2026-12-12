@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "12201565",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6333e6cca5da2f15be8cea620183d4c86379c24ba80ae8238e6b7b8609e6d7e7",
+ "abstract_chars": 2024,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:38:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak; it measures gastric pH and amylase on postoperative day 7 and reports no pancreatic leakage, so it clearly does not meet the review's test accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 736,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This study does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak; it measures gastric pH and amylase on postoperative day 7 and reports no pancreatic leakage, so it clearly does not meet the review's test accuracy criteria."
+}

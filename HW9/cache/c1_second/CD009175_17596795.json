@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17596795",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a1029dc7995ea71d2ea12089877717f4d1bca594ab592aa1bd566dd2f74cac23",
+ "abstract_chars": 1671,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:39:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case-control vaccine effectiveness study of Hib conjugate vaccine, not a study of diagnostic accuracy of symptoms/signs for M. pneumoniae with prospective consecutive recruitment and 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a case-control vaccine effectiveness study of Hib conjugate vaccine, not a study of diagnostic accuracy of symptoms/signs for M. pneumoniae with prospective consecutive recruitment and 2x2 data."
+}

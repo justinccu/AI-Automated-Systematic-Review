@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "18975514",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0879249270ac20f892bec6c65afb6791efec287ff8b6414c6c9c40169f364ceb",
+ "abstract_chars": 1335,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:35:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates antibiotic sensitivity patterns and clinical treatment response in blood culture-proved enteric fever, not the diagnostic accuracy of rapid diagnostic tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates antibiotic sensitivity patterns and clinical treatment response in blood culture-proved enteric fever, not the diagnostic accuracy of rapid diagnostic tests."
+}

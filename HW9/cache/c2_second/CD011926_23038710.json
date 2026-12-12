@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "23038710",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8ba30de96d153bb5821d2f23a75d0157f40a35c8629b7aa7e650974b13b7a6fa",
+ "abstract_chars": 1622,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-13T23:09:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pregnant women with syphilis, not neonates with suspected sepsis, and the index test is for syphilis diagnosis rather than bacterial/fungal sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study population is pregnant women with syphilis, not neonates with suspected sepsis, and the index test is for syphilis diagnosis rather than bacterial/fungal sepsis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "1197225",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "73191cc1920c0eea6121b3cc09f64613a0e9a0010d1ac12e5df872269bf8e3f1",
+ "abstract_chars": 0,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:36:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns diagnosis of reactive nonspecific polyadenitis, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 287,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The title concerns diagnosis of reactive nonspecific polyadenitis, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population or index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21576347",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "74935065b1021c70ffe285929f61a53565ca7fb589bc17d28f7f6cf397b2cf0e",
+ "abstract_chars": 878,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T22:46:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study evaluating the Typhidot rapid test against blood culture (Grade 2 reference standard) in blood culture-positive typhoid cases and controls, plausibly meeting criteria for RDT accuracy studies in enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 632,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study evaluating the Typhidot rapid test against blood culture (Grade 2 reference standard) in blood culture-positive typhoid cases and controls, plausibly meeting criteria for RDT accuracy studies in enteric fever."
+}

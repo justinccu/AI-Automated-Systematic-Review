@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "17510773",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "55856910390d96d742c8cf8037c6f61854609ce235697d439ebdb79e5360645b",
+ "abstract_chars": 1414,
+ "latency_s": 3.74,
+ "timestamp": "2026-11-13T23:16:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (porcine) study evaluating a surgical technique for stump closure, not a diagnostic test accuracy study of drain fluid amylase in people who underwent pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 676,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (porcine) study evaluating a surgical technique for stump closure, not a diagnostic test accuracy study of drain fluid amylase in people who underwent pancreatic resection."
+}

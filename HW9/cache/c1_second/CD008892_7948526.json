@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "7948526",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5c2336a5a2079e1284afcce2b648c28fbbab21a5ef0aeeb980bb8d2c4263e4f9",
+ "abstract_chars": 974,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:39:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid dot EIA for typhoid in febrile children in an endemic area using culture as reference standard, which plausibly meets the RDT and Grade 2 reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 525,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid dot EIA for typhoid in febrile children in an endemic area using culture as reference standard, which plausibly meets the RDT and Grade 2 reference standard criteria."
+}

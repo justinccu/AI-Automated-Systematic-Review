@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "112573",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68836e4948758be3df8f90cbc530e4e73cbbe52a08eea9e70a325e2a28437579",
+ "abstract_chars": 887,
+ "latency_s": 2.66,
+ "timestamp": "2026-11-13T22:40:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of meningococcal pneumonia, not a prospective study of Mycoplasma pneumoniae diagnosis in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 502,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of meningococcal pneumonia, not a prospective study of Mycoplasma pneumoniae diagnosis in children with community-acquired pneumonia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "26410203",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d11a10691ea116975469fbee2ed3c12f2dcc8e3d419c98f040fdf53377c7b2b3",
+ "abstract_chars": 0,
+ "latency_s": 3.18,
+ "timestamp": "2026-11-13T23:07:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns treatment of cervical dysplasia and preterm birth risk, which clearly does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions against hysteroscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 677,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record concerns treatment of cervical dysplasia and preterm birth risk, which clearly does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions against hysteroscopy."
+}

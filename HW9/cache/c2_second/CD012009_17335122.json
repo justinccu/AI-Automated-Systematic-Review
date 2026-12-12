@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "17335122",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fa572ec33e96e8f1c55b24d471eb9f80baeda19d351f732a597f6ffc44871e4e",
+ "abstract_chars": 1356,
+ "latency_s": 2.92,
+ "timestamp": "2026-11-13T23:10:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an experimental animal study (piglets) of surgical drainage for chronic pancreatitis, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection in humans.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is an experimental animal study (piglets) of surgical drainage for chronic pancreatitis, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection in humans."
+}

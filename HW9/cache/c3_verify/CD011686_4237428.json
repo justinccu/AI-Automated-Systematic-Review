@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "4237428",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c56eb8eb52a580a6919a72a06e13e49ed2a53d236b5e428c61b9fa2c81ed264e",
+ "abstract_chars": 0,
+ "latency_s": 2.93,
+ "timestamp": "2026-11-13T23:10:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns spinal cord compression in Morquio-Brailsford's disease, a metabolic disorder, and does not involve pediatric blunt trauma or evaluation of the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 363,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The record concerns spinal cord compression in Morquio-Brailsford's disease, a metabolic disorder, and does not involve pediatric blunt trauma or evaluation of the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the selection criteria."
+}

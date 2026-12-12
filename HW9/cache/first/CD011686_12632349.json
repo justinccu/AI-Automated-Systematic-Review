@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "12632349",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d0e9ffa3e22aa0f6c6c3d0aea275df39d7e883ab9667677e291680b0b951e7d",
+ "abstract_chars": 1901,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:37:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes development and initial results of a multidisciplinary cervical spine clearance protocol, not an evaluation of the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study describes development and initial results of a multidisciplinary cervical spine clearance protocol, not an evaluation of the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

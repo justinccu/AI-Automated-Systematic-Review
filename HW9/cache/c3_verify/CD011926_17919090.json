@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "17919090",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2dde443a8320a5a208b43f2c3f0df0f837a9e6c1008da3eb7c8de0fd6e327c3d",
+ "abstract_chars": 1649,
+ "latency_s": 3.01,
+ "timestamp": "2026-11-13T23:12:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates maternal HIV-1 DNA load as a risk factor for mother-to-child HIV transmission, not a molecular assay for diagnosing culture-positive bacterial or fungal sepsis in neonates, so it does not meet the index test/participants criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 768,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates maternal HIV-1 DNA load as a risk factor for mother-to-child HIV transmission, not a molecular assay for diagnosing culture-positive bacterial or fungal sepsis in neonates, so it does not meet the index test/participants criteria."
+}

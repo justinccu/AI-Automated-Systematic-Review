@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "14704811",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e9bc47f758f4925a0a317d172f1903c9f04d667be2d2f47f7cad1c48dbeb97e6",
+ "abstract_chars": 1159,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:36:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a congenital intracranial cavernous angioma, not a study of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 462,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a congenital intracranial cavernous angioma, not a study of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

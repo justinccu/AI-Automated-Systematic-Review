@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "2782056",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e01de402e7879373eaa82709268bbe260aef6f1c8144564d94fb0e19743ff64c",
+ "abstract_chars": 718,
+ "latency_s": 19.2,
+ "timestamp": "2026-11-13T23:06:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines head posture and dentofacial asymmetries in surgically treated muscular torticollis patients, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 425,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This study examines head posture and dentofacial asymmetries in surgically treated muscular torticollis patients, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients."
+}

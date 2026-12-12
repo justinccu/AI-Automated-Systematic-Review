@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "7299414",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "41966b53828e0f511c2087fa4fba38ba863502e6fd805710a162301e693a68bb",
+ "abstract_chars": 989,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:36:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes seasonal mortality patterns from cerebrovascular disease and other conditions, not diagnostic accuracy of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 462,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study describes seasonal mortality patterns from cerebrovascular disease and other conditions, not diagnostic accuracy of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010296",
+ "pmid": "25944995",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2fd331a5f9f259ec9b9509d15b56f4be15775cb944639b6b7415d0b364728e57",
+ "abstract_chars": 2387,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-13T22:36:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a murine study of portal hypertension and endothelin-1, not a diagnostic accuracy study of ultrasound for endoleak detection after EVAR.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 818,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a murine study of portal hypertension and endothelin-1, not a diagnostic accuracy study of ultrasound for endoleak detection after EVAR."
+}

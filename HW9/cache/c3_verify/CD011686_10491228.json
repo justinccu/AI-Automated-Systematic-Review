@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "10491228",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0cb655f96427393aa2f6a7d0a0a48b06e73a683cf0ebdeb6a0dd24cc609e5678",
+ "abstract_chars": 3211,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T23:07:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is adult women with osteoporosis-related spinal fractures, not children with blunt trauma, and it does not evaluate the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1156,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study population is adult women with osteoporosis-related spinal fractures, not children with blunt trauma, and it does not evaluate the NEXUS criteria or Canadian C-spine Rule."
+}

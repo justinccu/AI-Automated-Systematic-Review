@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "22354484",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5a52fa5b9f0e56b5ded07dc008e09b9229c8cb38910b388ee5eda21727e4e770",
+ "abstract_chars": 1734,
+ "latency_s": 2.0,
+ "timestamp": "2026-11-13T23:16:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates drain fluid amylase measured on the first postoperative day (24 hours), which is before the required 48 hours or more after pancreatic resection specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 851,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates drain fluid amylase measured on the first postoperative day (24 hours), which is before the required 48 hours or more after pancreatic resection specified in the selection criteria."
+}

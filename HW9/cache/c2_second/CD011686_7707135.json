@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "7707135",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c9fc3f4145cc6a06b0cd0cd7d9663ca8d13af0dfcfe7c8762bddb09bb640f97a",
+ "abstract_chars": 934,
+ "latency_s": 2.65,
+ "timestamp": "2026-11-13T23:06:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record reports two cases of thoracic spine chondroma causing spinal cord compression, which is a non-traumatic pathology unrelated to pediatric blunt trauma or the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for cervical spine injury.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This record reports two cases of thoracic spine chondroma causing spinal cord compression, which is a non-traumatic pathology unrelated to pediatric blunt trauma or the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for cervical spine injury."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "5912905",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec74527d4589fb2ad67c99d4ca02c1e540293174df65d3ee0cb55ac484697f7d",
+ "abstract_chars": 0,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:35:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates immunochemical/serological studies of typhoid bacilli fractions, not a diagnostic accuracy study of rapid diagnostic tests in febrile patients, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 292,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The title indicates immunochemical/serological studies of typhoid bacilli fractions, not a diagnostic accuracy study of rapid diagnostic tests in febrile patients, so it clearly does not meet the selection criteria."
+}

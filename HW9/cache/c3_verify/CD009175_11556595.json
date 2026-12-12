@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11556595",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ce45d17e0302c292964f989da170aaa772258f84fa6b1bc4ebd60a1b132cb271",
+ "abstract_chars": 1239,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-13T22:49:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled children hospitalized with CAP, confirmed M. pneumoniae using serology (particle agglutination with acute titer or four-fold rise criteria), and reported clinical features (age, illness duration, radiographic findings) associated with infection, plausibly allowing construction of 2x2 tables for diagnostic accuracy of symptoms/signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 89
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled children hospitalized with CAP, confirmed M. pneumoniae using serology (particle agglutination with acute titer or four-fold rise criteria), and reported clinical features (age, illness duration, radiographic findings) associated with infection, plausibly allowing construction of 2x2 tables for diagnostic accuracy of symptoms/signs."
+}

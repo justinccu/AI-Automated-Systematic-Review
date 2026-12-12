@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "10773905",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "582fbc1ef28447c917091b380e74f962179aba4d29421b65c3ff634cd66fb83a",
+ "abstract_chars": 804,
+ "latency_s": 53.54,
+ "timestamp": "2026-11-13T22:40:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates a rapid diagnostic test (RPHA) for S. Typhi antigen detection in patients with clinically suspected typhoid fever, reporting sensitivity and specificity, which plausibly meets the criteria for diagnostic accuracy studies of enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 479,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "This study evaluates a rapid diagnostic test (RPHA) for S. Typhi antigen detection in patients with clinically suspected typhoid fever, reporting sensitivity and specificity, which plausibly meets the criteria for diagnostic accuracy studies of enteric fever RDTs."
+}

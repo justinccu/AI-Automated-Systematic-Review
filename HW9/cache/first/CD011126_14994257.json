@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "14994257",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fa6c8baeffa5a09cb1669c8c39897739ccfbb8722fd8f30e97dea32a3fe9e853",
+ "abstract_chars": 1204,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:37:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of parovarian cystadenomas using sonography/MRI/histopathology, not a diagnostic accuracy study of 2D/3D saline infusion sonography with hysteroscopy as reference in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 786,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of parovarian cystadenomas using sonography/MRI/histopathology, not a diagnostic accuracy study of 2D/3D saline infusion sonography with hysteroscopy as reference in women with AUB or subfertility."
+}

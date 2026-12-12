@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "24622080",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "22035e36a1c7d81492da9868434ae7b35db61b6e7ddd98456fbbd749f9622918",
+ "abstract_chars": 1328,
+ "latency_s": 3.58,
+ "timestamp": "2026-11-13T23:17:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain fluid amylase measured on postoperative day 3 (\u226548 hours) for diagnosing pancreatic fistula after pancreatoduodenectomy, meeting the review's population, index test, timing, and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain fluid amylase measured on postoperative day 3 (\u226548 hours) for diagnosing pancreatic fistula after pancreatoduodenectomy, meeting the review's population, index test, timing, and target condition criteria."
+}

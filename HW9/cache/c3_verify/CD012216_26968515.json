@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26968515",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "de6272603dea65fcd466ad74269b9504dfcff59d9f1279d0eaaad87159024a31",
+ "abstract_chars": 1700,
+ "latency_s": 6.61,
+ "timestamp": "2026-11-13T23:20:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to Alzheimer's dementia or other dementias against a clinical reference standard; instead it compares biomarker characteristics of amyloid-negative versus amyloid-positive patients, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 875,
+  "completion": 83
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to Alzheimer's dementia or other dementias against a clinical reference standard; instead it compares biomarker characteristics of amyloid-negative versus amyloid-positive patients, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "16096560",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "639c77da5f5a3b250eb3da3f6821a75be78e8f58c7ff7b6396f2c26efc90f540",
+ "abstract_chars": 2498,
+ "latency_s": 3.02,
+ "timestamp": "2026-11-13T23:08:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a CT-based clinical clearance protocol rather than the NEXUS criteria or Canadian C-spine Rule, and it does not focus on a pediatric population, so it clearly falls outside the index tests and population specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 825,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a CT-based clinical clearance protocol rather than the NEXUS criteria or Canadian C-spine Rule, and it does not focus on a pediatric population, so it clearly falls outside the index tests and population specified in the selection criteria."
+}

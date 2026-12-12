@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "25860346",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e50d55ba2b11c47f58915d3d35ed85ce286aea68df1182308ee9772060c258b7",
+ "abstract_chars": 1565,
+ "latency_s": 5.02,
+ "timestamp": "2026-11-13T23:14:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of patients already diagnosed with logopenic variant primary progressive aphasia (a dementia syndrome), not people with mild cognitive impairment (MCI) at the time of the test, and it does not assess progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 701,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of patients already diagnosed with logopenic variant primary progressive aphasia (a dementia syndrome), not people with mild cognitive impairment (MCI) at the time of the test, and it does not assess progression from MCI to dementia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "15605909",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1be490e32826ad368493839dc9c79bade120860511ac746d315e58b18255aaba",
+ "abstract_chars": 944,
+ "latency_s": 1.5,
+ "timestamp": "2026-11-13T22:37:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a genetic case report of an X chromosome duplication and does not evaluate a molecular assay for diagnosing neonatal sepsis against microbial culture.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 457,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This is a genetic case report of an X chromosome duplication and does not evaluate a molecular assay for diagnosing neonatal sepsis against microbial culture."
+}

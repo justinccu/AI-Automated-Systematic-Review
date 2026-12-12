@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "11892470",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1051d079ca860225883f28fb93203533c770f08092c96205fc057e44a02e7454",
+ "abstract_chars": 1091,
+ "latency_s": 2.64,
+ "timestamp": "2026-11-13T23:11:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates molecular detection of Sapporo-like viruses in infants with acute gastroenteritis, which does not meet the review's criteria of molecular assays for diagnosing bacterial or fungal sepsis in neonates compared with microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates molecular detection of Sapporo-like viruses in infants with acute gastroenteritis, which does not meet the review's criteria of molecular assays for diagnosing bacterial or fungal sepsis in neonates compared with microbial cultures."
+}

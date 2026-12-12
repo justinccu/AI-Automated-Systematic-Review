@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "22002525",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4fbe8d9372a9118d7b9065eaa012a81301b00492b2bf7d35b212e538c259ba1c",
+ "abstract_chars": 671,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:37:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of post-traumatic scapular winging that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 389,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of post-traumatic scapular winging that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

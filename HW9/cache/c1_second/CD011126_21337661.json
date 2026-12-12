@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "21337661",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "80063bcf8da6f7861bb6be86d8cb4acecfecc0f71a1aae90e120504c5bd2cdb8",
+ "abstract_chars": 0,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:41:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes color Doppler imaging of a uterine arteriovenous malformation, not saline infusion sonography for focal intracavitary lesions, so it clearly does not meet the index test/population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record describes color Doppler imaging of a uterine arteriovenous malformation, not saline infusion sonography for focal intracavitary lesions, so it clearly does not meet the index test/population criteria."
+}

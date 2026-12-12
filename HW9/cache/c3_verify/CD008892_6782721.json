@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "6782721",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7d5681e0466ce7a5e98c1a069eb2dd80849028989e9a03e34dd3d777d5454427",
+ "abstract_chars": 0,
+ "latency_s": 3.0,
+ "timestamp": "2026-11-13T22:48:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns bone marrow culture in chronic salmonellosis (a reference-standard method in carrier states), with no indication of a rapid diagnostic test evaluation in acutely febrile patients suspected of enteric fever, so it clearly falls outside the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 381,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The title concerns bone marrow culture in chronic salmonellosis (a reference-standard method in carrier states), with no indication of a rapid diagnostic test evaluation in acutely febrile patients suspected of enteric fever, so it clearly falls outside the selection criteria."
+}

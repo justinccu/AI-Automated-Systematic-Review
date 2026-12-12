@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "12673260",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f08634782b1b60984b3dcb06a5bf977fadbe57abf2a8a12923a28c156b2bba46",
+ "abstract_chars": 990,
+ "latency_s": 41.71,
+ "timestamp": "2026-11-13T23:12:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (fungal 18S rRNA PCR) against blood culture in patients with suspected sepsis, and although it includes both neonates and children, the abstract does not rule out that neonatal data could be extracted separately, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 83
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (fungal 18S rRNA PCR) against blood culture in patients with suspected sepsis, and although it includes both neonates and children, the abstract does not rule out that neonatal data could be extracted separately, so it cannot be excluded at title/abstract screening."
+}

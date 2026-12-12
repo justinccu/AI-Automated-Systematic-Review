@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "22354138",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df85a7ad50b2e75f6ceed75fcc5a82a1bdd1da159c521a873013323d019eb096",
+ "abstract_chars": 1944,
+ "latency_s": 1.5,
+ "timestamp": "2026-11-13T22:38:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro autoradiography study of postmortem brain tissue, not a diagnostic test accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with clinical follow-up to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 770,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro autoradiography study of postmortem brain tissue, not a diagnostic test accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with clinical follow-up to dementia."
+}

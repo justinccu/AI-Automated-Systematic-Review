@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "16220829",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3ba8795d793f55b48b20446292951ce2867cb4684457bfe0e00e82403e19c98d",
+ "abstract_chars": 558,
+ "latency_s": 8.9,
+ "timestamp": "2026-11-13T22:58:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a computer simulation study of lymph node slicing schemes, not a diagnostic accuracy study comparing sentinel node assessment with complete inguinofemoral lymphadenectomy in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 489,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a computer simulation study of lymph node slicing schemes, not a diagnostic accuracy study comparing sentinel node assessment with complete inguinofemoral lymphadenectomy in women with vulval cancer."
+}

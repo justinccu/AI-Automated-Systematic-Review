@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "11040149",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a403b9b84242e3fbfb679a777b1b5a8c426a4dae6ea1874514f3fc46d42f20e",
+ "abstract_chars": 1385,
+ "latency_s": 1.59,
+ "timestamp": "2026-11-13T22:35:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study of children with community-acquired pneumonia reports Mycoplasma pneumoniae and clinical data, and the abstract does not provide enough detail to rule out that symptoms/signs and 2x2 data are reported.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This prospective study of children with community-acquired pneumonia reports Mycoplasma pneumoniae and clinical data, and the abstract does not provide enough detail to rule out that symptoms/signs and 2x2 data are reported."
+}

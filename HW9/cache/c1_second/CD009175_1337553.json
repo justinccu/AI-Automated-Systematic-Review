@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "1337553",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6b91dff75110517c6ad9f508da9b05b3b4514e9c43f1473e3f39224d721b7a53",
+ "abstract_chars": 1676,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-13T22:39:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized treatment trial comparing azithromycin versus erythromycin, not a study of diagnostic accuracy of symptoms and signs for M. pneumoniae, so it clearly fails the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 682,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized treatment trial comparing azithromycin versus erythromycin, not a study of diagnostic accuracy of symptoms and signs for M. pneumoniae, so it clearly fails the selection criteria."
+}

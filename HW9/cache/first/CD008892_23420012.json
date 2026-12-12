@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "23420012",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "960fcffd41607a0a50f2b24275542da3873095dbad54804f75b15aa438c9b1b4",
+ "abstract_chars": 1117,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:35:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a serology-based dipstick RDT for typhoid fever in febrile patients, which could plausibly meet the criteria for enteric fever RDT accuracy studies in endemic areas.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a serology-based dipstick RDT for typhoid fever in febrile patients, which could plausibly meet the criteria for enteric fever RDT accuracy studies in endemic areas."
+}

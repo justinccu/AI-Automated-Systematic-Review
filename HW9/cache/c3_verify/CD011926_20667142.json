@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20667142",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6e13b52ba03ac35fe20fc126b81f548e3277133a531d31155293c1e6ef14c905",
+ "abstract_chars": 1551,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T23:13:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (BrRNA-RT-qPCR) against blood culture in neonates with suspected sepsis, meeting the index test, reference standard, and participant criteria; although described as a case-control study, the methods describe a cohort of suspected sepsis episodes, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 87
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (BrRNA-RT-qPCR) against blood culture in neonates with suspected sepsis, meeting the index test, reference standard, and participant criteria; although described as a case-control study, the methods describe a cohort of suspected sepsis episodes, so it cannot be excluded at title/abstract screening."
+}

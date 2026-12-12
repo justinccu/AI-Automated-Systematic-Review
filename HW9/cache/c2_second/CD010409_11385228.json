@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "11385228",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "67003af23673548df36a03232fe3bc74d351b5c9045cb01b07ebd7c82060d02e",
+ "abstract_chars": 1300,
+ "latency_s": 3.1,
+ "timestamp": "2026-11-13T22:40:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients with Merkel cell carcinoma, not women with vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients with Merkel cell carcinoma, not women with vulval cancer as required by the selection criteria."
+}

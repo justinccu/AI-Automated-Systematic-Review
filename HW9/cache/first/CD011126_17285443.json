@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "17285443",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f12fe853446679b65596ba0aa36e8e5dcab7119c078880efe1c82de8fa5ef218",
+ "abstract_chars": 1743,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:37:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates CA 125 in hypertrophic cardiomyopathy patients, not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1024,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates CA 125 in hypertrophic cardiomyopathy patients, not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria."
+}

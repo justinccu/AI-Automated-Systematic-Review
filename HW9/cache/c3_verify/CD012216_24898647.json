@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24898647",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8aeb16320490285802f47ef33c2c94c7aa8f4ff82f40eb76efde913800ec7955",
+ "abstract_chars": 699,
+ "latency_s": 6.05,
+ "timestamp": "2026-11-13T23:19:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a patient with logopenic PPA, not a prospective cohort study of people with MCI, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 618,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a patient with logopenic PPA, not a prospective cohort study of people with MCI, so it clearly does not meet the selection criteria."
+}

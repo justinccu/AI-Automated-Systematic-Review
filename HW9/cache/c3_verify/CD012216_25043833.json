@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25043833",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b60b509039eb3d4238ce41e5a2425ad0558a215439ac8fde24ce7c6c049d8211",
+ "abstract_chars": 1802,
+ "latency_s": 2.14,
+ "timestamp": "2026-11-13T23:19:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a cross-sectional comparison of florbetapir PET and MRI in AD, MCI, and controls and does not assess longitudinal progression from MCI to dementia against a clinical reference standard at follow-up, as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 937,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study is a cross-sectional comparison of florbetapir PET and MRI in AD, MCI, and controls and does not assess longitudinal progression from MCI to dementia against a clinical reference standard at follow-up, as required by the selection criteria."
+}

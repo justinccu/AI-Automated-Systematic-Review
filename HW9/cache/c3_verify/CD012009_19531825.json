@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "19531825",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "55acb318cd385f28d1528f004b08aaa1f9330a5b772579bd1244eb634fe2f465",
+ "abstract_chars": 1652,
+ "latency_s": 2.31,
+ "timestamp": "2026-11-13T23:16:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes acute pancreatitis and pseudocyst management in children on chemotherapy, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record describes acute pancreatitis and pseudocyst management in children on chemotherapy, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

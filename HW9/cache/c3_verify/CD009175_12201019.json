@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "12201019",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "df48c4bad8642fda4d9e828271f30cf7c185b931c1b7d73d57d45b36a8b05dca",
+ "abstract_chars": 1125,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T22:49:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not confirm M. pneumoniae using serology nor report clinical symptoms and signs data to construct 2x2 tables for diagnostic accuracy of M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 665,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study does not confirm M. pneumoniae using serology nor report clinical symptoms and signs data to construct 2x2 tables for diagnostic accuracy of M. pneumoniae in children with community-acquired pneumonia."
+}

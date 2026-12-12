@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "1835735",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "616b2c347f9d9915581d0665a5fb6f48cb3f8cbda224da4a5efa2b99df8ca34e",
+ "abstract_chars": 991,
+ "latency_s": 17.23,
+ "timestamp": "2026-11-13T23:09:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines psychological adjustment (hope, depression, disability) in persons with acquired physical disabilities and does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 519,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study examines psychological adjustment (hope, depression, disability) in persons with acquired physical disabilities and does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

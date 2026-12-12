@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "16823702",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "510ad953fbb76f7225fe427cfcca1f44e190f0f3b365d01f7ff6a8b67696b451",
+ "abstract_chars": 826,
+ "latency_s": 5.24,
+ "timestamp": "2026-11-13T22:45:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of histoplasmosis in an AIDS patient, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 471,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of histoplasmosis in an AIDS patient, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever."
+}

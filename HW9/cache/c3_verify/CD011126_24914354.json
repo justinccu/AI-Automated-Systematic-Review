@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24914354",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bbf9178ac8546be75b20c0ca9662acb4cf0814038e9d87af3580ab1004db6acf",
+ "abstract_chars": 1600,
+ "latency_s": 2.49,
+ "timestamp": "2026-11-13T23:06:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns gastric polyps diagnosed via endoscopy, which does not meet the criterion of evaluating 2D SIS and/or 3D SIS for intracavitary uterine lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1032,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record concerns gastric polyps diagnosed via endoscopy, which does not meet the criterion of evaluating 2D SIS and/or 3D SIS for intracavitary uterine lesions in women with AUB or subfertility."
+}

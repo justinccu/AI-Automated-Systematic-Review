@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "13478071",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e17a5ed25f681c5ba7f3e3d4983069da28cb537b0c71013841cedf5802e1721c",
+ "abstract_chars": 0,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-13T22:35:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a mouse vaccine/sera study, not a diagnostic accuracy study of enteric fever RDTs in symptomatic persons living in endemic areas.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 288,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a mouse vaccine/sera study, not a diagnostic accuracy study of enteric fever RDTs in symptomatic persons living in endemic areas."
+}

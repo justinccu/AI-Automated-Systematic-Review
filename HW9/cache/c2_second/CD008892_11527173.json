@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "11527173",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ed51f4bd9d1911bd2e8eb18287806e638f29fe5a9c82332562dd329c7ad04164",
+ "abstract_chars": 2342,
+ "latency_s": 6.87,
+ "timestamp": "2026-11-13T22:39:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines bacterial cholangitis in biliary atresia patients and does not evaluate any rapid diagnostic test for Salmonella Typhi or Paratyphi A detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 836,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study examines bacterial cholangitis in biliary atresia patients and does not evaluate any rapid diagnostic test for Salmonella Typhi or Paratyphi A detection."
+}

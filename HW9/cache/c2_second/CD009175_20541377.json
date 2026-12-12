@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "20541377",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b37d0e2dcf7b9956d0abd7dd588ad0d9d211c46cf5dc4c78f0ed9c9a6003b92f",
+ "abstract_chars": 1211,
+ "latency_s": 2.35,
+ "timestamp": "2026-11-13T22:49:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of Chlamydia pneumoniae pneumonia (not Mycoplasma pneumoniae) and does not prospectively recruit children with community-acquired pneumonia or report diagnostic accuracy data for clinical symptoms and signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of Chlamydia pneumoniae pneumonia (not Mycoplasma pneumoniae) and does not prospectively recruit children with community-acquired pneumonia or report diagnostic accuracy data for clinical symptoms and signs."
+}

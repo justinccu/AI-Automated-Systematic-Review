@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "17562687",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "05bd3db61c697fec77145412930d1704d3b17c54d28fe257a8f4085e8644638c",
+ "abstract_chars": 744,
+ "latency_s": 3.27,
+ "timestamp": "2026-11-13T23:07:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates an assay for HIV infection diagnosis, not for bacterial or fungal sepsis in neonates as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 447,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates an assay for HIV infection diagnosis, not for bacterial or fungal sepsis in neonates as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "21145845",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b5e00d42b01997726710dcdf722964e10ddb680e54586396dd57faa13561835",
+ "abstract_chars": 1712,
+ "latency_s": 2.19,
+ "timestamp": "2026-11-13T23:08:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates hepatitis E viral load and progesterone receptor pathways in pregnant women rather than molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it does not match the participants or index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 764,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates hepatitis E viral load and progesterone receptor pathways in pregnant women rather than molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it does not match the participants or index test criteria."
+}

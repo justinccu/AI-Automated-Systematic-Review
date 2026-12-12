@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "25516702",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "122773a36779f21e1306d40f292ab316d53a304cd9306106b7c7bc49cb5e50c8",
+ "abstract_chars": 1822,
+ "latency_s": 4.19,
+ "timestamp": "2026-11-13T23:12:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a surgical technique for common bile duct exploration in patients without pancreatic resection, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 699,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a surgical technique for common bile duct exploration in patients without pancreatic resection, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

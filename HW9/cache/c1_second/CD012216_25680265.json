@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "25680265",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d096434c1aea6a72d3b543ce6c550b56312f5e5429e5a960f9710adadd1063c",
+ "abstract_chars": 1144,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:42:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a longitudinal study in a transgenic mouse model, not a study of people with MCI undergoing 18F-florbetapir PET with clinical follow-up for dementia diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 620,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a longitudinal study in a transgenic mouse model, not a study of people with MCI undergoing 18F-florbetapir PET with clinical follow-up for dementia diagnosis."
+}

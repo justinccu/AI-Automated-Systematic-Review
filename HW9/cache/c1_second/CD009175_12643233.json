@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "12643233",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a30134af412ff5cce81c318640d73faae1467fcef8a66dcfcb18c568a1dae6a",
+ "abstract_chars": 1699,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:39:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively/cross-sectionally recruited children with pneumonia and used serology plus PCR for M. pneumoniae, but the abstract does not report clinical symptoms/signs data or 2x2 tables, so it cannot be clearly excluded at title/abstract stage.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study prospectively/cross-sectionally recruited children with pneumonia and used serology plus PCR for M. pneumoniae, but the abstract does not report clinical symptoms/signs data or 2x2 tables, so it cannot be clearly excluded at title/abstract stage."
+}

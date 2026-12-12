@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "22367922",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6c843ff428e43dded7cb91916bb27890b359dd11ec45b2fc64bbaa487779292c",
+ "abstract_chars": 2192,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T23:09:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates bone health and vertebral compressions in fracture-prone children rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury after blunt trauma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 850,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates bone health and vertebral compressions in fracture-prone children rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury after blunt trauma."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "23603369",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "612cc134cec043d597639f36949ba68a0aa3b486be37b8faf8bc028915caf2b8",
+ "abstract_chars": 1495,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-13T22:41:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates radiotherapy outcomes in cervical cancer, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 925,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates radiotherapy outcomes in cervical cancer, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility."
+}

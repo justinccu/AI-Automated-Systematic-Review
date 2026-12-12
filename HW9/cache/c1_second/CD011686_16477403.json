@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "16477403",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec0d1984a13f4482685d87cda64aa73bc970ff957c5ee1326ac9832a9dc63872",
+ "abstract_chars": 491,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-13T22:41:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a review of craniocervical junction tumors and their management, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 343,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This record is a review of craniocervical junction tumors and their management, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "17290583",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d9248aaa29bb1f2ed37fafecd60aabcbfed52770c351024a5a4dfa8a332e91ce",
+ "abstract_chars": 1337,
+ "latency_s": 3.03,
+ "timestamp": "2026-11-13T23:04:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns fractal analysis of resected ovarian tumors and does not evaluate 2D SIS or 3D SIS for intracavitary lesions in women with AUB or subfertility with hysteroscopy as the reference standard, so it clearly falls outside the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 997,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The record concerns fractal analysis of resected ovarian tumors and does not evaluate 2D SIS or 3D SIS for intracavitary lesions in women with AUB or subfertility with hysteroscopy as the reference standard, so it clearly falls outside the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "21131583",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9f7896fe5fb22350c528c93f331f819e426aaba073f48683e0e10c0bc01314c6",
+ "abstract_chars": 2196,
+ "latency_s": 3.61,
+ "timestamp": "2026-11-13T23:02:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates both index tests (CT pulmonary angiography and lung scintigraphy) in pregnant patients suspected of PE, and the abstract does not provide enough information to rule out the use of an eligible reference test (clinical follow-up or pulmonary angiography), so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 899,
+  "completion": 82
+ },
+ "decision": "include",
+ "reason": "The study evaluates both index tests (CT pulmonary angiography and lung scintigraphy) in pregnant patients suspected of PE, and the abstract does not provide enough information to rule out the use of an eligible reference test (clinical follow-up or pulmonary angiography), so it cannot be excluded at title/abstract screening."
+}

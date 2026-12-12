@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "2667407",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8f77a979616cc95a88fceaaacf81a30a908852e9a056bb5a534f22061b58f413",
+ "abstract_chars": 765,
+ "latency_s": 2.86,
+ "timestamp": "2026-11-13T23:10:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the diagnostic accuracy of CT itself rather than the NEXUS criteria or Canadian C-spine Rule, so it does not meet the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 501,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the diagnostic accuracy of CT itself rather than the NEXUS criteria or Canadian C-spine Rule, so it does not meet the index test criterion."
+}

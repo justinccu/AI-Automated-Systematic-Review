@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "15482666",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "31080a7eaac684a68d73fa7ed4edbc9dc65e83e19ec691f82b043f12a53fbab7",
+ "abstract_chars": 2304,
+ "latency_s": 4.42,
+ "timestamp": "2026-11-13T23:07:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (16S rRNA PCR with gene chip hybridization) in neonates with suspected sepsis against blood culture as the reference standard, reporting sensitivity and specificity, which matches the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 833,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (16S rRNA PCR with gene chip hybridization) in neonates with suspected sepsis against blood culture as the reference standard, reporting sensitivity and specificity, which matches the selection criteria."
+}

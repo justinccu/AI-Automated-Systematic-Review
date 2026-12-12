@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "12850681",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8575c2df931f1807380e1daed18e3c058170282582659aa43ba982edf870466c",
+ "abstract_chars": 2540,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-13T23:15:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares surgical techniques (PG vs PJ) and only notes drain amylase as a characteristic associated with fistula, without evaluating the diagnostic accuracy of drain fluid amylase at 48 hours or more against a reference standard for pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 995,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This study compares surgical techniques (PG vs PJ) and only notes drain amylase as a characteristic associated with fistula, without evaluating the diagnostic accuracy of drain fluid amylase at 48 hours or more against a reference standard for pancreatic leak."
+}

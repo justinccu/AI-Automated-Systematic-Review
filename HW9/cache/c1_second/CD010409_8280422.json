@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "8280422",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "24b8e13e1c526692cfcbad2cf54d646f63c50243d08f83106aeda5af31210d6a",
+ "abstract_chars": 0,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:40:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns HIV-1 viral burden in lymph nodes and does not address sentinel node assessment or vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 291,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The title concerns HIV-1 viral burden in lymph nodes and does not address sentinel node assessment or vulval cancer, so it clearly fails the population and index test criteria."
+}

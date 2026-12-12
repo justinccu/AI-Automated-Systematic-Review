@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "25809067",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "848a4ebccf07b4f34b553ac79c78fa63ebb786b64d0c333dce6ed405d7753d44",
+ "abstract_chars": 1386,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:42:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain fluid amylase for identifying pancreatic fistula after pancreaticoduodenectomy, but it uses first postoperative day (POD1) DFA rather than the 48-hour-or-more threshold, so the abstract does not allow clear exclusion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain fluid amylase for identifying pancreatic fistula after pancreaticoduodenectomy, but it uses first postoperative day (POD1) DFA rather than the 48-hour-or-more threshold, so the abstract does not allow clear exclusion."
+}

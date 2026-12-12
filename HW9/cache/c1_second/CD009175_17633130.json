@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17633130",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "310fbd5db9047742c0173dbd2ed4bbbb599c3d3a5afc8cdec489b851dda1077c",
+ "abstract_chars": 1655,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:39:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares radiographic signs during ECMO between oxygenator types and does not address children with community-acquired pneumonia or diagnostic accuracy of clinical symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 619,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study compares radiographic signs during ECMO between oxygenator types and does not address children with community-acquired pneumonia or diagnostic accuracy of clinical symptoms/signs for M. pneumoniae."
+}

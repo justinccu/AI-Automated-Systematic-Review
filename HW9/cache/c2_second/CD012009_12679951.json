@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "12679951",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eb5e4e9462bc009483f16502eaba9096137d51bc8dc0c7a09dd428d25ee4db62",
+ "abstract_chars": 1662,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-13T22:43:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates endoscopic naso-pancreatic drainage as a treatment for severe acute pancreatitis, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates endoscopic naso-pancreatic drainage as a treatment for severe acute pancreatitis, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

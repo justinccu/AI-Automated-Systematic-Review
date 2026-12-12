@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "12719664",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "388662332396be1587eac0c156756fc2bfcc83ab300419517c5e9178b05da540",
+ "abstract_chars": 1259,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-13T23:11:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses visceral leishmaniasis in children rather than molecular assays for bacterial/fungal sepsis in neonates, clearly failing the participants and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 618,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record addresses visceral leishmaniasis in children rather than molecular assays for bacterial/fungal sepsis in neonates, clearly failing the participants and index test criteria."
+}

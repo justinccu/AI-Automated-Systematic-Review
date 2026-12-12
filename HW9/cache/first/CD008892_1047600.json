@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "1047600",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eba509fbe72de335de505d38a0c40c10dcdb8c9356bf71154895db6abd0eab3e",
+ "abstract_chars": 1271,
+ "latency_s": 1.67,
+ "timestamp": "2026-11-13T22:35:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical/bacteriological case report on a multidrug-resistant S. typhi strain, not a diagnostic accuracy study of an enteric fever RDT, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 554,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical/bacteriological case report on a multidrug-resistant S. typhi strain, not a diagnostic accuracy study of an enteric fever RDT, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "16145149",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3e29d43cefd8a34763c852a26a6cb61a11b3cb67e3a87a4ad041adfde63951cb",
+ "abstract_chars": 390,
+ "latency_s": 2.65,
+ "timestamp": "2026-11-13T23:07:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (PCR) in neonates with suspected staphylococcal sepsis against blood culture as the reference standard, meeting the index test, population, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 372,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (PCR) in neonates with suspected staphylococcal sepsis against blood culture as the reference standard, meeting the index test, population, and reference standard criteria."
+}

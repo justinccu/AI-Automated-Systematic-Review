@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "10100351",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0602a375d87ed9009b468dc56dbaff10d764bb756fd6d37e5e0a753b39506cb6",
+ "abstract_chars": 868,
+ "latency_s": 56.02,
+ "timestamp": "2026-11-13T22:49:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns pneumonic plague caused by Yersinia pestis, not Mycoplasma pneumoniae, so it clearly does not meet the review's criteria for studies of children with community-acquired pneumonia tested for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 588,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record concerns pneumonic plague caused by Yersinia pestis, not Mycoplasma pneumoniae, so it clearly does not meet the review's criteria for studies of children with community-acquired pneumonia tested for M. pneumoniae."
+}

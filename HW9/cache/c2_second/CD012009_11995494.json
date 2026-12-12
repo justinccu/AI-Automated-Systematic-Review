@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "11995494",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "432d0b24fd03a0190b34520803ef99fad54a0c3cdef5f3138931dd5a3e829eb3",
+ "abstract_chars": 1576,
+ "latency_s": 2.56,
+ "timestamp": "2026-11-13T22:42:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates amylase levels in drain fluid after pancreatic resection (pancreatoduodenectomy) in relation to pancreatic anastomotic leakage, which plausibly meets the criteria for assessing diagnostic accuracy of drain fluid amylase at 48 hours or more post-resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 77
+ },
+ "decision": "include",
+ "reason": "The study evaluates amylase levels in drain fluid after pancreatic resection (pancreatoduodenectomy) in relation to pancreatic anastomotic leakage, which plausibly meets the criteria for assessing diagnostic accuracy of drain fluid amylase at 48 hours or more post-resection."
+}

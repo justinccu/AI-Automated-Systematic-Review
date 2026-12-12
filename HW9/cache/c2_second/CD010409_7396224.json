@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "7396224",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a90dccf3b7f1c681b6e7bd17a7b25a4485130fa114b5a4e03e9c6c8d16dfb2c4",
+ "abstract_chars": 856,
+ "latency_s": 18.34,
+ "timestamp": "2026-11-13T22:58:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cadaveric anatomical study of axillary lymph nodes using dye injection, not a diagnostic accuracy study of sentinel node assessment in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a cadaveric anatomical study of axillary lymph nodes using dye injection, not a diagnostic accuracy study of sentinel node assessment in women with vulval cancer."
+}

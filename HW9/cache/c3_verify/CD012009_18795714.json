@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "18795714",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "eb1565709a805f082a5d553fb6696f6a787e5e777b280cee52760b47c5001558",
+ "abstract_chars": 1451,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-13T23:16:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serum amylase and imaging for monitoring pancreatic pseudocyst treatment, not drain fluid amylase for diagnosing pancreatic leak after pancreatic resection, so it clearly does not meet the index test or population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 685,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serum amylase and imaging for monitoring pancreatic pseudocyst treatment, not drain fluid amylase for diagnosing pancreatic leak after pancreatic resection, so it clearly does not meet the index test or population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26923024",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "edca21ec1bc291ae1c907d3cb2934002c11fc4f2f25521d8d752d82908b2d0cf",
+ "abstract_chars": 1709,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-13T23:14:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively follows an MCI cohort (ADNI) and evaluates florbetapir PET among other modalities for predicting progression from MCI to Alzheimer's disease, which plausibly meets the DTA selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 766,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study prospectively follows an MCI cohort (ADNI) and evaluates florbetapir PET among other modalities for predicting progression from MCI to Alzheimer's disease, which plausibly meets the DTA selection criteria."
+}

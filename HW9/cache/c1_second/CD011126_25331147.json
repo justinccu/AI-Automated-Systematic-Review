@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "25331147",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cc1d322aa587b3a27eeef75132bff9cce7399cd19494dc0c00ebb41e0593ab45",
+ "abstract_chars": 0,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:41:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a case report of a rare uterine tumour (lipoleiomyoma) with no abstract, providing no indication that it evaluates 2D/3D saline infusion sonography against hysteroscopy in the target population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a case report of a rare uterine tumour (lipoleiomyoma) with no abstract, providing no indication that it evaluates 2D/3D saline infusion sonography against hysteroscopy in the target population."
+}

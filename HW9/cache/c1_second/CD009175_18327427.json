@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "18327427",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d2e0ac4b7843f59c8b6f5d33de24f6015b4d4d6a3ffcc381c359d4bcf2a42dc",
+ "abstract_chars": 1754,
+ "latency_s": 1.56,
+ "timestamp": "2026-11-13T22:39:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a randomized treatment trial comparing clarithromycin and erythromycin, not a diagnostic accuracy study reporting symptoms/signs data to construct 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 671,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a randomized treatment trial comparing clarithromycin and erythromycin, not a diagnostic accuracy study reporting symptoms/signs data to construct 2x2 tables."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "16335545",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cf4ccbfe2a78eccb9418f168cec83a9cf3bb2b67cef8785f5f3f637040d2f0b4",
+ "abstract_chars": 2091,
+ "latency_s": 3.76,
+ "timestamp": "2026-11-13T23:12:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a prevalence systematic review of genital Chlamydia trachomatis in the general Australian population, not a diagnostic accuracy study of molecular assays versus culture in neonates with suspected sepsis, so it fails the participants and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 885,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record is a prevalence systematic review of genital Chlamydia trachomatis in the general Australian population, not a diagnostic accuracy study of molecular assays versus culture in neonates with suspected sepsis, so it fails the participants and index test criteria."
+}

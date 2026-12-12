@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "2335951",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "96cdc39a17219eda523270a5f48ebc8aed986c14500e8babf64b3b70cfec0063",
+ "abstract_chars": 371,
+ "latency_s": 9.43,
+ "timestamp": "2026-11-13T22:51:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not report data on individual clinical symptoms and signs for M. pneumoniae in children with community-acquired pneumonia confirmed by serology sufficient to construct 2x2 tables, instead presenting only an overall algorithm's accuracy for etiological diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 494,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record does not report data on individual clinical symptoms and signs for M. pneumoniae in children with community-acquired pneumonia confirmed by serology sufficient to construct 2x2 tables, instead presenting only an overall algorithm's accuracy for etiological diagnosis."
+}

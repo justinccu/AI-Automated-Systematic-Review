@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "20638295",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0a39fd6de7f09cfd4fb60d41064782f1862a6d82be579081d4b867e8969121f7",
+ "abstract_chars": 740,
+ "latency_s": 4.25,
+ "timestamp": "2026-11-13T23:18:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes GMP-compliant radiosynthesis of 18F-florbetapir and contains no prospective MCI cohort, no assessment of progression to dementia, and no diagnostic accuracy data against a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The record describes GMP-compliant radiosynthesis of 18F-florbetapir and contains no prospective MCI cohort, no assessment of progression to dementia, and no diagnostic accuracy data against a reference standard, so it clearly fails the selection criteria."
+}

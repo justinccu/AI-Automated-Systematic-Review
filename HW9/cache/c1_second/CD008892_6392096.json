@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "6392096",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b2cdce1942ebb656da2dc54340ff1babd1d80dba550b9cf3ab7ff76cf74e0bc",
+ "abstract_chars": 0,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:39:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the title alone does not give enough information to rule out the study against the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 273,
+  "completion": 35
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the title alone does not give enough information to rule out the study against the selection criteria."
+}

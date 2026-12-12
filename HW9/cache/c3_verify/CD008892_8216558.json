@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "8216558",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "21a6741c4547cc4cc8f4c87b139d55d32d83a78c9d0e7b6e19a89225016e2f69",
+ "abstract_chars": 1262,
+ "latency_s": 11.97,
+ "timestamp": "2026-11-13T22:48:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a laboratory-based indirect ELISA for anti-OMP antibodies rather than a commercially available rapid diagnostic test or RDT prototype for enteric fever, so it clearly falls outside the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a laboratory-based indirect ELISA for anti-OMP antibodies rather than a commercially available rapid diagnostic test or RDT prototype for enteric fever, so it clearly falls outside the index test criterion."
+}

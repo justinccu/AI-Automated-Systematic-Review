@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "9139364",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "28b8cae7e1c28d8de3993e08857897fc7b5144c7282667500f965149ffac51e8",
+ "abstract_chars": 1522,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-13T22:48:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a dot EIA (a typhoid RDT prototype) in suspected typhoid patients in an endemic area, and although the reference standard partly uses Widal rather than blood culture alone, title/abstract screening should not exclude on this uncertainty.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 76
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a dot EIA (a typhoid RDT prototype) in suspected typhoid patients in an endemic area, and although the reference standard partly uses Widal rather than blood culture alone, title/abstract screening should not exclude on this uncertainty."
+}

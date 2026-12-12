@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "7373332",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "deef7ad4f98a62dc8654551eac006c14c77721f4ce29fa958ac3373d4991e60e",
+ "abstract_chars": 348,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:37:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns neurophysiological reflexes in cerebral palsy and spinal spasticity, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 324,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study concerns neurophysiological reflexes in cerebral palsy and spinal spasticity, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma."
+}

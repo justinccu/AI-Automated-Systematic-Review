@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "15586375",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3ec5a94c40644a3553f7f7c97afdacf14ef05b04b9f5ee051abd61c717611440",
+ "abstract_chars": 0,
+ "latency_s": 2.58,
+ "timestamp": "2026-11-13T23:04:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns 3D power Doppler sonography of uterine vascular malformations, not the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 681,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record concerns 3D power Doppler sonography of uterine vascular malformations, not the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as the reference standard."
+}

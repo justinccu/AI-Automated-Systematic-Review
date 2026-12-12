@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11303262",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fb944273c73592362001e2caf05d8f8628d0249bead7c9b838d936c9c875296f",
+ "abstract_chars": 1127,
+ "latency_s": 3.27,
+ "timestamp": "2026-11-13T22:49:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled children with community-acquired lower respiratory tract infections and confirmed M. pneumoniae via paired serology, and the abstract does not rule out that clinical symptoms and signs were reported in sufficient detail to construct 2x2 tables, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled children with community-acquired lower respiratory tract infections and confirmed M. pneumoniae via paired serology, and the abstract does not rule out that clinical symptoms and signs were reported in sufficient detail to construct 2x2 tables, so it cannot be excluded at title/abstract screening."
+}

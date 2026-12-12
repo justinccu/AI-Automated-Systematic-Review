@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "16145168",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b00d80d9d7d0a69f3726429af1a97370cefcb1c38a36742926a227875effa850",
+ "abstract_chars": 275,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:35:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a serological ELISA for anti-lipopolysaccharide IgG, not a commercially available rapid diagnostic test or prototype RDT for enteric fever, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 330,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a serological ELISA for anti-lipopolysaccharide IgG, not a commercially available rapid diagnostic test or prototype RDT for enteric fever, so it does not meet the intervention criterion."
+}

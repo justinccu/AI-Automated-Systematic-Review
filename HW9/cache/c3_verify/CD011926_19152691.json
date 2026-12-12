@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19152691",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "67f0b6ed88688b695bfc99a45513b1b1c6359b15cbcf674230b2642fd765fa0c",
+ "abstract_chars": 2463,
+ "latency_s": 34.39,
+ "timestamp": "2026-11-13T23:13:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (16S rDNA PCR) as an index test in neonates with suspected sepsis against blood culture as the reference standard, meeting the review's selection criteria despite its case-control design, which warrants inclusion at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 873,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (16S rDNA PCR) as an index test in neonates with suspected sepsis against blood culture as the reference standard, meeting the review's selection criteria despite its case-control design, which warrants inclusion at title/abstract screening."
+}

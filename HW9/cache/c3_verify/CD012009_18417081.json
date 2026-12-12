@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "18417081",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "897a2eb3e08c8665195172e0fd32e6d1e35602b7d514dc277c67d2f0031d61c1",
+ "abstract_chars": 993,
+ "latency_s": 3.71,
+ "timestamp": "2026-11-13T23:16:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study describes a surgical anastomosis technique and reports drain amylase levels as an outcome, but does not evaluate the diagnostic accuracy of drain fluid amylase against a reference standard for diagnosing pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study describes a surgical anastomosis technique and reports drain amylase levels as an outcome, but does not evaluate the diagnostic accuracy of drain fluid amylase against a reference standard for diagnosing pancreatic leak."
+}

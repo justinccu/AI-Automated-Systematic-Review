@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "19168828",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "09c50c95373da7bb673cfebb32e383a1589a5a50d3e873e0cdfa4e03dd86adee",
+ "abstract_chars": 574,
+ "latency_s": 37.73,
+ "timestamp": "2026-11-13T22:59:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on congenital malformations and genetic thrombophilia in infants, not on diagnostic imaging for pulmonary embolism in pregnant patients as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 399,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on congenital malformations and genetic thrombophilia in infants, not on diagnostic imaging for pulmonary embolism in pregnant patients as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "12200868",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cc307e418aa42b62fd18dfdad81cfcb26c64525cbbdb95536dc1027e4cc6bed6",
+ "abstract_chars": 2606,
+ "latency_s": 2.59,
+ "timestamp": "2026-11-13T22:47:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a genomics study of codon usage in Streptococcus pneumoniae, not a study of clinical symptoms/signs for diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 935,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a genomics study of codon usage in Streptococcus pneumoniae, not a study of clinical symptoms/signs for diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

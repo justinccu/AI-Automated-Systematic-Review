@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "20817174",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "37ec8a358b1439e06ecb95e77fe239f0bb6e8b79ed75b18484e0eec3070d012e",
+ "abstract_chars": 0,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-13T23:05:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of a cervical diverticulum with blood clot and does not evaluate the diagnostic accuracy of 2D SIS and/or 3D SIS against hysteroscopy in women with AUB or subfertility, failing the study design and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of a cervical diverticulum with blood clot and does not evaluate the diagnostic accuracy of 2D SIS and/or 3D SIS against hysteroscopy in women with AUB or subfertility, failing the study design and index test criteria."
+}

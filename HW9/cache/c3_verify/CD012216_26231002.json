@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26231002",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6fecb9d9c5350b2a6879821fa0e57eae4c5c32745f886949bdd7ca85dbb19375",
+ "abstract_chars": 3596,
+ "latency_s": 13.0,
+ "timestamp": "2026-11-13T23:20:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness decision analysis based on published literature, not a prospective cohort study evaluating the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1172,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness decision analysis based on published literature, not a prospective cohort study evaluating the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia against a clinical reference standard."
+}

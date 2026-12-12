@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "8885503",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2aa9a769efa5a1629bf937661ba5f77d7a2d48aca5d1762f09fbfe5326657d98",
+ "abstract_chars": 549,
+ "latency_s": 2.3,
+ "timestamp": "2026-11-13T22:48:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of an unusual clinical presentation of typhoid fever, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 482,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of an unusual clinical presentation of typhoid fever, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard, so it clearly fails the selection criteria."
+}

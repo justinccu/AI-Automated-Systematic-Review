@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23485823",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "39057ac7fcd188c0f8d05af6dde37ae537903bc2af4b659cd21f1fb7705a1a2b",
+ "abstract_chars": 1512,
+ "latency_s": 21.2,
+ "timestamp": "2026-11-13T23:14:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (multiplex PCR) in neonates with suspected sepsis against blood culture as the reference standard, directly matching the review's index test, participants, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 731,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (multiplex PCR) in neonates with suspected sepsis against blood culture as the reference standard, directly matching the review's index test, participants, and reference standard criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "18426555",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eccfb3e681891c78c7f28c07fff1a9272700e573ed454fbb2354e290076f93ba",
+ "abstract_chars": 1298,
+ "latency_s": 20.75,
+ "timestamp": "2026-11-13T23:01:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates EGCG's effect on bronchial tumor cell migration using 2D and 3D cell culture models, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 886,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates EGCG's effect on bronchial tumor cell migration using 2D and 3D cell culture models, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility."
+}

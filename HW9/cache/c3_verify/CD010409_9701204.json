@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "9701204",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d5c2907f2c30bcbfcf2d2e9b7bbd9c99c3186e87d278392a6eb7a436220eb830",
+ "abstract_chars": 1422,
+ "latency_s": 3.66,
+ "timestamp": "2026-11-13T23:01:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is women with primary peritoneal adenocarcinoma, not vulval cancer, and it does not evaluate sentinel node assessment with traceable agents against complete inguinofemoral lymphadenectomy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study population is women with primary peritoneal adenocarcinoma, not vulval cancer, and it does not evaluate sentinel node assessment with traceable agents against complete inguinofemoral lymphadenectomy."
+}

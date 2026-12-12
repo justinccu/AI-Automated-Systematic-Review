@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "7592284",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4ad0e538de89faa9a0d84e6195929f8e40e3f2d58b6d23ed758a09495c9d7791",
+ "abstract_chars": 900,
+ "latency_s": 3.67,
+ "timestamp": "2026-11-13T23:03:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This narrative review addresses imaging for postpartum abdominal pain (including ovarian vein thrombosis and HELLP complications), not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with clinical follow-up or pulmonary angiography as reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 525,
+  "completion": 80
+ },
+ "decision": "exclude",
+ "reason": "This narrative review addresses imaging for postpartum abdominal pain (including ovarian vein thrombosis and HELLP complications), not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with clinical follow-up or pulmonary angiography as reference standard."
+}

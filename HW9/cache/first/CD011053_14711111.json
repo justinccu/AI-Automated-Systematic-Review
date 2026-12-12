@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "14711111",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "561edb49089b61eca4a52fdf2df41e784fea48e935b823c4ea5e7bd2d07859a7",
+ "abstract_chars": 512,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:36:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns intracranial hemorrhage in autoimmune thrombocytopenic purpura and does not evaluate CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 333,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns intracranial hemorrhage in autoimmune thrombocytopenic purpura and does not evaluate CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy."
+}

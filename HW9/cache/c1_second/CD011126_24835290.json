@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "24835290",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "637733b34f6f5aca7e70ccf899f3c506a026bb2ab9cd36d975131acd2ee9762a",
+ "abstract_chars": 1749,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-13T22:41:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on radioguided surgery and perioperative imaging in oncology, not a diagnostic test accuracy study of 3D versus 2D saline infusion sonography in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 855,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on radioguided surgery and perioperative imaging in oncology, not a diagnostic test accuracy study of 3D versus 2D saline infusion sonography in women with AUB or subfertility."
+}

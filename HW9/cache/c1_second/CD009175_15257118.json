@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "15257118",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4f322fd8c23a89305a87b7ed3c675f33454e2f790ce5e53e3ac4c478b5cb39a5",
+ "abstract_chars": 0,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:39:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title/abstract provides no indication of a prospective, consecutively recruited diagnostic accuracy study with M. pneumoniae confirmation and clinical symptom/sign data, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 295,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The title/abstract provides no indication of a prospective, consecutively recruited diagnostic accuracy study with M. pneumoniae confirmation and clinical symptom/sign data, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "17329010",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8bf446da07ef881e64b1aa611557decfeb5f830249754ffe68e5678dee592951",
+ "abstract_chars": 1350,
+ "latency_s": 2.96,
+ "timestamp": "2026-11-13T23:04:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates both 2D and 3D contrast infusion sonography (HyCoSy/SIS) against hysteroscopy as reference standard for uterine cavity abnormalities in infertile women, plausibly meeting the population, index test, and reference standard criteria, with full-text review needed to confirm focal intracavitary lesion outcomes.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1095,
+  "completion": 87
+ },
+ "decision": "include",
+ "reason": "The study evaluates both 2D and 3D contrast infusion sonography (HyCoSy/SIS) against hysteroscopy as reference standard for uterine cavity abnormalities in infertile women, plausibly meeting the population, index test, and reference standard criteria, with full-text review needed to confirm focal intracavitary lesion outcomes."
+}

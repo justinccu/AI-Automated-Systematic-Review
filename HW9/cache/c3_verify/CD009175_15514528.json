@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "15514528",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0a514d186778f62efb1effec01572a14936ebf6f834ab7938d9408c4bf5d2e16",
+ "abstract_chars": 1644,
+ "latency_s": 2.96,
+ "timestamp": "2026-11-13T22:50:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective study of trauma patients examines risk factors for post-traumatic pneumonia rather than prospectively recruiting children with community-acquired pneumonia or assessing diagnostic accuracy of symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 785,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This retrospective study of trauma patients examines risk factors for post-traumatic pneumonia rather than prospectively recruiting children with community-acquired pneumonia or assessing diagnostic accuracy of symptoms/signs for M. pneumoniae."
+}

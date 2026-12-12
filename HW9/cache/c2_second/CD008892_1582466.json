@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "1582466",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "11cb90c53fba216cb86367de1ed2a8083f0ca88c34160e230cdb21dd2f41032f",
+ "abstract_chars": 1513,
+ "latency_s": 2.21,
+ "timestamp": "2026-11-13T22:45:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in chickens evaluating an ELISA for Salmonella typhimurium (not S. Typhi/Paratyphi in symptomatic humans in endemic areas), so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 659,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in chickens evaluating an ELISA for Salmonella typhimurium (not S. Typhi/Paratyphi in symptomatic humans in endemic areas), so it clearly does not meet the selection criteria."
+}

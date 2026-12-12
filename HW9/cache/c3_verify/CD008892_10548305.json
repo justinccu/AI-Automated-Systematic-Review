@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "10548305",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "786897c1ff6bf36c707e2db6fb3c1a3a699a65d901f5008b8cbec8afdea95a65",
+ "abstract_chars": 1081,
+ "latency_s": 3.23,
+ "timestamp": "2026-11-13T22:44:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective diagnostic accuracy study of commercial enteric fever RDTs (Typhidot, Typhidot-M) versus blood culture (Grade 2 reference standard) in children with suspected typhoid fever in an endemic area, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "This is a prospective diagnostic accuracy study of commercial enteric fever RDTs (Typhidot, Typhidot-M) versus blood culture (Grade 2 reference standard) in children with suspected typhoid fever in an endemic area, meeting the selection criteria."
+}

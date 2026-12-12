@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "2466187",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ebec1016edc10abf92e71015e3ac5d6471fc2576063c8a578a17a345fafd846",
+ "abstract_chars": 774,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:38:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (dog) study of pancreatic head resection methods examining insulin reserve and morphology, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak in humans.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 431,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (dog) study of pancreatic head resection methods examining insulin reserve and morphology, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak in humans."
+}

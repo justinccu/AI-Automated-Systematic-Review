@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "12577501",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "48eb710e5142b9ebca446acd83ab8affb77bc9b2533d560b5d3084ce282fcb4d",
+ "abstract_chars": 542,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:41:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates M. genitalium PCR in pregnant women for association with preterm labor, not molecular diagnosis of sepsis in neonates compared with microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 364,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates M. genitalium PCR in pregnant women for association with preterm labor, not molecular diagnosis of sepsis in neonates compared with microbial cultures."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "10702512",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4217cf79caa24b6b31ac35bc41bb584740bcdd00567752d4343343486a30d915",
+ "abstract_chars": 420,
+ "latency_s": 42.64,
+ "timestamp": "2026-11-13T22:45:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a rapid dot blot test for detecting Salmonella Typhi infection in patients with typhoid fever from endemic areas (Colombia and Peru), meeting the criteria for diagnostic accuracy studies of enteric fever RDTs in symptomatic persons living in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 494,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study evaluates a rapid dot blot test for detecting Salmonella Typhi infection in patients with typhoid fever from endemic areas (Colombia and Peru), meeting the criteria for diagnostic accuracy studies of enteric fever RDTs in symptomatic persons living in endemic areas."
+}

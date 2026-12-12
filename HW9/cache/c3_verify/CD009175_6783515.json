@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "6783515",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e9240cbf0f8b39e24813348da95263c0c92873dc2b9ddce3e1d60985ab47d22d",
+ "abstract_chars": 0,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-13T22:52:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests a serological study of M. pneumoniae in children with respiratory infections, and with no abstract available there is insufficient information to rule out prospective recruitment, CAP population, or clinical signs data, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 409,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "The title suggests a serological study of M. pneumoniae in children with respiratory infections, and with no abstract available there is insufficient information to rule out prospective recruitment, CAP population, or clinical signs data, so it cannot be excluded at title/abstract screening."
+}

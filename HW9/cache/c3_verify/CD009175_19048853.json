@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "19048853",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d3d64deff6c13d0877eb25322fb9c9d13399d66dfd7ea5d8ce8125464b31c920",
+ "abstract_chars": 0,
+ "latency_s": 39.78,
+ "timestamp": "2026-11-13T22:51:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates the study is about patients vaccinated with Pneumo-23 (pneumococcal vaccine) and does not mention children/adolescents, Mycoplasma pneumoniae, or clinical symptoms/signs for its diagnosis, but per title/abstract screening rules a record with no abstract that cannot be clearly ruled out should be included; however, the focus on vaccinated patients and treatment peculiarities does not clearly exclude the possibility of pediatric CAP patients with M. pneumoniae confirmation, so it should be retained for full-text review.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 409,
+  "completion": 131
+ },
+ "decision": "exclude",
+ "reason": "The title indicates the study is about patients vaccinated with Pneumo-23 (pneumococcal vaccine) and does not mention children/adolescents, Mycoplasma pneumoniae, or clinical symptoms/signs for its diagnosis, but per title/abstract screening rules a record with no abstract that cannot be clearly ruled out should be included; however, the focus on vaccinated patients and treatment peculiarities does not clearly exclude the possibility of pediatric CAP patients with M. pneumoniae confirmation, so it should be retained for full-text review."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "15901277",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "695fba8355f7c7c7a653b69cbeafbe0739cbf24ed0d666c17ea92e8163d393d9",
+ "abstract_chars": 0,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-13T22:41:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns uterine artery embolization for bleeding after myomectomy and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for diagnosing intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record concerns uterine artery embolization for bleeding after myomectomy and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for diagnosing intracavitary lesions."
+}

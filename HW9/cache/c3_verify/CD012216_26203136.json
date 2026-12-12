@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26203136",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0a77e06c1ab5017fb42c3b93556652afa3cdc51aa6c14c3c247f595660c233d7",
+ "abstract_chars": 2714,
+ "latency_s": 7.15,
+ "timestamp": "2026-11-13T23:20:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is cognitively normal individuals, not people with MCI, so it clearly does not meet the criterion requiring an MCI cohort at time of testing.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1000,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study population is cognitively normal individuals, not people with MCI, so it clearly does not meet the criterion requiring an MCI cohort at time of testing."
+}

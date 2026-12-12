@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "20827780",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "89e27b40506b958367d27ac4ec77b6193adebea999c4fce404c8bd5d1a41d4f0",
+ "abstract_chars": 1610,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:37:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates rotavirus viral load and shedding in neonates using RT-PCR but does not assess a molecular assay against microbial cultures for diagnosis of bacterial or fungal sepsis, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 537,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates rotavirus viral load and shedding in neonates using RT-PCR but does not assess a molecular assay against microbial cultures for diagnosis of bacterial or fungal sepsis, so it clearly fails the index test and target condition criteria."
+}

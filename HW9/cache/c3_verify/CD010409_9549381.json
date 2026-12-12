@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "9549381",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "742334450b6b438583876827a66613a8d741211a36c7e184d249b94b82c51108",
+ "abstract_chars": 204,
+ "latency_s": 7.21,
+ "timestamp": "2026-11-13T23:01:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a benign nodal lesion in a man and does not evaluate the diagnostic accuracy of traceable agents for sentinel node assessment against complete inguinofemoral lymphadenectomy in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 415,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a benign nodal lesion in a man and does not evaluate the diagnostic accuracy of traceable agents for sentinel node assessment against complete inguinofemoral lymphadenectomy in women with vulval cancer."
+}

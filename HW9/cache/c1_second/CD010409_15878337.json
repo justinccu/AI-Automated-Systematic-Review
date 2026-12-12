@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "15878337",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "75fa2730f25943f1bdd83db981b3d461188dedee45e1c39df6bfe998047272f5",
+ "abstract_chars": 1837,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:40:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns cathepsin protease biology in tumors and immune cells, not sentinel node assessment or diagnostic accuracy for groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 658,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This record concerns cathepsin protease biology in tumors and immune cells, not sentinel node assessment or diagnostic accuracy for groin lymph node metastasis in vulval cancer."
+}

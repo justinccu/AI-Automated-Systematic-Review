@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "22610707",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e9b88ac81ad68c59a684349ac45f8f5b738339598c1a29266b42b1e1d474fd25",
+ "abstract_chars": 1622,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-13T22:41:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates molecular detection of HCMV (a viral congenital/perinatal infection) rather than bacterial or fungal culture-positive sepsis, so it does not meet the review's target condition or reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates molecular detection of HCMV (a viral congenital/perinatal infection) rather than bacterial or fungal culture-positive sepsis, so it does not meet the review's target condition or reference standard criteria."
+}

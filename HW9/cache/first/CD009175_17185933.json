@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "17185933",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4151986212806273552270e8dd224a06895a74fa2ae2634216f89fccf22c1ad4",
+ "abstract_chars": 1944,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:36:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of an adult with erythema multiforme and Chlamydia pneumoniae, not a prospective consecutive study of children with community-acquired pneumonia reporting symptom/sign accuracy data for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of an adult with erythema multiforme and Chlamydia pneumoniae, not a prospective consecutive study of children with community-acquired pneumonia reporting symptom/sign accuracy data for M. pneumoniae."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "19556369",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0b2938a4c4e1edfb4d8578c0f5f1864dee3434831f74719c7ad4cd3f512e628f",
+ "abstract_chars": 1304,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:37:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates antimicrobial resistance patterns for detecting PVL- or TSST-1-producing MRSA in a hospital setting, not molecular assays for diagnosing sepsis in neonates, so it clearly does not meet the participants or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 533,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates antimicrobial resistance patterns for detecting PVL- or TSST-1-producing MRSA in a hospital setting, not molecular assays for diagnosing sepsis in neonates, so it clearly does not meet the participants or index test criteria."
+}

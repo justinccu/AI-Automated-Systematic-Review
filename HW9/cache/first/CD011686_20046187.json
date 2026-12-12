@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "20046187",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f91a9a925d2b67a37f7ff98b68558696146313d69fba297600252fb88f306eec",
+ "abstract_chars": 1774,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:37:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of acute lymphoblastic leukemia presenting with back pain and vertebral compression, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of acute lymphoblastic leukemia presenting with back pain and vertebral compression, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma."
+}

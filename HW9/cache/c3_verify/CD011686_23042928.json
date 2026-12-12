@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "23042928",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "86347ab7e63e431c2b5a00d8f224353237efc53e38d845607dd499050c28aa64",
+ "abstract_chars": 1667,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T23:09:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively applies NEXUS criteria to blunt trauma patients with CT as the reference standard, and the abstract does not specify the population age, so it cannot be ruled out as including children at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 685,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study prospectively applies NEXUS criteria to blunt trauma patients with CT as the reference standard, and the abstract does not specify the population age, so it cannot be ruled out as including children at title/abstract screening."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "21644051",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8d451eeea691be3d70e5b50ff9642346f2b2a36ce128cf35bbb99d4ca3cc6b23",
+ "abstract_chars": 1875,
+ "latency_s": 4.29,
+ "timestamp": "2026-11-13T23:09:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is adults (\u226516 years), which clearly violates the pediatric population criterion, and it does not evaluate the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 959,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study population is adults (\u226516 years), which clearly violates the pediatric population criterion, and it does not evaluate the NEXUS criteria or Canadian C-spine Rule."
+}

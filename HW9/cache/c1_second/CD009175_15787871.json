@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "15787871",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "62afa2c401873b483812aacdd0fe72758fda1851080b06fb41c592cbff9cfdb1",
+ "abstract_chars": 2263,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:39:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns Chlamydia pneumoniae infection and asthma/allergic rhinitis outcomes, not Mycoplasma pneumoniae diagnosis in children with community-acquired pneumonia, so it clearly does not meet the review's population, target condition, or diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 846,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study concerns Chlamydia pneumoniae infection and asthma/allergic rhinitis outcomes, not Mycoplasma pneumoniae diagnosis in children with community-acquired pneumonia, so it clearly does not meet the review's population, target condition, or diagnostic accuracy criteria."
+}

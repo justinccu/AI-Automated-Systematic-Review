@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "25178670",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f9bb6869a57bbdab802cc8403e1baf473a2c71cd05e8dffd3cf257fc5870acf5",
+ "abstract_chars": 1767,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:38:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates viral CSF PCR for CNS disorders in pediatric and adult patients, not molecular assays for bacterial/fungal sepsis in neonates against microbial cultures, so it clearly does not meet the participants, index test, or reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 689,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates viral CSF PCR for CNS disorders in pediatric and adult patients, not molecular assays for bacterial/fungal sepsis in neonates against microbial cultures, so it clearly does not meet the participants, index test, or reference standard criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "10831985",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ff4ca06a5dcd6b7eb8bd31382d7b45170585cdd784af2e708d4a50b1073224d0",
+ "abstract_chars": 1679,
+ "latency_s": 4.17,
+ "timestamp": "2026-11-13T23:01:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates prenatal diagnosis of congenital CMV infection using amniotic fluid PCR and related tests, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnant patients, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates prenatal diagnosis of congenital CMV infection using amniotic fluid PCR and related tests, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnant patients, so it clearly fails the index test and target condition criteria."
+}

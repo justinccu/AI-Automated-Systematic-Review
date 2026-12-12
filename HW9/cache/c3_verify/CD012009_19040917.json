@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "19040917",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "483fb06838a887fd55aaf393227d270e336816275320a1857911da3fe3cb41ae",
+ "abstract_chars": 633,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T23:16:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pediatric case report of traumatic choledochoduodenal fistula with no pancreatic resection and no evaluation of drain fluid amylase for diagnosing pancreatic leak, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 528,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a pediatric case report of traumatic choledochoduodenal fistula with no pancreatic resection and no evaluation of drain fluid amylase for diagnosing pancreatic leak, so it clearly fails the selection criteria."
+}

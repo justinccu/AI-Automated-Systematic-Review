@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "7970053",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5f5d30b66d7cf290b6a1237f2a94ea5f4bec5af1f212138d66bd7981157dd5f7",
+ "abstract_chars": 1452,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T23:17:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns pancreatic trauma management and serum amylase/CT diagnosis of injury, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection, so it fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record concerns pancreatic trauma management and serum amylase/CT diagnosis of injury, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection, so it fails the population and index test criteria."
+}

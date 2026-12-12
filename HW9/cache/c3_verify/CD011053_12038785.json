@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "12038785",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "95caeca1e4e4978c91bdad00d68a53467d147923467b3953092a502c7381cdde",
+ "abstract_chars": 1108,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T23:01:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is an in vitro placental transfer study of fondaparinux and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The record is an in vitro placental transfer study of fondaparinux and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria."
+}

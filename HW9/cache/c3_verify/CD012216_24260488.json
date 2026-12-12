@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24260488",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1b965ca0ad0cf9cd4c0ec22bf887f408a5fd399d84b026ab58aa6ed0156bfb0c",
+ "abstract_chars": 1690,
+ "latency_s": 3.73,
+ "timestamp": "2026-11-13T23:19:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates genetic interactions in relation to amyloid deposition rather than the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to Alzheimer's disease dementia or other dementias, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 816,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates genetic interactions in relation to amyloid deposition rather than the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to Alzheimer's disease dementia or other dementias, so it clearly does not meet the selection criteria."
+}

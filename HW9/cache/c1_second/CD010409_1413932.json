@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "1413932",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "59ffb1445a6fb9de6c0e8b8093103a768ca64d63fee1a75c33b5a50fdf4e7b47",
+ "abstract_chars": 1248,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-13T22:40:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns gastric non-Hodgkin's lymphoma treatment outcomes, not sentinel node assessment for groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The record concerns gastric non-Hodgkin's lymphoma treatment outcomes, not sentinel node assessment for groin lymph node metastasis in vulval cancer."
+}

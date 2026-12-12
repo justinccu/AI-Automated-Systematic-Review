@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "18839242",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4865ca242c796e03ce2aeca45da19334ed28e7d18c48b6dd6cfc881a00e5d11b",
+ "abstract_chars": 0,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:37:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a case report on IVC filter retrieval complications in pregnancy, not a consecutive series evaluating CTPA, lung scintigraphy, or MRA accuracy for pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 258,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a case report on IVC filter retrieval complications in pregnancy, not a consecutive series evaluating CTPA, lung scintigraphy, or MRA accuracy for pulmonary embolism."
+}

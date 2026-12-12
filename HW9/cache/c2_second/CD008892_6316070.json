@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "6316070",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "49215cde45df95626024298f9853de3170c4849018b0aabd248c27e1fcefa583",
+ "abstract_chars": 390,
+ "latency_s": 2.83,
+ "timestamp": "2026-11-13T22:47:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical case series of typhoid fever patients and does not assess the diagnostic accuracy of a rapid diagnostic test against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 401,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical case series of typhoid fever patients and does not assess the diagnostic accuracy of a rapid diagnostic test against a reference standard."
+}

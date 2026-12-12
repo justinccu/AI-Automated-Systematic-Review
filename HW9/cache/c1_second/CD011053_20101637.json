@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "20101637",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5f3d91865109ee85f366b8110e3c2225fe0ac74deecff8b04a8a918e8aa71a14",
+ "abstract_chars": 1670,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-13T22:40:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines soluble endoglin and Doppler velocimetry in pre-eclampsia and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 605,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study examines soluble endoglin and Doppler velocimetry in pre-eclampsia and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients."
+}

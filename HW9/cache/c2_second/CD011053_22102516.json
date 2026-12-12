@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "22102516",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "edefb60024c70ae14718739e05db903df243a22e5b4dde47e209ebdf47392dc3",
+ "abstract_chars": 1916,
+ "latency_s": 2.04,
+ "timestamp": "2026-11-13T22:59:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates uterine artery Doppler for predicting pre-eclampsia, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 778,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates uterine artery Doppler for predicting pre-eclampsia, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy."
+}

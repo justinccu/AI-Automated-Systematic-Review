@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "25041573",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "480da4d4495359e41061aa3a9f54dac5400351bb3a0473291ffa37d1dab37bbe",
+ "abstract_chars": 1599,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T22:47:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a single case report of azithromycin treatment failure and does not evaluate the diagnostic accuracy of any rapid diagnostic test for enteric fever, so it clearly falls outside the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record is a single case report of azithromycin treatment failure and does not evaluate the diagnostic accuracy of any rapid diagnostic test for enteric fever, so it clearly falls outside the selection criteria."
+}

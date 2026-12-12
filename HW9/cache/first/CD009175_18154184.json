@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "18154184",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "675b0fa21245ee21ea6f3b8c467db5faf5fa665ce1b0cd7650a68fb95c4b7116",
+ "abstract_chars": 676,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:36:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns infectious complications in chronic renal failure patients and does not prospectively recruit children with community-acquired pneumonia or assess diagnostic accuracy of symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study concerns infectious complications in chronic renal failure patients and does not prospectively recruit children with community-acquired pneumonia or assess diagnostic accuracy of symptoms/signs for M. pneumoniae."
+}

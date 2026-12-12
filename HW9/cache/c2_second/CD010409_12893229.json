@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "12893229",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9d7c081e677afd8855e58d30f119acebea4a7f7997682e4dcdf48501ad9fb13d",
+ "abstract_chars": 0,
+ "latency_s": 36.6,
+ "timestamp": "2026-11-13T22:55:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a sentinel lymph node procedure study in early vulvar cancer, and with no abstract available there is insufficient information to rule out eligibility against the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 311,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "The title indicates a sentinel lymph node procedure study in early vulvar cancer, and with no abstract available there is insufficient information to rule out eligibility against the selection criteria."
+}

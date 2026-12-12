@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "21034603",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "178bb2504d237248fb6f167a8f0491d583995a9192e9813d669e755c06150b75",
+ "abstract_chars": 1139,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:36:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study on airborne particulate matter and pulmonary inflammation, not a study of children with community-acquired pneumonia evaluating symptoms/signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study on airborne particulate matter and pulmonary inflammation, not a study of children with community-acquired pneumonia evaluating symptoms/signs for M. pneumoniae diagnosis."
+}

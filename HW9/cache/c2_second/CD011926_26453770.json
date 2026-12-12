@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "26453770",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0cbb472b976352893283ba6392fb3d91f2f164d04e0f6e43b440254caa4f3d33",
+ "abstract_chars": 1107,
+ "latency_s": 33.47,
+ "timestamp": "2026-11-13T23:10:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates molecular detection of human parechoviruses in children with neurological or gastrointestinal illness, not molecular assays for diagnosing bacterial or fungal sepsis in neonates against culture reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates molecular detection of human parechoviruses in children with neurological or gastrointestinal illness, not molecular assays for diagnosing bacterial or fungal sepsis in neonates against culture reference standard."
+}

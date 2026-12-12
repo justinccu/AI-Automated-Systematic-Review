@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "4575869",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bc5fcaa73f575524c48e4414c71d0243ffeb4fe52df0b39e7595d8504cc2057f",
+ "abstract_chars": 0,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-13T23:17:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns experimental pancreas transplantation rather than diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 379,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record concerns experimental pancreas transplantation rather than diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection, so it clearly does not meet the selection criteria."
+}

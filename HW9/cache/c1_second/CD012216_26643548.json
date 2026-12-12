@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26643548",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1b2a6ef81bf2756508258559c1277fdfb48710973d3b676ac9671083bc6a0581",
+ "abstract_chars": 1829,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:42:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This cross-sectional study examines the association between florbetapir PET and gait speed rather than the diagnostic test accuracy of florbetapir PET for progression from MCI to dementia, so it does not meet the review's DTA selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 712,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This cross-sectional study examines the association between florbetapir PET and gait speed rather than the diagnostic test accuracy of florbetapir PET for progression from MCI to dementia, so it does not meet the review's DTA selection criteria."
+}

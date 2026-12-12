@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD008892",
+ "pmid": "2499065",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5fe5fbfa8b4dc434cdd01f251a384e06b726be473d8790ae79c0935ad7b1023a",
+ "abstract_chars": 0,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:38:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title concerns paratyphoid A and the Widal test, so it cannot be ruled out as a diagnostic accuracy study of an enteric fever test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 286,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title concerns paratyphoid A and the Widal test, so it cannot be ruled out as a diagnostic accuracy study of an enteric fever test."
+}

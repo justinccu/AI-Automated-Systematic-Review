@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "20970387",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "79ae3d1ce7db32d2539a4cace5c4a68f7e59db9748c53c37ab5e251bec5d4acf",
+ "abstract_chars": 1748,
+ "latency_s": 2.92,
+ "timestamp": "2026-11-13T23:05:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study directly compares 2D SIS and 3D SIS against hysteroscopy as the reference standard in infertile women (a specified population) for detecting intracavitary lesions, meeting the population, index test, reference standard, and study design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1266,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study directly compares 2D SIS and 3D SIS against hysteroscopy as the reference standard in infertile women (a specified population) for detecting intracavitary lesions, meeting the population, index test, reference standard, and study design criteria."
+}

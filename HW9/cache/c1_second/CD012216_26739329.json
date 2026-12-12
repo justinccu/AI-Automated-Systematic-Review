@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26739329",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ceca7895a293e0ab1e03c2bdc576fc31843abc2d8144f4c7eb20b1f7c143af28",
+ "abstract_chars": 2502,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:42:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This cross-sectional study of amyloid burden and cognition in depressed patients with MCI does not evaluate progression from MCI to dementia against a clinical reference standard, so it does not assess diagnostic test accuracy as required.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 993,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This cross-sectional study of amyloid burden and cognition in depressed patients with MCI does not evaluate progression from MCI to dementia against a clinical reference standard, so it does not assess diagnostic test accuracy as required."
+}

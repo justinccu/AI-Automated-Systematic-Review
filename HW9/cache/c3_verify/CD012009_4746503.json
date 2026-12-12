@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "4746503",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ec0f55a895cf7241a2fb3fabaf041f0b21b246070473f50d45f068047492e51e",
+ "abstract_chars": 0,
+ "latency_s": 3.1,
+ "timestamp": "2026-11-13T23:17:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates chronic pancreatic pleural effusions, not amylase in drain fluid at 48 hours or more after pancreatic resection, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 380,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The title indicates chronic pancreatic pleural effusions, not amylase in drain fluid at 48 hours or more after pancreatic resection, so it clearly does not meet the review's selection criteria."
+}

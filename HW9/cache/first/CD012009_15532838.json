@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "15532838",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2c1de52dec7b61817ccbd3b5aae2b482ea54650e9ad3e110342fda159ffe9019",
+ "abstract_chars": 1759,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:38:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak; it reports serum amylase and risk factors for fistula incidence.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak; it reports serum amylase and risk factors for fistula incidence."
+}

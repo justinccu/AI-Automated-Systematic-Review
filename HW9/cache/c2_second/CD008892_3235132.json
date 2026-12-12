@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "3235132",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dc11f7554ffb487c28f0b717cec374d34511a549b06debbae07ee799ee7804dc",
+ "abstract_chars": 0,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-13T22:46:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a comparison of rapid diagnostic tests for typhoid fever, which plausibly meets the criteria for enteric fever RDT accuracy studies, and the absence of an abstract provides no basis to rule it out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 313,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The title indicates a comparison of rapid diagnostic tests for typhoid fever, which plausibly meets the criteria for enteric fever RDT accuracy studies, and the absence of an abstract provides no basis to rule it out."
+}

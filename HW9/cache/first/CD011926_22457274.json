@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "22457274",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9bf9240a4b66e6ba923ed98da962875fe3d42cead133152d1a9e9e06415e4e51",
+ "abstract_chars": 1731,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-13T22:38:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines HIV infection as a risk factor for malaria incidence, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial culture.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 686,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This study examines HIV infection as a risk factor for malaria incidence, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial culture."
+}

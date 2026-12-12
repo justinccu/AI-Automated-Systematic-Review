@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "19010996",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "235d541a1f8a6fc4091122a024952c017b91ee0d3c984efdbc2e06b88607f270",
+ "abstract_chars": 1418,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:41:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates PCR for Chlamydia in children with chronic respiratory diseases, not molecular assays for sepsis in neonates with suspected sepsis compared with microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates PCR for Chlamydia in children with chronic respiratory diseases, not molecular assays for sepsis in neonates with suspected sepsis compared with microbial cultures."
+}

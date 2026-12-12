@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "22002525",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4fbe8d9372a9118d7b9065eaa012a81301b00492b2bf7d35b212e538c259ba1c",
+ "abstract_chars": 671,
+ "latency_s": 0.78,
+ "timestamp": "2026-11-13T22:41:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule, so it clearly fails the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 389,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This case report does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule, so it clearly fails the review's selection criteria."
+}

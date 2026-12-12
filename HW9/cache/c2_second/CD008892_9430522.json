@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "9430522",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fb2bbbc3e5f53aad2bb48a4569bb103c3a153af6497a961fdd4d1e77149a80e7",
+ "abstract_chars": 1565,
+ "latency_s": 2.58,
+ "timestamp": "2026-11-13T22:47:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses the longevity of antibody responses over time in already-diagnosed enteric fever patients rather than evaluating the diagnostic accuracy of the dot EIA against a reference standard in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 704,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study assesses the longevity of antibody responses over time in already-diagnosed enteric fever patients rather than evaluating the diagnostic accuracy of the dot EIA against a reference standard in symptomatic patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "25809067",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "848a4ebccf07b4f34b553ac79c78fa63ebb786b64d0c333dce6ed405d7753d44",
+ "abstract_chars": 1386,
+ "latency_s": 2.9,
+ "timestamp": "2026-11-13T23:12:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates an enhanced recovery pathway using drain fluid amylase as a risk stratification tool rather than assessing the diagnostic accuracy of amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 681,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates an enhanced recovery pathway using drain fluid amylase as a risk stratification tool rather than assessing the diagnostic accuracy of amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak."
+}

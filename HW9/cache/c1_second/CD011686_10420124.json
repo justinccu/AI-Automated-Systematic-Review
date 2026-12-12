@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "10420124",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd37b331e5fa4ccd3a176d80a5b8a7867fd86b978ce6e2e3671747992eae3823",
+ "abstract_chars": 1158,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:41:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a flexion-extension/SSEP/MRI clearance protocol, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 467,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a flexion-extension/SSEP/MRI clearance protocol, not the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

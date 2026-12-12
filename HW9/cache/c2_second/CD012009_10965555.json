@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "10965555",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "92050a30c24a17b346cab6b7e0e99ce2769e22162eccf50b9ea7c1958ffa13c2",
+ "abstract_chars": 1566,
+ "latency_s": 2.28,
+ "timestamp": "2026-11-13T22:42:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates amylase in pleural fluid for diagnosing pancreaticopleural fistula in chronic pancreatitis patients, not amylase in drain fluid at 48+ hours for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates amylase in pleural fluid for diagnosing pancreaticopleural fistula in chronic pancreatitis patients, not amylase in drain fluid at 48+ hours for diagnosing pancreatic leak after pancreatic resection."
+}

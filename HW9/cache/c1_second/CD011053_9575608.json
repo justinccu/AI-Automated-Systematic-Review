@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "9575608",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ea28853dc7d91bdbdd0187fa6127da26a43e1c5c8aa664147b8773c4ce41851",
+ "abstract_chars": 0,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:41:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates jugular vein thrombosis, not pulmonary embolism in pregnancy, and does not involve the index tests (CTPA, lung scintigraphy, or MRA) or the target population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 243,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The title indicates jugular vein thrombosis, not pulmonary embolism in pregnancy, and does not involve the index tests (CTPA, lung scintigraphy, or MRA) or the target population."
+}

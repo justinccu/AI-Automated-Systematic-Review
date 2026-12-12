@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "12791877",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "db69dc8182d52671ccccd9a49cd9a3bb275cd5f9f1739416ebf66e4af3d5773c",
+ "abstract_chars": 1397,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-13T23:11:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study develops a molecular typing method for characterizing GBS strains rather than evaluating a molecular assay for diagnosing sepsis in neonates against microbial culture, so it does not meet the index test/participants criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study develops a molecular typing method for characterizing GBS strains rather than evaluating a molecular assay for diagnosing sepsis in neonates against microbial culture, so it does not meet the index test/participants criterion."
+}

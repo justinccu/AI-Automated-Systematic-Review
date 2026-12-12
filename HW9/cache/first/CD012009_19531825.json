@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "19531825",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "04dae05052a8fec75e591839e8b822997bd18958b2b4c352cdfde97273dd8644",
+ "abstract_chars": 1652,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:38:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns acute pancreatitis during chemotherapy in children with leukaemia, not diagnostic accuracy of drain fluid amylase after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This record concerns acute pancreatitis during chemotherapy in children with leukaemia, not diagnostic accuracy of drain fluid amylase after pancreatic resection."
+}

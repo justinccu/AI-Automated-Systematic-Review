@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "25262282",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7b1dc392a984ea32eed5822cac18eeadef0d7e9f7a0e6476beee9a04a52de6e2",
+ "abstract_chars": 1664,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-13T23:17:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates preoperative ARFI imaging to predict pancreatic fistula risk rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more, so it does not assess the review's index test.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 782,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates preoperative ARFI imaging to predict pancreatic fistula risk rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more, so it does not assess the review's index test."
+}

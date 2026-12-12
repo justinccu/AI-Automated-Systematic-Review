@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11997310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "86ec9c899ca9973b1c4037aaad4c5f599ea8874950fb2373a3a8f05160f7a1e8",
+ "abstract_chars": 456,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-13T22:49:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review discussing clinical and pathological features of atypical pneumonias, not a primary study with prospectively recruited children and 2x2 diagnostic accuracy data as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 487,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review discussing clinical and pathological features of atypical pneumonias, not a primary study with prospectively recruited children and 2x2 diagnostic accuracy data as required by the selection criteria."
+}

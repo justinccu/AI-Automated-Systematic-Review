@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "3258087",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2dfa3103804068bf8c70405cae6332cecf04202773410af7d62b845eda5c699e",
+ "abstract_chars": 1626,
+ "latency_s": 39.96,
+ "timestamp": "2026-11-13T23:00:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a postmortem analysis of normal mediastinal lymph node size in cadavers and does not involve women with vulval cancer, sentinel node assessment with traceable agents, or comparison against inguinofemoral lymphadenectomy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 802,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study is a postmortem analysis of normal mediastinal lymph node size in cadavers and does not involve women with vulval cancer, sentinel node assessment with traceable agents, or comparison against inguinofemoral lymphadenectomy, so it clearly fails the selection criteria."
+}

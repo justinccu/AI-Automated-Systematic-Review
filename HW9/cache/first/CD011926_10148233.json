@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "10148233",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "416deee1918bca71bfcd9a73d4c8c281faf6bb4bc4dcdc4c531a2a3c9cb9bb1b",
+ "abstract_chars": 0,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-13T22:37:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a simplified EIA test for chlamydia, not a molecular assay for bacterial or fungal sepsis in neonates, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 249,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a simplified EIA test for chlamydia, not a molecular assay for bacterial or fungal sepsis in neonates, so it clearly does not meet the review's selection criteria."
+}

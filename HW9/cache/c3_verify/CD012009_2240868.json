@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "2240868",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a09265ca15cf29b8053d803251c3ab69fe2b183debcaba3ffe7c9b92a67ecc58",
+ "abstract_chars": 1494,
+ "latency_s": 4.7,
+ "timestamp": "2026-11-13T23:16:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is blunt abdominal trauma patients (not post-pancreatic resection) and the index test is ERP (not amylase in drain fluid), so it clearly fails both the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study population is blunt abdominal trauma patients (not post-pancreatic resection) and the index test is ERP (not amylase in drain fluid), so it clearly fails both the population and index test criteria."
+}

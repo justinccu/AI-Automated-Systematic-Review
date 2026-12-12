@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "17350203",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cc64d89b870244bcf0bca38f18c9e868c043a54a4e6ee56fccba1a908a7a7548",
+ "abstract_chars": 1057,
+ "latency_s": 22.93,
+ "timestamp": "2026-11-13T22:46:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid antibody test (TUBEX O9) for typhoid fever in febrile patients in an endemic area (Bangladesh) with culture as the reference standard, meeting the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 655,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid antibody test (TUBEX O9) for typhoid fever in febrile patients in an endemic area (Bangladesh) with culture as the reference standard, meeting the review's selection criteria."
+}

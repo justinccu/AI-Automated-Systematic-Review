@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "4103025",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5a61183492d4170a57f3bef0e248b6d7de9880303ebd9a5668cb3add3ba745db",
+ "abstract_chars": 0,
+ "latency_s": 2.35,
+ "timestamp": "2026-11-13T22:57:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about demonstrating tubercle bacilli in tissue sections using dye solutions, which is unrelated to sentinel node assessment for diagnosing groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 321,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study is about demonstrating tubercle bacilli in tissue sections using dye solutions, which is unrelated to sentinel node assessment for diagnosing groin lymph node metastasis in vulval cancer."
+}

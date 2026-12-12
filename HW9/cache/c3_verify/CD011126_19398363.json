@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "19398363",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b2b0a85c2ed622cfb31b0e9eb97bde08a5fe535f5cd5ba6b77b45854438edc9a",
+ "abstract_chars": 1194,
+ "latency_s": 7.11,
+ "timestamp": "2026-11-13T23:05:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses robotic assistance in gynaecological surgery and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 906,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record addresses robotic assistance in gynaecological surgery and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for intracavitary lesions, so it clearly fails the selection criteria."
+}

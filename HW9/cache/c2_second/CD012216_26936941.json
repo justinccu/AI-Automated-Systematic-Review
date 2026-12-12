@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26936941",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9f7a4f3a943b7536561e331650cc5cb576e6001e0853927b0b2de6099f7400b5",
+ "abstract_chars": 2713,
+ "latency_s": 3.1,
+ "timestamp": "2026-11-13T23:14:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the rate of amyloid accumulation and compares CSF versus PET detection timing rather than the diagnostic accuracy of florbetapir PET for predicting progression from MCI to dementia, and includes cognitively normal subjects rather than an MCI-only cohort.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 967,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the rate of amyloid accumulation and compares CSF versus PET detection timing rather than the diagnostic accuracy of florbetapir PET for predicting progression from MCI to dementia, and includes cognitively normal subjects rather than an MCI-only cohort."
+}

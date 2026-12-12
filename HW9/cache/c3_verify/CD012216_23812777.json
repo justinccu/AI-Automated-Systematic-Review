@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23812777",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "74595e46b70d37aad7919fa29986c2f8c4a9cb12e8d43a23a5279870e667b64e",
+ "abstract_chars": 942,
+ "latency_s": 3.18,
+ "timestamp": "2026-11-13T23:18:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of PET amyloid probe development rather than a primary diagnostic test accuracy study of 18F-florbetapir in a prospectively defined MCI cohort with a clinical reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 670,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of PET amyloid probe development rather than a primary diagnostic test accuracy study of 18F-florbetapir in a prospectively defined MCI cohort with a clinical reference standard, so it clearly does not meet the selection criteria."
+}

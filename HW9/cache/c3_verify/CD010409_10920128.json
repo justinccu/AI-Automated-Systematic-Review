@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "10920128",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "656d01319e31235089253526127b2960e28825f7624aa8c3dcea56d5ec57852d",
+ "abstract_chars": 2135,
+ "latency_s": 4.63,
+ "timestamp": "2026-11-13T22:57:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates sentinel lymph node assessment using traceable agents (technetium-99m nanocolloid and blue dye) with histological examination against complete inguinofemoral lymphadenectomy histology in vulval cancer patients, providing data suitable for two-by-two tables, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 815,
+  "completion": 81
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates sentinel lymph node assessment using traceable agents (technetium-99m nanocolloid and blue dye) with histological examination against complete inguinofemoral lymphadenectomy histology in vulval cancer patients, providing data suitable for two-by-two tables, meeting the selection criteria."
+}

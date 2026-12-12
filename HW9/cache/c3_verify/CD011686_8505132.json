@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "8505132",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "833882dcc04b1c23942a5bcef000cdbd43ba694146b39a3a2cfff4a7e203542c",
+ "abstract_chars": 568,
+ "latency_s": 14.64,
+ "timestamp": "2026-11-13T23:11:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report describing SCIWORA presentations and immobilization recommendations, and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children after blunt trauma.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 443,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report describing SCIWORA presentations and immobilization recommendations, and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children after blunt trauma."
+}

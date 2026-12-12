@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "15931452",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f972345e6dce5513da2784758766f55d5daa1865d2c0d3fe4f34bc0565701253",
+ "abstract_chars": 1386,
+ "latency_s": 3.34,
+ "timestamp": "2026-11-13T22:50:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not focus on children/adolescents with community-acquired pneumonia and lacks specific data on clinical symptoms/signs for diagnosing M. pneumoniae in a format that allows construction of 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 711,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study does not focus on children/adolescents with community-acquired pneumonia and lacks specific data on clinical symptoms/signs for diagnosing M. pneumoniae in a format that allows construction of 2x2 tables."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "24035123",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "960aab2447e145ce141d0936dc3c4af2e8f54285369ce1612d276b48193fd123",
+ "abstract_chars": 1813,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-13T22:37:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled only adult patients, so it clearly does not meet the criterion of involving a pediatric population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 584,
+  "completion": 33
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled only adult patients, so it clearly does not meet the criterion of involving a pediatric population."
+}

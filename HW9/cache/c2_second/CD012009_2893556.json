@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "2893556",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "36b10be1086402d793d17fd77a46028cd3241adbdc6014973c720629adacdc21",
+ "abstract_chars": 1477,
+ "latency_s": 6.27,
+ "timestamp": "2026-11-13T23:12:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates somatostatin analog treatment of established pancreaticocutaneous fistulas rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 662,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates somatostatin analog treatment of established pancreaticocutaneous fistulas rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "20198371",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1aa59f3655abe0dc59b91d75f6ff12ed94b144ddf0ec69ba332577e01e16199f",
+ "abstract_chars": 1609,
+ "latency_s": 2.4,
+ "timestamp": "2026-11-13T23:16:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population underwent gastrectomy for gastric cancer, not pancreatic resection, so it clearly does not meet the review's population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 704,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The study population underwent gastrectomy for gastric cancer, not pancreatic resection, so it clearly does not meet the review's population criterion."
+}

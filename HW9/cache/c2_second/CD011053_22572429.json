@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "22572429",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8ecbea4acb1ede1650e415bc514ce5eaff8056b5a7309c789a8b19ec34d26451",
+ "abstract_chars": 565,
+ "latency_s": 2.43,
+ "timestamp": "2026-11-13T22:59:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes thrombolytic therapy for prosthetic valve thrombosis, not diagnostic accuracy of imaging for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 397,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This record describes thrombolytic therapy for prosthetic valve thrombosis, not diagnostic accuracy of imaging for pulmonary embolism in pregnancy."
+}

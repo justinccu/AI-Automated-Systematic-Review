@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11421829",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0d3ed058a95b3ceacc3e8adad5b15c21492af634fd634307be265c0e9c3b5eda",
+ "abstract_chars": 1552,
+ "latency_s": 2.84,
+ "timestamp": "2026-11-13T22:49:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates risk factors for nosocomial ICU infections in a general (adult) ICU population, not the diagnostic accuracy of symptoms and signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study investigates risk factors for nosocomial ICU infections in a general (adult) ICU population, not the diagnostic accuracy of symptoms and signs for M. pneumoniae in children with community-acquired pneumonia."
+}

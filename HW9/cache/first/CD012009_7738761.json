@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "7738761",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0a5f4b7fc4d1ad9d5c36db23fca4da491b7527cfa98a16d1f4d0d52a4aaaa44a",
+ "abstract_chars": 1671,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:38:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns ERCP for pediatric pancreatic trauma, not the diagnostic accuracy of drain fluid amylase after pancreatic resection, so it clearly does not meet the review's population or test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 631,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study concerns ERCP for pediatric pancreatic trauma, not the diagnostic accuracy of drain fluid amylase after pancreatic resection, so it clearly does not meet the review's population or test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "10599198",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "51d7e4311bc355b172dad6c1cefadb355dcf96bc396659ebaced59cc569aedd9",
+ "abstract_chars": 723,
+ "latency_s": 5.46,
+ "timestamp": "2026-11-13T22:44:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment efficacy study of cefodoxime, not a diagnostic accuracy study of an enteric fever RDT, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 546,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment efficacy study of cefodoxime, not a diagnostic accuracy study of an enteric fever RDT, so it clearly does not meet the review's selection criteria."
+}

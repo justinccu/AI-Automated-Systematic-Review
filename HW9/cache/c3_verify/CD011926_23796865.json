@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23796865",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5b16a6de678b827a6e3799b24315befef018a1286ca52ba1f8328f0f260a8a01",
+ "abstract_chars": 1370,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T23:14:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for invasive meningococcal disease in a general population (all ages) rather than in neonates with suspected sepsis, so it clearly fails the participant criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for invasive meningococcal disease in a general population (all ages) rather than in neonates with suspected sepsis, so it clearly fails the participant criterion."
+}

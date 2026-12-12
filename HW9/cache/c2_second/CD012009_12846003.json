@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "12846003",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "08205aeeeda25d7f05aa2ed5421d1625de80ed66e131b7c99a683b9b790f5d85",
+ "abstract_chars": 1187,
+ "latency_s": 5.61,
+ "timestamp": "2026-11-13T22:43:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates amylase in drain fluid for predicting pancreatic fistula after pancreatic surgery, and although the title emphasizes day 1, the abstract reports measurements through postoperative day 9, so it may contain data at 48 hours or more and cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 549,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "The study evaluates amylase in drain fluid for predicting pancreatic fistula after pancreatic surgery, and although the title emphasizes day 1, the abstract reports measurements through postoperative day 9, so it may contain data at 48 hours or more and cannot be ruled out at title/abstract screening."
+}

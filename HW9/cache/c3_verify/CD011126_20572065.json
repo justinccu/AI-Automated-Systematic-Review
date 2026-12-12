@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "20572065",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9fb42a5a21bf8d58981cd797494229ba38ab8584e53e815e7235d56bbc965a75",
+ "abstract_chars": 1859,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-13T23:05:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey-based needs assessment of ultrasound training for medical students and residents, not a diagnostic accuracy study evaluating 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1001,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This is a survey-based needs assessment of ultrasound training for medical students and residents, not a diagnostic accuracy study evaluating 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility, so it clearly fails the selection criteria."
+}

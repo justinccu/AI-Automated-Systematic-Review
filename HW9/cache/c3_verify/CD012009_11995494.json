@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "11995494",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "483dfaf022dffd5412b70dc5c8443a4730427611e0eddee5988fe5d6dfd7c400",
+ "abstract_chars": 1576,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-13T23:15:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates amylase levels in drainage fluid after partial pancreatectomy (postoperative day 7, which is \u226548 hours) for detecting pancreatic anastomotic leakage, plausibly meeting the review's criteria for drain fluid amylase in diagnosing pancreatic leak post-resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 771,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "The study evaluates amylase levels in drainage fluid after partial pancreatectomy (postoperative day 7, which is \u226548 hours) for detecting pancreatic anastomotic leakage, plausibly meeting the review's criteria for drain fluid amylase in diagnosing pancreatic leak post-resection."
+}

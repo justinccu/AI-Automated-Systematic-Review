@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "14711763",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4022025ed1fbf46d053781495713af752936562a88e55ccb0d815fba744aa81c",
+ "abstract_chars": 1037,
+ "latency_s": 9.83,
+ "timestamp": "2026-11-13T22:41:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general narrative review of VTE in pregnancy covering risk factors, prevention and treatment, not a consecutive series of pregnant patients undergoing index imaging tests with reference standard follow-up for diagnostic accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 492,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a general narrative review of VTE in pregnancy covering risk factors, prevention and treatment, not a consecutive series of pregnant patients undergoing index imaging tests with reference standard follow-up for diagnostic accuracy."
+}

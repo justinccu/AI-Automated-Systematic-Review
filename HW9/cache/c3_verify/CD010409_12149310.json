@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "12149310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9b03480ed2442c11909be679fc438d08ab168d17f7fd4e6cf03ec8ec71428205",
+ "abstract_chars": 0,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T22:57:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a melanoma patient evaluated with PET scan, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 403,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a melanoma patient evaluated with PET scan, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

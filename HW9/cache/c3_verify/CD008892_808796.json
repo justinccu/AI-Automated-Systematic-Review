@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "808796",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c499bb43ef302ecf415754868d255b7ee25bed0091d13de007022f6eaa0e8ae6",
+ "abstract_chars": 369,
+ "latency_s": 2.44,
+ "timestamp": "2026-11-13T22:48:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of bacterial aortic aneurysm with no evaluation of a rapid diagnostic test for enteric fever and no diagnostic accuracy data in febrile patients, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 451,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of bacterial aortic aneurysm with no evaluation of a rapid diagnostic test for enteric fever and no diagnostic accuracy data in febrile patients, so it clearly fails the selection criteria."
+}

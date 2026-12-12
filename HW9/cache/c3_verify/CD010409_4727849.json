@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "4727849",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f42658eb7307596b91f69b473dfe9b169b91d948770db9936ca9697bd1f9e82c",
+ "abstract_chars": 0,
+ "latency_s": 11.98,
+ "timestamp": "2026-11-13T23:00:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns lymph node examination in Crohn's disease, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 389,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record concerns lymph node examination in Crohn's disease, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

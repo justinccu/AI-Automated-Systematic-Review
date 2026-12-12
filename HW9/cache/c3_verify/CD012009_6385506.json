@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "6385506",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9e4c0856a279f6dfc96d541dcccea97a1ebeb896dc9f9eacf8b189520150843f",
+ "abstract_chars": 2098,
+ "latency_s": 15.46,
+ "timestamp": "2026-11-13T23:18:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serum amylase and ERCP in biliary pancreatitis, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 826,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serum amylase and ERCP in biliary pancreatitis, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection, so it clearly does not meet the selection criteria."
+}

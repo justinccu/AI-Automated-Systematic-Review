@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "17298127",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8adc4f5569c2ce946ee552fbfd8fa8336ca978ae7574e0cedb0f41d20722c1ca",
+ "abstract_chars": 1895,
+ "latency_s": 9.67,
+ "timestamp": "2026-11-13T22:45:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This diagnostic accuracy study evaluates commercially available Widal test kits against blood culture in symptomatic patients in endemic areas, meeting the selection criteria for enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 704,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This diagnostic accuracy study evaluates commercially available Widal test kits against blood culture in symptomatic patients in endemic areas, meeting the selection criteria for enteric fever RDTs."
+}

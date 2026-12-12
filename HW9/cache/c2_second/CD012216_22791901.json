@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "22791901",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7256f045284e2e987bc62237b233074ee23a17acf34d072e74963e448b7126d1",
+ "abstract_chars": 817,
+ "latency_s": 8.77,
+ "timestamp": "2026-11-13T22:43:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares florbetapir-PET with PiB-PET in cognitively normal adults and AD patients, not in a prospectively defined MCI cohort with follow-up for progression to dementia as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study compares florbetapir-PET with PiB-PET in cognitively normal adults and AD patients, not in a prospectively defined MCI cohort with follow-up for progression to dementia as required by the selection criteria."
+}

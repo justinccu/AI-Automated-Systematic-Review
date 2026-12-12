@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "2094387",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "54afa5a70375f76b3724fc60d12819b9590080f01c4f04d8afd19f7d609b9313",
+ "abstract_chars": 652,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:39:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive epidemiological and microbiological follow-up study of Salmonella infections, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 447,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive epidemiological and microbiological follow-up study of Salmonella infections, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever."
+}

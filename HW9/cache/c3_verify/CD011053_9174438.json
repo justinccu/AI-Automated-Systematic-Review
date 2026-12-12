@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "9174438",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e75e5f5ec3223b84e32616599475948fbedbaa5a5a5e07caf6c944876f29ba9c",
+ "abstract_chars": 0,
+ "latency_s": 4.74,
+ "timestamp": "2026-11-13T23:04:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns subchorionic thrombohematoma in pregnancy with no mention of suspected pulmonary embolism or any index test (CTPA, lung scintigraphy, or MRA), so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 394,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record concerns subchorionic thrombohematoma in pregnancy with no mention of suspected pulmonary embolism or any index test (CTPA, lung scintigraphy, or MRA), so it clearly fails the selection criteria."
+}

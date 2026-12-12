@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "9802626",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1e1e75909e7c72ea3ffeda3910a37f93fbf0c84ee88348be4d1404dde867fe14",
+ "abstract_chars": 2003,
+ "latency_s": 51.37,
+ "timestamp": "2026-11-13T22:53:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment efficacy trial that does not assess the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae or report data suitable for constructing 2x2 tables, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 919,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment efficacy trial that does not assess the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae or report data suitable for constructing 2x2 tables, so it clearly fails the selection criteria."
+}

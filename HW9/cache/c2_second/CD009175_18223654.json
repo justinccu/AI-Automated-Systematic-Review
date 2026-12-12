@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "18223654",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4168144c05b2e7877d563a378027717ad523117946eedbb2494949b3cba4d920",
+ "abstract_chars": 1378,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T22:49:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study on allergic asthma mechanisms in mice, not a diagnostic accuracy study of Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study on allergic asthma mechanisms in mice, not a diagnostic accuracy study of Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

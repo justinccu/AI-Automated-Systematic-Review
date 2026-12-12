@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "11230418",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e061360ab1950e09e8928e71879b2e1c5fb0a904cb35159c82f70c2e98966e3b",
+ "abstract_chars": 2005,
+ "latency_s": 12.81,
+ "timestamp": "2026-11-13T22:39:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates the diagnostic accuracy of rapid serological tests (anti-Typhi IgM dipstick and TUBEX) for typhoid fever in patients from an endemic area (Vietnam), meeting the criteria for enteric fever RDT evaluation.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 801,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "This study evaluates the diagnostic accuracy of rapid serological tests (anti-Typhi IgM dipstick and TUBEX) for typhoid fever in patients from an endemic area (Vietnam), meeting the criteria for enteric fever RDT evaluation."
+}

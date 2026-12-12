@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "11428378",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d2928e6e509f0addb147f8c7e11f58918792f190ebe88526c95208072fbb049",
+ "abstract_chars": 2387,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:38:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns management of pancreatic duct injuries from blunt trauma in children, not diagnostic accuracy of drain fluid amylase after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 748,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This study concerns management of pancreatic duct injuries from blunt trauma in children, not diagnostic accuracy of drain fluid amylase after pancreatic resection."
+}

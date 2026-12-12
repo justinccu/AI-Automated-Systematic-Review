@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "12643233",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a30134af412ff5cce81c318640d73faae1467fcef8a66dcfcb18c568a1dae6a",
+ "abstract_chars": 1699,
+ "latency_s": 2.34,
+ "timestamp": "2026-11-13T22:47:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a prevalence survey using PCR and serology to detect M. pneumoniae and does not report diagnostic accuracy data on clinical symptoms and signs sufficient to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 708,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study is a prevalence survey using PCR and serology to detect M. pneumoniae and does not report diagnostic accuracy data on clinical symptoms and signs sufficient to construct 2x2 tables."
+}

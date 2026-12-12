@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "17298127",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9d1ba664cb6183505252b04f495e8c6cf1808918187ca00a8604b54a1caf9a33",
+ "abstract_chars": 1895,
+ "latency_s": 24.68,
+ "timestamp": "2026-11-13T22:46:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of commercially available Widal test kits (rapid agglutination tests) against a blood culture reference standard in symptomatic patients in an endemic area, which plausibly meets the review's criteria for enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 773,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of commercially available Widal test kits (rapid agglutination tests) against a blood culture reference standard in symptomatic patients in an endemic area, which plausibly meets the review's criteria for enteric fever RDTs."
+}

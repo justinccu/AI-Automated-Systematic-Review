@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "19901486",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6e6162ec91662291c0685cde2a93d6f7293b2612fc327cfd4c4378154f373790",
+ "abstract_chars": 1152,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:39:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of false-positive Widal tests in melioidosis patients, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever, and thus does not meet the review's inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of false-positive Widal tests in melioidosis patients, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever, and thus does not meet the review's inclusion criteria."
+}

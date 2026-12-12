@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "1808466",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6af8a8e6b9e839f3d2495f55d6cf5b25139de8c9346618d57c78fc6cb0e2f1ba",
+ "abstract_chars": 1080,
+ "latency_s": 40.34,
+ "timestamp": "2026-11-13T22:46:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a serosurvey of rickettsial infections and does not evaluate the diagnostic accuracy of any rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study is a serosurvey of rickettsial infections and does not evaluate the diagnostic accuracy of any rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it clearly fails the selection criteria."
+}

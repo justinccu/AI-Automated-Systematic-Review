@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "1501042",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "63d281ed3c6c005a12ff22d7693ac90c42d88b1015997a8110db35612653f1fc",
+ "abstract_chars": 934,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-13T22:35:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a diaphragmatic hernia following group B streptococcal pneumonia, not a study of clinical symptoms/signs for diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 462,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a diaphragmatic hernia following group B streptococcal pneumonia, not a study of clinical symptoms/signs for diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "19344306",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "97811ba254be3b08690133271eab9e5cc2c206860610238edbe2929497c60100",
+ "abstract_chars": 1610,
+ "latency_s": 36.45,
+ "timestamp": "2026-11-13T22:59:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cerebral venous thrombosis, not pulmonary embolism, and does not evaluate any of the index tests (CTPA, lung scintigraphy, or MRA) for diagnosing PE in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cerebral venous thrombosis, not pulmonary embolism, and does not evaluate any of the index tests (CTPA, lung scintigraphy, or MRA) for diagnosing PE in pregnancy."
+}

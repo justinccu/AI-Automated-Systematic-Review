@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "12532577",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3507a5a1c9b1bcdb9e4c79783e47f8edfaf723b384f307e69e2620512f118fe9",
+ "abstract_chars": 1095,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:39:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a Dot EIA rapid test for typhoid fever using blood/bone marrow culture as reference standard in an endemic region, plausibly meeting the review's criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a Dot EIA rapid test for typhoid fever using blood/bone marrow culture as reference standard in an endemic region, plausibly meeting the review's criteria."
+}

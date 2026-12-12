@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "1047798",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ff8667da340abacd17a7101446719b0abd73a2abf29f7e0d9ea20764ae4233ec",
+ "abstract_chars": 0,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:37:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a nursing grand rounds topic on caring for totally dependent patients, which does not involve evaluation of NEXUS criteria or Canadian C-spine Rule accuracy in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 264,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a nursing grand rounds topic on caring for totally dependent patients, which does not involve evaluation of NEXUS criteria or Canadian C-spine Rule accuracy in pediatric blunt trauma."
+}

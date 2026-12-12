@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "19843734",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7aa3a5400a881cbb9302438d2c52b1f01433ea0378996dae1757e9f9e1b4cc07",
+ "abstract_chars": 1830,
+ "latency_s": 3.02,
+ "timestamp": "2026-11-13T23:02:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates two index tests (CTPA and lung scintigraphy) in consecutive pregnant patients with suspected pulmonary embolism, and the abstract does not rule out use of clinical follow-up or pulmonary angiography as a reference standard, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 760,
+  "completion": 77
+ },
+ "decision": "include",
+ "reason": "The study evaluates two index tests (CTPA and lung scintigraphy) in consecutive pregnant patients with suspected pulmonary embolism, and the abstract does not rule out use of clinical follow-up or pulmonary angiography as a reference standard, so it cannot be excluded at title/abstract screening."
+}

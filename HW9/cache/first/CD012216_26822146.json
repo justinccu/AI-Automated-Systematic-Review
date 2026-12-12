@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "26822146",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ad6f0cf8e2e92c173c8e844707c6d80499ca324c1dd6ec4fa031822b87de3606",
+ "abstract_chars": 1983,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:38:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a placebo-controlled treatment trial in patients with Alzheimer's disease, not a diagnostic test accuracy study of 18F-florbetapir PET in people with MCI to detect progression to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 789,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a placebo-controlled treatment trial in patients with Alzheimer's disease, not a diagnostic test accuracy study of 18F-florbetapir PET in people with MCI to detect progression to dementia."
+}

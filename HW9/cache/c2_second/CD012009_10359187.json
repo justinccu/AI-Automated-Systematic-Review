@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "10359187",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b15ac73012108876fc9d69029fa0088577f272a8e45bb1e0b91c6b4a363d0cee",
+ "abstract_chars": 3154,
+ "latency_s": 38.24,
+ "timestamp": "2026-11-13T22:43:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serum amylase and management of traumatic pancreatic injuries in pediatric blunt abdominal trauma, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 929,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serum amylase and management of traumatic pancreatic injuries in pediatric blunt abdominal trauma, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

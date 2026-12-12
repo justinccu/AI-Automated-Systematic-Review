@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "6160076",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ba2986027a9bff17ee71727d9ce0894d7a80fc4c24c83058be06d74c13626215",
+ "abstract_chars": 1386,
+ "latency_s": 127.92,
+ "timestamp": "2026-11-13T23:19:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serum isoamylase patterns for diagnosing pancreatic pseudocysts, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 746,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serum isoamylase patterns for diagnosing pancreatic pseudocysts, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

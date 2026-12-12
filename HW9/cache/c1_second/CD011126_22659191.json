@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "22659191",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b24ee6bbaf7a5d07b3033360dd136138d13e3dfd1111484d5ee84c98388ceea7",
+ "abstract_chars": 1767,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:41:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a decision/cost-minimization analysis of a multivariate index assay for complex pelvic masses, not a diagnostic accuracy study comparing 2D and 3D saline infusion sonography against hysteroscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 923,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a decision/cost-minimization analysis of a multivariate index assay for complex pelvic masses, not a diagnostic accuracy study comparing 2D and 3D saline infusion sonography against hysteroscopy."
+}

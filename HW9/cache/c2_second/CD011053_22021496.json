@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "22021496",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0b397c8cdcf23f84f3a4ad06d252a691def08f1eaa86edc3f02a7251bf75cc5a",
+ "abstract_chars": 1765,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T22:59:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares image quality between two CTPA protocols and does not report diagnostic accuracy against a reference standard (clinical follow-up or pulmonary angiography), so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study compares image quality between two CTPA protocols and does not report diagnostic accuracy against a reference standard (clinical follow-up or pulmonary angiography), so it clearly does not meet the selection criteria."
+}

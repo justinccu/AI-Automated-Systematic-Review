@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "24306817",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "77ec5286609b7a8199b69aed4d125e365b56e031b7e64c44b9233a2a3f865642",
+ "abstract_chars": 1956,
+ "latency_s": 4.65,
+ "timestamp": "2026-11-13T23:17:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates drain pancreatic amylase (DPA) for diagnosing postoperative pancreatic fistula after pancreaticoduodenectomy, which directly matches the index test (amylase in drain fluid) and target condition (pancreatic leak after pancreatic resection), and although the abstract highlights POD 1-3 it cannot rule out that data at 48 hours or more are available, so full-text assessment is needed.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 941,
+  "completion": 105
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates drain pancreatic amylase (DPA) for diagnosing postoperative pancreatic fistula after pancreaticoduodenectomy, which directly matches the index test (amylase in drain fluid) and target condition (pancreatic leak after pancreatic resection), and although the abstract highlights POD 1-3 it cannot rule out that data at 48 hours or more are available, so full-text assessment is needed."
+}

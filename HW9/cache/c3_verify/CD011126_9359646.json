@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "9359646",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ec61373192e6e9afe0fd92e20ef1495b7d1980d3852180b0cc37e2d577d7ca46",
+ "abstract_chars": 1401,
+ "latency_s": 7.04,
+ "timestamp": "2026-11-13T23:07:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses endometrial thickness measurement as a predictor of bleeding in HRT users and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for focal intracavitary lesions, failing the index test and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 945,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study assesses endometrial thickness measurement as a predictor of bleeding in HRT users and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for focal intracavitary lesions, failing the index test and reference standard criteria."
+}

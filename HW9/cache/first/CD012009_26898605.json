@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "26898605",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5b67fad195bbf67c9d70a68514b816041793181c4dcdc35ddc76599c175233f8",
+ "abstract_chars": 1871,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:38:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serum amylase and CRP for risk stratification of pancreas-specific complications, not the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 691,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serum amylase and CRP for risk stratification of pancreas-specific complications, not the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak."
+}

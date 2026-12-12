@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "12144598",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ade74d7fabb8ff49eb4390ae1cfaa6db12d69d311fac68c68a41dbf2a5cd48a3",
+ "abstract_chars": 1132,
+ "latency_s": 3.22,
+ "timestamp": "2026-11-13T22:47:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is adult heroin users with overdose-related morbidity, not children and adolescents with community-acquired pneumonia, and it does not assess diagnostic accuracy of clinical symptoms/signs for Mycoplasma pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study population is adult heroin users with overdose-related morbidity, not children and adolescents with community-acquired pneumonia, and it does not assess diagnostic accuracy of clinical symptoms/signs for Mycoplasma pneumoniae."
+}

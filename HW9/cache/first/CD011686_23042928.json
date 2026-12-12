@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "23042928",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b2ce3d9ab65a448cd17b8721a2f81e1161f7c587662e299c5365e852be20a3c9",
+ "abstract_chars": 1667,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:37:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates NEXUS criteria application against CT-confirmed cervical spine injury in blunt trauma patients, which could plausibly meet the review's criteria, though the pediatric population is not specified in the abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates NEXUS criteria application against CT-confirmed cervical spine injury in blunt trauma patients, which could plausibly meet the review's criteria, though the pediatric population is not specified in the abstract."
+}

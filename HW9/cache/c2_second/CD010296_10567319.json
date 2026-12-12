@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "10567319",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6fc755ea3687641012265eb834b8a89a27b1c7eff18ad90cc5be3810cd1507b3",
+ "abstract_chars": 1955,
+ "latency_s": 2.02,
+ "timestamp": "2026-11-13T22:40:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates stent treatment of aortoiliac occlusive disease rather than endoleak detection after EVAR, and does not compare ultrasound against CT for endoleak diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 724,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates stent treatment of aortoiliac occlusive disease rather than endoleak detection after EVAR, and does not compare ultrasound against CT for endoleak diagnosis."
+}

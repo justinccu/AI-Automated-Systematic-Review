@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "16721859",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e54cfc59c9124db5bbe6a3f90ec6e7aec3bab8e9d70127e6dccc316d8240c6cf",
+ "abstract_chars": 902,
+ "latency_s": 2.95,
+ "timestamp": "2026-11-13T23:07:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a molecular assay for diagnosing congenital CMV infection (viral) rather than culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it does not meet the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a molecular assay for diagnosing congenital CMV infection (viral) rather than culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it does not meet the review's selection criteria."
+}

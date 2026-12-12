@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "16394912",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9ac15741cd17d3217e519cc6f034eaa75886cd58ae19ee421355534a9cee9d1f",
+ "abstract_chars": 1770,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:41:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled adult blunt-trauma patients, not children, so it clearly does not meet the pediatric population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled adult blunt-trauma patients, not children, so it clearly does not meet the pediatric population criterion."
+}

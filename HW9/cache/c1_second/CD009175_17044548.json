@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17044548",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f8e5b6a13177ae28c8a926641c4fda84f2bc69c9775fbcbc87e3fa2ab00845e0",
+ "abstract_chars": 883,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-13T22:39:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-of-treatment study with no data on clinical symptoms/signs or diagnostic accuracy of M. pneumoniae, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 459,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-of-treatment study with no data on clinical symptoms/signs or diagnostic accuracy of M. pneumoniae, so it clearly does not meet the review's selection criteria."
+}

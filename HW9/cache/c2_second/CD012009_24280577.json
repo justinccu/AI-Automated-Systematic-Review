@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "24280577",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d94b455f98e1cb9c45e05cb8886295a3374c039b21117bbaa0a97d75b2bc1878",
+ "abstract_chars": 1635,
+ "latency_s": 2.53,
+ "timestamp": "2026-11-13T23:11:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serum amylase and CT for diagnosing traumatic pancreatic injury in earthquake victims, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serum amylase and CT for diagnosing traumatic pancreatic injury in earthquake victims, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

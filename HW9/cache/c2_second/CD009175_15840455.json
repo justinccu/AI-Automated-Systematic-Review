@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "15840455",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1568ad2efd2417b3edfc564ed24feaa35311825298b55623b045ce220c20abe2",
+ "abstract_chars": 1466,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-13T22:48:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a prevalence surveillance study that does not report diagnostic accuracy data for clinical symptoms and signs, nor does it provide data to construct 2 x 2 tables for clinical features against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study is a prevalence surveillance study that does not report diagnostic accuracy data for clinical symptoms and signs, nor does it provide data to construct 2 x 2 tables for clinical features against a reference standard."
+}

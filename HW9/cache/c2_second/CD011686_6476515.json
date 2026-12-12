@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "6476515",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4d2d317530c3ecd9109c230d1425d8312642c5d23a52478665b4942c561d8ca0",
+ "abstract_chars": 1129,
+ "latency_s": 3.04,
+ "timestamp": "2026-11-13T23:06:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of adult trauma patients (implied by the exclusion of alcohol/drug intoxication and the context of 'class I level of consciousness'), not children, and it does not evaluate the NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 485,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of adult trauma patients (implied by the exclusion of alcohol/drug intoxication and the context of 'class I level of consciousness'), not children, and it does not evaluate the NEXUS criteria or the Canadian C-spine Rule."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "22592204",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3a5de2640acb36e3af53a68d46c4519c5d417975f2c375707936208cce3c2ef8",
+ "abstract_chars": 1992,
+ "latency_s": 11.0,
+ "timestamp": "2026-11-13T23:06:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates both 2D SIS and 3D SIS against hysteroscopy with histopathology in perimenopausal women with abnormal uterine bleeding, matching the population, index tests, and reference standard selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1125,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates both 2D SIS and 3D SIS against hysteroscopy with histopathology in perimenopausal women with abnormal uterine bleeding, matching the population, index tests, and reference standard selection criteria."
+}

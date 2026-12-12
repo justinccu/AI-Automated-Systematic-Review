@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "23313830",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8de7d8d81045ed0980105705f13387463ccafa1c216ba9f2c9d543bfd8b9e4c8",
+ "abstract_chars": 1650,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:38:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about the evolutionary genetics of primate bocaviruses in fecal samples from infants with gastroenteritis, not about molecular assays for diagnosing culture-positive sepsis in neonates.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 613,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study is about the evolutionary genetics of primate bocaviruses in fecal samples from infants with gastroenteritis, not about molecular assays for diagnosing culture-positive sepsis in neonates."
+}

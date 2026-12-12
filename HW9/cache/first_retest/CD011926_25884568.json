@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011926",
+ "pmid": "25884568",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f27ac84239c39507bc08f21631fa6f4b3f11c10fcaefc8998d7e8b6ad9da6391",
+ "abstract_chars": 1620,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-13T22:38:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological surveillance study of enterovirus infections in children, not an evaluation of a molecular assay's diagnostic accuracy against microbial cultures for neonatal sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 577,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological surveillance study of enterovirus infections in children, not an evaluation of a molecular assay's diagnostic accuracy against microbial cultures for neonatal sepsis."
+}

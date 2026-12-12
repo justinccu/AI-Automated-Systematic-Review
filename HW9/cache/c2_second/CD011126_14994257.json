@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "14994257",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fa6c8baeffa5a09cb1669c8c39897739ccfbb8722fd8f30e97dea32a3fe9e853",
+ "abstract_chars": 1204,
+ "latency_s": 22.99,
+ "timestamp": "2026-11-13T22:41:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population (patients with parovarian cystadenomas) and the diagnostic tests evaluated (sonography and MRI) do not match the review's criteria, which require women with AUB or subfertility and the use of 2D SIS and/or 3D SIS with hysteroscopy as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 840,
+  "completion": 86
+ },
+ "decision": "exclude",
+ "reason": "The study population (patients with parovarian cystadenomas) and the diagnostic tests evaluated (sonography and MRI) do not match the review's criteria, which require women with AUB or subfertility and the use of 2D SIS and/or 3D SIS with hysteroscopy as the reference standard."
+}

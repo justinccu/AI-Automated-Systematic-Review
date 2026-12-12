@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "10951797",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "416db8c440a248c1732ede0508c6070f14b5bf8df67408fdd5447cf00b172d50",
+ "abstract_chars": 1678,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T23:15:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a case series of pancreatic cystadenomas that does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 782,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study is a case series of pancreatic cystadenomas that does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection."
+}

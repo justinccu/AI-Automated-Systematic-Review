@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "9730299",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5a114fc3e84ddec859177cacbc1f3098a2b7cc3d4d1196c1fc889bfb77e061c7",
+ "abstract_chars": 1433,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:42:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an outbreak/epidemiological investigation using genotyping for strain typing, not a diagnostic accuracy study comparing a molecular assay to microbial culture for neonatal sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 529,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is an outbreak/epidemiological investigation using genotyping for strain typing, not a diagnostic accuracy study comparing a molecular assay to microbial culture for neonatal sepsis."
+}

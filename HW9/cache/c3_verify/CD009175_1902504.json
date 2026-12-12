@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "1902504",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f9da02adde8d130c462aeadbc12d485c9300c7c2afb5f2ef11174b38aa088f94",
+ "abstract_chars": 0,
+ "latency_s": 40.99,
+ "timestamp": "2026-11-13T22:51:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available, the record cannot be ruled out against the selection criteria (prospective consecutive recruitment of children with CAP, M. pneumoniae confirmation, and clinical symptom/sign data for 2x2 tables), so it must proceed to full-text screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 420,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "With no abstract available, the record cannot be ruled out against the selection criteria (prospective consecutive recruitment of children with CAP, M. pneumoniae confirmation, and clinical symptom/sign data for 2x2 tables), so it must proceed to full-text screening."
+}

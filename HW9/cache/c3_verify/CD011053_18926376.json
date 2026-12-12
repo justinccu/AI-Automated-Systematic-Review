@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "18926376",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3effb792086201fd754b38d235856f76902aa94907ec45e8cf5d68228ba0d40a",
+ "abstract_chars": 1474,
+ "latency_s": 5.39,
+ "timestamp": "2026-11-13T23:02:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of acquired hemophilia A after cupping and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of acquired hemophilia A after cupping and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "16688027",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9140cde046e663ac8e8c3bcf409e2e3a373b7add6c1f0a123cce2b6b8c74a13c",
+ "abstract_chars": 1422,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-13T23:08:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case series describing spinal fractures in abused children and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against any reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record is a case series describing spinal fractures in abused children and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against any reference standard."
+}

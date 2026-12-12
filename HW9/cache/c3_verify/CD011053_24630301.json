@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "24630301",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f1ff96902a054910b0f0d49bc45d7f8a67d5f1937f85735fb739686c4066e57a",
+ "abstract_chars": 1529,
+ "latency_s": 21.68,
+ "timestamp": "2026-11-13T23:03:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns hyperreactio luteinalis and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record concerns hyperreactio luteinalis and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria."
+}

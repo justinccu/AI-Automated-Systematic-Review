@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26822146",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "173244067975a02d7b227dcdfe3e4b2ba90e49bf72b4158efb6f0a8366bff66b",
+ "abstract_chars": 1983,
+ "latency_s": 7.97,
+ "timestamp": "2026-11-13T23:20:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a placebo-controlled treatment trial of bexarotene in patients with established Alzheimer's disease, not a diagnostic test accuracy study of 18F-florbetapir PET in people with MCI to predict progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 918,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record is a placebo-controlled treatment trial of bexarotene in patients with established Alzheimer's disease, not a diagnostic test accuracy study of 18F-florbetapir PET in people with MCI to predict progression to dementia."
+}

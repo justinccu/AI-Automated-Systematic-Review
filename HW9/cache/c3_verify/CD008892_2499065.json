@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "2499065",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "004ece2842f17b3abb7ead0ecba203640f6a80d84619a6122ff582857c46e259",
+ "abstract_chars": 0,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:47:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available, the title alone cannot rule out a diagnostic accuracy study of an enteric fever test (Widal) in symptomatic patients, so it should proceed to full-text screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 381,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "With no abstract available, the title alone cannot rule out a diagnostic accuracy study of an enteric fever test (Widal) in symptomatic patients, so it should proceed to full-text screening."
+}

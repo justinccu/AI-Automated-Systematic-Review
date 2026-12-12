@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "816697",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fc279e25115363d71c06acea5a96090272758831526fad6c0dec794a4de2d892",
+ "abstract_chars": 1298,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-13T22:48:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is apparently normal (asymptomatic) infants and children rather than patients with fever or symptoms suggestive of enteric fever, and it does not evaluate an RDT against a Grade 1 or Grade 2 reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 763,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study population is apparently normal (asymptomatic) infants and children rather than patients with fever or symptoms suggestive of enteric fever, and it does not evaluate an RDT against a Grade 1 or Grade 2 reference standard."
+}

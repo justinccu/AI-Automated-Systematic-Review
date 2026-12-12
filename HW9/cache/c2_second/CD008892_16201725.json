@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "16201725",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b5ddfac8cc4f5dc5842fed82b0819625570520e043283d1882d6d8197e648e8d",
+ "abstract_chars": 780,
+ "latency_s": 6.47,
+ "timestamp": "2026-11-13T22:45:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological surveillance study of typhoid fever frequency using the Widal test, not a diagnostic accuracy study comparing an RDT against a reference standard (blood/bone marrow culture or PCR).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological surveillance study of typhoid fever frequency using the Widal test, not a diagnostic accuracy study comparing an RDT against a reference standard (blood/bone marrow culture or PCR)."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25943346",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f3c4c436e2fd716ecd4c05097d9f7b2c6b7977d4491ede743d81e2a516e22139",
+ "abstract_chars": 2328,
+ "latency_s": 4.6,
+ "timestamp": "2026-11-13T23:19:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a cross-sectional evaluation of florbetapir PET imaging characteristics and safety comparing AD, MCI, and CN groups, with no longitudinal follow-up assessing progression from MCI to dementia against a reference standard as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1043,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study is a cross-sectional evaluation of florbetapir PET imaging characteristics and safety comparing AD, MCI, and CN groups, with no longitudinal follow-up assessing progression from MCI to dementia against a reference standard as required by the selection criteria."
+}

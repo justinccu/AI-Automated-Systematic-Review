@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "23124596",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f3552ae8ad269046807d5d17da93086bf74cdded2324576a9acd22fd79663323",
+ "abstract_chars": 1495,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:37:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates pelvic sonography for precocious puberty in girls, which does not match the population (women with AUB or subfertility) or the index test (2D/3D saline infusion sonography) criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 866,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates pelvic sonography for precocious puberty in girls, which does not match the population (women with AUB or subfertility) or the index test (2D/3D saline infusion sonography) criteria."
+}

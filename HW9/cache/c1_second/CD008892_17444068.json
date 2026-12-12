@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "17444068",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bbcc8a845770e4a6638c738b263a83df231e58b652d0d98eeba907e094a0d4b0",
+ "abstract_chars": 522,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:39:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report describing a clinical case of malaria with Salmonella septicaemia, not a diagnostic accuracy study of an enteric fever RDT.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 385,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a case report describing a clinical case of malaria with Salmonella septicaemia, not a diagnostic accuracy study of an enteric fever RDT."
+}

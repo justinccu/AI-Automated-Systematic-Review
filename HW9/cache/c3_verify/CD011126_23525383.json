@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23525383",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cd976e77485355e0bbdf2ac8f16dbaac96fc156eff568ea5d80361ff326a3d32",
+ "abstract_chars": 1839,
+ "latency_s": 13.17,
+ "timestamp": "2026-11-13T23:06:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The population is puerperal women within 48 hours of delivery rather than premenopausal women with AUB or subfertility or postmenopausal women with AUB, and the study does not evaluate 2D or 3D saline infusion sonography against hysteroscopy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1063,
+  "completion": 85
+ },
+ "decision": "exclude",
+ "reason": "The population is puerperal women within 48 hours of delivery rather than premenopausal women with AUB or subfertility or postmenopausal women with AUB, and the study does not evaluate 2D or 3D saline infusion sonography against hysteroscopy, so it clearly fails the selection criteria."
+}

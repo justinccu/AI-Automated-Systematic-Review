@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "20173511",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c85a080b9bfc0cf4fb2e86a9805ed73fd4c6d116c764949e541d1963a3f1bc39",
+ "abstract_chars": 2000,
+ "latency_s": 1.62,
+ "timestamp": "2026-11-13T22:37:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical case series on the lateral transcondylar approach for craniovertebral junction tumors and does not evaluate the diagnostic accuracy of NEXUS or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical case series on the lateral transcondylar approach for craniovertebral junction tumors and does not evaluate the diagnostic accuracy of NEXUS or the Canadian C-spine Rule in pediatric blunt trauma."
+}

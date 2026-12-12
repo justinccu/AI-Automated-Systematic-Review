@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "7821951",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c4f781f5b52ada98e158b9574fdc08c9adc55b59e19953947265c70a13d16d04",
+ "abstract_chars": 1063,
+ "latency_s": 3.45,
+ "timestamp": "2026-11-13T23:15:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses PCR fingerprinting for epidemiological typing of bacterial isolates in an outbreak investigation, not as a diagnostic index test evaluated against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study uses PCR fingerprinting for epidemiological typing of bacterial isolates in an outbreak investigation, not as a diagnostic index test evaluated against microbial culture in neonates with suspected sepsis."
+}

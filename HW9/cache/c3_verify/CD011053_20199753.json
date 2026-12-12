@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "20199753",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bcb2ceaa57167d01c17d92c57c0048e79c36ae9cfd9106e34e073fa76ce13936",
+ "abstract_chars": 626,
+ "latency_s": 2.59,
+ "timestamp": "2026-11-13T23:02:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a postpartum HELLP syndrome case with no suspicion of pulmonary embolism and no use of CTPA, lung scintigraphy, or MRA, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 505,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record describes a postpartum HELLP syndrome case with no suspicion of pulmonary embolism and no use of CTPA, lung scintigraphy, or MRA, so it clearly fails the selection criteria."
+}

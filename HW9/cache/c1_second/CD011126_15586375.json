@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "15586375",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1266d63b5f9afc9da8fabe97f4753963b85753ff39d1a7cfa744b306284348c7",
+ "abstract_chars": 0,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-13T22:41:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns 3D power Doppler features of uterine vascular malformation, not the diagnostic accuracy of 3D SIS versus 2D SIS for focal intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 560,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The title concerns 3D power Doppler features of uterine vascular malformation, not the diagnostic accuracy of 3D SIS versus 2D SIS for focal intracavitary lesions with hysteroscopy as reference."
+}

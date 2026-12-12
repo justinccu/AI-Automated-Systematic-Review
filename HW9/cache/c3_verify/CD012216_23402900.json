@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23402900",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2650cd0810aaad211c4a251e6235f153187ea704c18f95f036b7e5d3ad1c50f6",
+ "abstract_chars": 1736,
+ "latency_s": 26.38,
+ "timestamp": "2026-11-13T23:19:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study using 5XFAD transgenic mice, which clearly fails the selection criterion requiring prospectively defined cohorts of people with MCI.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 899,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study using 5XFAD transgenic mice, which clearly fails the selection criterion requiring prospectively defined cohorts of people with MCI."
+}

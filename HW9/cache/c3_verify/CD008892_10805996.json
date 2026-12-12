@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "10805996",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b71cdd3359f4def573e322e9efa27247a537f5ed39f3b4228bb05216c061ebaa",
+ "abstract_chars": 1310,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T22:44:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates genotoxicity of soil samples using Salmonella typhimurium assays and does not assess diagnostic accuracy of rapid diagnostic tests for enteric fever in symptomatic patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates genotoxicity of soil samples using Salmonella typhimurium assays and does not assess diagnostic accuracy of rapid diagnostic tests for enteric fever in symptomatic patients in endemic areas."
+}

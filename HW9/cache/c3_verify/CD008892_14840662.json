@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "14840662",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "67ffe9667d70c9d18badbd4188be62fc32a713d31bbb286f855501d2cd619408",
+ "abstract_chars": 0,
+ "latency_s": 5.1,
+ "timestamp": "2026-11-13T22:45:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a serological diagnostic method for Salmonella typhi infection, and with no abstract available it cannot be ruled out as a diagnostic accuracy study of an enteric fever test in endemic-area patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 388,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The title indicates a serological diagnostic method for Salmonella typhi infection, and with no abstract available it cannot be ruled out as a diagnostic accuracy study of an enteric fever test in endemic-area patients."
+}

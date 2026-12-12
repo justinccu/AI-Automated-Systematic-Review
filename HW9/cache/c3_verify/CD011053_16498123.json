@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "16498123",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "07865a6336d7b0777b95de53a5dc4f850afc093d7297e59d56ef1215b9ad4855",
+ "abstract_chars": 1538,
+ "latency_s": 4.9,
+ "timestamp": "2026-11-13T23:01:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses anthropomorphic phantoms to measure fetal radiation dose rather than a consecutive series of pregnant patients suspected of pulmonary embolism undergoing an index test with reference standard verification, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 760,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study uses anthropomorphic phantoms to measure fetal radiation dose rather than a consecutive series of pregnant patients suspected of pulmonary embolism undergoing an index test with reference standard verification, so it clearly fails the selection criteria."
+}

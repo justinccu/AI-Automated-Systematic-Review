@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "22608699",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "25ce969d25e3adf9cfa07302cf03d3aa92a96dfd3e70cb8669d05dece781e857",
+ "abstract_chars": 343,
+ "latency_s": 34.61,
+ "timestamp": "2026-11-13T23:14:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates HSV (viral) PCR rather than molecular assays for bacterial or fungal sepsis, so it does not meet the review's target condition of culture-positive bacterial and fungal sepsis in neonates.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 435,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates HSV (viral) PCR rather than molecular assays for bacterial or fungal sepsis, so it does not meet the review's target condition of culture-positive bacterial and fungal sepsis in neonates."
+}

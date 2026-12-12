@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "20676662",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c65ecc324505d122720e1e4946ec10d251e76ea2f546c2ef69e08a32d1f47444",
+ "abstract_chars": 1621,
+ "latency_s": 3.11,
+ "timestamp": "2026-11-13T22:59:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is colon cancer patients and the intervention is regional lymph node harvest count, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 811,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study population is colon cancer patients and the intervention is regional lymph node harvest count, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer."
+}

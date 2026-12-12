@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "21854487",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "79c5c3f1e6aacf8477b5bd5153965acedcec72c2e12613f6d800954fa7bbf869",
+ "abstract_chars": 1785,
+ "latency_s": 3.06,
+ "timestamp": "2026-11-13T23:09:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines factors associated with CT imaging use in pediatric trauma patients but does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which is required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 753,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study examines factors associated with CT imaging use in pediatric trauma patients but does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which is required by the selection criteria."
+}

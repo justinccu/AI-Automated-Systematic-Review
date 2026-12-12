@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "25226550",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "63080e888cd0c75e4e46147c98bf51f00e4fba72784ef0ffcd62b1fb6fc5d6f2",
+ "abstract_chars": 2431,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:38:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of two patients with traumatic brain injury/FTD, not a prospectively defined cohort of people with MCI undergoing 18F-florbetapir PET to assess progression to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 900,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of two patients with traumatic brain injury/FTD, not a prospectively defined cohort of people with MCI undergoing 18F-florbetapir PET to assess progression to dementia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "2941139",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "392c0c1daaf901d1ad695d60543479b322ac05f2f35fb76ae588a5cfdd5a8527",
+ "abstract_chars": 1492,
+ "latency_s": 4.69,
+ "timestamp": "2026-11-13T22:59:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns Hodgkin's disease in AIDS patients and does not evaluate sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record concerns Hodgkin's disease in AIDS patients and does not evaluate sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

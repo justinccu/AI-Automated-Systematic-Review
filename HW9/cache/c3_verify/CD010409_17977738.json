@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "17977738",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "11ba3990682d9968eab448d6e0df6f7b9c4da934f62da8896a443ffd1b3aa8a2",
+ "abstract_chars": 2334,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T22:58:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PET-CT detection of mediastinal lymph node metastases in non-small cell lung cancer, which clearly does not meet the review's population (women with vulval cancer) or intervention (sentinel node assessment of groin lymph nodes using traceable agents) criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 971,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PET-CT detection of mediastinal lymph node metastases in non-small cell lung cancer, which clearly does not meet the review's population (women with vulval cancer) or intervention (sentinel node assessment of groin lymph nodes using traceable agents) criteria."
+}

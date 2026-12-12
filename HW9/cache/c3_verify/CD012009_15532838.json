@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "15532838",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4f80331d634897bc6f6db753fc4243951f1aa60967f4733071d256d79b6a1414",
+ "abstract_chars": 1759,
+ "latency_s": 4.79,
+ "timestamp": "2026-11-13T23:16:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serum amylase on postoperative day 1 and risk factors for fistula incidence, not the diagnostic accuracy of drain fluid amylase at 48 hours or more as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 744,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serum amylase on postoperative day 1 and risk factors for fistula incidence, not the diagnostic accuracy of drain fluid amylase at 48 hours or more as required by the selection criteria."
+}

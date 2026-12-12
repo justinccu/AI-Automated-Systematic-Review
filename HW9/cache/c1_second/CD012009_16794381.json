@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "16794381",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c626c14b3c8cad2d4815d023a238a231666a9f64b3697071876a8d3b500f1ade",
+ "abstract_chars": 2061,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:42:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates timing of drain removal and postoperative complications, not the diagnostic accuracy of drain fluid amylase for pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 765,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates timing of drain removal and postoperative complications, not the diagnostic accuracy of drain fluid amylase for pancreatic leak."
+}

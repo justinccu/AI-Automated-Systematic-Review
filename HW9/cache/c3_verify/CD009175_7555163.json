@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "7555163",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e75b79b75859f338937cb51f7a5b3a065430d7e7d3396cf4d71294fc0d3a5553",
+ "abstract_chars": 1983,
+ "latency_s": 2.5,
+ "timestamp": "2026-11-13T22:52:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study retrospectively enrolled adults (\u226518 years) and evaluated blood culture utility rather than the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae in children, failing the population, index test, and design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 840,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study retrospectively enrolled adults (\u226518 years) and evaluated blood culture utility rather than the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae in children, failing the population, index test, and design criteria."
+}

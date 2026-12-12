@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "9840079",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b1adb873ca90dc863d254e0b03113854ae8c5fe836b243cef58f25751ed2d4f3",
+ "abstract_chars": 2497,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:42:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns long-term effects of transduodenal sphincterotomy after choledocholithotomy, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 918,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study concerns long-term effects of transduodenal sphincterotomy after choledocholithotomy, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20972810",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6edd3ec123373cd18048ffe0986a6372b8811e1da3e2fe548c95a3f7c2d9c570",
+ "abstract_chars": 1516,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T23:13:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children and adolescents with pneumococcal pneumonia and empyema, not neonates with suspected sepsis, so it clearly fails the participants criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 720,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study population is children and adolescents with pneumococcal pneumonia and empyema, not neonates with suspected sepsis, so it clearly fails the participants criterion."
+}

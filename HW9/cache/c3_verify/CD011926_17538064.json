@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "17538064",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f53869337dc8e24d5394d551c40522d34b3c1471aab4eef01d5b71450af5e763",
+ "abstract_chars": 1263,
+ "latency_s": 3.7,
+ "timestamp": "2026-11-13T23:12:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates an educational intervention on breastfeeding to prevent postnatal HIV transmission, not the diagnostic accuracy of molecular assays for neonatal sepsis compared with microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 576,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates an educational intervention on breastfeeding to prevent postnatal HIV transmission, not the diagnostic accuracy of molecular assays for neonatal sepsis compared with microbial cultures."
+}

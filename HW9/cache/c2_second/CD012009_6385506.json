@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "6385506",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "19c4f0af3ac60ceb60ce9f7b896093b3c163fa8bb8f07b2969b069545509967e",
+ "abstract_chars": 2098,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-13T23:12:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates diagnostic procedures for biliary pancreatitis (not pancreatic leak after pancreatic resection) and does not assess amylase in drain fluid, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 761,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates diagnostic procedures for biliary pancreatitis (not pancreatic leak after pancreatic resection) and does not assess amylase in drain fluid, so it clearly does not meet the review's selection criteria."
+}

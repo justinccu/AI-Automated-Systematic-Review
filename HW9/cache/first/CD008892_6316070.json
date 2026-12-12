@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "6316070",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "49215cde45df95626024298f9853de3170c4849018b0aabd248c27e1fcefa583",
+ "abstract_chars": 390,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:35:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical case series describing typhoid fever epidemiology and serodiagnosis, not a diagnostic accuracy study of rapid diagnostic tests, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 371,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical case series describing typhoid fever epidemiology and serodiagnosis, not a diagnostic accuracy study of rapid diagnostic tests, so it clearly does not meet the review's selection criteria."
+}

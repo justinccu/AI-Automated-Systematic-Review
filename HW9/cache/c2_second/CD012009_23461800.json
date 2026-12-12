@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "23461800",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "64f55a3fd28b7c3b615a00574294e9f687bc0353f7461621b8be801573b2aff5",
+ "abstract_chars": 1640,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-13T23:11:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates drain fluid amylase at postoperative day 1 (less than 48 hours) after gastrectomy rather than pancreatic resection, so it does not meet the index test timing or population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 693,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates drain fluid amylase at postoperative day 1 (less than 48 hours) after gastrectomy rather than pancreatic resection, so it does not meet the index test timing or population criteria."
+}

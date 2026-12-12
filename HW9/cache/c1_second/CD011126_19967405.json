@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "19967405",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5c99010052198c5f148f418a30661d7ecd4262bdd4cd6cf81899ded354ac354a",
+ "abstract_chars": 1258,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:41:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates GnRH analog ovarian protection in Hodgkin's lymphoma patients and does not assess the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy for focal intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 798,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates GnRH analog ovarian protection in Hodgkin's lymphoma patients and does not assess the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy for focal intracavitary lesions."
+}

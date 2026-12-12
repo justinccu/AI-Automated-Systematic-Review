@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "3110448",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "753bb325349875f9842da8914030bbcac33b2664890ee0cc15d41615857745e1",
+ "abstract_chars": 1026,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-13T23:17:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection; it examines enteral nutrition effects on pancreatic secretions in a single patient with a duodenal fistula.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection; it examines enteral nutrition effects on pancreatic secretions in a single patient with a duodenal fistula."
+}

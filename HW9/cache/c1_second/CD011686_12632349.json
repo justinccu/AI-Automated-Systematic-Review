@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "12632349",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3d0e9ffa3e22aa0f6c6c3d0aea275df39d7e883ab9667677e291680b0b951e7d",
+ "abstract_chars": 1901,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:41:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes development and initial evaluation of a local multidisciplinary cervical spine clearance pathway in children, not an evaluation of the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study describes development and initial evaluation of a local multidisciplinary cervical spine clearance pathway in children, not an evaluation of the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

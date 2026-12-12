@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "21052664",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7477ea281f6c9a0d0eb903115e5b29514ec9f1055f11cb2f862ef3a6c7f55783",
+ "abstract_chars": 1481,
+ "latency_s": 2.87,
+ "timestamp": "2026-11-13T23:02:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pregnant women with acute abdominal/pelvic pain evaluated with abdominal/pelvic MRI, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it fails both the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 695,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study population is pregnant women with acute abdominal/pelvic pain evaluated with abdominal/pelvic MRI, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it fails both the population and index test criteria."
+}

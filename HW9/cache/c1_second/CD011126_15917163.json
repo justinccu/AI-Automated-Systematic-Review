@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "15917163",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "551f68dae1295f24fc753e82956abee8ac1f0968c826e017353a44f28337b51c",
+ "abstract_chars": 1135,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-13T22:41:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of two patients with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly does not meet the diagnostic test accuracy study design criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 787,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of two patients with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly does not meet the diagnostic test accuracy study design criterion."
+}

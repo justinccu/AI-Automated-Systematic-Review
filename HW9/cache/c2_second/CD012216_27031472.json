@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "27031472",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f0c443d0a53c2be33ece7eb5e6e2e8af438a3499a34ef9c2d9a95bcbe62db606",
+ "abstract_chars": 1812,
+ "latency_s": 13.67,
+ "timestamp": "2026-11-13T23:15:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines cross-sectional differences in cortical amyloid burden across MCI subtypes and APOE genotype rather than evaluating the diagnostic test accuracy of florbetapir PET for predicting progression from MCI to Alzheimer's disease dementia or other dementias at follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 824,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study examines cross-sectional differences in cortical amyloid burden across MCI subtypes and APOE genotype rather than evaluating the diagnostic test accuracy of florbetapir PET for predicting progression from MCI to Alzheimer's disease dementia or other dementias at follow-up."
+}

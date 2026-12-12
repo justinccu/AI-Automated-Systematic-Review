@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011053",
+ "pmid": "2181652",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b4f77fb9d3d077c947db7ed022016dce167e8228a62617292a8e29adc490605f",
+ "abstract_chars": 1259,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-13T22:38:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns Doppler ultrasound of umbilical cord anomalies and fetoplacental circulation, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 493,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study concerns Doppler ultrasound of umbilical cord anomalies and fetoplacental circulation, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "17313949",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fab4a07b8423b81968972c1e53a49adc5d06aeca2f148c6728ab673730923298",
+ "abstract_chars": 1172,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-13T23:04:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study evaluates 3D SIS (3-DHS) against hysteroscopy as the reference standard for diagnosing intracavitary abnormalities in women with suspected uterine pathology, meeting the criterion that studies evaluating 3D SIS alone are eligible given the lack of data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1009,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "This prospective study evaluates 3D SIS (3-DHS) against hysteroscopy as the reference standard for diagnosing intracavitary abnormalities in women with suspected uterine pathology, meeting the criterion that studies evaluating 3D SIS alone are eligible given the lack of data."
+}

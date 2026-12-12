@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "20207094",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2393b697cdd1aa4ef3922c3ec941bb1b3e874dd78d066560c138c88d14dd15b8",
+ "abstract_chars": 1140,
+ "latency_s": 3.04,
+ "timestamp": "2026-11-13T23:08:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates qPCR on amniotic fluid for intrauterine inflammation and preterm outcomes rather than molecular diagnosis of sepsis in neonates with suspected sepsis against microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 564,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates qPCR on amniotic fluid for intrauterine inflammation and preterm outcomes rather than molecular diagnosis of sepsis in neonates with suspected sepsis against microbial cultures."
+}

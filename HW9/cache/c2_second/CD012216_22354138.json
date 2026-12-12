@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "22354138",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df85a7ad50b2e75f6ceed75fcc5a82a1bdd1da159c521a873013323d019eb096",
+ "abstract_chars": 1944,
+ "latency_s": 3.97,
+ "timestamp": "2026-11-13T22:43:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro autoradiography study on postmortem brain tissue correlating florbetapir binding with amyloid pathology, not a prospective cohort study of people with MCI evaluating progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 827,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro autoradiography study on postmortem brain tissue correlating florbetapir binding with amyloid pathology, not a prospective cohort study of people with MCI evaluating progression to dementia."
+}

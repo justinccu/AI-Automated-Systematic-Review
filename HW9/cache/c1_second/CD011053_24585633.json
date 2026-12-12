@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "24585633",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ddee1bd2c8fcce6f5b55e4d65dc3229ab4f4d8af74372be63722db48bc74c0fe",
+ "abstract_chars": 1840,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-13T22:41:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates uterine artery Doppler for predicting pre-eclampsia/SGA in twin pregnancies, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism, so it clearly does not meet the index test or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 685,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates uterine artery Doppler for predicting pre-eclampsia/SGA in twin pregnancies, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism, so it clearly does not meet the index test or target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "21468304",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c08d9aa3130ede832603ef52f9af1825e1b8ccf960b435262458607194bee6c2",
+ "abstract_chars": 2481,
+ "latency_s": 8.66,
+ "timestamp": "2026-11-13T23:13:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates HIV drug resistance in HIV-infected infants rather than the diagnostic accuracy of molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it clearly fails the index test/participants criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 979,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates HIV drug resistance in HIV-infected infants rather than the diagnostic accuracy of molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it clearly fails the index test/participants criteria."
+}

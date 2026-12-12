@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "15498907",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fa987e84211c6b761b0c0d6880c84c59b3944ae46139a4ad418ed36ed1adc811",
+ "abstract_chars": 1886,
+ "latency_s": 3.57,
+ "timestamp": "2026-11-13T23:04:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective diagnostic accuracy study evaluates both 2D SIS and 3D SIS in women with abnormal uterine bleeding for intracavitary abnormalities, meeting the population and index test criteria, and the combined reference standard (including hysteroscopy) is sufficient for title/abstract screening where full-text review can confirm eligibility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1193,
+  "completion": 83
+ },
+ "decision": "include",
+ "reason": "This prospective diagnostic accuracy study evaluates both 2D SIS and 3D SIS in women with abnormal uterine bleeding for intracavitary abnormalities, meeting the population and index test criteria, and the combined reference standard (including hysteroscopy) is sufficient for title/abstract screening where full-text review can confirm eligibility."
+}

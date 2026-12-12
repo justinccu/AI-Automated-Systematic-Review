@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "19967405",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5c99010052198c5f148f418a30661d7ecd4262bdd4cd6cf81899ded354ac354a",
+ "abstract_chars": 1258,
+ "latency_s": 4.04,
+ "timestamp": "2026-11-13T23:01:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates GnRH analogs for ovarian protection in Hodgkin's lymphoma patients using ultrasound and endocrine markers, which is unrelated to the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 864,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates GnRH analogs for ovarian protection in Hodgkin's lymphoma patients using ultrasound and endocrine markers, which is unrelated to the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions."
+}

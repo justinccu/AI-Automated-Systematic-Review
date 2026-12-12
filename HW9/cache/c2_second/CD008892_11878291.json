@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "11878291",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8137b16c84707e3aea51f2b74f80bb3f10dd4060be9ec0f2806a7d560b485592",
+ "abstract_chars": 1316,
+ "latency_s": 69.86,
+ "timestamp": "2026-11-13T22:40:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular epidemiology study of an outbreak of S. Paratyphi B (not Typhi or Paratyphi A) using typing methods to compare isolates, not a diagnostic accuracy study of a rapid diagnostic test for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular epidemiology study of an outbreak of S. Paratyphi B (not Typhi or Paratyphi A) using typing methods to compare isolates, not a diagnostic accuracy study of a rapid diagnostic test for enteric fever."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "1014979",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a7570369b292326543fdfe6235fe7955ee2f4d2426b599fc7e295340c63fb236",
+ "abstract_chars": 408,
+ "latency_s": 3.01,
+ "timestamp": "2026-11-13T22:42:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on pancreatic ascites due to pancreatitis or trauma rather than evaluating the diagnostic accuracy of amylase in drain fluid at 48 hours or more for pancreatic leak in people who have undergone pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 389,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on pancreatic ascites due to pancreatitis or trauma rather than evaluating the diagnostic accuracy of amylase in drain fluid at 48 hours or more for pancreatic leak in people who have undergone pancreatic resection."
+}

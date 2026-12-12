@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "2272231",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e3286c2347b6a025ff533b526a0b26e67c50d4aa35bb2c90ba26c0461991a0b1",
+ "abstract_chars": 627,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-13T22:38:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of pancreatico-pleural fistula in chronic pancreatitis, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 402,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of pancreatico-pleural fistula in chronic pancreatitis, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection."
+}

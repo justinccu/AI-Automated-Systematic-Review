@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "16585087",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bf37e2d98867d2eeae35cd69661f2271a22e6bca5fd0084b245ab147893b96d9",
+ "abstract_chars": 1311,
+ "latency_s": 10.58,
+ "timestamp": "2026-11-13T22:50:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled hospitalised patients with CAP without indicating a paediatric/adolescent population (mixed CAP cohort of 1,511 consecutive hospitalised patients, consistent with adults) and did not report clinical symptom/sign data linked to M. pneumoniae confirmation sufficient to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 679,
+  "completion": 80
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled hospitalised patients with CAP without indicating a paediatric/adolescent population (mixed CAP cohort of 1,511 consecutive hospitalised patients, consistent with adults) and did not report clinical symptom/sign data linked to M. pneumoniae confirmation sufficient to construct 2x2 tables."
+}

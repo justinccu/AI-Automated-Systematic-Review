@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "20699094",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b6824efc069f822a736c8dd594fea3b30a94406f0b6478ffe513c8d8c41b6894",
+ "abstract_chars": 1503,
+ "latency_s": 2.16,
+ "timestamp": "2026-11-13T22:49:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on inflammatory markers and antimicrobial pre-treatment rather than diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, and includes adults (mean age 64.3 years) rather than children and adolescents.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 781,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on inflammatory markers and antimicrobial pre-treatment rather than diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, and includes adults (mean age 64.3 years) rather than children and adolescents."
+}

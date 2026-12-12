@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "19940668",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e94de8ca0a3fd77fe044ae4acd36b9aa42e3baa4299faa5d68673e82b19a7c6e",
+ "abstract_chars": 1373,
+ "latency_s": 25.72,
+ "timestamp": "2026-11-13T22:59:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates radiation dose reduction and image quality of CTPA protocols, not diagnostic accuracy against a reference standard (clinical follow-up or pulmonary angiography).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates radiation dose reduction and image quality of CTPA protocols, not diagnostic accuracy against a reference standard (clinical follow-up or pulmonary angiography)."
+}

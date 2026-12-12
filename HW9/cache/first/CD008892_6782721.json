@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "6782721",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1fd81de4c8ff2bd54094c59f349c7da615990ae8abb88c0d42644bb5e46fafad",
+ "abstract_chars": 0,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:35:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates chronic salmonellosis (carriage), not acute enteric fever in symptomatic febrile patients, and no abstract is available to suggest it evaluates an RDT against the required reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 277,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The title indicates chronic salmonellosis (carriage), not acute enteric fever in symptomatic febrile patients, and no abstract is available to suggest it evaluates an RDT against the required reference standard."
+}

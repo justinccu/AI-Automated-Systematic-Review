@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "12592993",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dd6f5815a57338df7b59c83083af30e99889f3a429f36c401bb30c049f567c80",
+ "abstract_chars": 1134,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:39:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of the Typhidot RDT (IgG/IgM antibodies) for typhoid fever using blood culture as reference standard, which plausibly meets the review's criteria for enteric fever RDTs in endemic settings.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 528,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of the Typhidot RDT (IgG/IgM antibodies) for typhoid fever using blood culture as reference standard, which plausibly meets the review's criteria for enteric fever RDTs in endemic settings."
+}

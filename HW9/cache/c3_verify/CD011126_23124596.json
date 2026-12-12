@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23124596",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c2ebd2dc15ca40a7493e9f7512a06f8d14a963fdd890fa6f9010f71ca63889d1",
+ "abstract_chars": 1495,
+ "latency_s": 3.26,
+ "timestamp": "2026-11-13T23:06:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population (girls with precocious puberty) and index test (pelvic sonography) do not match the review's criteria of premenopausal/postmenopausal women with AUB or subfertility evaluated with 2D/3D saline infusion sonography.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 998,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study population (girls with precocious puberty) and index test (pelvic sonography) do not match the review's criteria of premenopausal/postmenopausal women with AUB or subfertility evaluated with 2D/3D saline infusion sonography."
+}

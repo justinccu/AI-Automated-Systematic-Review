@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17276814",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1198c21f31dc34200434609ca55f90031e47510f1195e2ccc6b04f052ccbcd8b",
+ "abstract_chars": 0,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:39:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a case report on tension pyopneumothorax, not a prospective consecutive study of children with community-acquired pneumonia reporting clinical symptoms/signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 304,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a case report on tension pyopneumothorax, not a prospective consecutive study of children with community-acquired pneumonia reporting clinical symptoms/signs for M. pneumoniae diagnosis."
+}

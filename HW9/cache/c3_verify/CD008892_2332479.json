@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "2332479",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "502e42fc5792b8fb82628c9c55122b9a5049dc7966010fc0fa1965b1905ef4db",
+ "abstract_chars": 465,
+ "latency_s": 3.27,
+ "timestamp": "2026-11-13T22:47:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is a culture-based laboratory method (mononuclear cell-platelet fraction culture), not a commercially available rapid diagnostic test or RDT prototype, so it fails the index test criterion for this review.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 499,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The index test is a culture-based laboratory method (mononuclear cell-platelet fraction culture), not a commercially available rapid diagnostic test or RDT prototype, so it fails the index test criterion for this review."
+}

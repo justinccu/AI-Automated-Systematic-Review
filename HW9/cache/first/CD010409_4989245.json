@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "4989245",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ebbb3a4753cdfc8806027515e729505ae167bb33c9fbc8775a2084be1e632bc8",
+ "abstract_chars": 0,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-13T22:36:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns drug therapy response in malignant lymphoreticulopathy, not sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 295,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The title concerns drug therapy response in malignant lymphoreticulopathy, not sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly does not meet the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "6392096",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6bc9c1a8ae8d5e51f4fa7a8d4f6927bb576b579df3399134b057794f4c38f53d",
+ "abstract_chars": 0,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:48:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available, the title 'Rapid diagnosis of Salmonella' cannot be ruled out as a diagnostic accuracy study of an enteric fever RDT in febrile patients in endemic areas, so it should proceed to full-text screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 370,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "With no abstract available, the title 'Rapid diagnosis of Salmonella' cannot be ruled out as a diagnostic accuracy study of an enteric fever RDT in febrile patients in endemic areas, so it should proceed to full-text screening."
+}

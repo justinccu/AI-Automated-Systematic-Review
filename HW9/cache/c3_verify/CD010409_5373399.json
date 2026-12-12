@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "5373399",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e46f574b72f3a1608c140cc9c7f7cf00bc4fd71abe8bd01a343fed70bd6621bd",
+ "abstract_chars": 0,
+ "latency_s": 23.36,
+ "timestamp": "2026-11-13T23:00:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns intestinal yersiniasis, an infectious gastrointestinal condition, which clearly does not involve sentinel node assessment or vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 375,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record concerns intestinal yersiniasis, an infectious gastrointestinal condition, which clearly does not involve sentinel node assessment or vulval cancer as required by the selection criteria."
+}

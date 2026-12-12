@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "8041523",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "43f3a333c28f22b41a4d19b81d3c30b483693b7bb8bf462b6b8424d68797094d",
+ "abstract_chars": 1154,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-13T23:00:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a traceable agent (isosulfan blue) for sentinel node identification with histological comparison in vulval cancer patients, and the title/abstract does not provide enough information to rule out the availability of 2x2 data against complete IFL reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 616,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study evaluates a traceable agent (isosulfan blue) for sentinel node identification with histological comparison in vulval cancer patients, and the title/abstract does not provide enough information to rule out the availability of 2x2 data against complete IFL reference standard."
+}

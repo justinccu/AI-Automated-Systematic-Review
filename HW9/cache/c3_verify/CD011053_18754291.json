@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "18754291",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2327f9220b2221efa94dfbfd5a1453d8a8ad48403fdc03580dd603316d93dbd8",
+ "abstract_chars": 1335,
+ "latency_s": 3.33,
+ "timestamp": "2026-11-13T23:02:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines cranial imaging findings in hypertensive disorders of pregnancy and does not involve any index test (CTPA, lung scintigraphy, or MRA) for the diagnosis of pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 698,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study examines cranial imaging findings in hypertensive disorders of pregnancy and does not involve any index test (CTPA, lung scintigraphy, or MRA) for the diagnosis of pulmonary embolism."
+}

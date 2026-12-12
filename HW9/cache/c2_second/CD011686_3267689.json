@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "3267689",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8edc91bc66c405d0733c0630ab93c330cc6cf54797bc1d2532a6f11ec21edf09",
+ "abstract_chars": 286,
+ "latency_s": 59.62,
+ "timestamp": "2026-11-13T23:07:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of surgical management of cervical spine instability and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 339,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of surgical management of cervical spine instability and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

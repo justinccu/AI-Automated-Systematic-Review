@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "25884568",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f27ac84239c39507bc08f21631fa6f4b3f11c10fcaefc8998d7e8b6ad9da6391",
+ "abstract_chars": 1620,
+ "latency_s": 2.84,
+ "timestamp": "2026-11-13T23:09:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children (not neonates) with enterovirus infections rather than neonates with suspected bacterial/fungal sepsis, and there is no comparison of molecular assays against microbial culture as a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study population is children (not neonates) with enterovirus infections rather than neonates with suspected bacterial/fungal sepsis, and there is no comparison of molecular assays against microbial culture as a reference standard."
+}

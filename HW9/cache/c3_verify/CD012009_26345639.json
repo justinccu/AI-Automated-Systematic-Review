@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "26345639",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "386afa0bc92d396bc510906e2b0e4a4b25409cf12b2246d1e60c4fcbd07744c2",
+ "abstract_chars": 1289,
+ "latency_s": 27.72,
+ "timestamp": "2026-11-13T23:17:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a surgical stump closure technique and only reports drain amylase levels descriptively, without assessing the diagnostic accuracy of drain fluid amylase against a reference standard for pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 736,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a surgical stump closure technique and only reports drain amylase levels descriptively, without assessing the diagnostic accuracy of drain fluid amylase against a reference standard for pancreatic leak."
+}

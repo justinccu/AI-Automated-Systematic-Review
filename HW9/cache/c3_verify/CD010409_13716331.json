@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "13716331",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f1f3217ca2bfeb3c4447f65e56d15b18ea7bdaaba131498e6db03b0afa73ee7b",
+ "abstract_chars": 0,
+ "latency_s": 3.11,
+ "timestamp": "2026-11-13T22:57:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns lymphangiography for visualizing retroperitoneal lymph nodes to measure tumor growth, not sentinel node identification with traceable agents compared against inguinofemoral lymphadenectomy histology in vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 391,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record concerns lymphangiography for visualizing retroperitoneal lymph nodes to measure tumor growth, not sentinel node identification with traceable agents compared against inguinofemoral lymphadenectomy histology in vulval cancer, so it clearly fails the selection criteria."
+}

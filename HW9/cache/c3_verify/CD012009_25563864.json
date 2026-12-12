@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "25563864",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "569f2d6e45b4ce57b0fb53102f8c1a38f301ce0b851310004e590d27593e3230",
+ "abstract_chars": 1624,
+ "latency_s": 3.54,
+ "timestamp": "2026-11-13T23:17:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates drain amylase only at postoperative day 1 (24 hours), which does not meet the criterion of amylase measured at 48 hours or more after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 845,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates drain amylase only at postoperative day 1 (24 hours), which does not meet the criterion of amylase measured at 48 hours or more after pancreatic resection."
+}

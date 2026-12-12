@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "6770275",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a7cd0535371bdb2686a4fc8f01c47f47f7f5fa5bda7fb647da9dcc5e4fe63b68",
+ "abstract_chars": 0,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-13T22:52:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract and a non-informative title, there is insufficient information to rule out that the study prospectively recruited children with community-acquired pneumonia, confirmed M. pneumoniae by serology, and reported clinical symptoms and signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 391,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "With no abstract and a non-informative title, there is insufficient information to rule out that the study prospectively recruited children with community-acquired pneumonia, confirmed M. pneumoniae by serology, and reported clinical symptoms and signs."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19730140",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a247ff4c77175d9145c628e7c3e6b89723fb084963a1260b1908c86ee7b09fd6",
+ "abstract_chars": 1640,
+ "latency_s": 3.47,
+ "timestamp": "2026-11-13T23:13:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is infants/children with hearing loss and the target condition is congenital CMV infection, not neonates with suspected sepsis evaluated against microbial culture for bacterial/fungal sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 767,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study population is infants/children with hearing loss and the target condition is congenital CMV infection, not neonates with suspected sepsis evaluated against microbial culture for bacterial/fungal sepsis."
+}

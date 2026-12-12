@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20827780",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "03a8e7bffa4117d5ca89084be3f529570ffd9bf1efb7dddc5dbc022badbeae11",
+ "abstract_chars": 1610,
+ "latency_s": 7.62,
+ "timestamp": "2026-11-13T23:13:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates rotavirus viral load and shedding (viral gastrointestinal infection) rather than a molecular assay for diagnosing culture-positive bacterial or fungal sepsis against microbial culture, failing the target condition and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 688,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates rotavirus viral load and shedding (viral gastrointestinal infection) rather than a molecular assay for diagnosing culture-positive bacterial or fungal sepsis against microbial culture, failing the target condition and reference standard criteria."
+}

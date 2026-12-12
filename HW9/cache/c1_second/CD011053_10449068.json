@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "10449068",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "30069142cd820bd76dfb26ee52c5166023637a027f5b4bd6327193bfb6273ddc",
+ "abstract_chars": 2724,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-13T22:40:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates heparin prophylaxis safety in craniotomy patients and does not assess the diagnostic accuracy of CTPA, lung scintigraphy, or MRA in pregnant patients with suspected pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 779,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates heparin prophylaxis safety in craniotomy patients and does not assess the diagnostic accuracy of CTPA, lung scintigraphy, or MRA in pregnant patients with suspected pulmonary embolism."
+}

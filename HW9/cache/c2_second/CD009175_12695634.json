@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "12695634",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0aa4090bb189eb9b6631cae1c74d775ebcb4ac3853c74f04362edc98c45b0fe9",
+ "abstract_chars": 1598,
+ "latency_s": 34.88,
+ "timestamp": "2026-11-13T22:48:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on tuberculous pneumonia rather than the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 656,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on tuberculous pneumonia rather than the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

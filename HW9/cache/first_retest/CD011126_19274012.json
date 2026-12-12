@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011126",
+ "pmid": "19274012",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0f1e7b7a5e038ed9e4b9e9d5bad381ba6e0312cbf6a394ab81be15502b9d18ed",
+ "abstract_chars": 189,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-13T22:38:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on subcutaneous endometrioma diagnosis by ultrasound-guided biopsy, not a diagnostic accuracy study of 2D/3D saline infusion sonography with hysteroscopy as reference in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 587,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on subcutaneous endometrioma diagnosis by ultrasound-guided biopsy, not a diagnostic accuracy study of 2D/3D saline infusion sonography with hysteroscopy as reference in women with AUB or subfertility."
+}

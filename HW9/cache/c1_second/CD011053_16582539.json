@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "16582539",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6e1fa325466f31bf871ade03b3f7f72028055a0765c2d823a549f2fa299a34f1",
+ "abstract_chars": 2088,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:40:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns timing of neonatal brain damage and neuroimaging in neonates, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 621,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record concerns timing of neonatal brain damage and neuroimaging in neonates, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients."
+}

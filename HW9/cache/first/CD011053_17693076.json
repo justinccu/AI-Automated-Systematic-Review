@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "17693076",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "918f7b7e79948dc7ddb738cc54505c15f3aeb15a9852ec35d558fd28b52393d7",
+ "abstract_chars": 555,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-13T22:36:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of postpartum carotid artery dissection, not a study of imaging test accuracy for pulmonary embolism in pregnancy, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 332,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of postpartum carotid artery dissection, not a study of imaging test accuracy for pulmonary embolism in pregnancy, so it clearly does not meet the selection criteria."
+}

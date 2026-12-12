@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26626881",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "77a4e1385da06af81513f681124ed652b4fe9acb9544e2121ab5fbe30123c2af",
+ "abstract_chars": 2267,
+ "latency_s": 7.68,
+ "timestamp": "2026-11-13T23:20:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses 18F-florbetapir PET only as a quantitative amyloid biomarker for genetic epistasis analysis, not to evaluate diagnostic test accuracy for progression from MCI to Alzheimer's or other dementias against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1004,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study uses 18F-florbetapir PET only as a quantitative amyloid biomarker for genetic epistasis analysis, not to evaluate diagnostic test accuracy for progression from MCI to Alzheimer's or other dementias against a clinical reference standard."
+}

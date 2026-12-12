@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "10709124",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6efc24a4745bdab8c0a2f35afed6ece5a5cb5284eced03d785e5a5cdcffca451",
+ "abstract_chars": 0,
+ "latency_s": 16.7,
+ "timestamp": "2026-11-13T22:45:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available, the title alone\u2014a rapid diagnostic test (latex agglutination) for typhoid fever\u2014cannot rule out a diagnostic accuracy study of an enteric fever RDT in febrile patients in endemic areas, so it must proceed to full-text screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 380,
+  "completion": 76
+ },
+ "decision": "include",
+ "reason": "With no abstract available, the title alone\u2014a rapid diagnostic test (latex agglutination) for typhoid fever\u2014cannot rule out a diagnostic accuracy study of an enteric fever RDT in febrile patients in endemic areas, so it must proceed to full-text screening."
+}

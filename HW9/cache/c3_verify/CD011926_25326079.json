@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25326079",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4f2f455175eba24022b9b233237883859dd47ca0868fa9618e5dd16f6bc2fa0b",
+ "abstract_chars": 2301,
+ "latency_s": 2.65,
+ "timestamp": "2026-11-13T23:14:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is febrile outpatients of all ages being tested for malaria, not neonates with suspected bacterial/fungal sepsis, so it clearly fails the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 941,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study population is febrile outpatients of all ages being tested for malaria, not neonates with suspected bacterial/fungal sepsis, so it clearly fails the participants and target condition criteria."
+}

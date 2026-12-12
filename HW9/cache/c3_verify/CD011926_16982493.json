@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "16982493",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a99bbe6e7780ce6c5db04ba76652b39f9d86d645e43352458d3977de1d3eb0a7",
+ "abstract_chars": 1490,
+ "latency_s": 2.89,
+ "timestamp": "2026-11-13T23:12:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluated a molecular assay (Staphylococcus-specific PCR) in neonates with suspected sepsis against microbiological culture as the reference standard, reporting diagnostic accuracy (sensitivity 57.1%, specificity 94.7%), meeting the index test, participants, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 815,
+  "completion": 81
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluated a molecular assay (Staphylococcus-specific PCR) in neonates with suspected sepsis against microbiological culture as the reference standard, reporting diagnostic accuracy (sensitivity 57.1%, specificity 94.7%), meeting the index test, participants, and reference standard criteria."
+}

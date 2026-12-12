@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "12673260",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bee777aed55f5700602ec23d4fd4d8984783cac813e0f5067691b3b88e32b14d",
+ "abstract_chars": 990,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T22:42:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (PCR) against blood culture in neonates (and children) with suspected sepsis, meeting the index test, reference standard, and population criteria, and the mixed neonatal/pediatric population cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 509,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (PCR) against blood culture in neonates (and children) with suspected sepsis, meeting the index test, reference standard, and population criteria, and the mixed neonatal/pediatric population cannot be ruled out at title/abstract screening."
+}

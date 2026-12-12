@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24484858",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c4e3be3c1cadb71cf06c278536a4b5413f4268fd906594479f863111531f140b",
+ "abstract_chars": 1955,
+ "latency_s": 12.18,
+ "timestamp": "2026-11-13T23:19:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of mixed cognitive impairment patients without a prospectively defined MCI cohort and with no follow-up data on progression from MCI to dementia, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 888,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of mixed cognitive impairment patients without a prospectively defined MCI cohort and with no follow-up data on progression from MCI to dementia, so it clearly does not meet the selection criteria."
+}

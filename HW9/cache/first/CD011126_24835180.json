@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "24835180",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4e3e31cfa663da3a18587ed1a4e0c67371947d4d16e060da9a221581e9ba1c4a",
+ "abstract_chars": 1847,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:37:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about automated CT segmentation of ovarian cancer metastases, not 2D/3D saline infusion sonography for focal intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population, index test, or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 957,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This study is about automated CT segmentation of ovarian cancer metastases, not 2D/3D saline infusion sonography for focal intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population, index test, or target condition criteria."
+}

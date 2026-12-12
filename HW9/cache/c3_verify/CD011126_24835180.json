@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24835180",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "36df06ecb5d44e15fb808f0e72d5e95b06eedc1c79ee1c12ed7e98c36a01668c",
+ "abstract_chars": 1847,
+ "latency_s": 3.22,
+ "timestamp": "2026-11-13T23:06:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates automated CT segmentation of ovarian cancer metastases, which does not match the required index tests (2D/3D saline infusion sonography), population (women with AUB or subfertility), or target condition (focal intracavitary lesions).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1113,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates automated CT segmentation of ovarian cancer metastases, which does not match the required index tests (2D/3D saline infusion sonography), population (women with AUB or subfertility), or target condition (focal intracavitary lesions)."
+}

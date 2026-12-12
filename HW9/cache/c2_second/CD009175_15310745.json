@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "15310745",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c4cf3196ef72a5c8d1c495a2237b1469da1b8af952881f236dfcf116b7d0257e",
+ "abstract_chars": 1565,
+ "latency_s": 3.44,
+ "timestamp": "2026-11-13T22:48:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates surfactant function in children with chronic airway inflammation rather than assessing the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study investigates surfactant function in children with chronic airway inflammation rather than assessing the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

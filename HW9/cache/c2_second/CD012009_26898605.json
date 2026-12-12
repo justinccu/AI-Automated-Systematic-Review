@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "26898605",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5b67fad195bbf67c9d70a68514b816041793181c4dcdc35ddc76599c175233f8",
+ "abstract_chars": 1871,
+ "latency_s": 23.03,
+ "timestamp": "2026-11-13T23:12:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates serum amylase and serum CRP, not amylase in drain fluid, which is the index test required by the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 747,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates serum amylase and serum CRP, not amylase in drain fluid, which is the index test required by the review's selection criteria."
+}

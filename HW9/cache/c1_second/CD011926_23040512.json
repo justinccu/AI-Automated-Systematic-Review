@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "23040512",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d4071c13c671340a13f8fe33f88aafd3ae00c1bc70d6bf42eb129d26458e5c45",
+ "abstract_chars": 1026,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:41:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates Mycoplasma pneumoniae respiratory infection diagnosis, not molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 469,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates Mycoplasma pneumoniae respiratory infection diagnosis, not molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis."
+}

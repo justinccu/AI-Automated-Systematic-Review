@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "6636284",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d2e2a6b486324b022602532579ccc05b6a5c4f0ca98a9ad190a63ced49234942",
+ "abstract_chars": 1242,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:35:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective clinical/epidemiological review of blood culture-proven enteric fever cases with no evaluation of rapid diagnostic test accuracy against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 520,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective clinical/epidemiological review of blood culture-proven enteric fever cases with no evaluation of rapid diagnostic test accuracy against a reference standard."
+}

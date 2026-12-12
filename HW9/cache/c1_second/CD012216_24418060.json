@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "24418060",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c6e93e7034688d18a827647234fe7e6004c3cea6b3dcbde7d8171743df95b8a2",
+ "abstract_chars": 659,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:42:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a regulatory/marketing approval highlights paper with no prospectively defined MCI cohort or diagnostic accuracy data on progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 500,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a regulatory/marketing approval highlights paper with no prospectively defined MCI cohort or diagnostic accuracy data on progression from MCI to dementia."
+}

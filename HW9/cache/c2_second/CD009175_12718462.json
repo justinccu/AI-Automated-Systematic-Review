@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "12718462",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "90805600282614b69533c6be1357219e34cd2d2b067a1d44c5529b1c8162da54",
+ "abstract_chars": 1341,
+ "latency_s": 34.31,
+ "timestamp": "2026-11-13T22:48:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Prospective study of children with radiologically confirmed community-acquired pneumonia with confirmed aetiologic diagnosis reporting clinical symptoms and signs, which could plausibly allow construction of 2x2 tables for M. pneumoniae versus other aetiologies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 593,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "Prospective study of children with radiologically confirmed community-acquired pneumonia with confirmed aetiologic diagnosis reporting clinical symptoms and signs, which could plausibly allow construction of 2x2 tables for M. pneumoniae versus other aetiologies."
+}

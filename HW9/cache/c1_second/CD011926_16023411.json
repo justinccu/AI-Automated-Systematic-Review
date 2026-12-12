@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "16023411",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2d3fb47c8c9cb4e35ca9bc00f7067f8c9d876a44e8f1f65f97543999c7da8906",
+ "abstract_chars": 1875,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:41:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates molecular detection of human metapneumovirus respiratory infection in children, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's participants and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 639,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates molecular detection of human metapneumovirus respiratory infection in children, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's participants and target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "21908327",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e63deb695e846b78ad7446dc02d5cde7cc6ee1657b7d3bb8a8fee56e461d3c17",
+ "abstract_chars": 1354,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:35:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The assay targets Salmonella Typhimurium and Enteritidis in culture medium and chicken samples, not Salmonella Typhi or Paratyphi A in symptomatic patients, so it does not meet the review's target condition or population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The assay targets Salmonella Typhimurium and Enteritidis in culture medium and chicken samples, not Salmonella Typhi or Paratyphi A in symptomatic patients, so it does not meet the review's target condition or population criteria."
+}

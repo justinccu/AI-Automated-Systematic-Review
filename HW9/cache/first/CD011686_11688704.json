@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "11688704",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "66de2a97b1a05852ea3c89e2c5d364656fd00b9a57f3fb3e358b267e9eb97bf2",
+ "abstract_chars": 1512,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:37:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MRI reliability for alar ligament injury in whiplash patients, not the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 588,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MRI reliability for alar ligament injury in whiplash patients, not the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma."
+}

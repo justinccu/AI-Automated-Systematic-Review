@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "11382432",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "73518d1301c913b7598a05ebe585a73d24f031ec27ebe9e19564a7a289c65a3f",
+ "abstract_chars": 0,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:41:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of cervico-thoracic dislocation and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 265,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of cervico-thoracic dislocation and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule."
+}

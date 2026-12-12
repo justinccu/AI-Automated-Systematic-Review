@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "18206702",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1edc2cff43632e5d0fd4a813c3e64b5074f45eb5164a5cc5d0527c15607f334f",
+ "abstract_chars": 1420,
+ "latency_s": 3.11,
+ "timestamp": "2026-11-13T22:50:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates mortality in epidermolysis bullosa and does not involve children with community-acquired pneumonia, Mycoplasma pneumoniae confirmation, or diagnostic accuracy of clinical symptoms and signs, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 760,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study investigates mortality in epidermolysis bullosa and does not involve children with community-acquired pneumonia, Mycoplasma pneumoniae confirmation, or diagnostic accuracy of clinical symptoms and signs, so it clearly fails the selection criteria."
+}

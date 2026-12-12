@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "12474598",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d3c5ac013aa4e238af7d88f337ec6b3e207e0250da20a392edd58e3af47da2e0",
+ "abstract_chars": 848,
+ "latency_s": 2.79,
+ "timestamp": "2026-11-13T23:07:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes reconstructive hand surgery in tetraplegic patients and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 530,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record describes reconstructive hand surgery in tetraplegic patients and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma, so it clearly fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "25881987",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3449b7ec6b1aed61bdf177b0755247555a5bf73b4c9bf1f3df3028d4f1d455e2",
+ "abstract_chars": 2304,
+ "latency_s": 9.01,
+ "timestamp": "2026-11-13T23:03:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates 3D ultrasound for ovarian reserve assessment, not 2D SIS or 3D SIS for diagnosing intracavitary lesions with hysteroscopy reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1145,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates 3D ultrasound for ovarian reserve assessment, not 2D SIS or 3D SIS for diagnosing intracavitary lesions with hysteroscopy reference standard."
+}

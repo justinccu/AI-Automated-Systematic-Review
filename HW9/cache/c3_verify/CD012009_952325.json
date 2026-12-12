@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "952325",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3c57a86451bc1d69b6b482f61e85c44d69dd7567b4c2740ada0a35f9f5bb0e2f",
+ "abstract_chars": 466,
+ "latency_s": 6.16,
+ "timestamp": "2026-11-13T23:18:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses pancreatic ascites and peritoneal lavage rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more after pancreatic resection, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 458,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record addresses pancreatic ascites and peritoneal lavage rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more after pancreatic resection, so it clearly does not meet the selection criteria."
+}

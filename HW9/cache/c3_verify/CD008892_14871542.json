@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "14871542",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b1f343411909dcb4e461c861c17e82e6f46cdc25ff068f661370c7075f3934e6",
+ "abstract_chars": 0,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T22:45:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates an evaluation of the TUBEX typhoid RDT for detecting current Salmonella infections, and with no abstract available the record cannot be ruled out as a diagnostic accuracy study of an enteric fever RDT in endemic-area patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 374,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "The title indicates an evaluation of the TUBEX typhoid RDT for detecting current Salmonella infections, and with no abstract available the record cannot be ruled out as a diagnostic accuracy study of an enteric fever RDT in endemic-area patients."
+}

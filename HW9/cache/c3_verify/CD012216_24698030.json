@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24698030",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7ca5c1817d83a59e5fead77c836b287794d7a15a17349961632dc6b4dff943ed",
+ "abstract_chars": 1274,
+ "latency_s": 7.97,
+ "timestamp": "2026-11-13T23:19:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is a scopolamine cognitive stress test rather than 18F-florbetapir PET, and the population is healthy older adults rather than people with MCI, so it clearly fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 791,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The index test is a scopolamine cognitive stress test rather than 18F-florbetapir PET, and the population is healthy older adults rather than people with MCI, so it clearly fails the index test and population criteria."
+}

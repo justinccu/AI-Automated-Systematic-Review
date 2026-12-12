@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "2072937",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6fed9f48e58600f91de84871897d6c5d4e34220b29b9aba6f01133a649a6a3d6",
+ "abstract_chars": 462,
+ "latency_s": 4.66,
+ "timestamp": "2026-11-13T23:13:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns PCR detection of HIV-1, a viral target, not molecular assays for bacterial or fungal sepsis in neonates, so it fails the target condition and participants criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 464,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record concerns PCR detection of HIV-1, a viral target, not molecular assays for bacterial or fungal sepsis in neonates, so it fails the target condition and participants criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "11860765",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ec28cf849ec35acac6cd69a7eee749abf9c0b7b96bcdd09cc741424ad83ebe84",
+ "abstract_chars": 1588,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-13T23:11:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children (up to 14 years) investigated for Helicobacter pylori infection and gastrointestinal disease, not neonates with suspected sepsis, so it clearly fails the participants/condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 793,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study population is children (up to 14 years) investigated for Helicobacter pylori infection and gastrointestinal disease, not neonates with suspected sepsis, so it clearly fails the participants/condition criterion."
+}

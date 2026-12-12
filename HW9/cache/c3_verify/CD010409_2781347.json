@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "2781347",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "646ff0ebd4b1b7fa757edf8678b100dfa2266bbb8ddaa429dce16ce82406a4c8",
+ "abstract_chars": 0,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:59:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of systemic mastocytosis, which clearly does not involve sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 375,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of systemic mastocytosis, which clearly does not involve sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer as required by the selection criteria."
+}

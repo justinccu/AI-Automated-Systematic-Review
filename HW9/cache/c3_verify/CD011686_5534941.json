@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "5534941",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e64b42b6b1f158fd1fbd5b5333a75628f81b9929e5ab760b528360d83c9863e0",
+ "abstract_chars": 0,
+ "latency_s": 3.06,
+ "timestamp": "2026-11-13T23:10:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record's title concerns pathologic anatomy and clinical evaluation of the cervical syndrome, with no indication of pediatric blunt trauma or evaluation of NEXUS or Canadian C-spine Rule accuracy, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 358,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record's title concerns pathologic anatomy and clinical evaluation of the cervical syndrome, with no indication of pediatric blunt trauma or evaluation of NEXUS or Canadian C-spine Rule accuracy, so it clearly does not meet the selection criteria."
+}

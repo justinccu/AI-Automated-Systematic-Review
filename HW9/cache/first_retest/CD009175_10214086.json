@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD009175",
+ "pmid": "10214086",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5c629ebc6d46f74a5be3ba1962632afacd72042dbdd6d0b0638b48d185edbf50",
+ "abstract_chars": 2842,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:38:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This cohort study examines the effect of birthweight on pneumonia mortality and does not evaluate the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, nor does it report 2x2 table data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 890,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This cohort study examines the effect of birthweight on pneumonia mortality and does not evaluate the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, nor does it report 2x2 table data."
+}

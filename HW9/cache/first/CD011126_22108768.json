@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "22108768",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cae8cad2574e215476cd992814f6d2d741bd4da4f0e1a26d9178b6daf2ef5bcd",
+ "abstract_chars": 2007,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:37:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns gallbladder lesions detected on abdominal ultrasound, not 2D/3D saline infusion sonography for intracavitary uterine lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1006,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study concerns gallbladder lesions detected on abdominal ultrasound, not 2D/3D saline infusion sonography for intracavitary uterine lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria."
+}

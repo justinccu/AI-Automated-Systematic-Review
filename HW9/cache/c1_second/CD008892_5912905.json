@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "5912905",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec74527d4589fb2ad67c99d4ca02c1e540293174df65d3ee0cb55ac484697f7d",
+ "abstract_chars": 0,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:39:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates immunochemical/serological characterization of bacterial fractions, not a diagnostic accuracy study of an RDT in febrile patients, and no abstract is available to suggest it meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 292,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The title indicates immunochemical/serological characterization of bacterial fractions, not a diagnostic accuracy study of an RDT in febrile patients, and no abstract is available to suggest it meets the selection criteria."
+}

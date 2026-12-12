@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "9526542",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7623d06d9f31c8d6e517077c6d7b9cf0b19980eaa0cd5cdd93d8a9a7b9d3ad82",
+ "abstract_chars": 1325,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:38:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes rotavirus genotypes in fecal specimens, not molecular assays for bacterial or fungal sepsis in neonates, so it clearly does not meet the participants or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes rotavirus genotypes in fecal specimens, not molecular assays for bacterial or fungal sepsis in neonates, so it clearly does not meet the participants or target condition criteria."
+}

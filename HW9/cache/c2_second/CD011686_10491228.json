@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "10491228",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "124eb504ac7e9bd2730e02878691cd1839c57bbc8758cee0ac50a5c3e2570bf5",
+ "abstract_chars": 3211,
+ "latency_s": 2.37,
+ "timestamp": "2026-11-13T22:41:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines bone densitometry in adult women with osteoporotic spinal fractures, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule triage tools in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1092,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study examines bone densitometry in adult women with osteoporotic spinal fractures, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule triage tools in pediatric blunt trauma patients."
+}

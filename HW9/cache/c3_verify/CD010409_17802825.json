@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "17802825",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "96c8c65a4c2d2511c8339f09655787786ce06c04b6f2b2ddf8a42d20a5fca4b3",
+ "abstract_chars": 895,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-13T22:58:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates sentinel lymph node assessment in papillary thyroid carcinoma with cervical lymph node metastasis, which clearly does not meet the population criterion of women with vulval cancer and groin lymph node involvement.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates sentinel lymph node assessment in papillary thyroid carcinoma with cervical lymph node metastasis, which clearly does not meet the population criterion of women with vulval cancer and groin lymph node involvement."
+}

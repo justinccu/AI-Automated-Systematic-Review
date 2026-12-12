@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "6739436",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "320f497ab6966a32b696c745246cbc071e2c3aff38a315e436787fad532363ac",
+ "abstract_chars": 0,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:41:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns prenatal diagnosis of thrombocytopenia absent radius syndrome using ultrasound and fetoscopy, which is unrelated to imaging for suspected pulmonary embolism in pregnancy and does not involve the index tests or reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 248,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record concerns prenatal diagnosis of thrombocytopenia absent radius syndrome using ultrasound and fetoscopy, which is unrelated to imaging for suspected pulmonary embolism in pregnancy and does not involve the index tests or reference standard."
+}

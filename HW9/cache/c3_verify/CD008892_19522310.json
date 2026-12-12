@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "19522310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "66b8966c07f97a89013d96f6aeae917f500a296d655f3a81cb2dcf6983b86af7",
+ "abstract_chars": 1505,
+ "latency_s": 3.43,
+ "timestamp": "2026-11-13T22:46:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of scrub typhus diagnosed by immunofluorescence assay, not a diagnostic accuracy study evaluating a rapid diagnostic test for Salmonella Typhi or Paratyphi A in patients with suspected enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 690,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of scrub typhus diagnosed by immunofluorescence assay, not a diagnostic accuracy study evaluating a rapid diagnostic test for Salmonella Typhi or Paratyphi A in patients with suspected enteric fever."
+}

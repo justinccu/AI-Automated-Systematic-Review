@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "15199774",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ab67d0f0027ef0ab4a9586881d2d62a6b4adae652f16cd908a8d577e13e67d36",
+ "abstract_chars": 883,
+ "latency_s": 2.22,
+ "timestamp": "2026-11-13T23:03:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates surgical management of penetrating esophageal injuries, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule for cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 452,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates surgical management of penetrating esophageal injuries, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule for cervical spine injury in pediatric blunt trauma patients."
+}

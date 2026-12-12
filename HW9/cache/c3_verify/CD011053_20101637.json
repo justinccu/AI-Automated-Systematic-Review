@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "20101637",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6aa7da29e4e6a5e0fc8b17c05e29e1a3eb4c5f30b1d147f8e5ad8f74cfda8fd4",
+ "abstract_chars": 1670,
+ "latency_s": 3.34,
+ "timestamp": "2026-11-13T23:02:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not involve pregnant patients suspected of pulmonary embolism or any of the index tests (CTPA, lung scintigraphy, MRA), so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 754,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record does not involve pregnant patients suspected of pulmonary embolism or any of the index tests (CTPA, lung scintigraphy, MRA), so it clearly fails the selection criteria."
+}

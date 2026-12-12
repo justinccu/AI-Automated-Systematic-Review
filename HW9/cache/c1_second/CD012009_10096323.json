@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "10096323",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d32741a2836f5e2e54ada19469c3067cad710758354e11a72675a45b389ae847",
+ "abstract_chars": 1821,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:42:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns thoracopancreatic fistula in pancreatitis patients, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 654,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This study concerns thoracopancreatic fistula in pancreatitis patients, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

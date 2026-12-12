@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25047415",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4738f632853f40c24a9de59505a817f5a0138a1999def8ecbabd758ff442301d",
+ "abstract_chars": 1614,
+ "latency_s": 19.06,
+ "timestamp": "2026-11-13T23:14:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (multiplex nested PCR) against blood culture reference standard in ICU patients that include neonates with suspected candidaemia, plausibly meeting the index test, reference standard, and population criteria (neonatal subgroup data can likely be extracted at full-text review).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 682,
+  "completion": 77
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (multiplex nested PCR) against blood culture reference standard in ICU patients that include neonates with suspected candidaemia, plausibly meeting the index test, reference standard, and population criteria (neonatal subgroup data can likely be extracted at full-text review)."
+}

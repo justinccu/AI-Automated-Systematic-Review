@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "22419635",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5aa79a9a2396d025e8e90b691805ab3f2b7659c1b4f7baa518d1ce7dcf7200a2",
+ "abstract_chars": 0,
+ "latency_s": 23.9,
+ "timestamp": "2026-11-13T23:03:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses subdural haematoma and cortical vein thrombosis following obstetric epidural anaesthesia, not imaging (CTPA, lung scintigraphy, or MRA) for suspected pulmonary embolism in pregnancy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 382,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The record addresses subdural haematoma and cortical vein thrombosis following obstetric epidural anaesthesia, not imaging (CTPA, lung scintigraphy, or MRA) for suspected pulmonary embolism in pregnancy, so it clearly fails the selection criteria."
+}

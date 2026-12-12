@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "20501518",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8fb3ec888b21f763dafec4600007309a778d162114bd099fcf1698213ab50d2a",
+ "abstract_chars": 1073,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:39:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a structural/genetic characterization study of O-antigens with no evaluation of rapid diagnostic test accuracy in febrile patients, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 526,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a structural/genetic characterization study of O-antigens with no evaluation of rapid diagnostic test accuracy in febrile patients, so it clearly does not meet the selection criteria."
+}

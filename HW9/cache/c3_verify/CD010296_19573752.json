@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "19573752",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9fc4d294dfe16cb4c9cfe0bac73398d3fc26da30b542576a9a9e1e693d30b3c6",
+ "abstract_chars": 1322,
+ "latency_s": 2.71,
+ "timestamp": "2026-11-13T22:54:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates graft dilatation after open prosthetic graft repair rather than endoleak detection after EVAR, so it does not meet the population (EVAR patients) or target condition (endoleak) criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 636,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates graft dilatation after open prosthetic graft repair rather than endoleak detection after EVAR, so it does not meet the population (EVAR patients) or target condition (endoleak) criteria."
+}

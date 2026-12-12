@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "6160076",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "75372ad622f9eb877bbab0e999177eb57ba706ed2480c6ff5907043a9e0e4b74",
+ "abstract_chars": 1386,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-13T22:38:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns isoamylase changes in serum and pseudocyst fluid, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study concerns isoamylase changes in serum and pseudocyst fluid, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

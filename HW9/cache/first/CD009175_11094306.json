@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "11094306",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9f1af20681f35e1c0054e927b56e2c39017f9be7ac1fb1a49dc8f1691cc9ed53",
+ "abstract_chars": 932,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:35:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a phase I/II chemotherapy dose-escalation study in adults with NSCLC reporting drug-induced pneumonitis, not a study of children with community-acquired pneumonia evaluating symptoms/signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 526,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a phase I/II chemotherapy dose-escalation study in adults with NSCLC reporting drug-induced pneumonitis, not a study of children with community-acquired pneumonia evaluating symptoms/signs for M. pneumoniae diagnosis."
+}

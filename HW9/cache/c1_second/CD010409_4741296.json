@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "4741296",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cce9dd24fe45a183d3405372af8dbbbc31e83400eefe49bf1e96bb4968f1e99a",
+ "abstract_chars": 0,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-13T22:40:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a laboratory study of a cytotoxin/lymphotoxin produced by lymphoid tissue, not a diagnostic accuracy study of sentinel node assessment in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 294,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a laboratory study of a cytotoxin/lymphotoxin produced by lymphoid tissue, not a diagnostic accuracy study of sentinel node assessment in vulval cancer."
+}

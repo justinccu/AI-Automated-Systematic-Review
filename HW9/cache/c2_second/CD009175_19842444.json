@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "19842444",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69077ddf82ed1c9b64eea45d9879fe747e8b88b814655b1c9a0ebb35c4e45548",
+ "abstract_chars": 1951,
+ "latency_s": 2.34,
+ "timestamp": "2026-11-13T22:49:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not confirm Mycoplasma pneumoniae using serology or other laboratory methods, which is required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 784,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The study does not confirm Mycoplasma pneumoniae using serology or other laboratory methods, which is required by the selection criteria."
+}

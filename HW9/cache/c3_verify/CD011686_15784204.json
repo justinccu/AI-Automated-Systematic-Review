@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "15784204",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ff12a0d578f6100dfee575f84c386815b860752ff8d1b5f3ae418144f7fc9363",
+ "abstract_chars": 1752,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T23:08:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a crash-database epidemiology analysis of odontoid fractures and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule against a reference standard in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 714,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study is a crash-database epidemiology analysis of odontoid fractures and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule against a reference standard in pediatric blunt trauma patients."
+}

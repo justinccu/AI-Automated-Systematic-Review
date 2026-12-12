@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "10491228",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "124eb504ac7e9bd2730e02878691cd1839c57bbc8758cee0ac50a5c3e2570bf5",
+ "abstract_chars": 3211,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:41:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about bone densitometry and vertebral size in women with spinal fractures, not about the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric trauma patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1041,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study is about bone densitometry and vertebral size in women with spinal fractures, not about the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric trauma patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "23552534",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "619c9535cc7902e2cc25ec018c63071a972f1bcfb71e460b52488423a476fd15",
+ "abstract_chars": 1511,
+ "latency_s": 35.88,
+ "timestamp": "2026-11-13T23:10:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a surgical case series evaluating treatment outcomes of Caspar plate fixation in predominantly adult patients, not a diagnostic accuracy study of NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 675,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study is a surgical case series evaluating treatment outcomes of Caspar plate fixation in predominantly adult patients, not a diagnostic accuracy study of NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

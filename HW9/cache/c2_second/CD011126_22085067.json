@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "22085067",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "caff9d52f59071a19dbd5ef150d02c299431f7453a0e94631a6569923388a45e",
+ "abstract_chars": 796,
+ "latency_s": 4.93,
+ "timestamp": "2026-11-13T23:02:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates cost-effectiveness of ultrasound in acute gynaecology care, not diagnostic accuracy of 2D SIS versus 3D SIS for focal intracavitary lesions with hysteroscopy as reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates cost-effectiveness of ultrasound in acute gynaecology care, not diagnostic accuracy of 2D SIS versus 3D SIS for focal intracavitary lesions with hysteroscopy as reference standard."
+}

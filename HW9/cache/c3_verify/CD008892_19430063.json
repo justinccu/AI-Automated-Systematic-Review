@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "19430063",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "44179bc4911274e98304d6344d7014f5b34f91a80a467ae23641e500c0887efd",
+ "abstract_chars": 740,
+ "latency_s": 2.56,
+ "timestamp": "2026-11-13T22:46:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of Typhidot-M, a commercially available rapid diagnostic test for enteric fever, using blood culture (Grade 2 reference standard) in children with clinically suspected typhoid fever, meeting the inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 599,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of Typhidot-M, a commercially available rapid diagnostic test for enteric fever, using blood culture (Grade 2 reference standard) in children with clinically suspected typhoid fever, meeting the inclusion criteria."
+}

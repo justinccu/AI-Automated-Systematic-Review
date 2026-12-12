@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "17349640",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ee8b9901e76041249a3d054d95ee39af3ace05065284ef8a2f8fc7415aa69bdb",
+ "abstract_chars": 1531,
+ "latency_s": 34.45,
+ "timestamp": "2026-11-13T23:02:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of intracranial sinus thrombosis during IVF, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 709,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of intracranial sinus thrombosis during IVF, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "1268942",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "12f84337e14c2a42940e3dbb6c33f2ddc671504d6ca05e0a6860ec2eefeefbb9",
+ "abstract_chars": 0,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:39:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Title suggests a diagnostic accuracy study of the Widal test (an RDT) for typhoid fever, and no abstract is available to rule out eligibility against the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 289,
+  "completion": 46
+ },
+ "decision": "include",
+ "reason": "Title suggests a diagnostic accuracy study of the Widal test (an RDT) for typhoid fever, and no abstract is available to rule out eligibility against the selection criteria."
+}

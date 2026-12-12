@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "18650192",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d6dc246ea4806fbb573ee0fa92aebba6fc7e648f37667152de8a0724af49724",
+ "abstract_chars": 940,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:40:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns colon cancer, not vulval cancer, and does not evaluate sentinel node assessment against complete inguinofemoral lymphadenectomy in women with vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 448,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record concerns colon cancer, not vulval cancer, and does not evaluate sentinel node assessment against complete inguinofemoral lymphadenectomy in women with vulval cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "14871542",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c70409b9511a9f3f432aabfc357a4e02d41e3790b1b32dd9d0c30363c5d01999",
+ "abstract_chars": 0,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:44:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates an evaluation of the TUBEX typhoid rapid diagnostic test for detecting Salmonella infections, which plausibly meets the criteria for enteric fever RDT accuracy studies, and no abstract is available to rule it out.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 311,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The title indicates an evaluation of the TUBEX typhoid rapid diagnostic test for detecting Salmonella infections, which plausibly meets the criteria for enteric fever RDT accuracy studies, and no abstract is available to rule it out."
+}

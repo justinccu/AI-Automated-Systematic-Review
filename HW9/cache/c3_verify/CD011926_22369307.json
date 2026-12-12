@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "22369307",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4fe0759a490a2e808d8fae7a30bee19392664eec1cac93f5e423e02da1d01120",
+ "abstract_chars": 1126,
+ "latency_s": 4.59,
+ "timestamp": "2026-11-13T23:13:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for diagnosing neonatal chlamydial conjunctivitis (ophthalmia neonatorum) rather than sepsis, so it clearly does not meet the participant criterion of neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for diagnosing neonatal chlamydial conjunctivitis (ophthalmia neonatorum) rather than sepsis, so it clearly does not meet the participant criterion of neonates with suspected sepsis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "22285237",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2973fe16c98870a45686b2ef320e10d6961cc238f368b4e6799fa21214736d9f",
+ "abstract_chars": 0,
+ "latency_s": 2.26,
+ "timestamp": "2026-11-13T22:56:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on breast cancer rather than vulval cancer, which does not meet the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 323,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on breast cancer rather than vulval cancer, which does not meet the review's selection criteria."
+}

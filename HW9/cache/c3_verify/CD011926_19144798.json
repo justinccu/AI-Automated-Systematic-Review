@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19144798",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c7017c759735d4ef7cf67f7774eb298b30d29f8ef6d9fa7e88b9ca4692693f91",
+ "abstract_chars": 1820,
+ "latency_s": 34.5,
+ "timestamp": "2026-11-13T23:13:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study characterizes biofilm formation in bacterial isolates and does not evaluate a molecular assay for diagnosing sepsis in neonates against microbial culture as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 804,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study characterizes biofilm formation in bacterial isolates and does not evaluate a molecular assay for diagnosing sepsis in neonates against microbial culture as the reference standard."
+}

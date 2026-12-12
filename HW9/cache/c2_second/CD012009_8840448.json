@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "8840448",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2cf00bfbeec0e58bed2b5104ca6d3bacaf2f4ad31545da0843d920bd4b968d19",
+ "abstract_chars": 1891,
+ "latency_s": 11.28,
+ "timestamp": "2026-11-13T23:13:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates sequential ERCP-laparoscopic cholecystectomy for gallstones and CBD stones, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 752,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates sequential ERCP-laparoscopic cholecystectomy for gallstones and CBD stones, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

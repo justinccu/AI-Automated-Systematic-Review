@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25881528",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e95868f60628909fb80d219cd641868484086d9f614c52424a32ce0690921c4e",
+ "abstract_chars": 1622,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-13T23:14:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (16S rDNA PCR) in neonates with suspected early-onset sepsis using blood culture as the reference standard, matching the review's index test, participants, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 766,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (16S rDNA PCR) in neonates with suspected early-onset sepsis using blood culture as the reference standard, matching the review's index test, participants, and reference standard criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "21563447",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0d889116698c9015b7a1b8e413045cf832a8ea601b640b6ee70e98f17e0b07fd",
+ "abstract_chars": 1633,
+ "latency_s": 2.89,
+ "timestamp": "2026-11-13T23:13:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates neonatal screening for cystic fibrosis (a genetic disorder), not molecular assays for diagnosing culture-positive bacterial or fungal sepsis, so it fails the target condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 716,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates neonatal screening for cystic fibrosis (a genetic disorder), not molecular assays for diagnosing culture-positive bacterial or fungal sepsis, so it fails the target condition criterion."
+}

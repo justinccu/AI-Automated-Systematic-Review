@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "20168114",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1e930f27c75e247d079bab0a52c0112df4d736dad001a1f2b6895a2852b9be4c",
+ "abstract_chars": 2110,
+ "latency_s": 12.21,
+ "timestamp": "2026-11-13T22:55:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of fetuses and children with intrauterine growth restriction, not patients who have undergone EVAR, and it does not evaluate endoleak detection or compare ultrasound with CT.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 896,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of fetuses and children with intrauterine growth restriction, not patients who have undergone EVAR, and it does not evaluate endoleak detection or compare ultrasound with CT."
+}

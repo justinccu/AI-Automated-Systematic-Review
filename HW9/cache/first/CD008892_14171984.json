@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "14171984",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df0f0a26c1a57d42ead2224903027f0ee26edc6d210c62981645080687f6e224",
+ "abstract_chars": 0,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:35:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns arthritis due to Salmonella Typhimurium, not diagnostic accuracy of enteric fever RDTs, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 320,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The record concerns arthritis due to Salmonella Typhimurium, not diagnostic accuracy of enteric fever RDTs, so it clearly does not meet the review's selection criteria."
+}

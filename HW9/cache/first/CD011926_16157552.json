@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "16157552",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e47d84fa931819ff9f0ec2904bb7d55ffd2c8df75f4b86fa959059c9960d7ee",
+ "abstract_chars": 1661,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-13T22:37:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates hMPV detection in children with respiratory tract infections, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates hMPV detection in children with respiratory tract infections, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's population and target condition criteria."
+}

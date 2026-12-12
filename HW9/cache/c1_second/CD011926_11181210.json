@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "11181210",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "192dec22cf5bf27d4379c3349273cc806b57a9932d3c91f3a10c41dd22239006",
+ "abstract_chars": 1633,
+ "latency_s": 0.85,
+ "timestamp": "2026-11-13T22:41:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns viral gastroenteritis diagnostics, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 550,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The record concerns viral gastroenteritis diagnostics, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's population and target condition criteria."
+}

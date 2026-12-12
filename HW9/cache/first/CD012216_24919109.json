@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "24919109",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "89c9c512135d0899d15eaa77c5038753fc2bd28e0a1dbd55cd377180882728cb",
+ "abstract_chars": 1354,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:38:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of clinical utility and ethical issues of amyloid PET, not a primary diagnostic test accuracy study of 18F-florbetapir in a prospectively defined MCI cohort with a dementia reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 587,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of clinical utility and ethical issues of amyloid PET, not a primary diagnostic test accuracy study of 18F-florbetapir in a prospectively defined MCI cohort with a dementia reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23426830",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "eb7b1474678170724a200a46ff07c0f0a3d471e55d068a04cb3385b5d08945e5",
+ "abstract_chars": 1700,
+ "latency_s": 2.96,
+ "timestamp": "2026-11-13T23:06:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population (adolescents with PCOS) and tests (serum AMH and standard ovarian ultrasound) do not match the required population (women with AUB or subfertility) or index tests (2D/3D saline infusion sonography with hysteroscopy reference) for diagnosing intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1076,
+  "completion": 83
+ },
+ "decision": "exclude",
+ "reason": "The study population (adolescents with PCOS) and tests (serum AMH and standard ovarian ultrasound) do not match the required population (women with AUB or subfertility) or index tests (2D/3D saline infusion sonography with hysteroscopy reference) for diagnosing intracavitary lesions."
+}

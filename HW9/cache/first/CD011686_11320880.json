@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "11320880",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "58c3e1ed0c5381c48f3b10420d95bc80608ea1c5bcef69775dd3d0d902916254",
+ "abstract_chars": 1223,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:37:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Ewing's sarcoma, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 502,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Ewing's sarcoma, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma."
+}

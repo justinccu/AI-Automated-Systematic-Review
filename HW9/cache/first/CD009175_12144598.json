@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "12144598",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ade74d7fabb8ff49eb4390ae1cfaa6db12d69d311fac68c68a41dbf2a5cd48a3",
+ "abstract_chars": 1132,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:35:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about heroin overdose morbidity in adult heroin users, not children with community-acquired pneumonia or Mycoplasma pneumoniae diagnosis, so it clearly fails the population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 521,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study is about heroin overdose morbidity in adult heroin users, not children with community-acquired pneumonia or Mycoplasma pneumoniae diagnosis, so it clearly fails the population and target condition criteria."
+}

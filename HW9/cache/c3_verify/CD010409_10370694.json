@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "10370694",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cb563ba32a6b36ddb28854d6048cf9fc338dd681cd01eaba9d09b129159136fd",
+ "abstract_chars": 1557,
+ "latency_s": 4.79,
+ "timestamp": "2026-11-13T22:57:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients with gastric adenocarcinoma, not women with vulval cancer, and the study does not evaluate sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients with gastric adenocarcinoma, not women with vulval cancer, and the study does not evaluate sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy, so it clearly fails the population and index test criteria."
+}

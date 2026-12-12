@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "10072446",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6afad0824f9d94f94c11a1034bad63ef98b7b756646db295935efca415a08d8e",
+ "abstract_chars": 1550,
+ "latency_s": 2.9,
+ "timestamp": "2026-11-13T23:11:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes development of therapeutic anti-RSV monoclonal antibodies, not evaluation of a molecular assay's diagnostic accuracy against microbial cultures in neonates with suspected sepsis, so it fails the index test and study design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 709,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record describes development of therapeutic anti-RSV monoclonal antibodies, not evaluation of a molecular assay's diagnostic accuracy against microbial cultures in neonates with suspected sepsis, so it fails the index test and study design criteria."
+}

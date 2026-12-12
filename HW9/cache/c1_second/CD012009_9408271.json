@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "9408271",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "335f7939117a243addf776989b2a299f8fa7feb586af1b88d178efcb112b0951",
+ "abstract_chars": 750,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-13T22:42:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns pancreatic pseudocyst propagation and drainage, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 428,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This record concerns pancreatic pseudocyst propagation and drainage, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "20038705",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "629f5f7b6eefef710313952b0dace64a3e66a108544d924958cda707f2062072",
+ "abstract_chars": 1545,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:41:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines pigmentation genes and environmental fitness of Cronobacter, not the diagnostic accuracy of molecular assays against microbial cultures in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study examines pigmentation genes and environmental fitness of Cronobacter, not the diagnostic accuracy of molecular assays against microbial cultures in neonates with suspected sepsis."
+}

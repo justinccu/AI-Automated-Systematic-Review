@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "9522873",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9e184e624eb277eb924e2293ba5af2af670b11391c3b94f62b2a87dcaf0d2d68",
+ "abstract_chars": 1798,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T22:48:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a clinical and epidemiological description of typhoid cases and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 755,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study is a clinical and epidemiological description of typhoid cases and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "8969997",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a160900bef369c2501c63cd9dd653119e21148b7c6fcd8fbb514696aef49cb7b",
+ "abstract_chars": 975,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-13T22:40:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report/review of Aeromonas pneumonia in near-drowning victims, not a study of clinical symptoms and signs for diagnosing M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 461,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report/review of Aeromonas pneumonia in near-drowning victims, not a study of clinical symptoms and signs for diagnosing M. pneumoniae in children with community-acquired pneumonia."
+}

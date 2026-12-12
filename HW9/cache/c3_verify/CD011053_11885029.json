@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "11885029",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "458b8da5697223fd9ecc24cf65798b07844918e4a598b30fa3c514e6648818f5",
+ "abstract_chars": 1552,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-13T23:01:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns diagnosis and management of upper extremity deep venous thrombosis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 688,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record concerns diagnosis and management of upper extremity deep venous thrombosis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

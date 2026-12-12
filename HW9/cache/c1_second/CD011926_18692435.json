@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "18692435",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "97314a71696ec4fae7958c47742394f87e970ceaf7a55234314953e7301cb06f",
+ "abstract_chars": 1358,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:41:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates enterovirus detection from CSF in patients with meningitis/encephalitis, not molecular diagnosis of bacterial/fungal sepsis in neonates against microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 564,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates enterovirus detection from CSF in patients with meningitis/encephalitis, not molecular diagnosis of bacterial/fungal sepsis in neonates against microbial cultures."
+}

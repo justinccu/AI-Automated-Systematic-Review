@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "9689568",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4a060fe424d28df14559ae1ab80172e87efbaf1d23ba0b4f23fe5975011ecb33",
+ "abstract_chars": 1936,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:40:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns hospital quality improvement and severity-adjusted outcomes data, not diagnostic accuracy of symptoms and signs for M. pneumoniae pneumonia in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This record concerns hospital quality improvement and severity-adjusted outcomes data, not diagnostic accuracy of symptoms and signs for M. pneumoniae pneumonia in children."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "7271978",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2268f036fc5e8d10a5905992c59de57f69fdcb03044fd8b78841db6ca2c0d5fd",
+ "abstract_chars": 1060,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-13T22:48:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical case series of typhoid fever in young children and does not evaluate the diagnostic accuracy of any rapid diagnostic test against the specified reference standards, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 607,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical case series of typhoid fever in young children and does not evaluate the diagnostic accuracy of any rapid diagnostic test against the specified reference standards, so it clearly fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "24518514",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b07230b89702449d7e3957a55468970d506b0c4c0405cc0950a0533d1d114484",
+ "abstract_chars": 1322,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T23:17:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study's index test is ultrasonography and drain amylase was measured only on POD 1, not at 48 hours or more as required by the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 727,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study's index test is ultrasonography and drain amylase was measured only on POD 1, not at 48 hours or more as required by the review's selection criteria."
+}

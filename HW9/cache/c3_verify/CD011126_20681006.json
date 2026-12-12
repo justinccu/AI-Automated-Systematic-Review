@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "20681006",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e5d600d41287ae05d4607de4e156aba340963bf58888194aa366510532ab487f",
+ "abstract_chars": 0,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-13T23:05:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns transvaginal sonography for severe pelvic endometriosis, which does not match the required index tests (2D/3D saline infusion sonography) or the target condition of focal intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 689,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The record concerns transvaginal sonography for severe pelvic endometriosis, which does not match the required index tests (2D/3D saline infusion sonography) or the target condition of focal intracavitary lesions in women with AUB or subfertility."
+}

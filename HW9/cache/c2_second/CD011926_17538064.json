@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "17538064",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b8d41c8821d11ac068118c81fcdd7569008da0500a145483af1e006c94217e82",
+ "abstract_chars": 1263,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T23:07:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates an educational intervention for preventing postnatal HIV transmission, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 513,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates an educational intervention for preventing postnatal HIV transmission, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial cultures."
+}

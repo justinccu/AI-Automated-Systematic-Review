@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "16885655",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "308fe6a9a29e197f721031c60fdfb34937063d3e60a1b4d70d573924531a4e5f",
+ "abstract_chars": 700,
+ "latency_s": 2.26,
+ "timestamp": "2026-11-13T23:04:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses surgical management of ovarian endometrioma, not the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 786,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record addresses surgical management of ovarian endometrioma, not the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions in women with AUB or subfertility."
+}

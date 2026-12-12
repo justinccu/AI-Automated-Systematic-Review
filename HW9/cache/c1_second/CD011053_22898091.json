@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "22898091",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "786c86c2ec71a4cdfc857025179a75eac892333f0dce2cde084b8612463b5294",
+ "abstract_chars": 0,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:41:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title describes a case of paradoxical cerebral embolism with patent foramen ovale and deep venous thrombosis, which does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 256,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The title describes a case of paradoxical cerebral embolism with patent foramen ovale and deep venous thrombosis, which does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the selection criteria."
+}

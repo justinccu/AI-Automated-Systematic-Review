@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "18029925",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "70bda274f86ba8cea60156a48f3b9ba56124f6d1946efcd021f093ff363743b6",
+ "abstract_chars": 960,
+ "latency_s": 24.01,
+ "timestamp": "2026-11-13T23:01:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates sonography of cystic groin masses, not 2D/3D saline infusion sonography for intracavitary uterine lesions, so it clearly does not meet the index test or population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 806,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates sonography of cystic groin masses, not 2D/3D saline infusion sonography for intracavitary uterine lesions, so it clearly does not meet the index test or population criteria."
+}

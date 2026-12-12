@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "22768195",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3c99bd0f46ff90132d8445ee0cfd0ab5694effe246e406e920e241cbfa749397",
+ "abstract_chars": 1503,
+ "latency_s": 5.67,
+ "timestamp": "2026-11-13T22:46:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MALDI-TOF mass spectrometry for identifying Salmonella Typhi from cultured blood isolates, which is a laboratory identification method applied after blood culture rather than a rapid diagnostic test performed directly on patient specimens.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MALDI-TOF mass spectrometry for identifying Salmonella Typhi from cultured blood isolates, which is a laboratory identification method applied after blood culture rather than a rapid diagnostic test performed directly on patient specimens."
+}

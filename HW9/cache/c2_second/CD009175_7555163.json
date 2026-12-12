@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "7555163",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7fd2b9be7a03c9bedb09c351e174af98d1433a34a1d7ef6f39c23a187e0195ec",
+ "abstract_chars": 1983,
+ "latency_s": 4.88,
+ "timestamp": "2026-11-13T22:51:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists exclusively of adults (\u226518 years), failing the criterion of children and adolescents with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 765,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The study population consists exclusively of adults (\u226518 years), failing the criterion of children and adolescents with community-acquired pneumonia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "2882091",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5ec8b0fc4bb9a14cf9e8d81096b3f1fd993b4a441dfdbf86196b46ae672e0869",
+ "abstract_chars": 907,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:40:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study appears to involve adults (all but one death in hospital-admitted patients, no mention of children/adolescents) and does not report clinical symptoms and signs data for M. pneumoniae in sufficient detail, so it clearly does not meet the pediatric population and 2x2 data criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 471,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study appears to involve adults (all but one death in hospital-admitted patients, no mention of children/adolescents) and does not report clinical symptoms and signs data for M. pneumoniae in sufficient detail, so it clearly does not meet the pediatric population and 2x2 data criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "16882616",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8b3afe7d5f5cae173dd8feec948d74b5be8414134b4b48208e98eb2bfd7da8a5",
+ "abstract_chars": 1058,
+ "latency_s": 3.86,
+ "timestamp": "2026-11-13T23:07:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of two neonates with fungemia that evaluates virulence factors and antifungal susceptibility rather than the diagnostic accuracy of a molecular assay against culture in suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 534,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of two neonates with fungemia that evaluates virulence factors and antifungal susceptibility rather than the diagnostic accuracy of a molecular assay against culture in suspected sepsis."
+}

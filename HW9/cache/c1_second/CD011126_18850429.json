@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "18850429",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4ca47e669d2d983d5c147addabc38b3ceb47766cf32491588461d8c81dc32271",
+ "abstract_chars": 951,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-13T22:41:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses malignancy risk in endometrial polyps and sampling accuracy, not the diagnostic accuracy of 2D versus 3D saline infusion sonography with hysteroscopy as reference, so it clearly does not meet the index test/comparison criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 759,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study assesses malignancy risk in endometrial polyps and sampling accuracy, not the diagnostic accuracy of 2D versus 3D saline infusion sonography with hysteroscopy as reference, so it clearly does not meet the index test/comparison criteria."
+}

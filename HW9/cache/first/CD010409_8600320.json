@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "8600320",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4607227d93603d41eb56796e99978d22fcabc2df6ddb1d09f1e2e1bcbcf7feb7",
+ "abstract_chars": 2192,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:36:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns an HTLV-1 rabbit model of adult T cell leukemia-lymphoma and has no relevance to sentinel node assessment or vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record concerns an HTLV-1 rabbit model of adult T cell leukemia-lymphoma and has no relevance to sentinel node assessment or vulval cancer."
+}

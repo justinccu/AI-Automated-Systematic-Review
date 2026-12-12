@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "21185688",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "21c734bbcd0890eec60355e039918e1ed3fbc8f67dbc0c5ef18d4431422b6dc1",
+ "abstract_chars": 359,
+ "latency_s": 2.94,
+ "timestamp": "2026-11-13T23:05:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report on TAP block analgesia after gynecologic surgery and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report on TAP block analgesia after gynecologic surgery and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy, so it clearly fails the selection criteria."
+}

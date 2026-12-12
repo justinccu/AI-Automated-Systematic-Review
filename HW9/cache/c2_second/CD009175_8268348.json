@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "8268348",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "64fec53cf4cf0318bc34f2c8422b82cf9b48763e42270ac60a58f92c8d8cc9c6",
+ "abstract_chars": 1198,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-13T22:51:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on bacteremia due to Stomatococcus mucilaginosus in neutropenic children, not on the diagnosis of Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 587,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on bacteremia due to Stomatococcus mucilaginosus in neutropenic children, not on the diagnosis of Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

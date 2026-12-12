@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "5655317",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e1b9c329bdc924ef08bb2430de4cc021d5316aab5b198e54b01461c9efd5011",
+ "abstract_chars": 0,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:36:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates rheumatoid lymphadenopathy, which is unrelated to sentinel node assessment in vulval cancer, so it clearly does not meet the review's population or intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 282,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The title indicates rheumatoid lymphadenopathy, which is unrelated to sentinel node assessment in vulval cancer, so it clearly does not meet the review's population or intervention criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "27178118",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "86161fa3f06f3a169965386c0fcae9f0f063a7899b5b8bf5df0e13fe3e149c38",
+ "abstract_chars": 0,
+ "latency_s": 5.76,
+ "timestamp": "2026-11-13T23:20:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cardiac amyloidosis detection rather than a prospectively defined MCI cohort assessed for progression to Alzheimer's or other dementias, so it fails the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 465,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cardiac amyloidosis detection rather than a prospectively defined MCI cohort assessed for progression to Alzheimer's or other dementias, so it fails the population and target condition criteria."
+}

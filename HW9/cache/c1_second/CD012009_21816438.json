@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "21816438",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b01e7c6c4f2021224f70719e5fe24e12166e8ad617b26af0cceb3da347cab869",
+ "abstract_chars": 1411,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:42:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase levels after pancreatoduodenectomy in relation to intra-abdominal complications including pancreatic fistula, so it could plausibly report diagnostic accuracy data meeting the review's criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase levels after pancreatoduodenectomy in relation to intra-abdominal complications including pancreatic fistula, so it could plausibly report diagnostic accuracy data meeting the review's criteria."
+}

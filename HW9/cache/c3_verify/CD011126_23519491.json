@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23519491",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "962cb7e5aa0fd364af029ddfaed24a5be45004c1f4f42d67c89b26193f800857",
+ "abstract_chars": 1647,
+ "latency_s": 3.55,
+ "timestamp": "2026-11-13T23:06:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns endoscopic submucosal dissection of gastric subepithelial tumors, so it does not involve the required population (women with AUB or subfertility) or the index tests (2D/3D saline infusion sonography) with hysteroscopy reference.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1087,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The record concerns endoscopic submucosal dissection of gastric subepithelial tumors, so it does not involve the required population (women with AUB or subfertility) or the index tests (2D/3D saline infusion sonography) with hysteroscopy reference."
+}

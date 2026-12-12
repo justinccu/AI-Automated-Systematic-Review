@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23109153",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "80a355474ca64e7aa863433c181d377c1a6ae46f79199273130559eaa92bf7a4",
+ "abstract_chars": 2020,
+ "latency_s": 3.83,
+ "timestamp": "2026-11-13T23:18:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively uses 18F-florbetapir PET in MCI participants (EMCI/LMCI) with longitudinal follow-up of cognitive decline, so it could plausibly assess progression from MCI to dementia, and the abstract lacks sufficient detail on the reference standard and dementia conversion outcomes to rule it out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 927,
+  "completion": 90
+ },
+ "decision": "include",
+ "reason": "The study prospectively uses 18F-florbetapir PET in MCI participants (EMCI/LMCI) with longitudinal follow-up of cognitive decline, so it could plausibly assess progression from MCI to dementia, and the abstract lacks sufficient detail on the reference standard and dementia conversion outcomes to rule it out at title/abstract screening."
+}

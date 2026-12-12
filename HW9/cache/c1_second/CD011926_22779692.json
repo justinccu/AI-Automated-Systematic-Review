@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "22779692",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bdd551ad16981bbab6f0f4b34b7577d7971b5e4c94f5cec7c51804152e249925",
+ "abstract_chars": 1634,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:41:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates adenovirus PCR in children with acute respiratory tract disease, not molecular diagnosis of sepsis in neonates compared with microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates adenovirus PCR in children with acute respiratory tract disease, not molecular diagnosis of sepsis in neonates compared with microbial cultures."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "17328727",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "635ab5cdc9c11e738a0a3f59585a3e201b04005f60f28cb89925eefbbf96b1cb",
+ "abstract_chars": 1534,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-13T22:50:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population includes adults (e.g., age <65 years as a predictor) rather than children and adolescents, and it addresses atypical pathogens collectively rather than M. pneumoniae confirmed by serology, so it clearly fails the population and index/reference criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 708,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study population includes adults (e.g., age <65 years as a predictor) rather than children and adolescents, and it addresses atypical pathogens collectively rather than M. pneumoniae confirmed by serology, so it clearly fails the population and index/reference criteria."
+}

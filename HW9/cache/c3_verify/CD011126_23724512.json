@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23724512",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cfbf4acd3ee2e88d69afa53594a20ea2e4d6ece24775461b04c9012314c5e21d",
+ "abstract_chars": 1414,
+ "latency_s": 6.05,
+ "timestamp": "2026-11-13T23:06:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study evaluates 3D sonohysterography (3D SIS) against hysteroscopy as the reference standard in women with abnormal uterine bleeding, meeting the population and index/reference test criteria, which permit studies of 3D SIS alone.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 972,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "This prospective study evaluates 3D sonohysterography (3D SIS) against hysteroscopy as the reference standard in women with abnormal uterine bleeding, meeting the population and index/reference test criteria, which permit studies of 3D SIS alone."
+}

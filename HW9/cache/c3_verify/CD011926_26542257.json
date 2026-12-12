@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "26542257",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "546be0c4d01d31f4ed4d05fb49f080e6ef5b7170ea0734a3c0ce027886dac4f9",
+ "abstract_chars": 1348,
+ "latency_s": 8.91,
+ "timestamp": "2026-11-13T23:15:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates DMBT1 expression in neonatal gastrointestinal diseases using immunohistochemistry and RNA in situ hybridization, not a molecular assay for diagnosing sepsis against microbial cultures as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study investigates DMBT1 expression in neonatal gastrointestinal diseases using immunohistochemistry and RNA in situ hybridization, not a molecular assay for diagnosing sepsis against microbial cultures as the reference standard."
+}

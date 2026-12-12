@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "7555163",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7fd2b9be7a03c9bedb09c351e174af98d1433a34a1d7ef6f39c23a187e0195ec",
+ "abstract_chars": 1983,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:36:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective study of adults with CAP addresses blood culture utility, not the diagnostic accuracy of symptoms/signs for M. pneumoniae in children, so it clearly fails the population, target condition, and design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 708,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This retrospective study of adults with CAP addresses blood culture utility, not the diagnostic accuracy of symptoms/signs for M. pneumoniae in children, so it clearly fails the population, target condition, and design criteria."
+}

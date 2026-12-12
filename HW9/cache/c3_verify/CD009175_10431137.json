@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "10431137",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e0f9504c4e2470fe3e4c6a17252ac34d73899d4eea79964025010591f291ddfa",
+ "abstract_chars": 1551,
+ "latency_s": 33.71,
+ "timestamp": "2026-11-13T22:49:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines long-term effects of childhood pneumonia on adult lung function, not the diagnostic accuracy of symptoms and signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 707,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study examines long-term effects of childhood pneumonia on adult lung function, not the diagnostic accuracy of symptoms and signs for M. pneumoniae in children with community-acquired pneumonia."
+}

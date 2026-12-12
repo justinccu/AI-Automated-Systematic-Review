@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "13372869",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "93746ce71c5630065d765f6c0b0e6f539414df264444a6a3c6e0a637a316d7ee",
+ "abstract_chars": 0,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:36:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns factitial proctitis and lymphatic destruction, not sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 288,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The title concerns factitial proctitis and lymphatic destruction, not sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly does not meet the review's selection criteria."
+}

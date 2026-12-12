@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "16149103",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "181790bff3d4b6d1ed05a78d616fdb627baee5a1b2c241476023ea78559ade4a",
+ "abstract_chars": 1597,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:39:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic enzyme assay study of neuraminidase activity, not a diagnostic accuracy study of enteric fever RDTs in febrile patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a basic enzyme assay study of neuraminidase activity, not a diagnostic accuracy study of enteric fever RDTs in febrile patients."
+}

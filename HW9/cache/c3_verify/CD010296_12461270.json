@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "12461270",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ca838a7302ba2f9d981f8a24ef06bb89ac173f141532e1914657ca1466322342",
+ "abstract_chars": 845,
+ "latency_s": 2.31,
+ "timestamp": "2026-11-13T22:53:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates duplex US against CT angiography for endoleak detection in post-EVAR patients, plausibly meeting the cross-sectional diagnostic accuracy criteria despite the small sample size.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 530,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This study evaluates duplex US against CT angiography for endoleak detection in post-EVAR patients, plausibly meeting the cross-sectional diagnostic accuracy criteria despite the small sample size."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "18329237",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1793b5100c1bff0bc5e3565544aeec7c3897018ffdf9f9934199131d6f57e577",
+ "abstract_chars": 1129,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-13T22:37:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a mediastinal neurofibroma and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 482,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a mediastinal neurofibroma and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma."
+}

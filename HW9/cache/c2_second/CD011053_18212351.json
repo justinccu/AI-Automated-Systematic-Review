@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "18212351",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6ea3011d974b196d9dd20519505372948b215f40b6c507560b44e6afbc70c65c",
+ "abstract_chars": 1273,
+ "latency_s": 23.95,
+ "timestamp": "2026-11-13T22:58:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory study of placental vascular physiology in vitro, not a diagnostic accuracy study of imaging for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 571,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory study of placental vascular physiology in vitro, not a diagnostic accuracy study of imaging for pulmonary embolism in pregnant patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "9137859",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "594516e5212603cdc9b952886c4a9ea3577e6cdd9f0855d1c392663722d14d96",
+ "abstract_chars": 350,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:41:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a simple bone cyst of the axis, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric trauma patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 322,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a simple bone cyst of the axis, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric trauma patients."
+}

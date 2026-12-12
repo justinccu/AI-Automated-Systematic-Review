@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "9291172",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "90c04894144913419b32fbf1bf865e7f8f7accf42159b78e5642c03192b73627",
+ "abstract_chars": 1331,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:36:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns IVIg effects on encephalitogenic T cells in experimental autoimmune encephalomyelitis, not sentinel node assessment for groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 545,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This record concerns IVIg effects on encephalitogenic T cells in experimental autoimmune encephalomyelitis, not sentinel node assessment for groin lymph node metastasis in vulval cancer."
+}

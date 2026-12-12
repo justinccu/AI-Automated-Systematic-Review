@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "21808116",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a1e5e4f6ec42e9cf4b7d5af31996b1ef7395f1def0a1ebdad44313774e382a7a",
+ "abstract_chars": 1657,
+ "latency_s": 2.48,
+ "timestamp": "2026-11-13T23:05:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective diagnostic accuracy study evaluates 3D SIS against hysteroscopy and histopathology in women with abnormal uterine bleeding, and the selection criteria explicitly permit inclusion of studies assessing 3D SIS alone given the lack of comparative data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1043,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "This prospective diagnostic accuracy study evaluates 3D SIS against hysteroscopy and histopathology in women with abnormal uterine bleeding, and the selection criteria explicitly permit inclusion of studies assessing 3D SIS alone given the lack of comparative data."
+}

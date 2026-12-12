@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "3813160",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1450ed81eed869637a3552b92a364554f6917f6f71e653271da5ad3856f4d327",
+ "abstract_chars": 1684,
+ "latency_s": 3.36,
+ "timestamp": "2026-11-13T23:06:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study derives and evaluates a novel eight-variable clinical algorithm rather than assessing the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which are the index tests required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study derives and evaluates a novel eight-variable clinical algorithm rather than assessing the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which are the index tests required by the selection criteria."
+}

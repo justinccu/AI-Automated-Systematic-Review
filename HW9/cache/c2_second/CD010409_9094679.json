@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "9094679",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f469cee64000d3be7c558ab374f74eaad6062bce139a472225c090b75433193f",
+ "abstract_chars": 1928,
+ "latency_s": 5.5,
+ "timestamp": "2026-11-13T22:58:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study involves an animal model of HIV infection in macaques, not diagnostic accuracy of sentinel node assessment in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 879,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study involves an animal model of HIV infection in macaques, not diagnostic accuracy of sentinel node assessment in women with vulval cancer."
+}

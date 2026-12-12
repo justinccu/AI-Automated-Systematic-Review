@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25633681",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "84b8467986649136ed164e1cc2f4788a003b1d3f2f4b820518db327c5f617b54",
+ "abstract_chars": 1348,
+ "latency_s": 10.91,
+ "timestamp": "2026-11-13T23:19:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines the association between lifetime depression and amyloid-\u03b2 accumulation in MCI patients but does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 763,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study examines the association between lifetime depression and amyloid-\u03b2 accumulation in MCI patients but does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "8449443",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7633d18638221eb12c427fcbc190a2c21915f2c35c5cbae28f09630253631910",
+ "abstract_chars": 664,
+ "latency_s": 7.47,
+ "timestamp": "2026-11-13T23:07:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates ultrasound-guided aspiration of ovarian cysts for pain relief, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions against hysteroscopy, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 808,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates ultrasound-guided aspiration of ovarian cysts for pain relief, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions against hysteroscopy, so it clearly fails the index test and target condition criteria."
+}

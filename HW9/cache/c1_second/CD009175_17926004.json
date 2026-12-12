@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17926004",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3836e35da4b98733ec32f08a16eae687407819394ea43ab396ba70c8fe13f3c7",
+ "abstract_chars": 438,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:39:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of meningoencephalitis, not a prospective consecutive study of children with community-acquired pneumonia reporting symptom/sign accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 399,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of meningoencephalitis, not a prospective consecutive study of children with community-acquired pneumonia reporting symptom/sign accuracy data."
+}

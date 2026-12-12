@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "21801620",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "440cb16b09b4326ff53b5c93fbf33eb2a8bb6df2c75a5b6380d4a614b4b85844",
+ "abstract_chars": 810,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T23:08:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a viral respiratory infection (Enterovirus 68) in children with severe pneumonia, not molecular assays for diagnosing bacterial or fungal sepsis in neonates against culture reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 450,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a viral respiratory infection (Enterovirus 68) in children with severe pneumonia, not molecular assays for diagnosing bacterial or fungal sepsis in neonates against culture reference standard."
+}

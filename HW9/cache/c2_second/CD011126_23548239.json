@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "23548239",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "685d8717bfef8e0773d1ff8f1501ce9212fe40b2aa8a42dc8fdea8c889480a3d",
+ "abstract_chars": 0,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T23:02:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes a surgical treatment (uterus-sparing myomectomy) for a rare infectious complication (pyomyoma) following cesarean section, which does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 606,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "This record describes a surgical treatment (uterus-sparing myomectomy) for a rare infectious complication (pyomyoma) following cesarean section, which does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions."
+}

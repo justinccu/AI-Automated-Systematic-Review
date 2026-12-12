@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "20963506",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "70c35a3d1990e24257c51b8cf88f68da10a83c2c7986fb9331c24ea9fd0ae6f1",
+ "abstract_chars": 1034,
+ "latency_s": 3.16,
+ "timestamp": "2026-11-13T22:51:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited children hospitalized with community-acquired pneumonia, tested for Mycoplasma pneumoniae, and documented clinical parameters, so it cannot be ruled out at title/abstract screening even though the reference standard (serology) and availability of 2x2 data on symptoms/signs are not confirmed in the abstract.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 86
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited children hospitalized with community-acquired pneumonia, tested for Mycoplasma pneumoniae, and documented clinical parameters, so it cannot be ruled out at title/abstract screening even though the reference standard (serology) and availability of 2x2 data on symptoms/signs are not confirmed in the abstract."
+}

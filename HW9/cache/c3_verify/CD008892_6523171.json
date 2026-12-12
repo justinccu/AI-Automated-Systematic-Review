@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "6523171",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4be6833b6d0d50ff8f8b180043c9601db0602210c970560f4d9b782efd5c1efe",
+ "abstract_chars": 909,
+ "latency_s": 4.69,
+ "timestamp": "2026-11-13T22:48:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates a rapid latex agglutination test for typhoid fever against bacteriological confirmation in symptomatic patients, meeting the criteria for diagnostic accuracy studies of enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "This study evaluates a rapid latex agglutination test for typhoid fever against bacteriological confirmation in symptomatic patients, meeting the criteria for diagnostic accuracy studies of enteric fever RDTs."
+}

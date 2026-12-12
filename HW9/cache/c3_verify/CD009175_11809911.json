@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11809911",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "90ef13449a8bf54082b9933532b783eb98b3e0f41efa645f56a8b40684567ecb",
+ "abstract_chars": 1731,
+ "latency_s": 3.23,
+ "timestamp": "2026-11-13T22:49:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (piglet) study of ventilation strategies and pulmonary inflammation, not a prospective study of children with community-acquired pneumonia evaluating clinical symptoms/signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 932,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (piglet) study of ventilation strategies and pulmonary inflammation, not a prospective study of children with community-acquired pneumonia evaluating clinical symptoms/signs for M. pneumoniae diagnosis."
+}

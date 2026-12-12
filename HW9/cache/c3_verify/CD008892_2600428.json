@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "2600428",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "57ec9e8c23be728ab709907a208352161e7f2a46b019b9c30020fbb54c18d0b8",
+ "abstract_chars": 1347,
+ "latency_s": 3.37,
+ "timestamp": "2026-11-13T22:47:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates an ELISA method for detecting Brucella melitensis antibodies, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it clearly does not meet the criterion of assessing enteric fever RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates an ELISA method for detecting Brucella melitensis antibodies, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it clearly does not meet the criterion of assessing enteric fever RDTs."
+}

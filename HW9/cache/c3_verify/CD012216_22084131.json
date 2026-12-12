@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "22084131",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "86ea83e1819647b640d753ee41ba0817bc6edd473abfc2b691a9b249a3b5c0d2",
+ "abstract_chars": 2388,
+ "latency_s": 2.83,
+ "timestamp": "2026-11-13T23:18:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a single-case report of a Down syndrome patient with established Alzheimer disease, not a prospective MCI cohort evaluated for progression to dementia, so it fails the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 962,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study is a single-case report of a Down syndrome patient with established Alzheimer disease, not a prospective MCI cohort evaluated for progression to dementia, so it fails the population criterion."
+}

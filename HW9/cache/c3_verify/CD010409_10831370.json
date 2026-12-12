@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "10831370",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "16a1584cb9dc8a1e965805e122cb54105bef7363f83e5508adfdc460d153bf5e",
+ "abstract_chars": 0,
+ "latency_s": 29.14,
+ "timestamp": "2026-11-13T22:57:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record is a letter/comment on a study of sentinel node dissection and ultrastaging in vulval cancer, and with no abstract available it cannot be ruled out against the selection criteria, so it should proceed to full-text assessment.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 399,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "The record is a letter/comment on a study of sentinel node dissection and ultrastaging in vulval cancer, and with no abstract available it cannot be ruled out against the selection criteria, so it should proceed to full-text assessment."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010296",
+ "pmid": "725052",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "35419610adae899fb362e6841001a3a25d8aa60da414400afe7927bcab7f4cee",
+ "abstract_chars": 433,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:36:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes a pulse-Doppler/B-scan device for differentiating vascular structures and does not evaluate ultrasound for endoleak detection after EVAR, so it clearly does not meet the review's population or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 319,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This record describes a pulse-Doppler/B-scan device for differentiating vascular structures and does not evaluate ultrasound for endoleak detection after EVAR, so it clearly does not meet the review's population or target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "21795820",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7dcb15f6cf90fcdb61d1a11c410607a7969273ccfac39b70220ddaf96af77058",
+ "abstract_chars": 1442,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:39:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates a rapid typhoid diagnostic test (Typhi Dri Dot) in febrile patients in an endemic area (Nigeria), which plausibly meets the criteria for diagnostic accuracy studies of enteric fever RDTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "This study evaluates a rapid typhoid diagnostic test (Typhi Dri Dot) in febrile patients in an endemic area (Nigeria), which plausibly meets the criteria for diagnostic accuracy studies of enteric fever RDTs."
+}

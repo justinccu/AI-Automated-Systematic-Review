@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "11885029",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1ad1718f1469c22e4cdd8955e081b1d01541354e973636f39e3b0801ffef04e1",
+ "abstract_chars": 1552,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-13T22:36:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about upper extremity deep venous thrombosis diagnosis and management, not about the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 531,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This record is about upper extremity deep venous thrombosis diagnosis and management, not about the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy."
+}

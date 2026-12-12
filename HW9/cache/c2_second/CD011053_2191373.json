@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "2191373",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7fa6b95bbae96f6e4f69e8847ce16f455fdee732bd003dd5cd602881b7830d1d",
+ "abstract_chars": 1259,
+ "latency_s": 2.47,
+ "timestamp": "2026-11-13T22:59:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ultrasound for detecting placental infarction, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients suspected of PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 589,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ultrasound for detecting placental infarction, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients suspected of PE."
+}

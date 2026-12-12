@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "7714062",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fa71f3b9cb1618e9eed533e2095e41b84e982514786f4c09ffd6d6cc2f6da0ee",
+ "abstract_chars": 1189,
+ "latency_s": 2.65,
+ "timestamp": "2026-11-13T22:51:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the accuracy of a laboratory enzyme immunoassay for detecting M. pneumoniae and respiratory viruses, not the diagnostic accuracy of clinical symptoms and signs as required by the review.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the accuracy of a laboratory enzyme immunoassay for detecting M. pneumoniae and respiratory viruses, not the diagnostic accuracy of clinical symptoms and signs as required by the review."
+}

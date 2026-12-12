@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "21571649",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b263a1930ad9b61da1b21bdcee03761faf31dfc967f44b7a9325c1714fe6459",
+ "abstract_chars": 1195,
+ "latency_s": 34.53,
+ "timestamp": "2026-11-13T23:02:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes CT/MR imaging of uterine and cervical enhancement patterns, not saline infusion sonography (2D or 3D SIS), so it does not evaluate the index tests required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 811,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record describes CT/MR imaging of uterine and cervical enhancement patterns, not saline infusion sonography (2D or 3D SIS), so it does not evaluate the index tests required by the selection criteria."
+}

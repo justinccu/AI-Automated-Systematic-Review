@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "7821951",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6371a93ea315a9f4bc22d3dc96339bc1e094bfe2bf96b3e01eb80b16c35def95",
+ "abstract_chars": 1063,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:38:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses PCR fingerprinting for epidemiological typing of Enterobacter cloacae isolates during an outbreak investigation, not to evaluate a molecular assay's diagnostic accuracy against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 458,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study uses PCR fingerprinting for epidemiological typing of Enterobacter cloacae isolates during an outbreak investigation, not to evaluate a molecular assay's diagnostic accuracy against microbial culture in neonates with suspected sepsis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "17543090",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "89d471a22d89ccc7e8669e52857fe119c9593019d467689c1d29f921fe775fbf",
+ "abstract_chars": 0,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:36:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns HHV-8+ Castleman's disease and Kaposi's sarcoma in a lymph node of a transplant patient, not sentinel node assessment for groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 310,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record concerns HHV-8+ Castleman's disease and Kaposi's sarcoma in a lymph node of a transplant patient, not sentinel node assessment for groin lymph node metastasis in vulval cancer."
+}

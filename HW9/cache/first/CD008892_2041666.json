@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "2041666",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f67e2576dc0d775144a10d9a0c870686d17539711a4119b6bc6813b662f455e",
+ "abstract_chars": 806,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-13T22:35:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns scrub and murine typhus diagnosis in children with obscure fever, not diagnostic accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi A infection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 452,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study concerns scrub and murine typhus diagnosis in children with obscure fever, not diagnostic accuracy of rapid diagnostic tests for Salmonella Typhi or Paratyphi A infection."
+}

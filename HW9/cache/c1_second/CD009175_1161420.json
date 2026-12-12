@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "1161420",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "797619ac36cf34f40545ce6ed656f1f2ee94c4d4916a81a342faed47224f6260",
+ "abstract_chars": 0,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:39:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a study of blood catalase activity in healthy children and pneumonia patients, not diagnostic accuracy of clinical symptoms/signs for M. pneumoniae, and lacks any indication of M. pneumoniae confirmation or 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 307,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a study of blood catalase activity in healthy children and pneumonia patients, not diagnostic accuracy of clinical symptoms/signs for M. pneumoniae, and lacks any indication of M. pneumoniae confirmation or 2x2 data."
+}

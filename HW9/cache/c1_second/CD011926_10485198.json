@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "10485198",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ddccf51e1e64016d55e0f46bcbc6a479028038ad11dccdabeb4c0d6af0ae74d6",
+ "abstract_chars": 0,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:41:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns whooping cough (pertussis) diagnosis and prevention, not molecular assays for neonatal sepsis, so it clearly does not meet the population/index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 248,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The title concerns whooping cough (pertussis) diagnosis and prevention, not molecular assays for neonatal sepsis, so it clearly does not meet the population/index test criteria."
+}

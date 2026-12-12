@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "10835603",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8d1a44ef648c9775e2cef0c123c8f65d8811fef46b39b41b261e9eaf5348658f",
+ "abstract_chars": 826,
+ "latency_s": 2.18,
+ "timestamp": "2026-11-13T22:44:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a vaccine development and immunogenicity study in mice, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients with suspected enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 533,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a vaccine development and immunogenicity study in mice, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients with suspected enteric fever."
+}

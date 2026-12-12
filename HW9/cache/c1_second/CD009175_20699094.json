@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "20699094",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b6824efc069f822a736c8dd594fea3b30a94406f0b6478ffe513c8d8c41b6894",
+ "abstract_chars": 1503,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:40:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study of inflammatory markers in hospitalized adults (mean age 64.3 years) does not address symptoms/signs for diagnosing M. pneumoniae in children with CAP, and does not meet the population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study of inflammatory markers in hospitalized adults (mean age 64.3 years) does not address symptoms/signs for diagnosing M. pneumoniae in children with CAP, and does not meet the population or index test criteria."
+}

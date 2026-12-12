@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "24913190",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c9c428f8d1a26e46d6db4414d03aad6f6071e4f3a291c3632a0ffbed9458da17",
+ "abstract_chars": 1881,
+ "latency_s": 2.98,
+ "timestamp": "2026-11-13T23:03:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates first-trimester prediction algorithms for pre-eclampsia, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients suspected of PE, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates first-trimester prediction algorithms for pre-eclampsia, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients suspected of PE, so it clearly fails the index test and target condition criteria."
+}

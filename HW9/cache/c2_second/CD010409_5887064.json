@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "5887064",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3e2c14099e685671cbc74c97d1613c23de3e1cbc4db31781dcdd719969695b8b",
+ "abstract_chars": 0,
+ "latency_s": 2.38,
+ "timestamp": "2026-11-13T22:57:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns chronic idiopathic interstitial myocarditis, which is unrelated to sentinel lymph node assessment or vulval cancer, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 313,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record concerns chronic idiopathic interstitial myocarditis, which is unrelated to sentinel lymph node assessment or vulval cancer, so it clearly does not meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23553344",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "429d3b6a78589adf5b89d2d99df4ab95b1757b6ba0b6da20fdbf199033bb339e",
+ "abstract_chars": 1914,
+ "latency_s": 3.61,
+ "timestamp": "2026-11-13T23:18:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is cognitively healthy adults rather than people with MCI, and it is a cross-sectional risk-factor study without prospective follow-up assessing progression to dementia against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 848,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study population is cognitively healthy adults rather than people with MCI, and it is a cross-sectional risk-factor study without prospective follow-up assessing progression to dementia against a reference standard."
+}

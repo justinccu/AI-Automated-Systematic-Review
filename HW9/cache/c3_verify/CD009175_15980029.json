@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "15980029",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "eea687aef77303eaeb2357d17cb499a1c78abb92c5cbf47a784e0eb228605f65",
+ "abstract_chars": 1001,
+ "latency_s": 3.88,
+ "timestamp": "2026-11-13T22:50:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited children with acute respiratory infection (plausibly including community-acquired pneumonia), confirmed M. pneumoniae by serology, and reported clinical signs (e.g., bronchial breathing, cervical lymphadenopathy) comparing positive and negative groups, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 83
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited children with acute respiratory infection (plausibly including community-acquired pneumonia), confirmed M. pneumoniae by serology, and reported clinical signs (e.g., bronchial breathing, cervical lymphadenopathy) comparing positive and negative groups, so it cannot be ruled out at title/abstract screening."
+}

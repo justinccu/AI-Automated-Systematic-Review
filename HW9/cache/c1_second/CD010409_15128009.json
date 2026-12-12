@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "15128009",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "771fccbcf26eca05fecfdc0709f469f72e43b278be4e64a481011c71ee7181d0",
+ "abstract_chars": 1842,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:40:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a narrative review of sentinel node detection in gynaecological cancers including vulvar cancer, and the title/abstract do not provide enough detail to rule out that it contains or reports primary diagnostic accuracy data comparing sentinel node assessment with inguinofemoral lymphadenectomy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 612,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This is a narrative review of sentinel node detection in gynaecological cancers including vulvar cancer, and the title/abstract do not provide enough detail to rule out that it contains or reports primary diagnostic accuracy data comparing sentinel node assessment with inguinofemoral lymphadenectomy."
+}

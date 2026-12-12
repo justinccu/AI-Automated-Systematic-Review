@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "3129522",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5a4368d0715ca31d0057f6b632517afc685c438f86359fda83cd6f31979e58bc",
+ "abstract_chars": 759,
+ "latency_s": 35.51,
+ "timestamp": "2026-11-13T22:52:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively examined children with lower-respiratory-tract infections including pneumonia, confirmed M. pneumoniae with culture and serology, and reported clinical features (fever, wheeze) by age, so it plausibly provides data on symptoms/signs versus M. pneumoniae status and cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 88
+ },
+ "decision": "include",
+ "reason": "The study prospectively examined children with lower-respiratory-tract infections including pneumonia, confirmed M. pneumoniae with culture and serology, and reported clinical features (fever, wheeze) by age, so it plausibly provides data on symptoms/signs versus M. pneumoniae status and cannot be excluded at title/abstract screening."
+}

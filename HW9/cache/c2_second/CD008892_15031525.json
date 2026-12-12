@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "15031525",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b3f20c6baad6825f7d5e027f0a6e4d15675e20bf0792936db7c8b2de2795fa5",
+ "abstract_chars": 1578,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-13T22:44:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates a rapid diagnostic test (urinary antigen ELISA) for typhoid fever in febrile patients against a blood culture reference standard, plausibly meeting the selection criteria for enteric fever RDT accuracy studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This study evaluates a rapid diagnostic test (urinary antigen ELISA) for typhoid fever in febrile patients against a blood culture reference standard, plausibly meeting the selection criteria for enteric fever RDT accuracy studies."
+}

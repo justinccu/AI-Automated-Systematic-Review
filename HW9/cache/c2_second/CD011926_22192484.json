@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "22192484",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8ee216a391696ab9873bdeccd0592f138a653f60ef68c9848ba3508646a41623",
+ "abstract_chars": 639,
+ "latency_s": 2.53,
+ "timestamp": "2026-11-13T23:08:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (PCR for fungal DNA) in neonates with suspected candidaemia against a blood culture-based reference standard, meeting the index test, population, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 443,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (PCR for fungal DNA) in neonates with suspected candidaemia against a blood culture-based reference standard, meeting the index test, population, and reference standard criteria."
+}

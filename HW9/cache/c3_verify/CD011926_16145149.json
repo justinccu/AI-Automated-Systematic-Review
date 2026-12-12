@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "16145149",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "37a1c2cfa5ccd145db355a19c3114d61c7c4a8fbdaa6832f636c06b77ffff08e",
+ "abstract_chars": 390,
+ "latency_s": 5.32,
+ "timestamp": "2026-11-13T23:12:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a PCR-based molecular assay (index test) against blood cultures (reference standard) in neonates with suspected staphylococcal sepsis (participants), meeting all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 443,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The study evaluates a PCR-based molecular assay (index test) against blood cultures (reference standard) in neonates with suspected staphylococcal sepsis (participants), meeting all selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "7427706",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "13b75e6867fc627d6e72428f729ec83ec453508ddbc133d01a622fd753e27a6e",
+ "abstract_chars": 519,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:36:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Chlamydia trachomatis pneumonia, not a study of Mycoplasma pneumoniae diagnostic accuracy, and does not meet the requirement for prospective consecutive recruitment with 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 429,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Chlamydia trachomatis pneumonia, not a study of Mycoplasma pneumoniae diagnostic accuracy, and does not meet the requirement for prospective consecutive recruitment with 2x2 data."
+}

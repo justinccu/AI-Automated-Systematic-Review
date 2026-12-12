@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "20681006",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d31bcea2edfe6f077f8eb64571ea3fb7ad1553ec64f8edcc20f0cb1f2617c69c",
+ "abstract_chars": 0,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:37:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates the study concerns transvaginal sonography for severe pelvic endometriosis, not 2D/3D saline infusion sonography for focal intracavitary lesions, so it clearly does not meet the index test or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The title indicates the study concerns transvaginal sonography for severe pelvic endometriosis, not 2D/3D saline infusion sonography for focal intracavitary lesions, so it clearly does not meet the index test or target condition criteria."
+}

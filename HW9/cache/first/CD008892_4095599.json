@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "4095599",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e3c73a3febf93c770d7dcea070b66f2d7e5216caeea5e4daf390db2146034349",
+ "abstract_chars": 832,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-13T22:35:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates antibody responses to a typhoid vaccine in volunteers, not the diagnostic accuracy of rapid diagnostic tests in symptomatic patients, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 439,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates antibody responses to a typhoid vaccine in volunteers, not the diagnostic accuracy of rapid diagnostic tests in symptomatic patients, so it clearly does not meet the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "21114188",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5165d773aa645ba7209bbece3210a4ce0e1dc794183f1cf949e87b790abf8db9",
+ "abstract_chars": 1012,
+ "latency_s": 1.53,
+ "timestamp": "2026-11-13T22:41:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates ureteric obstruction after radiotherapy for cervical carcinoma using ultrasound, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 758,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates ureteric obstruction after radiotherapy for cervical carcinoma using ultrasound, not the diagnostic accuracy of 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference."
+}

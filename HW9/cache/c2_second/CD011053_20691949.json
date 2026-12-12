@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "20691949",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "44a1f13b48a26fc6d5356b092d9869cda0168576a4779d1b4825fe9d9c369d47",
+ "abstract_chars": 643,
+ "latency_s": 3.9,
+ "timestamp": "2026-11-13T22:59:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a pediatric case of cerebral venous sinus thrombosis managed with heparin, which does not involve pregnant patients suspected of pulmonary embolism or any of the specified index imaging tests (CTPA, lung scintigraphy, MRA).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 423,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record describes a pediatric case of cerebral venous sinus thrombosis managed with heparin, which does not involve pregnant patients suspected of pulmonary embolism or any of the specified index imaging tests (CTPA, lung scintigraphy, MRA)."
+}

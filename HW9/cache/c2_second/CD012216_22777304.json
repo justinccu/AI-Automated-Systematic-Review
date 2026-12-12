@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "22777304",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2c3cf425891b094af714726484ad7f5aedf1d1081ca4e54f901f3d3bbf58c55c",
+ "abstract_chars": 0,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-13T22:43:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title suggests relevance to amyloid imaging, which could plausibly meet the criteria for 18F-florbetapir PET in MCI, but the lack of an abstract means there is insufficient information to exclude it.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 381,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The title suggests relevance to amyloid imaging, which could plausibly meet the criteria for 18F-florbetapir PET in MCI, but the lack of an abstract means there is insufficient information to exclude it."
+}

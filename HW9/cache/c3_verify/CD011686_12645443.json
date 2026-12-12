@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "12645443",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c86561a25a975fc6ed1125228663d86fbbac5ebfc314494449a006b93d183ef6",
+ "abstract_chars": 1462,
+ "latency_s": 1.93,
+ "timestamp": "2026-11-13T23:07:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study addresses respiratory management of children with established spinal cord injuries and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against any reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study addresses respiratory management of children with established spinal cord injuries and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against any reference standard, so it clearly fails the selection criteria."
+}

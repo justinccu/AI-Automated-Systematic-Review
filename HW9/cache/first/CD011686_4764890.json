@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "4764890",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b604baf18976826df48ce3611a15a4b244c38303a59a6573704f1ebbdc6aebb6",
+ "abstract_chars": 0,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:37:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a study of catecholamine responses in paraplegia, which does not evaluate NEXUS or Canadian C-spine Rule accuracy in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 257,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a study of catecholamine responses in paraplegia, which does not evaluate NEXUS or Canadian C-spine Rule accuracy in pediatric blunt trauma."
+}

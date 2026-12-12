@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "1715990",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eedac0286ad2f1232763e840dd21aad49eb72eeb46e1fd09481a34ae6906aee1",
+ "abstract_chars": 1621,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:42:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (rat) study on the pathophysiology of acute pancreatitis, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection in humans.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 591,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (rat) study on the pathophysiology of acute pancreatitis, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection in humans."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "20032253",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bf5e5fa481fc38a23f0ec442bcf5db676824e321e544da6364ad4f78a4acc7c1",
+ "abstract_chars": 2038,
+ "latency_s": 2.41,
+ "timestamp": "2026-11-13T22:45:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular characterization study of antimicrobial resistance in Salmonella Choleraesuis isolates, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever (S. Typhi/Paratyphi).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 790,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular characterization study of antimicrobial resistance in Salmonella Choleraesuis isolates, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever (S. Typhi/Paratyphi)."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "19639442",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "22720e92e969a2448d9c0a05db90d3af2ad1166990fbcc38e30585a990c218e1",
+ "abstract_chars": 1066,
+ "latency_s": 9.19,
+ "timestamp": "2026-11-13T22:59:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record describes mitral valve replacement surgery in women planning pregnancy and does not involve pregnant patients suspected of pulmonary embolism or any of the specified index tests (CTPA, lung scintigraphy, MRA).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 520,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This record describes mitral valve replacement surgery in women planning pregnancy and does not involve pregnant patients suspected of pulmonary embolism or any of the specified index tests (CTPA, lung scintigraphy, MRA)."
+}

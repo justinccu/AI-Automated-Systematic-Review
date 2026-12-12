@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "21340717",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "764765c0e7ade4b49c2b17daf6541db58e83d3291d5ef019ac927465c7abb61e",
+ "abstract_chars": 1865,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T22:59:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates total mesorectal excision in rectal cancer, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 821,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates total mesorectal excision in rectal cancer, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the selection criteria."
+}

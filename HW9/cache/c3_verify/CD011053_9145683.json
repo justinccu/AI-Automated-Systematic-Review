@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "9145683",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "64f5a74d40a6c1f013e832b5ea68cfbdfdea01589cdfc121d5eef59fea6c640f",
+ "abstract_chars": 0,
+ "latency_s": 20.38,
+ "timestamp": "2026-11-13T23:04:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a neonate with respiratory distress and seizure, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 373,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a neonate with respiratory distress and seizure, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

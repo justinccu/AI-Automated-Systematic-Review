@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "22572429",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1e8f678d65b4a52bb89f728a8bd192e4abc3962070b81ac6686c33afa79f9ffe",
+ "abstract_chars": 565,
+ "latency_s": 21.9,
+ "timestamp": "2026-11-13T23:03:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes thrombolytic treatment of prosthetic valve thrombosis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an eligible reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 476,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record describes thrombolytic treatment of prosthetic valve thrombosis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an eligible reference standard."
+}

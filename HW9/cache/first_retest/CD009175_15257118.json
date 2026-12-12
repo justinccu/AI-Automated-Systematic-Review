@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD009175",
+ "pmid": "15257118",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4f322fd8c23a89305a87b7ed3c675f33454e2f790ce5e53e3ac4c478b5cb39a5",
+ "abstract_chars": 0,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:38:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a treatment-focused article with no abstract, providing no indication that it prospectively recruited children with CAP, confirmed M. pneumoniae, or reported symptom/sign data for 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 295,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a treatment-focused article with no abstract, providing no indication that it prospectively recruited children with CAP, confirmed M. pneumoniae, or reported symptom/sign data for 2x2 tables."
+}

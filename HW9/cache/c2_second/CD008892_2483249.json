@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "2483249",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0e1781d9de68d3c8fd1320f73a4a86434aeee62e74bfad2dccdb02c0888703a4",
+ "abstract_chars": 0,
+ "latency_s": 4.01,
+ "timestamp": "2026-11-13T22:46:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The Widal test is an antibody-based serological test rather than a commercially available rapid diagnostic test (RDT) or prototype for detecting Salmonella Typhi or Paratyphi A infection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 305,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The Widal test is an antibody-based serological test rather than a commercially available rapid diagnostic test (RDT) or prototype for detecting Salmonella Typhi or Paratyphi A infection."
+}

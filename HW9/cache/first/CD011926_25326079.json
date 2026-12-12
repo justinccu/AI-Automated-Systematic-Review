@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "25326079",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a66561a71d7246f6fdde0b07bf8bd5dacc9c6ccfb5fd0ae7f47be34cb53f0cb6",
+ "abstract_chars": 2301,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:38:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates malaria diagnosis in febrile patients, not molecular assays for bacterial/fungal sepsis in neonates, so it clearly does not meet the participants and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 800,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates malaria diagnosis in febrile patients, not molecular assays for bacterial/fungal sepsis in neonates, so it clearly does not meet the participants and target condition criteria."
+}

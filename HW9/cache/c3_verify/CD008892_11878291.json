@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "11878291",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ccd12bcdfbff7c3f74e33174a287863bb2242470a9f4693a220941042c578394",
+ "abstract_chars": 1316,
+ "latency_s": 5.62,
+ "timestamp": "2026-11-13T22:45:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular epidemiological typing study of S. Paratyphi B isolates and does not evaluate the diagnostic accuracy of a rapid diagnostic test against a blood/bone marrow culture or PCR reference standard in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular epidemiological typing study of S. Paratyphi B isolates and does not evaluate the diagnostic accuracy of a rapid diagnostic test against a blood/bone marrow culture or PCR reference standard in symptomatic patients."
+}

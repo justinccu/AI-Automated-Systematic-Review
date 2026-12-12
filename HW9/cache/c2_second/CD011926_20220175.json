@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "20220175",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8529617b22f89bfd849968674c76557567fa828e2abf6ec2174dae0ba6ba35f2",
+ "abstract_chars": 1979,
+ "latency_s": 8.91,
+ "timestamp": "2026-11-13T23:08:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for detection of pneumococcal nasopharyngeal carriage in infants, not for the diagnosis of sepsis in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 682,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for detection of pneumococcal nasopharyngeal carriage in infants, not for the diagnosis of sepsis in neonates with suspected sepsis."
+}

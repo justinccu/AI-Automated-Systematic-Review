@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "19750458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "98024d225f179b50a27105327e2347eafc1a0fbfbfec799ec1810e63c598dda4",
+ "abstract_chars": 0,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-13T22:56:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns prostate cancer and endoscopic ultrasound with fine-needle aspiration of iliac lymph nodes, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 323,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record concerns prostate cancer and endoscopic ultrasound with fine-needle aspiration of iliac lymph nodes, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer."
+}

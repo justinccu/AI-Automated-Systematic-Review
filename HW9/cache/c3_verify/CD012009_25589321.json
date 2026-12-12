@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "25589321",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "00f1b43ca64b46d6b1c7f50538c8c3a90b0e8791971532b712201339dab489a4",
+ "abstract_chars": 0,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T23:17:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses pancreatogenic ascites in chronic pancreatitis, which does not involve the review's population (post-pancreatic resection patients) or index test (drain fluid amylase for diagnosing pancreatic leak).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 389,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record addresses pancreatogenic ascites in chronic pancreatitis, which does not involve the review's population (post-pancreatic resection patients) or index test (drain fluid amylase for diagnosing pancreatic leak)."
+}

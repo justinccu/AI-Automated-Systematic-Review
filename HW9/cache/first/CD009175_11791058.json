@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "11791058",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b750d5c3a1efe762ac43b9d272879a1c59822e79c0e495503addfaf0ab8e4838",
+ "abstract_chars": 1679,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:35:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns immune modulation and MODS in adult trauma patients with alcohol abuse, not children with community-acquired pneumonia or diagnostic accuracy of symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 672,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study concerns immune modulation and MODS in adult trauma patients with alcohol abuse, not children with community-acquired pneumonia or diagnostic accuracy of symptoms/signs for M. pneumoniae."
+}

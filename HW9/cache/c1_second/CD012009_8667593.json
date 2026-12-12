@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "8667593",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "39af9aa38985685238b6137ac9babbcaf99622f9293fc393b442a92779b7e79b",
+ "abstract_chars": 2506,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:42:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates amylase levels in drain fluid for detecting pancreatic (pancreatojejunal) leak after pancreatoduodenectomy, which could plausibly meet the criteria for diagnostic accuracy of drain amylase, and the abstract lacks sufficient detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 831,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study evaluates amylase levels in drain fluid for detecting pancreatic (pancreatojejunal) leak after pancreatoduodenectomy, which could plausibly meet the criteria for diagnostic accuracy of drain amylase, and the abstract lacks sufficient detail to rule it out."
+}

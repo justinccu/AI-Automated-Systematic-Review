@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "1259398",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4b5018a6d3e1ea5845adbab5496a47ad790a666a52fd7f9e0d583eef76a8f956",
+ "abstract_chars": 1449,
+ "latency_s": 10.31,
+ "timestamp": "2026-11-13T22:45:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the therapeutic efficacy of oxolinic acid for treating typhoid fever, not the diagnostic accuracy of a rapid diagnostic test for detecting Salmonella Typhi or Paratyphi A infection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the therapeutic efficacy of oxolinic acid for treating typhoid fever, not the diagnostic accuracy of a rapid diagnostic test for detecting Salmonella Typhi or Paratyphi A infection."
+}

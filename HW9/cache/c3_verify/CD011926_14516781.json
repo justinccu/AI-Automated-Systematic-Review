@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "14516781",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dcc22ecc5dd325801da0f0dc6511f7dabe6ccfa534d6995c28a4d7e376037455",
+ "abstract_chars": 1273,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T23:11:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates in situ hybridization for Ureaplasma detection in lung autopsy tissue in relation to bronchopulmonary dysplasia, not the diagnostic accuracy of a molecular assay for sepsis in neonates with suspected sepsis against microbial culture.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates in situ hybridization for Ureaplasma detection in lung autopsy tissue in relation to bronchopulmonary dysplasia, not the diagnostic accuracy of a molecular assay for sepsis in neonates with suspected sepsis against microbial culture."
+}

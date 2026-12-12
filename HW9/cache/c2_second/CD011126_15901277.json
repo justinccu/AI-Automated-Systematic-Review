@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "15901277",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "695fba8355f7c7c7a653b69cbeafbe0739cbf24ed0d666c17ea92e8163d393d9",
+ "abstract_chars": 0,
+ "latency_s": 3.11,
+ "timestamp": "2026-11-13T22:41:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns uterine artery embolization for bleeding control after myomectomy, a therapeutic intervention, not a diagnostic accuracy study of 2D/3D SIS against hysteroscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 601,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record concerns uterine artery embolization for bleeding control after myomectomy, a therapeutic intervention, not a diagnostic accuracy study of 2D/3D SIS against hysteroscopy."
+}

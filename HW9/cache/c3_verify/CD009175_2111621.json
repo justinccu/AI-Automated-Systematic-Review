@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "2111621",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2de05f0be6521efa62e55db21be9590c4bd0473765a7b8b7c1dd1eb91fb3ca90",
+ "abstract_chars": 675,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-13T22:51:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The abstract describes an epidemiological and serological outbreak investigation with no mention of clinical symptoms or signs data needed to construct 2 x 2 tables, so it clearly fails the selection criterion requiring reported symptom/sign diagnostic data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 549,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The abstract describes an epidemiological and serological outbreak investigation with no mention of clinical symptoms or signs data needed to construct 2 x 2 tables, so it clearly fails the selection criterion requiring reported symptom/sign diagnostic data."
+}

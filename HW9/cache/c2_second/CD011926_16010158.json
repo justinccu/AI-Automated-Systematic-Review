@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "16010158",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c2cbf30cc823869d1e20705982d0edb6ba0ffe82eb5dd605283229d32b0aa80c",
+ "abstract_chars": 1359,
+ "latency_s": 2.67,
+ "timestamp": "2026-11-13T23:07:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates an HIV-1 p24 antigen assay for HIV diagnosis in infants, not a molecular assay for bacterial or fungal sepsis in neonates with microbial culture as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates an HIV-1 p24 antigen assay for HIV diagnosis in infants, not a molecular assay for bacterial or fungal sepsis in neonates with microbial culture as the reference standard."
+}

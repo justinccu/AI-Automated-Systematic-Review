@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "19522310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "55a4b39afab20c2bdfcd4111937b3935e9ec818ccab78b57591c5a6be60cd29c",
+ "abstract_chars": 1505,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T22:45:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of scrub typhus (Orientia tsutsugamushi), not a diagnostic accuracy study of a rapid diagnostic test for Salmonella Typhi or Paratyphi A.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 621,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of scrub typhus (Orientia tsutsugamushi), not a diagnostic accuracy study of a rapid diagnostic test for Salmonella Typhi or Paratyphi A."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "19656651",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "82abf49d86bff1b5ac37a3cdcac6563137cc1c324db65092ccffc66e9d5d595e",
+ "abstract_chars": 1922,
+ "latency_s": 44.07,
+ "timestamp": "2026-11-13T22:55:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively compares duplex ultrasound against CT scan for endoleak detection in EVAR patients at regular intervals, plausibly meeting the cross-sectional diagnostic accuracy criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study prospectively compares duplex ultrasound against CT scan for endoleak detection in EVAR patients at regular intervals, plausibly meeting the cross-sectional diagnostic accuracy criteria."
+}

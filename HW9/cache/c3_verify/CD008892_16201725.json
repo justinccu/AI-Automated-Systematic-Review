@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "16201725",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "85f42adba6a33f5a237158c4fa468d5f003c725ae561a954772f49059c6b0339",
+ "abstract_chars": 780,
+ "latency_s": 7.27,
+ "timestamp": "2026-11-13T22:45:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the Widal and Felix agglutination tests, which are not rapid diagnostic tests, and uses no Grade 1 or Grade 2 reference standard (blood/bone marrow culture or PCR), so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the Widal and Felix agglutination tests, which are not rapid diagnostic tests, and uses no Grade 1 or Grade 2 reference standard (blood/bone marrow culture or PCR), so it clearly does not meet the selection criteria."
+}

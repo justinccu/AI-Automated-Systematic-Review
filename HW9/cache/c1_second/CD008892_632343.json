@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "632343",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b389d1317bda27811b39f0dcb7739a13ed874bec72588288f93235bdd091eb4",
+ "abstract_chars": 1257,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:39:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates blood culture isolation methods for Salmonella typhi, not the diagnostic accuracy of rapid diagnostic tests, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 532,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates blood culture isolation methods for Salmonella typhi, not the diagnostic accuracy of rapid diagnostic tests, so it clearly does not meet the review's selection criteria."
+}

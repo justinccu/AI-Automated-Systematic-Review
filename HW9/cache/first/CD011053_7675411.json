@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "7675411",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "beadc51ff867fdf558634b0c38e9bb20f5ed9c6e4f38c2885eb4d55fe935fe86",
+ "abstract_chars": 775,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:37:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns distal gangrene in a polycythemic twin-twin transfusion recipient fetus and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 406,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns distal gangrene in a polycythemic twin-twin transfusion recipient fetus and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy."
+}

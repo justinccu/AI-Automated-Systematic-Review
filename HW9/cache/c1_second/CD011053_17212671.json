@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "17212671",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "091a7357dd38df7b7ad8fac7fd7cf172e75e7fbdf2b3369a74608d4fd13dbd6a",
+ "abstract_chars": 591,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:40:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cerebral venous thrombosis and Budd-Chiari syndrome, not pulmonary embolism, and does not evaluate CTPA, lung scintigraphy or MRA for pulmonary embolism diagnosis in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 355,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cerebral venous thrombosis and Budd-Chiari syndrome, not pulmonary embolism, and does not evaluate CTPA, lung scintigraphy or MRA for pulmonary embolism diagnosis in pregnancy."
+}

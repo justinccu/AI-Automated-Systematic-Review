@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "12166895",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2bdc62328c90646aeba44e0f140e67b84e2d7415cee00a9d354e3c6b1913c00d",
+ "abstract_chars": 1106,
+ "latency_s": 3.15,
+ "timestamp": "2026-11-13T22:57:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates T-cell receptor Vbeta repertoire in nodal peripheral T-cell lymphomas, not diagnostic accuracy of sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 636,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates T-cell receptor Vbeta repertoire in nodal peripheral T-cell lymphomas, not diagnostic accuracy of sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly does not meet the selection criteria."
+}

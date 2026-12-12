@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "21471340",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "71f1492dad1d3778c8947cd7cccec08b16fa56fcc309a526d985bc9b8912832c",
+ "abstract_chars": 1881,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-13T22:37:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a multiplex PCR molecular assay against blood culture in children with suspected sepsis, and although it includes children as well as newborns, the title/abstract do not allow ruling out that neonates meeting the review's participant criteria are included.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 700,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study evaluates a multiplex PCR molecular assay against blood culture in children with suspected sepsis, and although it includes children as well as newborns, the title/abstract do not allow ruling out that neonates meeting the review's participant criteria are included."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "4088026",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9f7d9d40e84f5f05c3045dacbaca7dd3e427d335828aa14f9249f50a23b9e76e",
+ "abstract_chars": 1050,
+ "latency_s": 13.81,
+ "timestamp": "2026-11-13T22:48:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical case series describing typhoid fever presentation and treatment in children, not a diagnostic accuracy study evaluating an RDT against a Grade 1 or Grade 2 reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 599,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical case series describing typhoid fever presentation and treatment in children, not a diagnostic accuracy study evaluating an RDT against a Grade 1 or Grade 2 reference standard."
+}

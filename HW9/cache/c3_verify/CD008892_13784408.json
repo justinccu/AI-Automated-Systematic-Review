@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "13784408",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bca99ea8b67620b94ecdb8d761459b3b4172ff0aef66aa7a9351ee49a3bbce02",
+ "abstract_chars": 913,
+ "latency_s": 3.05,
+ "timestamp": "2026-11-13T22:45:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a rapid slide agglutination test for typhoid/paratyphoid diagnosis against culture-confirmed cases, which plausibly meets the criteria for enteric fever RDT diagnostic accuracy, and the abstract lacks sufficient details to definitively exclude it.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 618,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study evaluates a rapid slide agglutination test for typhoid/paratyphoid diagnosis against culture-confirmed cases, which plausibly meets the criteria for enteric fever RDT diagnostic accuracy, and the abstract lacks sufficient details to definitively exclude it."
+}

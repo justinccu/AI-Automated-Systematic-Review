@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "3348242",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c9a47b0b9ef2a04f6c206b2a99b57ee4e24912c22a01bfa54703be9a24f6eac7",
+ "abstract_chars": 2600,
+ "latency_s": 2.22,
+ "timestamp": "2026-11-13T23:03:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates echocardiography rather than the index tests (CTPA, lung scintigraphy, or MRA) and involves a general patient population rather than pregnant patients suspected of pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 951,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates echocardiography rather than the index tests (CTPA, lung scintigraphy, or MRA) and involves a general patient population rather than pregnant patients suspected of pulmonary embolism."
+}

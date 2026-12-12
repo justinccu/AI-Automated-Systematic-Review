@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "18219132",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec30d3e99881645d64b00521cb5a19e3566e577c3ac700db4b0fc8933177f966",
+ "abstract_chars": 1424,
+ "latency_s": 5.22,
+ "timestamp": "2026-11-13T22:49:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study reports prevalence and clinical outcomes but does not provide sufficient detail on clinical symptoms and signs to construct 2 x 2 tables for diagnostic accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study reports prevalence and clinical outcomes but does not provide sufficient detail on clinical symptoms and signs to construct 2 x 2 tables for diagnostic accuracy."
+}

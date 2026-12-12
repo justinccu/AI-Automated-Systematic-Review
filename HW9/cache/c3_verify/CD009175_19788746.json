@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "19788746",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "63dc247851b4c86b80d32a3e3f4e0336eaa77bb7a36b25d7fb241554722e0fbe",
+ "abstract_chars": 1267,
+ "latency_s": 3.22,
+ "timestamp": "2026-11-13T22:51:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children with acute respiratory tract infections generally rather than community-acquired pneumonia, and it reports only epidemiologic pathogen detection data without clinical symptoms/signs sufficient to construct 2x2 tables for M. pneumoniae diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 682,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study population is children with acute respiratory tract infections generally rather than community-acquired pneumonia, and it reports only epidemiologic pathogen detection data without clinical symptoms/signs sufficient to construct 2x2 tables for M. pneumoniae diagnosis."
+}

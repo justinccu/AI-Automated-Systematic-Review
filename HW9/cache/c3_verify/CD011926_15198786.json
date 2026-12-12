@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "15198786",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "01cb1cd9c1cae0792f77062f5f2b779af4440f8f0ea085fee6ecb7d85a543731",
+ "abstract_chars": 1686,
+ "latency_s": 19.71,
+ "timestamp": "2026-11-13T23:12:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates perinatal HIV-1 transmission and its risk factors rather than the diagnostic accuracy of molecular assays for bacterial or fungal sepsis in neonates compared with microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 771,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates perinatal HIV-1 transmission and its risk factors rather than the diagnostic accuracy of molecular assays for bacterial or fungal sepsis in neonates compared with microbial cultures."
+}

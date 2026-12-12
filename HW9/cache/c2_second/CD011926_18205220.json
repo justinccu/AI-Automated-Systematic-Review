@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "18205220",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c4cae2eb4c6f1bb743d92aa8618a4f6075b1ab3b823b9bc14e8d6a3e3c7d10e",
+ "abstract_chars": 1184,
+ "latency_s": 34.74,
+ "timestamp": "2026-11-13T23:08:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population includes children aged 0-59 months (not exclusively neonates) and evaluates diagnosis of congenital rubella syndrome rather than bacterial/fungal sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 540,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study population includes children aged 0-59 months (not exclusively neonates) and evaluates diagnosis of congenital rubella syndrome rather than bacterial/fungal sepsis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "11717095",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ad922909f4226e4a4335d0a4a280f9ee4a5857085bc7e5dbc895fef5a8627b17",
+ "abstract_chars": 1710,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:37:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the effectiveness of cervical spine CT for clearance and does not assess the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 613,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the effectiveness of cervical spine CT for clearance and does not assess the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

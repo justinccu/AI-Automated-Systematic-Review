@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "7043890",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a8a0d2ba72d6c6988f9dbe51b5b54690474fc0953e90bc5cfef70340adad95f3",
+ "abstract_chars": 0,
+ "latency_s": 2.71,
+ "timestamp": "2026-11-13T23:00:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns malignant lymphoma in Sj\u00f6gren's syndrome, which clearly does not involve sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 397,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record concerns malignant lymphoma in Sj\u00f6gren's syndrome, which clearly does not involve sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer as required by the selection criteria."
+}

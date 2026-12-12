@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "12632349",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "24c0f83e6bcdfc2177192548f10ce236828610d3c0780a622485e54a48544ad3",
+ "abstract_chars": 1901,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T23:07:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a locally developed multidisciplinary cervical spine clearance protocol rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which are the only index tests specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 743,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a locally developed multidisciplinary cervical spine clearance protocol rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which are the only index tests specified in the selection criteria."
+}

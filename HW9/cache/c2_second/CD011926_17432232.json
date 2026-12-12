@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "17432232",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "47d110c675bd847c6b035f1eb9a459a2af618d604d87ac03692cdc55714f98e1",
+ "abstract_chars": 935,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-13T23:07:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on herpes simplex virus CNS infections and their treatment, not on molecular assays for diagnosing bacterial or fungal sepsis in neonates.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 489,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on herpes simplex virus CNS infections and their treatment, not on molecular assays for diagnosing bacterial or fungal sepsis in neonates."
+}

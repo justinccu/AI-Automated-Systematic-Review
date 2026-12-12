@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "1791334",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "96bc3d59da35953157245cf1b516e8034860ee5f7ec393d1124a3311cc130129",
+ "abstract_chars": 829,
+ "latency_s": 4.5,
+ "timestamp": "2026-11-13T22:46:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of antibiotic treatment for Salmonella Paratyphi A infection, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 585,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of antibiotic treatment for Salmonella Paratyphi A infection, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard in symptomatic patients."
+}

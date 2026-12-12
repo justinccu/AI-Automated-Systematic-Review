@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "10710251",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9d3d26c0add60d0462f86968317708e66ffa3bddef6dce7606434bc93f920b9e",
+ "abstract_chars": 1652,
+ "latency_s": 2.93,
+ "timestamp": "2026-11-13T23:15:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of acute pancreatitis following ESWL, not a diagnostic accuracy study of drain fluid amylase in people who underwent pancreatic resection, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 732,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of acute pancreatitis following ESWL, not a diagnostic accuracy study of drain fluid amylase in people who underwent pancreatic resection, so it clearly fails the population and index test criteria."
+}

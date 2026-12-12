@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "19574775",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9322b37040fb3b3e73e0b9be226b702a8039270969e3b52b993629868ca826f1",
+ "abstract_chars": 784,
+ "latency_s": 4.39,
+ "timestamp": "2026-11-13T23:05:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses 3D power Doppler for ovarian malignancy in adnexal masses, which does not match the required index test (3D SIS), population (women with AUB or subfertility), or target condition (focal intracavitary lesions).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 889,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study assesses 3D power Doppler for ovarian malignancy in adnexal masses, which does not match the required index test (3D SIS), population (women with AUB or subfertility), or target condition (focal intracavitary lesions)."
+}

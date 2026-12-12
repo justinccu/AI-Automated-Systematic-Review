@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "8930886",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0022d1017344e5b805a411ac622d3f912226e2eb5fb61e55adbe10749d9fd499",
+ "abstract_chars": 2070,
+ "latency_s": 19.83,
+ "timestamp": "2026-11-13T23:01:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in mice examining lymph node microcirculation and leukocyte adhesion mechanisms, not a diagnostic accuracy study of sentinel node assessment in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 863,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in mice examining lymph node microcirculation and leukocyte adhesion mechanisms, not a diagnostic accuracy study of sentinel node assessment in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "140317",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2b62ad58b51d605c57a3e7db32df1fc770718f99faf6454f45f7a2a6bd54071a",
+ "abstract_chars": 0,
+ "latency_s": 2.53,
+ "timestamp": "2026-11-13T22:57:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns idiopathic cholestasis, which is unrelated to sentinel node assessment for groin lymph node involvement in vulval cancer, and therefore clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 376,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record concerns idiopathic cholestasis, which is unrelated to sentinel node assessment for groin lymph node involvement in vulval cancer, and therefore clearly does not meet the selection criteria."
+}

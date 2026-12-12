@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "19922986",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2ba4a8ad9e9ce12f2b2308b870d3ca24aaffb3ac11abacccb18af184f57c3447",
+ "abstract_chars": 1651,
+ "latency_s": 3.93,
+ "timestamp": "2026-11-13T22:59:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node assessment using traceable agents (Tc-99m lymphoscintigraphy and patent blue V) with histological examination against complete inguinofemoral lymphadenectomy in vulvar cancer patients, providing sensitivity data sufficient for two-by-two tables, which matches the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 810,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node assessment using traceable agents (Tc-99m lymphoscintigraphy and patent blue V) with histological examination against complete inguinofemoral lymphadenectomy in vulvar cancer patients, providing sensitivity data sufficient for two-by-two tables, which matches the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "20009681",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e9b88ffaea80de00f3b417c2cffee2ec02adffa610cae3efe02c3f10ec06975f",
+ "abstract_chars": 2436,
+ "latency_s": 3.83,
+ "timestamp": "2026-11-13T23:09:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled patients older than 13 years (an adult population) and evaluated a clinical examination protocol rather than the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 863,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled patients older than 13 years (an adult population) and evaluated a clinical examination protocol rather than the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the selection criteria."
+}

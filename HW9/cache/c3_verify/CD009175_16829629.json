@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "16829629",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7fe3ae08918b7a616a0d7c459c9f57e457c76c37663e4210e93f87d2ac01829e",
+ "abstract_chars": 2284,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-13T22:50:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in rat pups examining VEGF treatment for hyperoxia-induced lung injury, not a prospective study of children with community-acquired pneumonia evaluating clinical symptoms and signs for M. pneumoniae diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 977,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in rat pups examining VEGF treatment for hyperoxia-induced lung injury, not a prospective study of children with community-acquired pneumonia evaluating clinical symptoms and signs for M. pneumoniae diagnosis."
+}

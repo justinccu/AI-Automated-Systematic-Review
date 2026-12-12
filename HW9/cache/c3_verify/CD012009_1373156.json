@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "1373156",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b6c7150abdfc85f06b808d630785e4954a1db75bcbadc81315d7788973ac1896",
+ "abstract_chars": 1021,
+ "latency_s": 2.53,
+ "timestamp": "2026-11-13T23:15:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study measures amylase in pancreatic pseudocyst fluid to predict percutaneous evacuation outcome, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 606,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study measures amylase in pancreatic pseudocyst fluid to predict percutaneous evacuation outcome, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

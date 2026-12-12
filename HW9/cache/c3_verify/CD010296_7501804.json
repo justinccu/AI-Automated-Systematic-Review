@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "7501804",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "94e76446a6de71e74e1ae018e19c7c0c65da4403b7ea929a396835e1e50bdbe7",
+ "abstract_chars": 1183,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T22:56:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients with chronic dissecting abdominal aortic aneurysm and the target condition is differentiation of true versus false lumen, not endoleak detection in participants who received EVAR as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients with chronic dissecting abdominal aortic aneurysm and the target condition is differentiation of true versus false lumen, not endoleak detection in participants who received EVAR as required by the selection criteria."
+}

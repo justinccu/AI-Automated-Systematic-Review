@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "25597366",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2b09ce2122fadb8f212e84253d492efd6894f257bf75752eb7da294922a89a40",
+ "abstract_chars": 1657,
+ "latency_s": 40.01,
+ "timestamp": "2026-11-13T23:07:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of fibroid treatments (drugs, UAE, FUS, surgery) and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1006,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of fibroid treatments (drugs, UAE, FUS, surgery) and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy, so it clearly fails the selection criteria."
+}

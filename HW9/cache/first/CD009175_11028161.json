@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "11028161",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2244329f81a31f0b07181d00113081b6866cdfdf3373b915c2c8444d055e708b",
+ "abstract_chars": 878,
+ "latency_s": 0.92,
+ "timestamp": "2026-11-13T22:35:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of neurological complications, not a prospectively and consecutively recruited study of children with community-acquired pneumonia reporting clinical symptoms/signs to construct 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 459,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of neurological complications, not a prospectively and consecutively recruited study of children with community-acquired pneumonia reporting clinical symptoms/signs to construct 2x2 tables."
+}

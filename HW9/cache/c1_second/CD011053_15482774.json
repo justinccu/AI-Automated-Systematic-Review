@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "15482774",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "08a2c0e6b0b0d666ea7a414e81e5f2e328b7302644e2cc916da9545d0b477e91",
+ "abstract_chars": 900,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:40:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of ovarian hyperstimulation syndrome with jugular vein thrombosis and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 439,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of ovarian hyperstimulation syndrome with jugular vein thrombosis and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy."
+}

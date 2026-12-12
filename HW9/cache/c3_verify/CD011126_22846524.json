@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "22846524",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "52ba7069fb09b8044420efff38b1a32c1d5bfc85039655d9c3522073a36dac4d",
+ "abstract_chars": 1374,
+ "latency_s": 6.49,
+ "timestamp": "2026-11-13T23:06:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns ovarian cysts in prepubertal girls, which is outside the review's population of premenopausal women with AUB or subfertility (or postmenopausal women with AUB), and does not evaluate 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 941,
+  "completion": 89
+ },
+ "decision": "exclude",
+ "reason": "The record concerns ovarian cysts in prepubertal girls, which is outside the review's population of premenopausal women with AUB or subfertility (or postmenopausal women with AUB), and does not evaluate 2D/3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference standard."
+}

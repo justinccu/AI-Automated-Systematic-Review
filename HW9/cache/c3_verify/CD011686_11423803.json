@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "11423803",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e7a501f5526f92e2f64d61b505dba293d9fd77abd19920e53345e405b78d50c3",
+ "abstract_chars": 2056,
+ "latency_s": 2.86,
+ "timestamp": "2026-11-13T23:07:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the diagnostic accuracy of plain radiography (3-view series) rather than the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the review's index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 826,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the diagnostic accuracy of plain radiography (3-view series) rather than the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the review's index test criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD010296",
+ "pmid": "24709403",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a40f9b7df6af6f89df185187bff9d123d6639529d07e8ea834ba57fb61097b11",
+ "abstract_chars": 2633,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:38:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cross-sectional diagnostic study comparing ultrasound (3D volumetric) with CTA in EVAR patients and reports endoleak detection accuracy (sensitivity/specificity), so it could plausibly meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 845,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "This is a cross-sectional diagnostic study comparing ultrasound (3D volumetric) with CTA in EVAR patients and reports endoleak detection accuracy (sensitivity/specificity), so it could plausibly meet the selection criteria."
+}

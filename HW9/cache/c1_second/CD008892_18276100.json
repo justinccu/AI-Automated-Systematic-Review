@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "18276100",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6c9024b06652373d8b1873beacf25add3f4582703e3bb1a3aac718c463418e79",
+ "abstract_chars": 1128,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-13T22:39:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid immunochromatographic test for typhoid fever in an endemic area (Indonesia), using culture as a reference standard, which plausibly meets the review's inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid immunochromatographic test for typhoid fever in an endemic area (Indonesia), using culture as a reference standard, which plausibly meets the review's inclusion criteria."
+}

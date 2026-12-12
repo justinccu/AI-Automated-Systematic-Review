@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24081002",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8648699c783151b4286ee88d3acef9cdc1540c5de9ff5fe8419c7fdbaaea7b18",
+ "abstract_chars": 0,
+ "latency_s": 3.49,
+ "timestamp": "2026-11-13T23:19:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract and a title that does not clearly rule out a prospective MCI cohort evaluated by 18F-florbetapir PET against a recognised dementia reference standard, the record cannot be excluded at title/abstract screening and must proceed to full-text assessment.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 454,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "With no abstract and a title that does not clearly rule out a prospective MCI cohort evaluated by 18F-florbetapir PET against a recognised dementia reference standard, the record cannot be excluded at title/abstract screening and must proceed to full-text assessment."
+}

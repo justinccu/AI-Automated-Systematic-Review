@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "19843734",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1e9c8d38f74a40f2f338f68c8a99b0ede11e82ad426c92ef847fc2ff28c609a1",
+ "abstract_chars": 1830,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:37:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares CTPA and lung scintigraphy in consecutive pregnant patients with suspected pulmonary embolism, which are the review's index tests, and the abstract does not rule out use of clinical follow-up or pulmonary angiography as a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 607,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study compares CTPA and lung scintigraphy in consecutive pregnant patients with suspected pulmonary embolism, which are the review's index tests, and the abstract does not rule out use of clinical follow-up or pulmonary angiography as a reference standard."
+}

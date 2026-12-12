@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "18161399",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e1b348fc4004ee3106c5e5a574ccdb21f6c1b7d2932c4e3c51731f7a02cf0905",
+ "abstract_chars": 1326,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:41:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates 3D ultrasound (without saline infusion) for Asherman's syndrome/intrauterine adhesions, not 2D or 3D saline infusion sonography for focal intracavitary lesions, so it clearly does not meet the index test or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 839,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates 3D ultrasound (without saline infusion) for Asherman's syndrome/intrauterine adhesions, not 2D or 3D saline infusion sonography for focal intracavitary lesions, so it clearly does not meet the index test or target condition criteria."
+}

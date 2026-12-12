@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "6385506",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "19c4f0af3ac60ceb60ce9f7b896093b3c163fa8bb8f07b2969b069545509967e",
+ "abstract_chars": 2098,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:38:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns serum amylase and ERCP for biliary pancreatitis, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 690,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This study concerns serum amylase and ERCP for biliary pancreatitis, not amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

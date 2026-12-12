@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "15127335",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "128fdbd0489c87ed55dc35905bd8440060abbf83d617f610aeb3f9ded4853f93",
+ "abstract_chars": 1123,
+ "latency_s": 20.5,
+ "timestamp": "2026-11-13T23:12:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines virulence/mortality of B. cepacia bacteremia strains in a general patient cohort, not the diagnostic accuracy of a molecular assay versus culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 616,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study examines virulence/mortality of B. cepacia bacteremia strains in a general patient cohort, not the diagnostic accuracy of a molecular assay versus culture in neonates with suspected sepsis."
+}

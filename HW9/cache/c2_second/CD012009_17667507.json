@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "17667507",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f3a17b815c2c9993a864b34426cb26c83d55d9e2ecb96daa5723f4477f31fba",
+ "abstract_chars": 1644,
+ "latency_s": 2.12,
+ "timestamp": "2026-11-13T23:10:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates drain amylase at postoperative day 1, which is less than the required 48 hours, so it does not meet the timing criterion for the index test.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 797,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates drain amylase at postoperative day 1, which is less than the required 48 hours, so it does not meet the timing criterion for the index test."
+}

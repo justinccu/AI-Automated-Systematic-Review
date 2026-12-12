@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "24176625",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b84c07b1738ba4dc0860b795395b6b478e713327958793595dc4fc0a120490fc",
+ "abstract_chars": 1343,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-13T23:13:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is structural MRI (BFCS/hippocampus volume), not 18F-florbetapir PET, and the outcome is amyloid status rather than clinical progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 653,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The index test is structural MRI (BFCS/hippocampus volume), not 18F-florbetapir PET, and the outcome is amyloid status rather than clinical progression to dementia."
+}

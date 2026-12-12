@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "10431137",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0c68715336a40d8a42e117d95b7d720fcfe9e1b687b08f8825db09d136620487",
+ "abstract_chars": 1551,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-13T22:40:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a review of long-term adult lung function outcomes after childhood pneumonia, not a study of diagnostic accuracy of clinical symptoms and signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record is a review of long-term adult lung function outcomes after childhood pneumonia, not a study of diagnostic accuracy of clinical symptoms and signs for M. pneumoniae in children with community-acquired pneumonia."
+}

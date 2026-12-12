@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "6541873",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "43589bb9e941efb75ee710e3a21101d05a3c1210f7abce40a985dab6ec53be9b",
+ "abstract_chars": 973,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T22:57:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns thrombotic thrombocytopenic purpura and its treatment, not sentinel node assessment or diagnostic accuracy in vulval cancer, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study concerns thrombotic thrombocytopenic purpura and its treatment, not sentinel node assessment or diagnostic accuracy in vulval cancer, so it clearly does not meet the selection criteria."
+}

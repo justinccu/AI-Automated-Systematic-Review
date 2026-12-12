@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "18606773",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9e89cdc5bfb92f84ef3a5b4c4ec28f8645acd22ca67860c5d06fe7badb0d9177",
+ "abstract_chars": 1083,
+ "latency_s": 10.09,
+ "timestamp": "2026-11-13T22:49:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study of children with community-acquired pneumonia uses serology and other laboratory methods to detect M. pneumoniae and mentions clinical differentiation, so it cannot be ruled out as providing data on symptoms and signs for 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 554,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "This prospective study of children with community-acquired pneumonia uses serology and other laboratory methods to detect M. pneumoniae and mentions clinical differentiation, so it cannot be ruled out as providing data on symptoms and signs for 2x2 tables."
+}

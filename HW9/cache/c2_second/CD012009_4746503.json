@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "4746503",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9e88bc47e799a03501b30b9caf8c0901382d7adf4c64a3b804c82980e9a31b11",
+ "abstract_chars": 0,
+ "latency_s": 2.01,
+ "timestamp": "2026-11-13T23:12:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns chronic pancreatic pleural effusions rather than drain fluid amylase testing for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 311,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The record concerns chronic pancreatic pleural effusions rather than drain fluid amylase testing for pancreatic leak after pancreatic resection."
+}

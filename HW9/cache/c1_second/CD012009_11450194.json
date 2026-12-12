@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "11450194",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3376fb5e1b23e626cf98de5037d05c5ef56c4f0f1e4033849fe7ede9897539db",
+ "abstract_chars": 1167,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-13T22:42:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns diagnosis and management of pancreatic trauma, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 522,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This record concerns diagnosis and management of pancreatic trauma, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "14711763",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4f868c39e6c8d6834bf6ef42bf4339c5adc7b478813aca1ab1dae75bfb68d3cb",
+ "abstract_chars": 1037,
+ "latency_s": 3.19,
+ "timestamp": "2026-11-13T23:01:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a general review of thromboembolism in pregnancy that does not report a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with reference standard confirmation, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 570,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The record is a general review of thromboembolism in pregnancy that does not report a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with reference standard confirmation, so it clearly fails the selection criteria."
+}

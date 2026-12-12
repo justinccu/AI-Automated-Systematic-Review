@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "1117737",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d02dc9bb7b52a4798f0da5225a518d03a00594bc0ea7254dbf1a116da1dfc6f",
+ "abstract_chars": 885,
+ "latency_s": 2.64,
+ "timestamp": "2026-11-13T22:41:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is about extracorporeal membrane lung perfusion for acute respiratory failure and does not involve pregnant patients suspected of pulmonary embolism or any of the index imaging tests (CTPA, lung scintigraphy, MRA).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 459,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study is about extracorporeal membrane lung perfusion for acute respiratory failure and does not involve pregnant patients suspected of pulmonary embolism or any of the index imaging tests (CTPA, lung scintigraphy, MRA)."
+}

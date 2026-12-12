@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "9310464",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "12ec2a76e11bdcd75a5def501ac29106566946f47f46d17f3582404f8bd4e632",
+ "abstract_chars": 0,
+ "latency_s": 13.52,
+ "timestamp": "2026-11-13T23:11:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns MRI of bone marrow in hematologic malignancies, which clearly does not involve pediatric blunt trauma or evaluation of the NEXUS criteria or Canadian C-spine Rule for cervical spine injury detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 353,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record concerns MRI of bone marrow in hematologic malignancies, which clearly does not involve pediatric blunt trauma or evaluation of the NEXUS criteria or Canadian C-spine Rule for cervical spine injury detection."
+}

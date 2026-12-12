@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "19625917",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c98d4a928c4082fc57458cc561d6996c1eedaf6eba18240e4b5300aecba0a716",
+ "abstract_chars": 1090,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:41:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns spinal intradural hydatidosis and does not evaluate the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 487,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns spinal intradural hydatidosis and does not evaluate the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma."
+}

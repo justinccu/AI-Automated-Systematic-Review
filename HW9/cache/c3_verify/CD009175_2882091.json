@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "2882091",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3d4d5a74832415d7e690bb0d9ecb82236745dd715782d6339ed85f04caddc621",
+ "abstract_chars": 907,
+ "latency_s": 40.0,
+ "timestamp": "2026-11-13T22:52:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study prospectively recruited a general community population with pneumonia rather than specifically children and adolescents, and the abstract reports only aetiology and outcomes with no clinical symptoms/signs data for M. pneumoniae sufficient to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study prospectively recruited a general community population with pneumonia rather than specifically children and adolescents, and the abstract reports only aetiology and outcomes with no clinical symptoms/signs data for M. pneumoniae sufficient to construct 2x2 tables."
+}

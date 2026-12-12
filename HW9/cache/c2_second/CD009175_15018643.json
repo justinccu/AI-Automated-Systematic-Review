@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "15018643",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9e25f2b85aaf2ec60006ca5ffa48f03a7a3f09c65a57a6112308818cde74caf4",
+ "abstract_chars": 1138,
+ "latency_s": 2.68,
+ "timestamp": "2026-11-13T22:48:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates ELISA serological tests for M. pneumoniae rather than the diagnostic accuracy of clinical symptoms and signs, and does not report data to construct 2x2 tables for symptoms/signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates ELISA serological tests for M. pneumoniae rather than the diagnostic accuracy of clinical symptoms and signs, and does not report data to construct 2x2 tables for symptoms/signs."
+}

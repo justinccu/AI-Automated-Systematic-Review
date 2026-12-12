@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "3292032",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1a7a6fff8d9a017361e002c39fe39baafe30ddebae96a60fec54de65d519e6eb",
+ "abstract_chars": 1464,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:42:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns general surgical problems after cardiac transplantation, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 557,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This record concerns general surgical problems after cardiac transplantation, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "18502502",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6ced3904ee66e5e66cbead9fee9e1a412a028a2a61644dd6d7dd9f650dcaa7c7",
+ "abstract_chars": 2020,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:37:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study of pre-eclampsia pathophysiology with no evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 668,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study of pre-eclampsia pathophysiology with no evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients."
+}

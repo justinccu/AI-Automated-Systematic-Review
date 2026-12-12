@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24612893",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "693a5db116dc5b0d8b8d8b9bc9d09c9f2a7df623dee466106a73b7706cf738e6",
+ "abstract_chars": 4724,
+ "latency_s": 3.37,
+ "timestamp": "2026-11-13T23:06:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares UAE versus laparoscopic myomectomy for ovarian reserve outcomes and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for intracavitary lesions, failing the index test and study design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 2049,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The study compares UAE versus laparoscopic myomectomy for ovarian reserve outcomes and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for intracavitary lesions, failing the index test and study design criteria."
+}

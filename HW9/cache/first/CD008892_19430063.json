@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "19430063",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "98fcc562340fa204632efe140cfd84de75330d55e17299176b76ceb625d8e0a9",
+ "abstract_chars": 740,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:35:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of an enteric fever RDT (Typhidot-M) using blood culture as reference standard in children with suspected typhoid fever, plausibly meeting the inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 484,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of an enteric fever RDT (Typhidot-M) using blood culture as reference standard in children with suspected typhoid fever, plausibly meeting the inclusion criteria."
+}

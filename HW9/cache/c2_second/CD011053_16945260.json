@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "16945260",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7633fc8336ddfd92ed2829e4fda5d589ca934ebce15a50c91027239709d2aabd",
+ "abstract_chars": 0,
+ "latency_s": 3.22,
+ "timestamp": "2026-11-13T22:58:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates diagnostic imaging for pulmonary embolism, and with no abstract available, it cannot be ruled out as meeting the criteria for imaging in pregnant patients suspected of PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 284,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The title indicates diagnostic imaging for pulmonary embolism, and with no abstract available, it cannot be ruled out as meeting the criteria for imaging in pregnant patients suspected of PE."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "2920074",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "778b9f1030a20a1d7e90c2f8eeb952bab09206232489b2f0aa30c21fcb57897d",
+ "abstract_chars": 985,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:37:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study reports incidence of cervical spine injury in blunt head trauma and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 424,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study reports incidence of cervical spine injury in blunt head trauma and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

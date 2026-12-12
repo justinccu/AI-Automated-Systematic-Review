@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "25450587",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "82d26d41e1f4aaa9dfc07135e4a83698ee670dd3f898bf45405ddf2045da74f5",
+ "abstract_chars": 1601,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-13T22:37:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns the pathophysiology of preeclampsia and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 520,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The record concerns the pathophysiology of preeclampsia and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients."
+}

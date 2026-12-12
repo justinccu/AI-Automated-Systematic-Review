@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "15849791",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "80f06ef8356d1c976518a75c929db086a30210de847c318440869bda00f5e582",
+ "abstract_chars": 0,
+ "latency_s": 2.14,
+ "timestamp": "2026-11-13T23:01:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns first-trimester diagnosis of TAR syndrome in a triplet pregnancy, which does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 373,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The record concerns first-trimester diagnosis of TAR syndrome in a triplet pregnancy, which does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA as required by the selection criteria."
+}

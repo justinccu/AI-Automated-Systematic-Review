@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26422359",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3634cb00fb142779ed85500e456ac74c256d4f417ffc9022fa738fdab425b8ab",
+ "abstract_chars": 1282,
+ "latency_s": 9.79,
+ "timestamp": "2026-11-13T23:20:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study uses a prospectively defined MCI cohort (ADNI-GO/2) with 18F-florbetapir PET and reports longitudinal conversion to AD dementia, so it plausibly meets the DTA selection criteria and cannot be ruled out at title/abstract stage.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 77
+ },
+ "decision": "include",
+ "reason": "The study uses a prospectively defined MCI cohort (ADNI-GO/2) with 18F-florbetapir PET and reports longitudinal conversion to AD dementia, so it plausibly meets the DTA selection criteria and cannot be ruled out at title/abstract stage."
+}

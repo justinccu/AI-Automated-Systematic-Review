@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "25944995",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3ec55efa3f63cabce0e39c0e461c21e53b2652c58fd79b7d82cb1af52e3ae285",
+ "abstract_chars": 2387,
+ "latency_s": 8.92,
+ "timestamp": "2026-11-13T22:56:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is an animal (murine) study of portal hypertension pathophysiology, not a cross-sectional diagnostic accuracy study comparing ultrasound against CT for endoleak detection in humans after EVAR.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 951,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record is an animal (murine) study of portal hypertension pathophysiology, not a cross-sectional diagnostic accuracy study comparing ultrasound against CT for endoleak detection in humans after EVAR."
+}

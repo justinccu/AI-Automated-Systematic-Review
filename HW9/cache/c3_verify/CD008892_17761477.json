@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "17761477",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ca34bf32898cacb2f3a48cc913291f199a2fb8638464fd20009f4600e080b9a2",
+ "abstract_chars": 1668,
+ "latency_s": 3.27,
+ "timestamp": "2026-11-13T22:46:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory-based serodiagnosis/immunoassay study using UK reference sera, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients living in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 798,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory-based serodiagnosis/immunoassay study using UK reference sera, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients living in endemic areas."
+}

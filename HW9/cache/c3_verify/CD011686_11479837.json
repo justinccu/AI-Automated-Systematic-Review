@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "11479837",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "24bb19d4a1e7a9f65f186d19a5ad2e05c2a1a1ea8380c79366253a823a79c973",
+ "abstract_chars": 3129,
+ "latency_s": 2.5,
+ "timestamp": "2026-11-13T23:07:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a retrospective epidemiological review of pediatric cervical spine injuries and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which is required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1038,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study is a retrospective epidemiological review of pediatric cervical spine injuries and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which is required by the selection criteria."
+}

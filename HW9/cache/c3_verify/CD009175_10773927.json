@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "10773927",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "04ba6d99e16481e16c2e676ace54192bf5b94bab282045432fb946c02dd44fe8",
+ "abstract_chars": 1054,
+ "latency_s": 4.39,
+ "timestamp": "2026-11-13T22:49:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited children with community-acquired pneumonia and confirmed M. pneumoniae using serology, and the abstract does not provide enough information to rule out that clinical symptoms and signs data sufficient for 2x2 tables are reported in the full text.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 656,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited children with community-acquired pneumonia and confirmed M. pneumoniae using serology, and the abstract does not provide enough information to rule out that clinical symptoms and signs data sufficient for 2x2 tables are reported in the full text."
+}

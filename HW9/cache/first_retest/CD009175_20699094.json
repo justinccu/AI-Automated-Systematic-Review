@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD009175",
+ "pmid": "20699094",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b6824efc069f822a736c8dd594fea3b30a94406f0b6478ffe513c8d8c41b6894",
+ "abstract_chars": 1503,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:38:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns inflammatory markers and mortality in adult CAP patients, not the diagnostic accuracy of symptoms/signs for M. pneumoniae in children, so it clearly fails the population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 738,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study concerns inflammatory markers and mortality in adult CAP patients, not the diagnostic accuracy of symptoms/signs for M. pneumoniae in children, so it clearly fails the population and target condition criteria."
+}

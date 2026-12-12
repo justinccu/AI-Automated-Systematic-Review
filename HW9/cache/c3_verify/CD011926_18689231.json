@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "18689231",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "30ceca2c29718fd1264adeb6a807f61b9b300f2cacd0124332ec1cdf6396e612",
+ "abstract_chars": 1310,
+ "latency_s": 3.1,
+ "timestamp": "2026-11-13T23:12:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for detecting congenital Toxoplasma gondii transmission in sheep and humans, not molecular assays for diagnosing bacterial or fungal sepsis in neonates against microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for detecting congenital Toxoplasma gondii transmission in sheep and humans, not molecular assays for diagnosing bacterial or fungal sepsis in neonates against microbial cultures."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "11361458",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b0cf40d0bd41eb6e2a0f7b04b74b0376e6c43f4afa51d124ad4bf3dd84ca9a5",
+ "abstract_chars": 1532,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:41:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns HIV-1-infected children and does not evaluate molecular assays for diagnosis of culture-positive sepsis in neonates, so it clearly does not meet the participants/index test/reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study concerns HIV-1-infected children and does not evaluate molecular assays for diagnosis of culture-positive sepsis in neonates, so it clearly does not meet the participants/index test/reference standard criteria."
+}

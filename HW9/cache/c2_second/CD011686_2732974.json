@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "2732974",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd6374c8fc9d7ecae4c2c06633301c602b8754c3c08b16e189f277305e25f558",
+ "abstract_chars": 1365,
+ "latency_s": 35.86,
+ "timestamp": "2026-11-13T23:06:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MRI for brachial plexus injuries in traumatic upper limb paralysis, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 546,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MRI for brachial plexus injuries in traumatic upper limb paralysis, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients."
+}

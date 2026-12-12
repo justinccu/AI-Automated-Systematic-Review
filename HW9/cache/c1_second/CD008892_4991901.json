@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "4991901",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "62eebeb2eb7a6c18715e31b85637c0af93fae158e63b6e57bf2c8642d607762e",
+ "abstract_chars": 0,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:39:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available, so the title does not provide enough information to rule out this diagnostic accuracy study of a typhoid test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 281,
+  "completion": 37
+ },
+ "decision": "include",
+ "reason": "No abstract is available, so the title does not provide enough information to rule out this diagnostic accuracy study of a typhoid test."
+}

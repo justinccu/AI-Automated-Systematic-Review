@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "19820570",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "688714e7f4ebb90bca695a854012b17a3b91ed8b007e11c4bacd90b9aa41119b",
+ "abstract_chars": 2243,
+ "latency_s": 35.64,
+ "timestamp": "2026-11-13T23:05:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates spinal clearance protocols and imaging modalities (CT, MRI, radiographs) rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 699,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates spinal clearance protocols and imaging modalities (CT, MRI, radiographs) rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

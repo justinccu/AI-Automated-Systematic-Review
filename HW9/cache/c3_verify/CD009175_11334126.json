@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11334126",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "858d83d7a4e7791a6d4d32ce203d5c4fdc767cf8b33501ca185d758326fedf12",
+ "abstract_chars": 1434,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-13T22:49:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled children with community-acquired pneumonia, confirmed M. pneumoniae using serology (paired sera) plus PCR, and correlated aetiology with clinical symptoms and signs, plausibly meeting the selection criteria pending full-text confirmation of consecutive recruitment and 2x2 data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 688,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled children with community-acquired pneumonia, confirmed M. pneumoniae using serology (paired sera) plus PCR, and correlated aetiology with clinical symptoms and signs, plausibly meeting the selection criteria pending full-text confirmation of consecutive recruitment and 2x2 data."
+}

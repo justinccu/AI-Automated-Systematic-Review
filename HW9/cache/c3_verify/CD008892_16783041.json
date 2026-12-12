@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "16783041",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "72fd9a53861bedef633af698125077871a3b7ec1ce33c1ab596ad0eecb4a5c7a",
+ "abstract_chars": 1080,
+ "latency_s": 4.33,
+ "timestamp": "2026-11-13T22:45:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective diagnostic accuracy study of a commercial RDT (Typhidot) in patients clinically suspected of typhoid fever with blood culture as the reference standard (Grade 2), meeting the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is a prospective diagnostic accuracy study of a commercial RDT (Typhidot) in patients clinically suspected of typhoid fever with blood culture as the reference standard (Grade 2), meeting the review's selection criteria."
+}

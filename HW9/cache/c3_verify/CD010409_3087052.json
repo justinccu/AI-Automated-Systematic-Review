@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "3087052",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ab200af3afddb4a5865e64d950cadd2abfcae8976c399772007ad6ed4c35858f",
+ "abstract_chars": 1192,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T22:59:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns follicular lymphoma pathology and does not involve women with vulval cancer or sentinel node assessment with traceable agents, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record concerns follicular lymphoma pathology and does not involve women with vulval cancer or sentinel node assessment with traceable agents, so it clearly fails the population and index test criteria."
+}

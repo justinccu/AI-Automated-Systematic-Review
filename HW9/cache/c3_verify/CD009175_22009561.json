@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "22009561",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "36226125804541a87f957449e28c8d292099d0a3fd26662ab7469ceb2b2c62f0",
+ "abstract_chars": 1499,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T22:51:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is predominantly adults (median age 62) with Enterobacter cloacae pneumonia, not children/adolescents with community-acquired pneumonia suspected of Mycoplasma pneumoniae, and it does not evaluate diagnostic accuracy of symptoms/signs against serology.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 771,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study population is predominantly adults (median age 62) with Enterobacter cloacae pneumonia, not children/adolescents with community-acquired pneumonia suspected of Mycoplasma pneumoniae, and it does not evaluate diagnostic accuracy of symptoms/signs against serology."
+}

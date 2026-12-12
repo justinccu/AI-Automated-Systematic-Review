@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "12166895",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d1f7b25b8e904a11fe34cff342b621a3ffe31500c17c260301409f999ffb6f03",
+ "abstract_chars": 1106,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-13T22:40:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns T-cell receptor repertoire in nodal peripheral T-cell lymphomas, not sentinel node assessment for groin metastasis in vulval cancer, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 530,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study concerns T-cell receptor repertoire in nodal peripheral T-cell lymphomas, not sentinel node assessment for groin metastasis in vulval cancer, so it clearly does not meet the review's selection criteria."
+}

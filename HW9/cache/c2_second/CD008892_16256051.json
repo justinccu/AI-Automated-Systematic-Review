@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "16256051",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "829f50a11cc67461c0249d0bcbaadb7dd5834e6cde0a54ef47880e59f7a2f3b4",
+ "abstract_chars": 1934,
+ "latency_s": 3.89,
+ "timestamp": "2026-11-13T22:45:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological study of typhoid fever cases and antibiotic susceptibility in Mauritius, not a diagnostic accuracy study evaluating rapid diagnostic tests against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 719,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological study of typhoid fever cases and antibiotic susceptibility in Mauritius, not a diagnostic accuracy study evaluating rapid diagnostic tests against a reference standard."
+}

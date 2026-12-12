@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "22264899",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "05a65947855d6385b2b054448291eac31bab5e388633ae46ad41175ad0bc1a60",
+ "abstract_chars": 709,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:40:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of imaging approaches without reporting a consecutive series of pregnant patients with a reference test, so it clearly does not meet the selection criteria for a diagnostic accuracy study.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 370,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of imaging approaches without reporting a consecutive series of pregnant patients with a reference test, so it clearly does not meet the selection criteria for a diagnostic accuracy study."
+}

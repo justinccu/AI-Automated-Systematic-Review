@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "8347979",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f917887d2129992e7623106287691722613ca22514c34252d61bbb391271d6a9",
+ "abstract_chars": 1066,
+ "latency_s": 34.26,
+ "timestamp": "2026-11-13T23:11:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case series of eosinophilic granuloma of the spine and does not involve pediatric blunt trauma or evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 619,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record is a case series of eosinophilic granuloma of the spine and does not involve pediatric blunt trauma or evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, so it clearly fails the selection criteria."
+}

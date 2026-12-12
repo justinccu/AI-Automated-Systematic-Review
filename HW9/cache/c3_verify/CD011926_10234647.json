@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "10234647",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a3f6d4c350a6a0b5bc10555e03e2b748fdc0b9015894f2011398c5c3736980de",
+ "abstract_chars": 602,
+ "latency_s": 2.51,
+ "timestamp": "2026-11-13T23:11:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates PCR for viral (enterovirus/Coxsackie B4) infection and outbreak containment, not for the diagnosis of culture-positive bacterial or fungal sepsis as required by the review's target condition.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 492,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates PCR for viral (enterovirus/Coxsackie B4) infection and outbreak containment, not for the diagnosis of culture-positive bacterial or fungal sepsis as required by the review's target condition."
+}

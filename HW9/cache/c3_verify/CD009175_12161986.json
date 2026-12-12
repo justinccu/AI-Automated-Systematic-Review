@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "12161986",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3dd97b5e77e5bd904b0d100475b0c45323a13037d6d399a62fbe2bf61500e545",
+ "abstract_chars": 0,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-13T22:49:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract and only a broad title, the record cannot be ruled out as it may plausibly report prospective recruitment of children with CAP, M. pneumoniae confirmation, and clinical symptoms/signs data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 399,
+  "completion": 61
+ },
+ "decision": "include",
+ "reason": "With no abstract and only a broad title, the record cannot be ruled out as it may plausibly report prospective recruitment of children with CAP, M. pneumoniae confirmation, and clinical symptoms/signs data."
+}

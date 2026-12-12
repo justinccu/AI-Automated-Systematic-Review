@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "21131583",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a153dc0807154c369390f6b478de8a30a4e10e6831b5f3f08fed9f3e6924e9b",
+ "abstract_chars": 2196,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:37:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record evaluates lung scintigraphy and CT angiography in pregnant patients suspected of PE, which are the review's index tests, and the abstract does not clearly rule out use of an eligible reference test (clinical follow-up or pulmonary angiography).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 719,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The record evaluates lung scintigraphy and CT angiography in pregnant patients suspected of PE, which are the review's index tests, and the abstract does not clearly rule out use of an eligible reference test (clinical follow-up or pulmonary angiography)."
+}

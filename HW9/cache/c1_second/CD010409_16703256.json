@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "16703256",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4f89542c4d2d80cf6792cba022300c9471654474b5b26c8eac31c62dccb3fbaa",
+ "abstract_chars": 1853,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:40:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients with oral cavity/oropharyngeal cancer, not women with vulval cancer, so it clearly fails the review's population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients with oral cavity/oropharyngeal cancer, not women with vulval cancer, so it clearly fails the review's population criterion."
+}

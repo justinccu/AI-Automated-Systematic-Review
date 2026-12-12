@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "12616512",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "56c4a02fb879f893bbf8f1a2d1223474d3a2fb8fca9009799888a2084a49c55d",
+ "abstract_chars": 701,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-13T22:41:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about median nerve transfer for brachial plexus injury and does not evaluate NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 426,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study is about median nerve transfer for brachial plexus injury and does not evaluate NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma."
+}

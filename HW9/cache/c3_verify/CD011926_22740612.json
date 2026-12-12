@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "22740612",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5df225921f0b96845a9c8d4a477472676c9a9043ceaa81fc6272fa78ad855912",
+ "abstract_chars": 777,
+ "latency_s": 34.8,
+ "timestamp": "2026-11-13T23:14:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a real-time PCR molecular assay in neonates with suspected GBS sepsis/meningitis against culture as the reference standard, plausibly meeting the review's index test, participants, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 590,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The study evaluates a real-time PCR molecular assay in neonates with suspected GBS sepsis/meningitis against culture as the reference standard, plausibly meeting the review's index test, participants, and reference standard criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "10597805",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "46e1107c75a669749e611c979dc493552f69f47a4399b21cc3b38caab050b8dc",
+ "abstract_chars": 1615,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T23:07:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses spasticity after established spinal cord injury rather than the diagnostic accuracy of NEXUS or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 676,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study assesses spasticity after established spinal cord injury rather than the diagnostic accuracy of NEXUS or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients."
+}

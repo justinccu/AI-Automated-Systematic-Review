@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "10344349",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4c106ac06046faf25ec53d6e76b51cafafe0f1839f0adb3b703c1dec1dbe7ae9",
+ "abstract_chars": 1961,
+ "latency_s": 1.3,
+ "timestamp": "2026-11-13T22:40:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study of vascular reactivity in rats with no evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 707,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study of vascular reactivity in rats with no evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients, so it clearly does not meet the selection criteria."
+}

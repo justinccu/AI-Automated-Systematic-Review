@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "2608643",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fe633d237abfd6804fb2c0e09b7dadf056aa163c4e107dc96a819670993f7639",
+ "abstract_chars": 1283,
+ "latency_s": 2.85,
+ "timestamp": "2026-11-13T22:51:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective study of stress ulcer prophylaxis and ventilator-associated pneumonia in an ICU does not prospectively recruit children with community-acquired pneumonia, nor does it evaluate symptoms/signs for diagnosing M. pneumoniae, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 665,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "This retrospective study of stress ulcer prophylaxis and ventilator-associated pneumonia in an ICU does not prospectively recruit children with community-acquired pneumonia, nor does it evaluate symptoms/signs for diagnosing M. pneumoniae, so it clearly fails the selection criteria."
+}

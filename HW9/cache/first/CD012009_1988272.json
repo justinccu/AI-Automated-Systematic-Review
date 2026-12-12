@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "1988272",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9a20485be2842ab3ebe5b5f3bc6fff7ec4e2d64925196f7ba279638d1a7bc95",
+ "abstract_chars": 804,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:38:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of pancreatic ascites in an infant with no pancreatic resection and no evaluation of drain fluid amylase for diagnosing pancreatic leak, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 442,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of pancreatic ascites in an infant with no pancreatic resection and no evaluation of drain fluid amylase for diagnosing pancreatic leak, so it clearly does not meet the selection criteria."
+}

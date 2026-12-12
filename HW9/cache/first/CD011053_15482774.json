@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "15482774",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "08a2c0e6b0b0d666ea7a414e81e5f2e328b7302644e2cc916da9545d0b477e91",
+ "abstract_chars": 900,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:36:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on renin activity in ovarian hyperstimulation syndrome with jugular vein thrombosis, not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 439,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on renin activity in ovarian hyperstimulation syndrome with jugular vein thrombosis, not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA."
+}

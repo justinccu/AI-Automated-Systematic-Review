@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "18057480",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "08c4908faebc56744d11b14402422c37eafc5f13b93d39b8ad4498ac385e8245",
+ "abstract_chars": 1157,
+ "latency_s": 2.71,
+ "timestamp": "2026-11-13T22:46:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial comparing antibiotics for typhoid fever, not a diagnostic accuracy study of rapid diagnostic tests for detecting Salmonella Typhi or Paratyphi A infection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 646,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial comparing antibiotics for typhoid fever, not a diagnostic accuracy study of rapid diagnostic tests for detecting Salmonella Typhi or Paratyphi A infection."
+}

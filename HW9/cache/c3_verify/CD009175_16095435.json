@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "16095435",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e6db654ef9c3dc19353e65da4d129e2008d67efa596e518792b3ddf5ed591800",
+ "abstract_chars": 1734,
+ "latency_s": 4.6,
+ "timestamp": "2026-11-13T22:50:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cluster randomized trial of an inpatient management/discharge strategy for CAP, not a study assessing diagnostic accuracy of symptoms and signs for M. pneumoniae, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 721,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a cluster randomized trial of an inpatient management/discharge strategy for CAP, not a study assessing diagnostic accuracy of symptoms and signs for M. pneumoniae, so it clearly fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "2155570",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9cf0fd32ac9eb89dab52deed30517776a4ed00b6c953d702bf458fe4caad7ea",
+ "abstract_chars": 1459,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-13T22:41:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates acyclovir susceptibility testing of herpes simplex virus isolates, not a molecular assay for the diagnosis of bacterial or fungal sepsis in neonates compared with microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 526,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates acyclovir susceptibility testing of herpes simplex virus isolates, not a molecular assay for the diagnosis of bacterial or fungal sepsis in neonates compared with microbial cultures."
+}

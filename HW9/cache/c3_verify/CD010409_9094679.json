@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "9094679",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7dd7d5f48e54de3c42f9a1948a96b3e703ba942ae44ac5d2db085cdef0b0448a",
+ "abstract_chars": 1928,
+ "latency_s": 18.86,
+ "timestamp": "2026-11-13T23:01:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is an animal study of SHIV infection in macaques and does not evaluate sentinel node assessment with traceable agents for diagnosing groin lymph node metastasis in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 948,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record is an animal study of SHIV infection in macaques and does not evaluate sentinel node assessment with traceable agents for diagnosing groin lymph node metastasis in women with vulval cancer."
+}

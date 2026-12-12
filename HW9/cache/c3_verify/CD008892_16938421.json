@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "16938421",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6ced28ef9dd38b63d8d663da63e1bd5ea8db8375d2230781798afb0328a69b0b",
+ "abstract_chars": 1415,
+ "latency_s": 35.67,
+ "timestamp": "2026-11-13T22:46:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study evaluating rapid serologic tests (Typhidot, Tubex, Widal) for typhoid fever in febrile patients in an endemic area (Calcutta, India) using culture as the reference standard, which plausibly meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study evaluating rapid serologic tests (Typhidot, Tubex, Widal) for typhoid fever in febrile patients in an endemic area (Calcutta, India) using culture as the reference standard, which plausibly meets the selection criteria."
+}

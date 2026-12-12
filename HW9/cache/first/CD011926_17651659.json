@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "17651659",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4d47a64aa4aaaa39acacf757603df123116c46e838993479cd54cf406d69cb09",
+ "abstract_chars": 3339,
+ "latency_s": 0.89,
+ "timestamp": "2026-11-13T22:37:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness modeling study of prenatal prevention strategies, not a study evaluating the diagnostic accuracy of molecular assays against microbial cultures in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 941,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness modeling study of prenatal prevention strategies, not a study evaluating the diagnostic accuracy of molecular assays against microbial cultures in neonates with suspected sepsis."
+}

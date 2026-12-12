@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "10668256",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4a9b045be66bdbca0a2b2b485fbb0111152a9dd092b09020c63531d6893eefd4",
+ "abstract_chars": 2557,
+ "latency_s": 2.58,
+ "timestamp": "2026-11-13T23:11:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns congenital Trypanosoma cruzi infection (a parasitic disease) rather than bacterial or fungal sepsis in neonates, so it clearly fails the review's population/condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 929,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record concerns congenital Trypanosoma cruzi infection (a parasitic disease) rather than bacterial or fungal sepsis in neonates, so it clearly fails the review's population/condition criterion."
+}

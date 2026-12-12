@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "14698284",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "02763c467bc8eb974bf5c41fee87d12d357361830c3bb176e1b1be5525b22f54",
+ "abstract_chars": 685,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-13T22:36:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns NK cell and dendritic cell immunology and does not evaluate sentinel node assessment or diagnostic accuracy in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 406,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This record concerns NK cell and dendritic cell immunology and does not evaluate sentinel node assessment or diagnostic accuracy in vulval cancer."
+}

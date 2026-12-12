@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24758641",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1bbdc5a1eade879fa3f9d189f3a86f5170fb585bcb3a35f0ec784ac6450637c6",
+ "abstract_chars": 2095,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-13T23:06:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates timing of oocyte maturation trigger in IVF/ICSI and does not assess the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for intracavitary lesions, so it clearly fails the index test and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1222,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates timing of oocyte maturation trigger in IVF/ICSI and does not assess the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for intracavitary lesions, so it clearly fails the index test and reference standard criteria."
+}

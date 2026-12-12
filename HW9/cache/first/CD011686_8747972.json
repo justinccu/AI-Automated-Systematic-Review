@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "8747972",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b7c9131a99df5ef67f9636a92f85051098a7e2629fbe3db1fc1aaffc37e0e404",
+ "abstract_chars": 1001,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:37:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of an odontoid fracture classification and imaging, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 443,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of an odontoid fracture classification and imaging, not a study evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients."
+}

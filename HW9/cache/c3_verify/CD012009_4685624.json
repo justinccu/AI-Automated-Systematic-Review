@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "4685624",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ce3486f4b933aaef2a824b17fbb5839403d3b7863e0197d1c38f63b96d5572d1",
+ "abstract_chars": 667,
+ "latency_s": 12.28,
+ "timestamp": "2026-11-13T23:17:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes pancreaticopleural fistula diagnosis via amylase-rich pleural effusion and contrast studies, not the diagnostic accuracy of drain fluid amylase at \u226548 hours for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 501,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record describes pancreaticopleural fistula diagnosis via amylase-rich pleural effusion and contrast studies, not the diagnostic accuracy of drain fluid amylase at \u226548 hours for pancreatic leak after pancreatic resection."
+}

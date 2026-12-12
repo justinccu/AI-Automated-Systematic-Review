@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "16864982",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aaa7aaae28b9763be0c1d8bb1ab8b9a96c58411cb16af7565b5f315531255e78",
+ "abstract_chars": 1465,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:40:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns first-trimester serum markers for pre-eclampsia, not imaging tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 533,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This record concerns first-trimester serum markers for pre-eclampsia, not imaging tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnancy."
+}

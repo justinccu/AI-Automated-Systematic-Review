@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "20490561",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4d7cb602e5a9f3b7db19dd562784faf9facdbbffe9cf5f973722b75bd340d1f6",
+ "abstract_chars": 1940,
+ "latency_s": 3.03,
+ "timestamp": "2026-11-13T23:05:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates transabdominal ultrasonography and cine MRI for abdominal wall adhesions, not 2D/3D saline infusion sonography for focal intracavitary lesions, so it fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1085,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates transabdominal ultrasonography and cine MRI for abdominal wall adhesions, not 2D/3D saline infusion sonography for focal intracavitary lesions, so it fails the index test and target condition criteria."
+}

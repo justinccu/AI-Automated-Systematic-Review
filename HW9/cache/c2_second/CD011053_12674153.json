@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "12674153",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ebd7876cedb8ee1016070c347d49c676fa0e5344dfd2306c68d2f4ddd421096a",
+ "abstract_chars": 439,
+ "latency_s": 30.19,
+ "timestamp": "2026-11-13T22:41:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of cerebral venous sinus thrombosis, not pulmonary embolism, and does not involve any of the index imaging tests (CTPA, lung scintigraphy, or MRA) for diagnosing PE in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 384,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of cerebral venous sinus thrombosis, not pulmonary embolism, and does not involve any of the index imaging tests (CTPA, lung scintigraphy, or MRA) for diagnosing PE in pregnancy."
+}

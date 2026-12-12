@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "23855988",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "892592016d3ca289a48e2721b2604ed02c2f7ed1d1ab873eb1780fd5ae36db9f",
+ "abstract_chars": 1449,
+ "latency_s": 3.83,
+ "timestamp": "2026-11-13T23:09:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pediatric and adult coronial autopsy cases, not neonates with suspected sepsis, and it evaluates respiratory virus detection rather than molecular assays for bacterial/fungal sepsis against culture.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 610,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study population is pediatric and adult coronial autopsy cases, not neonates with suspected sepsis, and it evaluates respiratory virus detection rather than molecular assays for bacterial/fungal sepsis against culture."
+}

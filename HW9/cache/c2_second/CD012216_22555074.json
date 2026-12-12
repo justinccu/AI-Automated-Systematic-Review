@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "22555074",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1a0cf98fe60f5d6b545a3cae8be47a16ee595caa3ef6081a4c4f05685145d5a6",
+ "abstract_chars": 0,
+ "latency_s": 3.7,
+ "timestamp": "2026-11-13T22:43:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a news announcement about regulatory approval of a radioactive agent, not a diagnostic test accuracy study with an MCI cohort and reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 386,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a news announcement about regulatory approval of a radioactive agent, not a diagnostic test accuracy study with an MCI cohort and reference standard."
+}

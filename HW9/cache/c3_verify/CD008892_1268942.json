@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "1268942",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "663e7a0fdbb6760d18bde4e77eb156003b4b38f19b39a06b27da6d95fe1ecb8c",
+ "abstract_chars": 0,
+ "latency_s": 7.06,
+ "timestamp": "2026-11-13T22:45:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns the Widal test (a serological agglutination assay, not a commercially available RDT or prototype as specified in the objectives) and its relationship to bilharziasis, with no indication of a diagnostic accuracy study against the required reference standards in febrile patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 406,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The record concerns the Widal test (a serological agglutination assay, not a commercially available RDT or prototype as specified in the objectives) and its relationship to bilharziasis, with no indication of a diagnostic accuracy study against the required reference standards in febrile patients."
+}

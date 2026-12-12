@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "22659191",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0c45d779f9d23cff3e50335f69fb007ead0c3dc927a91772d519ef865cd712f1",
+ "abstract_chars": 1767,
+ "latency_s": 22.95,
+ "timestamp": "2026-11-13T23:06:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a cost-minimization decision analysis of a multivariate index assay for complex pelvic masses, not a diagnostic accuracy study of 2D/3D saline infusion sonography with hysteroscopy as reference in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1045,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record is a cost-minimization decision analysis of a multivariate index assay for complex pelvic masses, not a diagnostic accuracy study of 2D/3D saline infusion sonography with hysteroscopy as reference in women with AUB or subfertility."
+}

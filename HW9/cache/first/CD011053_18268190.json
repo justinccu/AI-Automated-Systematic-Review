@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "18268190",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9ea5969ca8207d6147c9d3fb2ca115f856717d2f5008906f0fb84eac1b1c68dc",
+ "abstract_chars": 2300,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:36:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns transient focal neurologic symptoms and brain MRI/MRV, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly does not meet the index test or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 713,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study concerns transient focal neurologic symptoms and brain MRI/MRV, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly does not meet the index test or target condition criteria."
+}

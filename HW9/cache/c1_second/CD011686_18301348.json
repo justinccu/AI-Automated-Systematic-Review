@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "18301348",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "08b9df88c0d9bfefdbbc95324e8fe0146b701bc1eecb2c2b094b5e5a46ac2c70",
+ "abstract_chars": 2058,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:41:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates the accuracy of the NEXUS criteria in a pediatric blunt trauma population using radiographic reference standards, which plausibly meets the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 43
+ },
+ "decision": "include",
+ "reason": "The study evaluates the accuracy of the NEXUS criteria in a pediatric blunt trauma population using radiographic reference standards, which plausibly meets the review's selection criteria."
+}

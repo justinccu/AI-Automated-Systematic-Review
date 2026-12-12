@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "19434658",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7d57c42947ef970b06e94a09bbe8b0a8812457a6cb4be86b85ba2fb1ef469644",
+ "abstract_chars": 1513,
+ "latency_s": 3.4,
+ "timestamp": "2026-11-13T23:16:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain fluid amylase activity for diagnosing pancreatic fistula in patients after pancreatic resection, and the abstract does not clearly exclude it from meeting the diagnostic accuracy criteria at 48 hours or more.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain fluid amylase activity for diagnosing pancreatic fistula in patients after pancreatic resection, and the abstract does not clearly exclude it from meeting the diagnostic accuracy criteria at 48 hours or more."
+}

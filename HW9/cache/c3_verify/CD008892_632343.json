@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "632343",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "043b63ab171e666a1b2c25257317f6523dd07f5c089c735c78b9c13140ab66bb",
+ "abstract_chars": 1257,
+ "latency_s": 8.03,
+ "timestamp": "2026-11-13T22:48:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates blood culture isolation methods (a reference standard), not the diagnostic accuracy of rapid diagnostic tests, so it does not meet the criterion of being a diagnostic accuracy study of an enteric fever RDT.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 643,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates blood culture isolation methods (a reference standard), not the diagnostic accuracy of rapid diagnostic tests, so it does not meet the criterion of being a diagnostic accuracy study of an enteric fever RDT."
+}

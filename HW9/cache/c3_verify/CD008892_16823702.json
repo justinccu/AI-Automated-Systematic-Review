@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "16823702",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2a7c14d06e0f351873eab41ed9767046bb1fc0bc0dd29a5b491ae534dd968107",
+ "abstract_chars": 826,
+ "latency_s": 39.21,
+ "timestamp": "2026-11-13T22:46:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Histoplasma capsulatum colitis in an AIDS patient and does not evaluate the diagnostic accuracy of any rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Histoplasma capsulatum colitis in an AIDS patient and does not evaluate the diagnostic accuracy of any rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it clearly fails the selection criteria."
+}

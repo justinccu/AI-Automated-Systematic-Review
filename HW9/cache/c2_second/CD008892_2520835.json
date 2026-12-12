@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "2520835",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d08613732c90ea50414fb8b4c7b42c959f35f429d2e65b80b3d6288f7f918145",
+ "abstract_chars": 1156,
+ "latency_s": 2.31,
+ "timestamp": "2026-11-13T22:46:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines associations between Widal test results and clinical/hematological variables in confirmed typhoid cases rather than evaluating the diagnostic accuracy of a rapid diagnostic test against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 559,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study examines associations between Widal test results and clinical/hematological variables in confirmed typhoid cases rather than evaluating the diagnostic accuracy of a rapid diagnostic test against a reference standard."
+}

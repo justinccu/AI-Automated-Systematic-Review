@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "25766986",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "47d7c3f691cf22f249d59fdb18a0961306f31149aa7393bd54759b0fab394c9f",
+ "abstract_chars": 1616,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:41:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study screens for congenital CMV infection using PCR in newborns with hearing/clinical abnormalities and does not evaluate a molecular assay for diagnosis of bacterial or fungal sepsis against microbial culture as required.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study screens for congenital CMV infection using PCR in newborns with hearing/clinical abnormalities and does not evaluate a molecular assay for diagnosis of bacterial or fungal sepsis against microbial culture as required."
+}

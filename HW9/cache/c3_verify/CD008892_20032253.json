@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "20032253",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "89c5cdbf4712ee7b9678b9542609be30752828f343431502a88a8e76d8a043e4",
+ "abstract_chars": 2038,
+ "latency_s": 4.89,
+ "timestamp": "2026-11-13T22:46:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular characterization study of Salmonella Choleraesuis antimicrobial resistance, not a diagnostic accuracy study of an enteric fever RDT in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 863,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular characterization study of Salmonella Choleraesuis antimicrobial resistance, not a diagnostic accuracy study of an enteric fever RDT in symptomatic patients."
+}

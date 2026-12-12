@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "17609060",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3adb236b6f0c48decd39cc67c98f217b2c6a7dca83265e8948f67be63bf9f7d4",
+ "abstract_chars": 1237,
+ "latency_s": 5.26,
+ "timestamp": "2026-11-13T22:50:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited children with CAP, confirmed M. pneumoniae using serology with or without DNA detection, and compared clinical findings between atypical and other CAP cases, plausibly providing symptom/sign data sufficient to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 704,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited children with CAP, confirmed M. pneumoniae using serology with or without DNA detection, and compared clinical findings between atypical and other CAP cases, plausibly providing symptom/sign data sufficient to construct 2x2 tables."
+}

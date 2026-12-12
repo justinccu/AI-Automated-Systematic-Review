@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "2105920",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8d3f50ce7fa1ba7dc2378389e4600e4a938fb56ce8330e8c12e4990473b7aead",
+ "abstract_chars": 2150,
+ "latency_s": 20.17,
+ "timestamp": "2026-11-13T22:50:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study focuses on thoracic irradiation in Hodgkin's disease and its complications, not on the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children and adolescents with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 813,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study focuses on thoracic irradiation in Hodgkin's disease and its complications, not on the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children and adolescents with community-acquired pneumonia."
+}

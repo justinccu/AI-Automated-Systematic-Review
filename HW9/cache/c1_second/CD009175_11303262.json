@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "11303262",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9d4ada1774484ff5d0f195a7e014522e1a31b61b01f7fafed518335440cad4d1",
+ "abstract_chars": 1127,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-13T22:39:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled children with community-acquired lower respiratory tract infections and used paired serology for M. pneumoniae, and the abstract does not rule out reporting of clinical symptoms/signs, so it could plausibly meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 538,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled children with community-acquired lower respiratory tract infections and used paired serology for M. pneumoniae, and the abstract does not rule out reporting of clinical symptoms/signs, so it could plausibly meet the selection criteria."
+}

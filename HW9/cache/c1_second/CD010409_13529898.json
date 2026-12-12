@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "13529898",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b1eeb0837244e94982a35db3a7d7557f84ca46bdd9a94697ed95351375ff50ac",
+ "abstract_chars": 0,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:40:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns bronchographic findings of lymph node compression and fistula healing, not sentinel node assessment for groin lymph node involvement in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 293,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The title concerns bronchographic findings of lymph node compression and fistula healing, not sentinel node assessment for groin lymph node involvement in vulval cancer."
+}

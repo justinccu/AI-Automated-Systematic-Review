@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "21114188",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "edd80909a13edbbf83333c3e24c7acbbe2f3823486bc6e545a5c251a0b4fa75f",
+ "abstract_chars": 1012,
+ "latency_s": 3.05,
+ "timestamp": "2026-11-13T23:05:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates ultrasound detection of ureteric obstruction after radiotherapy for cervical carcinoma, not 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference standard, so it clearly fails the index test, population, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 895,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates ultrasound detection of ureteric obstruction after radiotherapy for cervical carcinoma, not 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference standard, so it clearly fails the index test, population, and reference standard criteria."
+}

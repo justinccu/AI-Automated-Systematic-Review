@@ -1,0 +1,9 @@
+# PubMed abstracts are publishers' text: not redistributed; rebuild with scripts/fetch_abstracts.py
+data/abstracts.json
+# outputs that quote abstract text; regenerate locally after fetching abstracts
+outputs/examples_ta.md
+outputs/examples_included.md
+# CLEF TAR topics and qrels: public at github.com/CLEF-TAR/tar (commit dbc13d0); see README
+data/raw/
+# account balances
+outputs/balance_*.txt

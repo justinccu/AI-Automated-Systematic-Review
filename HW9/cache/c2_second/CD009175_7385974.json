@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "7385974",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a95762952ebd18da3bfd6d644dec4986d79ae33acbd4a713f116a859c00a8242",
+ "abstract_chars": 0,
+ "latency_s": 3.8,
+ "timestamp": "2026-11-13T22:51:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record title indicates a focus on metabolic disorders in chronic respiratory tract diseases, which does not align with the review's objective of diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 343,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record title indicates a focus on metabolic disorders in chronic respiratory tract diseases, which does not align with the review's objective of diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

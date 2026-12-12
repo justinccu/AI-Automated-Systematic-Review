@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "21034603",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c6a33a087cdf71fd2c268eb3ff11e8baa32724b3a0873d1b81c150fb2c978964",
+ "abstract_chars": 1139,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T22:51:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is an animal study of particulate matter toxicity in neonatal rats, not a study of children with community-acquired pneumonia evaluated for M. pneumoniae with clinical symptoms and signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 634,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record is an animal study of particulate matter toxicity in neonatal rats, not a study of children with community-acquired pneumonia evaluated for M. pneumoniae with clinical symptoms and signs."
+}

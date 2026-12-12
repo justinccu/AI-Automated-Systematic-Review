@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "9040855",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "67024525bba654f669a9959a7b031ab380a90aa48a00b808f8c7d4d5fef56d43",
+ "abstract_chars": 1185,
+ "latency_s": 3.64,
+ "timestamp": "2026-11-13T23:15:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates PCR-based diagnosis of HIV-1 using dried blood spots, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it fails the target condition and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates PCR-based diagnosis of HIV-1 using dried blood spots, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it fails the target condition and index test criteria."
+}

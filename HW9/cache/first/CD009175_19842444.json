@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "19842444",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69077ddf82ed1c9b64eea45d9879fe747e8b88b814655b1c9a0ebb35c4e45548",
+ "abstract_chars": 1951,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-13T22:36:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study addresses bacterial versus viral pneumonia diagnosed by chest radiography and does not confirm Mycoplasma pneumoniae by serology or report symptom/sign accuracy for M. pneumoniae, so it clearly fails the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study addresses bacterial versus viral pneumonia diagnosed by chest radiography and does not confirm Mycoplasma pneumoniae by serology or report symptom/sign accuracy for M. pneumoniae, so it clearly fails the review's selection criteria."
+}

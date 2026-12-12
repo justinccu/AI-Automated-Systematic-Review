@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "25605437",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f2415ee009afd32c4ccea474dc0d2896e2ebd168a196e736d52c9922fc2181fb",
+ "abstract_chars": 0,
+ "latency_s": 1.6,
+ "timestamp": "2026-11-13T22:42:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns primary cerebral amyloidoma, not a prospectively defined cohort with MCI undergoing 18F-florbetapir PET for progression to dementia, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 364,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record concerns primary cerebral amyloidoma, not a prospectively defined cohort with MCI undergoing 18F-florbetapir PET for progression to dementia, so it clearly does not meet the selection criteria."
+}

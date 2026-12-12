@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "16335545",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d6ce9fe1fbc622c91d7cb5457fabaa1de24887489810a0ee289dbf10aecddc2",
+ "abstract_chars": 2091,
+ "latency_s": 3.55,
+ "timestamp": "2026-11-13T23:07:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a systematic review of Chlamydia trachomatis prevalence in Australian adults/adolescents, not a diagnostic accuracy study of molecular assays for sepsis in neonates, failing the participants and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 801,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record is a systematic review of Chlamydia trachomatis prevalence in Australian adults/adolescents, not a diagnostic accuracy study of molecular assays for sepsis in neonates, failing the participants and index test criteria."
+}

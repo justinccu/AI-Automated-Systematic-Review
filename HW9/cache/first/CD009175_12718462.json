@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "12718462",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "90805600282614b69533c6be1357219e34cd2d2b067a1d44c5529b1c8162da54",
+ "abstract_chars": 1341,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:35:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited children with radiologically confirmed community-acquired pneumonia and reported clinical symptoms and signs, and the abstract does not specify whether M. pneumoniae was tested or whether 2x2 data are available, so it cannot be clearly ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 557,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited children with radiologically confirmed community-acquired pneumonia and reported clinical symptoms and signs, and the abstract does not specify whether M. pneumoniae was tested or whether 2x2 data are available, so it cannot be clearly ruled out."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "9620399",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "084e094586f0288d318ce3f01f1d94f65c1122d95befe52c33f025e8059e13c9",
+ "abstract_chars": 807,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T22:51:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of bacteremia caused by a different organism (Flexispira rappini), not a prospective study of diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae with 2x2 table data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 514,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of bacteremia caused by a different organism (Flexispira rappini), not a prospective study of diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae with 2x2 table data."
+}

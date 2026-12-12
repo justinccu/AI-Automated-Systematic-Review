@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "11030873",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f32cf662c93ae6a24c4c602b0960dd401825ab0aad490fd18426d783b78f5ddb",
+ "abstract_chars": 1997,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:36:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns sentinel node assessment in melanoma, not vulval cancer, so it clearly does not meet the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 681,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This study concerns sentinel node assessment in melanoma, not vulval cancer, so it clearly does not meet the population criterion."
+}

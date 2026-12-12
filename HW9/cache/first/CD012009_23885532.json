@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "23885532",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ac16102e49612b5065f4403c2795d84807fbd32c5f9091344d9f1cf94181166",
+ "abstract_chars": 1269,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:38:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of pancreas divisum in a child with no pancreatic resection and no evaluation of drain fluid amylase for diagnosing pancreatic leak, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 511,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of pancreas divisum in a child with no pancreatic resection and no evaluation of drain fluid amylase for diagnosing pancreatic leak, so it clearly does not meet the selection criteria."
+}

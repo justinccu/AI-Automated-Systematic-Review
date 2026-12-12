@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "3267689",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8a420b47cf1bc6b6b19f3ad7b8de0fab0bc21bf8ed3bfb977c4d9d126a719c4c",
+ "abstract_chars": 286,
+ "latency_s": 3.01,
+ "timestamp": "2026-11-13T23:10:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report on surgical management of cervical instability and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 408,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report on surgical management of cervical instability and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard in pediatric blunt trauma patients."
+}

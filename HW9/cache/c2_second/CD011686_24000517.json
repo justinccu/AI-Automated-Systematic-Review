@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "24000517",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "62577550f60a055ce44529062f6fe3725004584cfb0e231e801e0689ee4738ef",
+ "abstract_chars": 844,
+ "latency_s": 33.76,
+ "timestamp": "2026-11-13T23:06:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a spinal epidural abscess (infectious, not traumatic), which does not involve pediatric blunt trauma or the evaluation of NEXUS or Canadian C-spine Rule triage tools.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 454,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a spinal epidural abscess (infectious, not traumatic), which does not involve pediatric blunt trauma or the evaluation of NEXUS or Canadian C-spine Rule triage tools."
+}

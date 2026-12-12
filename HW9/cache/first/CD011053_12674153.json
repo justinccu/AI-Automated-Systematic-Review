@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "12674153",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ebd7876cedb8ee1016070c347d49c676fa0e5344dfd2306c68d2f4ddd421096a",
+ "abstract_chars": 439,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:36:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of cerebral venous sinus thrombosis, not a study of imaging (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 328,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of cerebral venous sinus thrombosis, not a study of imaging (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnant patients."
+}

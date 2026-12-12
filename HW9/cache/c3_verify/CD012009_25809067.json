@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "25809067",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "610eccbd66212859859c4b58a56ea9e54fd6e5206c8ed1325728a7d48063db5c",
+ "abstract_chars": 1386,
+ "latency_s": 17.71,
+ "timestamp": "2026-11-13T23:17:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses first postoperative day drain fluid amylase (before the required 48-hour threshold) to stratify patients for an enhanced recovery pathway rather than evaluating diagnostic accuracy of drain amylase at 48 hours or more for pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 758,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study uses first postoperative day drain fluid amylase (before the required 48-hour threshold) to stratify patients for an enhanced recovery pathway rather than evaluating diagnostic accuracy of drain amylase at 48 hours or more for pancreatic leak."
+}

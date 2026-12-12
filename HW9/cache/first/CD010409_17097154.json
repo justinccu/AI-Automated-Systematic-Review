@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "17097154",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "11221b1c2f06e23e2de6d53a0b474253086955228159857d591e6292b5c620f1",
+ "abstract_chars": 1586,
+ "latency_s": 0.96,
+ "timestamp": "2026-11-13T22:36:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns cervical lymphadenopathy in children, not sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 570,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study concerns cervical lymphadenopathy in children, not sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly does not meet the review's population or index test criteria."
+}

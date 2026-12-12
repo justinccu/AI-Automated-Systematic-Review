@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "11177091",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "94c9dce92356b3bd6a233321fb19eb4ceb693001bc1b487301fbd2d11ccd8d2a",
+ "abstract_chars": 1918,
+ "latency_s": 2.37,
+ "timestamp": "2026-11-13T22:41:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey of physician practice patterns regarding cervical collar removal, not a diagnostic accuracy study evaluating NEXUS criteria or the Canadian C-spine Rule against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 650,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a survey of physician practice patterns regarding cervical collar removal, not a diagnostic accuracy study evaluating NEXUS criteria or the Canadian C-spine Rule against a reference standard."
+}

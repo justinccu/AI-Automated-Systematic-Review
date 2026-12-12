@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "10101645",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7f93feb1fa1a3eb3d7128ea1a224b6ea2f7c9c894379ab5c4243ea2792185b6b",
+ "abstract_chars": 1614,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:42:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates CT and serum amylase for pancreatic injury from blunt trauma, not drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates CT and serum amylase for pancreatic injury from blunt trauma, not drain fluid amylase for pancreatic leak after pancreatic resection."
+}

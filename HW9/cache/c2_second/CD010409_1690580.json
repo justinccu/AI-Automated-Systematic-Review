@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "1690580",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "deb988af5bc7b04359ff7b88f5575a72d42debf16523d93fca3f6b8da3484e01",
+ "abstract_chars": 890,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-13T22:55:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines CD5 and immunoglobulin gene expression in B-cell lymphomas and leukemia, not sentinel lymph node assessment for groin node metastasis in vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 517,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study examines CD5 and immunoglobulin gene expression in B-cell lymphomas and leukemia, not sentinel lymph node assessment for groin node metastasis in vulval cancer."
+}

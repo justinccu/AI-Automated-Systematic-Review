@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "23700854",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fdc9329cf17781926b52f5caca611a0dd1fc639b81954325615d73c4c7844401",
+ "abstract_chars": 1724,
+ "latency_s": 18.6,
+ "timestamp": "2026-11-13T23:02:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a rare uterine tumor (PEComa) and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy, so it clearly does not meet the study design and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 995,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a rare uterine tumor (PEComa) and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy, so it clearly does not meet the study design and index test criteria."
+}

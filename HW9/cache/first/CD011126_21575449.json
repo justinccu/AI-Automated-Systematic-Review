@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "21575449",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be1876b24f3dc3514a48bb8d515327e51cf7bda9da2e68a0c3bedb1a2bae2954",
+ "abstract_chars": 1580,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:37:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serum LH/FSH ratio for diagnosing PCOS, not 2D or 3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference, so it clearly does not meet the index test, target condition, or reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 948,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serum LH/FSH ratio for diagnosing PCOS, not 2D or 3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference, so it clearly does not meet the index test, target condition, or reference standard criteria."
+}

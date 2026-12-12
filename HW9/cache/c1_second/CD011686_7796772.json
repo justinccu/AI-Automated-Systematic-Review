@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "7796772",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a33cd7b6e47b2e554a6396274a4581ad5a06929b8f8a6a8812c44a45cc5e9f82",
+ "abstract_chars": 875,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-13T22:41:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the NEXUS criteria or Canadian C-spine Rule, so it clearly does not meet the review's diagnostic accuracy inclusion criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 420,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the NEXUS criteria or Canadian C-spine Rule, so it clearly does not meet the review's diagnostic accuracy inclusion criteria."
+}

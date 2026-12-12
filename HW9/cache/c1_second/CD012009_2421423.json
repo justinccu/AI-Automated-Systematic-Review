@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "2421423",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d43fccdeb01e5be2c6ba63df965b58325ada9860bda6402ee654ba50d3b2d9b6",
+ "abstract_chars": 1705,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:42:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a canine experimental study of pancreatic fragment preservation, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection in humans.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a canine experimental study of pancreatic fragment preservation, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection in humans."
+}

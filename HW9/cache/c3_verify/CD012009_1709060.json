@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "1709060",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "64d21879244aec6b36968d48683eadc4cd73d9a0a4a1ef6d4a8629a0ba022c66",
+ "abstract_chars": 1012,
+ "latency_s": 7.45,
+ "timestamp": "2026-11-13T23:16:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses acute pancreatitis management and outcomes, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 567,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The record addresses acute pancreatitis management and outcomes, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

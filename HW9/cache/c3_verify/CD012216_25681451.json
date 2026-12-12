@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25681451",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9d8ed9a8d4e248e572f342214524040950adcb6d6b6729e03fedc4b7143d14a1",
+ "abstract_chars": 1666,
+ "latency_s": 5.23,
+ "timestamp": "2026-11-13T23:19:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses florbetapir-PET as a measure of amyloid burden in a mediation analysis of episodic memory, not to assess the diagnostic test accuracy of florbetapir-PET for predicting progression from MCI to Alzheimer's or other dementias against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 815,
+  "completion": 78
+ },
+ "decision": "exclude",
+ "reason": "The study uses florbetapir-PET as a measure of amyloid burden in a mediation analysis of episodic memory, not to assess the diagnostic test accuracy of florbetapir-PET for predicting progression from MCI to Alzheimer's or other dementias against a clinical reference standard."
+}

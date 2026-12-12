@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "23995816",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abd7f00bf5239bb032130305ec5c7dcf2d30330cc0d30fc05a0d7d17dda2c90a",
+ "abstract_chars": 1206,
+ "latency_s": 0.94,
+ "timestamp": "2026-11-13T22:38:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates florbetapir in patients with logopenic progressive aphasia, not in a prospectively defined cohort with MCI, and does not assess progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates florbetapir in patients with logopenic progressive aphasia, not in a prospectively defined cohort with MCI, and does not assess progression from MCI to dementia."
+}

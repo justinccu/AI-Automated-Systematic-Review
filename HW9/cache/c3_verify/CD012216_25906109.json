@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25906109",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "802a86dc7ef509480336dc809fafb83f7911c398849690c29d339fc04a20c879",
+ "abstract_chars": 1841,
+ "latency_s": 6.6,
+ "timestamp": "2026-11-13T23:19:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled patients with established mild Alzheimer disease rather than a prospectively defined MCI cohort and does not evaluate progression from MCI to dementia, failing the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 970,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled patients with established mild Alzheimer disease rather than a prospectively defined MCI cohort and does not evaluate progression from MCI to dementia, failing the population criterion."
+}

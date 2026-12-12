@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "3394983",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "49d0d7e74e08afa0c9c83da7dae1616c6c26eeeed9604efe96c2cebde7be2cc9",
+ "abstract_chars": 986,
+ "latency_s": 20.5,
+ "timestamp": "2026-11-13T22:52:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is accidental hydrocarbon ingestion cases reported to a poison center, not children with community-acquired pneumonia, and it does not address M. pneumoniae diagnosis, so it clearly fails the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 577,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study population is accidental hydrocarbon ingestion cases reported to a poison center, not children with community-acquired pneumonia, and it does not address M. pneumoniae diagnosis, so it clearly fails the population and target condition criteria."
+}

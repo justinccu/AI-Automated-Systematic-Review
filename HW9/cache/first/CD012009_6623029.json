@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "6623029",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b1a76be044aa937498dbc40b2ab190770138563878a8610bd40c67b51f3a1f82",
+ "abstract_chars": 928,
+ "latency_s": 0.78,
+ "timestamp": "2026-11-13T22:38:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns mediastinal pancreatic pseudocysts in pancreatitis patients, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 466,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This record concerns mediastinal pancreatic pseudocysts in pancreatitis patients, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

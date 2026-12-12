@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "11055604",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cdd63df622161d84180d1ffdb43cefd6e61b3aff49ffd83683b3793719eda2b3",
+ "abstract_chars": 1829,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-13T22:39:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective study of risk factors for infections after pediatric cardiac surgery does not address M. pneumoniae diagnosis or report diagnostic accuracy of symptoms/signs in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 636,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This retrospective study of risk factors for infections after pediatric cardiac surgery does not address M. pneumoniae diagnosis or report diagnostic accuracy of symptoms/signs in children with community-acquired pneumonia."
+}

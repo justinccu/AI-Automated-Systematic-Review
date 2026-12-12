@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "20500938",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c55e2bef8c923d25774eebf9f6153275b1bd99fd08adb0158385538657f1cafb",
+ "abstract_chars": 2089,
+ "latency_s": 3.55,
+ "timestamp": "2026-11-13T23:01:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates sonographic lower uterine segment thickness for predicting uterine scar defects in pregnant women with prior Caesarean section, which does not involve 2D/3D saline infusion sonography, hysteroscopy reference standard, or the population of women with AUB or subfertility with intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1107,
+  "completion": 85
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates sonographic lower uterine segment thickness for predicting uterine scar defects in pregnant women with prior Caesarean section, which does not involve 2D/3D saline infusion sonography, hysteroscopy reference standard, or the population of women with AUB or subfertility with intracavitary lesions."
+}

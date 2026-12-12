@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "18223654",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4168144c05b2e7877d563a378027717ad523117946eedbb2494949b3cba4d920",
+ "abstract_chars": 1378,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-13T22:36:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a mouse study on breast milk-mediated tolerance and allergic asthma, with no relevance to diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 529,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a mouse study on breast milk-mediated tolerance and allergic asthma, with no relevance to diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

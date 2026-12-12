@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "17626265",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2e62608f911e9768d438f6baf6db44e14153eec531dc10aebbd321d24146306f",
+ "abstract_chars": 1597,
+ "latency_s": 2.96,
+ "timestamp": "2026-11-13T22:58:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel lymph node assessment with a traceable agent against complete inguinofemoral lymphadenectomy histology in vulvar cancer patients, reporting no false negatives and metastasis counts that allow construction of 2x2 tables, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 759,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel lymph node assessment with a traceable agent against complete inguinofemoral lymphadenectomy histology in vulvar cancer patients, reporting no false negatives and metastasis counts that allow construction of 2x2 tables, meeting the selection criteria."
+}

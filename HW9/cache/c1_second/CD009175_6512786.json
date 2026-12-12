@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "6512786",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bf5bbef0fc552a98ce543035a71b12ac10e1e8f620095ae7d952c79af463b3f6",
+ "abstract_chars": 635,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:40:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on Ehlers-Danlos syndrome in pregnancy, not a study on symptoms/signs for diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 424,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on Ehlers-Danlos syndrome in pregnancy, not a study on symptoms/signs for diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

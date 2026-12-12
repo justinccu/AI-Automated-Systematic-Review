@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "16371863",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1802553e2c8560eb64cfd430382751bf4b0aaf9386f150d682131e8f850d7ff3",
+ "abstract_chars": 1865,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:41:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a respiratory coronavirus PCR in children with acute respiratory tract infections, not molecular assays for diagnosis of bacterial/fungal sepsis in neonates with suspected sepsis compared to microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 649,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a respiratory coronavirus PCR in children with acute respiratory tract infections, not molecular assays for diagnosis of bacterial/fungal sepsis in neonates with suspected sepsis compared to microbial cultures."
+}

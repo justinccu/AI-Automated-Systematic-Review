@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "3514300",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6dfba4957f0ff177c8bdad3c85920798c8ae4563583f6e876bd47b618ba606b8",
+ "abstract_chars": 199,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-13T22:41:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of hydrops fetalis with IVC thrombosis, not a study of imaging tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 281,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of hydrops fetalis with IVC thrombosis, not a study of imaging tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnant patients."
+}

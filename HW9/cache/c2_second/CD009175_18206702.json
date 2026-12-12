@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "18206702",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4cc876ddb7a0fe975af634bb90a636bc08070d7ac31719c8f4ec7570a61c075b",
+ "abstract_chars": 1420,
+ "latency_s": 3.42,
+ "timestamp": "2026-11-13T22:49:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines mortality risks in children with epidermolysis bullosa, not diagnostic accuracy of symptoms/signs for M. pneumoniae in community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 693,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study examines mortality risks in children with epidermolysis bullosa, not diagnostic accuracy of symptoms/signs for M. pneumoniae in community-acquired pneumonia."
+}

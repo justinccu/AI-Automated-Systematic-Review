@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26626881",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4a5bdaef39c8a6a26850081c2c1a2b38be5922efdb0bfa4584ef8eb820bf13a1",
+ "abstract_chars": 2267,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:42:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study performs genetic epistasis analysis of amyloid burden using florbetapir PET in ADNI cohorts but does not evaluate the diagnostic test accuracy of florbetapir PET for progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 850,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study performs genetic epistasis analysis of amyloid burden using florbetapir PET in ADNI cohorts but does not evaluate the diagnostic test accuracy of florbetapir PET for progression from MCI to dementia."
+}

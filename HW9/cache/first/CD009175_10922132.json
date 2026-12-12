@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "10922132",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aca739f67699a840320885dd4bd5571543b42e38ebc999679e00a12df2849203",
+ "abstract_chars": 1225,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:35:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory study on nitric oxide and surfactant in GBS-stimulated macrophages, not a study of diagnostic accuracy of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory study on nitric oxide and surfactant in GBS-stimulated macrophages, not a study of diagnostic accuracy of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia."
+}

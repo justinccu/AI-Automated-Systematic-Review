@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "18692435",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "97314a71696ec4fae7958c47742394f87e970ceaf7a55234314953e7301cb06f",
+ "abstract_chars": 1358,
+ "latency_s": 35.92,
+ "timestamp": "2026-11-13T23:08:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates viral (enterovirus) detection in patients with meningitis/encephalitis rather than molecular assays for bacterial/fungal sepsis in neonates, failing the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates viral (enterovirus) detection in patients with meningitis/encephalitis rather than molecular assays for bacterial/fungal sepsis in neonates, failing the population and target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "9696077",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ffb5fd79288b0e0a8c32f80a9e5d92c4f45cae9299ad08eaa3c567994df89c81",
+ "abstract_chars": 2195,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:37:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns surgical management of spinal cord compression from neurofibromas, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study concerns surgical management of spinal cord compression from neurofibromas, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma."
+}

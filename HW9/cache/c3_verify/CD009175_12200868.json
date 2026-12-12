@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "12200868",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f780cb943949673df2c7f7dea86eb6e6d3bd1f611bc35997c3d14e270a879c58",
+ "abstract_chars": 2606,
+ "latency_s": 2.88,
+ "timestamp": "2026-11-13T22:49:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a genomic codon-usage analysis of Streptococcus pneumoniae and does not prospectively recruit children with community-acquired pneumonia, confirm Mycoplasma pneumoniae by serology, or report clinical symptoms/signs data for 2x2 tables, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1003,
+  "completion": 82
+ },
+ "decision": "exclude",
+ "reason": "The record is a genomic codon-usage analysis of Streptococcus pneumoniae and does not prospectively recruit children with community-acquired pneumonia, confirm Mycoplasma pneumoniae by serology, or report clinical symptoms/signs data for 2x2 tables, so it clearly fails the selection criteria."
+}

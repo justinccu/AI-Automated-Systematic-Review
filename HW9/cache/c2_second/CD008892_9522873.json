@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "9522873",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d74c6d4f4513c4692f39bd9321535cb82132caeb716934c7cb6e68779c89bffb",
+ "abstract_chars": 1798,
+ "latency_s": 2.36,
+ "timestamp": "2026-11-13T22:47:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive epidemiological and clinical study of typhoid fever that does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive epidemiological and clinical study of typhoid fever that does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard."
+}

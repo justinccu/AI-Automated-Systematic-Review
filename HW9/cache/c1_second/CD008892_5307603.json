@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "5307603",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dfd3ef65b96fd74bace97d46c469d110a7e8ae35017f1e8dc4c6e63cdded21eb",
+ "abstract_chars": 1064,
+ "latency_s": 0.8,
+ "timestamp": "2026-11-13T22:39:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a vaccine efficacy field trial, not a diagnostic accuracy study of enteric fever RDTs.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 490,
+  "completion": 33
+ },
+ "decision": "exclude",
+ "reason": "This is a vaccine efficacy field trial, not a diagnostic accuracy study of enteric fever RDTs."
+}

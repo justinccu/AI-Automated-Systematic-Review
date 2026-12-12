@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "17342484",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14eb14cfabd8ce67dcb8c66d190596c000a3078e9eb768c4c81cd3f65a9c2cbb",
+ "abstract_chars": 1606,
+ "latency_s": 1.09,
+ "timestamp": "2026-11-13T22:36:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a consecutive series of pregnant women with suspected PE undergoing perfusion scintigraphy (an index test) with follow-up for thromboembolic events, plausibly meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "This is a consecutive series of pregnant women with suspected PE undergoing perfusion scintigraphy (an index test) with follow-up for thromboembolic events, plausibly meeting the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "17206425",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "02de2917d4723de883ec7cf50df5747a182915383cf1ad0276f165c332d9845d",
+ "abstract_chars": 711,
+ "latency_s": 37.17,
+ "timestamp": "2026-11-13T23:02:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns imaging for Budd-Chiari syndrome (hepatic venous outflow obstruction), not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 494,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The record concerns imaging for Budd-Chiari syndrome (hepatic venous outflow obstruction), not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly does not meet the selection criteria."
+}

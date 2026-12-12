@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "10150065",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "95269146b1b65c36e8dc3c0dba3e328032afeaab906bc71f97ba266baaec3f76",
+ "abstract_chars": 1245,
+ "latency_s": 2.45,
+ "timestamp": "2026-11-13T22:40:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of advances in venous thromboembolism care rather than a consecutive series of pregnant patients with suspected PE undergoing an index test (CTPA, lung scintigraphy, or MRA) with a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 507,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of advances in venous thromboembolism care rather than a consecutive series of pregnant patients with suspected PE undergoing an index test (CTPA, lung scintigraphy, or MRA) with a reference standard."
+}

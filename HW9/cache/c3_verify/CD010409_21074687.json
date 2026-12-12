@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "21074687",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f85bc9545179c2b233e63333ac95ecc72f74a71054232a06192ee4355ccc7d08",
+ "abstract_chars": 1593,
+ "latency_s": 3.34,
+ "timestamp": "2026-11-13T22:59:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines bile duct-like differentiation in teratomas from male patients and does not involve sentinel node assessment, traceable agents, or vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 723,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study examines bile duct-like differentiation in teratomas from male patients and does not involve sentinel node assessment, traceable agents, or vulval cancer, so it clearly fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "22354138",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0335bbebf2767383e8490205740cdc92632214f74a4dc7ae0de60ff35191268b",
+ "abstract_chars": 1944,
+ "latency_s": 35.85,
+ "timestamp": "2026-11-13T23:19:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is an in vitro autoradiography validation of florbetapir binding in postmortem brain tissue, not a DTA study of 18F-florbetapir PET in a prospectively defined MCI cohort with clinical follow-up to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 908,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study is an in vitro autoradiography validation of florbetapir binding in postmortem brain tissue, not a DTA study of 18F-florbetapir PET in a prospectively defined MCI cohort with clinical follow-up to dementia."
+}

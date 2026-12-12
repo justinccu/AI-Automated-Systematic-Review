@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "9666004",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b4cbfadaa7efc6bad9c226ef8cae0c80caf36f7f759a47cc5cc5ffb27afde5bf",
+ "abstract_chars": 3109,
+ "latency_s": 47.92,
+ "timestamp": "2026-11-13T22:49:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates TUBEX, a rapid diagnostic test for typhoid fever, against proven cases and non-typhoid controls, and the abstract does not clearly rule out symptomatic patients in endemic areas or an acceptable reference standard, so it could plausibly meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1135,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "The study evaluates TUBEX, a rapid diagnostic test for typhoid fever, against proven cases and non-typhoid controls, and the abstract does not clearly rule out symptomatic patients in endemic areas or an acceptable reference standard, so it could plausibly meet the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "6473232",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "203356a935f68f6a479c5b6c593ececa1724e54d0b57c81cb22d4e752a42ab09",
+ "abstract_chars": 598,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:35:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical case series of typhoid perforation patients without evaluation of rapid diagnostic test accuracy against a Grade 1 or Grade 2 reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 386,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical case series of typhoid perforation patients without evaluation of rapid diagnostic test accuracy against a Grade 1 or Grade 2 reference standard."
+}

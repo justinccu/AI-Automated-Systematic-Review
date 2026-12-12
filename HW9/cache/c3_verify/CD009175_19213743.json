@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "19213743",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "94d10f21c3261849fe4e7d281a7c6b6f4d7326ba015952f637c90e07d80d3491",
+ "abstract_chars": 0,
+ "latency_s": 4.71,
+ "timestamp": "2026-11-13T23:25:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available, the title alone (children under 5 with acute lower respiratory tract infection, involving Mycoplasma spp.) cannot rule out that the study prospectively recruited children with community-acquired pneumonia, confirmed M. pneumoniae by serology, and reported clinical signs in sufficient detail, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 407,
+  "completion": 90
+ },
+ "decision": "include",
+ "reason": "With no abstract available, the title alone (children under 5 with acute lower respiratory tract infection, involving Mycoplasma spp.) cannot rule out that the study prospectively recruited children with community-acquired pneumonia, confirmed M. pneumoniae by serology, and reported clinical signs in sufficient detail, so it cannot be excluded at title/abstract screening."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "22788897",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec02215cf2efe539affceb422a1460674aa086459cda3c835ec4560b959c6547",
+ "abstract_chars": 2160,
+ "latency_s": 4.01,
+ "timestamp": "2026-11-13T22:53:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates duplex ultrasound peak systolic velocity for predicting graft limb complications (occlusion, kinking, stenosis), not for endoleak detection, and does not compare ultrasound against CT as a reference standard for endoleak diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 816,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates duplex ultrasound peak systolic velocity for predicting graft limb complications (occlusion, kinking, stenosis), not for endoleak detection, and does not compare ultrasound against CT as a reference standard for endoleak diagnosis."
+}

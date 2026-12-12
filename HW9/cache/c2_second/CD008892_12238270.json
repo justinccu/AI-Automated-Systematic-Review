@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "12238270",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "521f796f753cc3f98021a9598d514626ac49785b925bc5e68f342ef3a95f4ead",
+ "abstract_chars": 1388,
+ "latency_s": 3.02,
+ "timestamp": "2026-11-13T22:39:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective epidemiological study of clinical characteristics and antibiotic resistance patterns in typhoid fever cases, not a diagnostic accuracy study evaluating rapid diagnostic tests against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective epidemiological study of clinical characteristics and antibiotic resistance patterns in typhoid fever cases, not a diagnostic accuracy study evaluating rapid diagnostic tests against a reference standard."
+}

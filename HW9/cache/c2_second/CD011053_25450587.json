@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "25450587",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "82d26d41e1f4aaa9dfc07135e4a83698ee670dd3f898bf45405ddf2045da74f5",
+ "abstract_chars": 1601,
+ "latency_s": 37.77,
+ "timestamp": "2026-11-13T23:00:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on the pathophysiology of preeclampsia and does not involve diagnostic imaging for pulmonary embolism in pregnancy, failing to meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on the pathophysiology of preeclampsia and does not involve diagnostic imaging for pulmonary embolism in pregnancy, failing to meet the selection criteria."
+}

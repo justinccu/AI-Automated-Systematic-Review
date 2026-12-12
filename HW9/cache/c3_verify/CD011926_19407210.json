@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19407210",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "13b7c3e445e055be362b6fa60dd01c208af208af3c5c460c9c85a2a9099e3553",
+ "abstract_chars": 952,
+ "latency_s": 18.72,
+ "timestamp": "2026-11-13T23:13:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (16S rRNA gene-based real-time FQ-PCR) in neonates with suspected sepsis against bacterial culture as the reference standard, meeting all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 614,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (16S rRNA gene-based real-time FQ-PCR) in neonates with suspected sepsis against bacterial culture as the reference standard, meeting all selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "19273654",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5b68e451e0286175bc40eea1de944949815d38e0a46c26625af94d866048c27c",
+ "abstract_chars": 0,
+ "latency_s": 19.22,
+ "timestamp": "2026-11-13T23:08:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a molecular assay (multiplex real-time PCR) for diagnosis of sepsis in newborns, and with no abstract available the record cannot be ruled out against the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 296,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The title indicates a molecular assay (multiplex real-time PCR) for diagnosis of sepsis in newborns, and with no abstract available the record cannot be ruled out against the selection criteria."
+}

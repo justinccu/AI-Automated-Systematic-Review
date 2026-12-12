@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "1493284",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e328d15b4cdca43d72598d8196b3c4c949394699f7783e94d31dd20446c48f18",
+ "abstract_chars": 531,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-13T22:41:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record discusses management of spinal injuries in polytrauma patients and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 347,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This record discusses management of spinal injuries in polytrauma patients and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in children."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23137951",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b0b3d6adcc155ee21b23272b6f23921f85ebdad5104ab4f3dec6dfc8b0747335",
+ "abstract_chars": 0,
+ "latency_s": 3.26,
+ "timestamp": "2026-11-13T23:18:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title alone cannot confirm or rule out whether the study prospectively evaluates 18F-florbetapir PET in people with MCI for progression to dementia, so with no abstract it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 446,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The title alone cannot confirm or rule out whether the study prospectively evaluates 18F-florbetapir PET in people with MCI for progression to dementia, so with no abstract it cannot be excluded at title/abstract screening."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "26453770",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0cbb472b976352893283ba6392fb3d91f2f164d04e0f6e43b440254caa4f3d33",
+ "abstract_chars": 1107,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:41:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates HPeV detection by PCR in children with neurological or gastroenteritis symptoms, not molecular assays for diagnosis of bacterial/fungal sepsis in neonates against microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates HPeV detection by PCR in children with neurological or gastroenteritis symptoms, not molecular assays for diagnosis of bacterial/fungal sepsis in neonates against microbial cultures."
+}

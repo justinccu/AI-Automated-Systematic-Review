@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "22534984",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c97807ecc63a0a9b5d7351c1a5b0c74ce1154412828cf16d90ebd71a4a411a5c",
+ "abstract_chars": 1566,
+ "latency_s": 37.0,
+ "timestamp": "2026-11-13T23:14:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pregnant women screened for HTLV-1/2 prevalence, not neonates with suspected sepsis evaluated with molecular assays against microbial cultures, so it clearly fails the participants and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study population is pregnant women screened for HTLV-1/2 prevalence, not neonates with suspected sepsis evaluated with molecular assays against microbial cultures, so it clearly fails the participants and index test criteria."
+}

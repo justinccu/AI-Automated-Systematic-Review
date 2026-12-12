@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "21962588",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "297bdd4976f89c96991d06c6277c3abaab4c4fb276bf4958d57d3c2442e9c3e3",
+ "abstract_chars": 1423,
+ "latency_s": 3.7,
+ "timestamp": "2026-11-13T22:55:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective cross-sectional study evaluates EVAR patients with both contrast-enhanced ultrasound (CEUS) and CT angiography for endoleak detection, directly matching the review's criteria for index test and reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 715,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "This prospective cross-sectional study evaluates EVAR patients with both contrast-enhanced ultrasound (CEUS) and CT angiography for endoleak detection, directly matching the review's criteria for index test and reference standard."
+}

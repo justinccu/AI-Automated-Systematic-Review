@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "23555967",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "caa788e751363611b2473b2087bd2e10e59a0ece2db5e0f9231c6b612634cece",
+ "abstract_chars": 1458,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:38:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates amniotic fluid protein profiles in pregnant women with preterm prelabor rupture of membranes, not molecular assays for diagnosing sepsis in neonates, so it clearly does not meet the participants or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 564,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates amniotic fluid protein profiles in pregnant women with preterm prelabor rupture of membranes, not molecular assays for diagnosing sepsis in neonates, so it clearly does not meet the participants or index test criteria."
+}

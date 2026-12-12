@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "22205207",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "70e892d596a21ed42e126bda78e94adc75fa98ca355be860e5b3e19af36ec273",
+ "abstract_chars": 1495,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:41:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a 16S real-time PCR molecular assay in neonates with suspected sepsis against blood culture as reference standard, matching the review's participants, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 541,
+  "completion": 49
+ },
+ "decision": "include",
+ "reason": "The study evaluates a 16S real-time PCR molecular assay in neonates with suspected sepsis against blood culture as reference standard, matching the review's participants, index test, and reference standard criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "26453770",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ef567e3eeb23f59ee25e5a18d316a0bba605d44f93426c2f7c20715cd07a8f14",
+ "abstract_chars": 1107,
+ "latency_s": 5.33,
+ "timestamp": "2026-11-13T23:15:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves children aged <5 years with neurological or gastrointestinal symptoms (not neonates with suspected sepsis) and evaluates viral detection without comparison to microbial cultures for bacterial/fungal sepsis, clearly failing the participants and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 641,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study involves children aged <5 years with neurological or gastrointestinal symptoms (not neonates with suspected sepsis) and evaluates viral detection without comparison to microbial cultures for bacterial/fungal sepsis, clearly failing the participants and reference standard criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "22222866",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e4a093f860bf6ac7c442bb268bfd0d08a6c9776c559a586b20e028caa85224c4",
+ "abstract_chars": 524,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-13T22:41:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns pitfalls in sonographic evaluation of adnexal masses and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This record concerns pitfalls in sonographic evaluation of adnexal masses and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions, so it clearly does not meet the selection criteria."
+}

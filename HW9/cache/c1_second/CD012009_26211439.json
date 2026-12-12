@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "26211439",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3220665df5e5271db6891eba455e724d5a5e6fb6bc963823ca0b9956f8f6669b",
+ "abstract_chars": 1694,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-13T22:42:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This systematic review/meta-analysis evaluates drain fluid amylase as a diagnostic marker for pancreatic fistula after pancreatic surgery, which is relevant to the review question, and the abstract does not provide enough detail to rule out that it includes eligible primary studies measuring amylase at 48 hours or more.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 641,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "This systematic review/meta-analysis evaluates drain fluid amylase as a diagnostic marker for pancreatic fistula after pancreatic surgery, which is relevant to the review question, and the abstract does not provide enough detail to rule out that it includes eligible primary studies measuring amylase at 48 hours or more."
+}

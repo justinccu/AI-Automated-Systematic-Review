@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "12757221",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ba8c02497cd884bef6fb05acbb9002c01eb6f777c430ea0a2a10ffb2655fc067",
+ "abstract_chars": 1543,
+ "latency_s": 39.94,
+ "timestamp": "2026-11-13T22:45:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a rapid dipstick assay (an RDT) for detecting S. Typhi IgM in patients with suspected typhoid fever in endemic Indonesia using culture as the reference standard, meeting the criteria for a diagnostic accuracy study of an enteric fever RDT.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study evaluates a rapid dipstick assay (an RDT) for detecting S. Typhi IgM in patients with suspected typhoid fever in endemic Indonesia using culture as the reference standard, meeting the criteria for a diagnostic accuracy study of an enteric fever RDT."
+}

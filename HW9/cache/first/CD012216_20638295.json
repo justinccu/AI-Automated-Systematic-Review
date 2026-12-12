@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "20638295",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be0f3196237f7081bcd332d56cba4773d90ea7a5910a08897bd5cc3091582070",
+ "abstract_chars": 740,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:38:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a radiochemistry synthesis/manufacturing paper with no MCI cohort, no diagnostic accuracy data, and no reference standard for dementia diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 577,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a radiochemistry synthesis/manufacturing paper with no MCI cohort, no diagnostic accuracy data, and no reference standard for dementia diagnosis."
+}

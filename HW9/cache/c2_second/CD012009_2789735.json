@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "2789735",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cd588ca7d8082ea605883ef99ba2570bdc363e3e5667efae1f8982d5007df601",
+ "abstract_chars": 981,
+ "latency_s": 3.38,
+ "timestamp": "2026-11-13T23:12:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"Single case report of a fistula after colonic surgery (not pancreatic resection) that does not evaluate diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 531,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "Single case report of a fistula after colonic surgery (not pancreatic resection) that does not evaluate diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak."
+}

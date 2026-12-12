@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "6796741",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d64f91f16faa777088be8a0c86bbc48d7f35ebb76b08123958e67d42083af295",
+ "abstract_chars": 892,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T23:12:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the physiological effects of intravenous fat emulsion on pancreatic secretion rather than assessing the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 521,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the physiological effects of intravenous fat emulsion on pancreatic secretion rather than assessing the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21935450",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a2c1d2fe4f7d30176b38ea4e55aa94d6deedd440eb5e7ca3f253c3c19a4d623f",
+ "abstract_chars": 2132,
+ "latency_s": 2.86,
+ "timestamp": "2026-11-13T22:46:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a rapid TUBEX-based diagnostic test for typhoid and paratyphoid A fever using culture-confirmed patient sera, which meets the selection criteria for diagnostic accuracy studies of enteric fever RDTs against an acceptable reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 899,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The study evaluates a rapid TUBEX-based diagnostic test for typhoid and paratyphoid A fever using culture-confirmed patient sera, which meets the selection criteria for diagnostic accuracy studies of enteric fever RDTs against an acceptable reference standard."
+}

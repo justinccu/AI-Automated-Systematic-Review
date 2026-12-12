@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25113288",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "db038bce776cbc32299a0da50c559e00f438afd75ccf1fb17f957548b3d5b1a3",
+ "abstract_chars": 1747,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T23:14:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates HSV PCR for viral encephalitis in children beyond the neonatal period, not molecular assays for bacterial/fungal sepsis in neonates against culture reference standard as required.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 768,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates HSV PCR for viral encephalitis in children beyond the neonatal period, not molecular assays for bacterial/fungal sepsis in neonates against culture reference standard as required."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "2484020",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2e44f8c70c9ea7a9adb2cedbbfc67ffaa05bbb5b2bce2ec028804184c8709ed7",
+ "abstract_chars": 786,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-13T22:42:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns diagnosis and treatment of ascites/pleural effusion in chronic pancreatitis, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 440,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study concerns diagnosis and treatment of ascites/pleural effusion in chronic pancreatitis, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

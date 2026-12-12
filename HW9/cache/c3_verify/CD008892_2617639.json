@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "2617639",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "67f56212939f26e377dc9354bd0c0819790b5f7e7492bfde33ecc66c4c0f8db3",
+ "abstract_chars": 979,
+ "latency_s": 9.12,
+ "timestamp": "2026-11-13T22:47:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of rapid tests (urine coagglutination and Widal slide agglutination) for typhoid fever in an endemic area (Papua New Guinea) with culture-confirmed cases as reference standard, plausibly meeting the review criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of rapid tests (urine coagglutination and Widal slide agglutination) for typhoid fever in an endemic area (Papua New Guinea) with culture-confirmed cases as reference standard, plausibly meeting the review criteria."
+}

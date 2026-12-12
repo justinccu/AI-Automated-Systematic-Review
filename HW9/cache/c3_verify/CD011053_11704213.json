@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "11704213",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bc959cc7f35d2ad64071e4331067a4b67b0b940036a5c60746c0659ce5125e20",
+ "abstract_chars": 853,
+ "latency_s": 4.77,
+ "timestamp": "2026-11-13T23:01:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a placental anomaly case with no pregnant patients suspected of pulmonary embolism and none of the index tests (CTPA, lung scintigraphy, MRA) or reference standards, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 571,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record describes a placental anomaly case with no pregnant patients suspected of pulmonary embolism and none of the index tests (CTPA, lung scintigraphy, MRA) or reference standards, so it clearly fails the selection criteria."
+}

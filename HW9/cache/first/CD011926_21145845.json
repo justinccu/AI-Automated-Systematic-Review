@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "21145845",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b5e00d42b01997726710dcdf722964e10ddb680e54586396dd57faa13561835",
+ "abstract_chars": 1712,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:37:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates hepatitis E viral load and host factors in pregnant women, not molecular assays for diagnosis of neonatal sepsis against microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates hepatitis E viral load and host factors in pregnant women, not molecular assays for diagnosis of neonatal sepsis against microbial cultures."
+}

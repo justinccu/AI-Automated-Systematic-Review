@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "21320243",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "02dea809553bb579e38db8eb5c860ff99702aa1d934a320a6b0a87def9665d66",
+ "abstract_chars": 1765,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-13T22:35:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a malaria RDT (Paracheck) against microscopy, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it does not meet the review's target condition criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 724,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a malaria RDT (Paracheck) against microscopy, not a rapid diagnostic test for Salmonella Typhi or Paratyphi A, so it does not meet the review's target condition criterion."
+}

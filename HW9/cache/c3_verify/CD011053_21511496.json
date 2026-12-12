@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "21511496",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2de8d7b9acb378078654f74d6219ae30fc163cb1895f045ac694a1b0038f580b",
+ "abstract_chars": 2120,
+ "latency_s": 3.06,
+ "timestamp": "2026-11-13T23:02:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population and target condition (cerebral venous thrombosis vs arterial ischemic stroke in young women) do not match the required population of pregnant patients suspected of pulmonary embolism tested with CTPA, lung scintigraphy, or MRA.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 833,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study population and target condition (cerebral venous thrombosis vs arterial ischemic stroke in young women) do not match the required population of pregnant patients suspected of pulmonary embolism tested with CTPA, lung scintigraphy, or MRA."
+}

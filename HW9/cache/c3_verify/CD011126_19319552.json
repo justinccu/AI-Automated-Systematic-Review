@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "19319552",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9372adf23487b5fdbc3d510c2a21addd0c62ba26f517b54fa30b1f6880a01d3f",
+ "abstract_chars": 357,
+ "latency_s": 4.03,
+ "timestamp": "2026-11-13T23:05:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of an ectopic pregnancy in a tubal remnant, not a diagnostic test accuracy study of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 767,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of an ectopic pregnancy in a tubal remnant, not a diagnostic test accuracy study of 2D SIS or 3D SIS against hysteroscopy in women with AUB or subfertility."
+}

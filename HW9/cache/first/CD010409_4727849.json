@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "4727849",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "676bf3b0b2e212d4c84bd4585d173fbd23c0feddcbd7d7d725bdd3ba7928234a",
+ "abstract_chars": 0,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:36:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns lymph node examination in Crohn's disease, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 295,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The title concerns lymph node examination in Crohn's disease, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population and intervention criteria."
+}

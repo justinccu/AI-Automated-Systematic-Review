@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "10816634",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0391878b9a224addefd3fb25d2566f610a117417e0a68ee79e7172edd99e9b83",
+ "abstract_chars": 3517,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-13T23:15:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a retrospective review of surgical management of pancreatitis in children with pancreas divisum and does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1073,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record is a retrospective review of surgical management of pancreatitis in children with pancreas divisum and does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23313830",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d8e92d0398881888a86faa30f7c5a436a1723c5bcfe44ddeeb16d6deb5794c10",
+ "abstract_chars": 1650,
+ "latency_s": 130.66,
+ "timestamp": "2026-11-13T23:16:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates viral detection in infants with gastroenteritis and evolutionary analysis of bocaviruses, not molecular assays for diagnosing sepsis in neonates against a culture reference standard, so it clearly fails the participants/index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 769,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates viral detection in infants with gastroenteritis and evolutionary analysis of bocaviruses, not molecular assays for diagnosing sepsis in neonates against a culture reference standard, so it clearly fails the participants/index test criteria."
+}

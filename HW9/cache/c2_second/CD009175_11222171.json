@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "11222171",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3314e5e67a8b232288c78765156d130b0ffe2c74b72a8e1ef1c7b1838d642081",
+ "abstract_chars": 1422,
+ "latency_s": 2.84,
+ "timestamp": "2026-11-13T22:40:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population appears to be adults in an outpatient clinic (with Coxiella burnetii as the predominant pathogen and no mention of children or adolescents), so it does not meet the criterion of prospectively recruiting children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study population appears to be adults in an outpatient clinic (with Coxiella burnetii as the predominant pathogen and no mention of children or adolescents), so it does not meet the criterion of prospectively recruiting children with community-acquired pneumonia."
+}

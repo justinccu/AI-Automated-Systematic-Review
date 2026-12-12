@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "12846003",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "08205aeeeda25d7f05aa2ed5421d1625de80ed66e131b7c99a683b9b790f5d85",
+ "abstract_chars": 1187,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:42:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates amylase on the first postoperative day (before the 48-hour threshold) and does not report diagnostic accuracy of amylase at 48 hours or more, so it clearly falls outside the review's timing criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 495,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates amylase on the first postoperative day (before the 48-hour threshold) and does not report diagnostic accuracy of amylase at 48 hours or more, so it clearly falls outside the review's timing criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "11385329",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd4e1938ab349faa7f40549f06203c72982df880c1ce5ce49507ef52c39be8bc",
+ "abstract_chars": 1706,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-13T22:41:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the Fresno/Kings/Madera EMS selective immobilization protocol, not the NEXUS criteria or Canadian C-spine Rule, and is not a pediatric-specific diagnostic accuracy study.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 612,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the Fresno/Kings/Madera EMS selective immobilization protocol, not the NEXUS criteria or Canadian C-spine Rule, and is not a pediatric-specific diagnostic accuracy study."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "9468570",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "19e61739590ba0c9822e58ca02a6fb7a7f58d2e086a8674ae939ae5203a1aa56",
+ "abstract_chars": 584,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-13T23:01:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns breast carcinoma in ectopic axillary breast tissue, not vulval cancer, so it clearly fails the population criterion (women with FIGO stage IB or higher vulval cancer undergoing sentinel node assessment compared with inguinofemoral lymphadenectomy).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 501,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record concerns breast carcinoma in ectopic axillary breast tissue, not vulval cancer, so it clearly fails the population criterion (women with FIGO stage IB or higher vulval cancer undergoing sentinel node assessment compared with inguinofemoral lymphadenectomy)."
+}

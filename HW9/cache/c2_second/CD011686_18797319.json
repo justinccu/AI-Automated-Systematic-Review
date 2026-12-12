@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "18797319",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0acff34a48e2a837df32bc18cdca752835c1254b01b6b342d0cef69282485835",
+ "abstract_chars": 1256,
+ "latency_s": 49.21,
+ "timestamp": "2026-11-13T23:05:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a surgical case report of endoscopic odontoidectomy in a child with Down syndrome and atlantoaxial instability, not a study evaluating the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 560,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a surgical case report of endoscopic odontoidectomy in a child with Down syndrome and atlantoaxial instability, not a study evaluating the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "11761193",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "538bdb8f8ef954578c4185acfa96097bc7ac0ec717124651fdd1d4b9f7102b0d",
+ "abstract_chars": 622,
+ "latency_s": 3.63,
+ "timestamp": "2026-11-13T22:42:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is a molecular typing (ribotyping) of already-isolated C. difficile strains rather than a diagnostic accuracy study of molecular assays versus culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 430,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study is a molecular typing (ribotyping) of already-isolated C. difficile strains rather than a diagnostic accuracy study of molecular assays versus culture in neonates with suspected sepsis."
+}

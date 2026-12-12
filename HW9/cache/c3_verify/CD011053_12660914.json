@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "12660914",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "940e31ddc04ff476947782532e485a49d6faff700c159841442129d6e272d6a5",
+ "abstract_chars": 338,
+ "latency_s": 3.65,
+ "timestamp": "2026-11-13T23:01:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes thrombolytic treatment of an intracardiac thrombus in a premature infant, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 459,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The record describes thrombolytic treatment of an intracardiac thrombus in a premature infant, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria."
+}

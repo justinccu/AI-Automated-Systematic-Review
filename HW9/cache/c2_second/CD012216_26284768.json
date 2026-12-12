@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26284768",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ba892ed9799bdf23963505ec9e0afaddf34aeb81eb4dee66ca4a161e410395d6",
+ "abstract_chars": 575,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T23:14:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of florbetapir PET imaging in peripheral nerve amyloidosis (AL amyloidosis), not a diagnostic accuracy study of MCI progression to Alzheimer's dementia or other dementias.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 527,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of florbetapir PET imaging in peripheral nerve amyloidosis (AL amyloidosis), not a diagnostic accuracy study of MCI progression to Alzheimer's dementia or other dementias."
+}

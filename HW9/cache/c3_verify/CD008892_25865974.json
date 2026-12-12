@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "25865974",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e4206843958c56896aa2f30de9ca57c08a8bc208b5f1a1154ce0e4574ce3f3c8",
+ "abstract_chars": 1811,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T22:47:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This diagnostic accuracy study evaluates two commercial rapid Salmonella-IgM tests against blood culture (Grade 2 reference standard) in febrile patients in India, an endemic area, meeting the inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 836,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "This diagnostic accuracy study evaluates two commercial rapid Salmonella-IgM tests against blood culture (Grade 2 reference standard) in febrile patients in India, an endemic area, meeting the inclusion criteria."
+}

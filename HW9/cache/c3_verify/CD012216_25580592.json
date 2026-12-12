@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25580592",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "252f79ce0102e3d4244c8c429abb57f10268fe3ab767cbe25dd19c531054b2e8",
+ "abstract_chars": 2531,
+ "latency_s": 24.76,
+ "timestamp": "2026-11-13T23:19:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a cross-sectional biomarker characterization in cognitively unimpaired autosomal dominant AD mutation carriers, not a prospective MCI cohort evaluating 18F-florbetapir's accuracy for predicting progression to dementia against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1098,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study is a cross-sectional biomarker characterization in cognitively unimpaired autosomal dominant AD mutation carriers, not a prospective MCI cohort evaluating 18F-florbetapir's accuracy for predicting progression to dementia against a clinical reference standard."
+}

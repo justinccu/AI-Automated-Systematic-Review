@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "10832476",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "03696c13f171ec4ef94ee46c6c6c6208e8876733115add4f1bf0948ef3157258",
+ "abstract_chars": 1113,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:39:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns sino-bronchial syndrome and asthma, does not address Mycoplasma pneumoniae diagnosis, and does not report clinical symptoms/signs data for M. pneumoniae in community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 529,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study concerns sino-bronchial syndrome and asthma, does not address Mycoplasma pneumoniae diagnosis, and does not report clinical symptoms/signs data for M. pneumoniae in community-acquired pneumonia."
+}

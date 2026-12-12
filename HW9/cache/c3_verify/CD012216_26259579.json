@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26259579",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f6ecbf8bea15a82e495889313a7710943a97d1b14778419d7b83d5a30fbdac0a",
+ "abstract_chars": 1796,
+ "latency_s": 12.68,
+ "timestamp": "2026-11-13T23:20:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses myocardial autopsy specimens to assess florbetapir binding to cardiac amyloid, not a prospective MCI cohort evaluated for progression to Alzheimer's or other dementias, so it clearly fails the population and target-condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 961,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study uses myocardial autopsy specimens to assess florbetapir binding to cardiac amyloid, not a prospective MCI cohort evaluated for progression to Alzheimer's or other dementias, so it clearly fails the population and target-condition criteria."
+}

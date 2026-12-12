@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "2332479",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c54285fae0bdbca168415d462a85127d32c218c7482e4f7030ef99c7254d7f24",
+ "abstract_chars": 465,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:39:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a culture/coagglutination method for detecting S. typhi, not a commercially available rapid diagnostic test or prototype antigen/antibody RDT, so it does not meet the intervention criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 387,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a culture/coagglutination method for detecting S. typhi, not a commercially available rapid diagnostic test or prototype antigen/antibody RDT, so it does not meet the intervention criterion."
+}

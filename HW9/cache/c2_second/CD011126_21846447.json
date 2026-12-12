@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "21846447",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2dad7e1cad5729a6be52e2d609c02d7f4937d16ce5f6d1cc4ba8b7fd3f936199",
+ "abstract_chars": 2064,
+ "latency_s": 12.53,
+ "timestamp": "2026-11-13T23:02:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pregnant women with previous Caesarean section and the outcome is lower uterine segment thickness, not premenopausal/postmenopausal women with AUB or subfertility undergoing 2D/3D saline infusion sonography for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1066,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The study population is pregnant women with previous Caesarean section and the outcome is lower uterine segment thickness, not premenopausal/postmenopausal women with AUB or subfertility undergoing 2D/3D saline infusion sonography for intracavitary lesions."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "19841355",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f4c936cfc7dd4b60b41daa9489a945eb51bc5a75376b3e25ee2f2b5564c69d2",
+ "abstract_chars": 1502,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:42:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates Seamguard for preventing pancreatic leak rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more, so it does not assess the review's target test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 616,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates Seamguard for preventing pancreatic leak rather than the diagnostic accuracy of drain fluid amylase at 48 hours or more, so it does not assess the review's target test."
+}

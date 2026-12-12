@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "22726071",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fa2cb40a28a53a43fcaf17c472c9ac65e1a7fccb43d43784b90ecd7688fbc45c",
+ "abstract_chars": 766,
+ "latency_s": 4.58,
+ "timestamp": "2026-11-13T22:59:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns angiosarcoma arising in schwannoma and does not involve vulval cancer, sentinel node assessment with traceable agents, or comparison with inguinofemoral lymphadenectomy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 551,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record concerns angiosarcoma arising in schwannoma and does not involve vulval cancer, sentinel node assessment with traceable agents, or comparison with inguinofemoral lymphadenectomy, so it clearly fails the selection criteria."
+}

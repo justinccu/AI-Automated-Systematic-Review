@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "17290583",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0e43e6844a52e18a045d25c51f69e7467329c89bb6f75557193dfabfe15c255a",
+ "abstract_chars": 1337,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-13T22:37:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns 3-D fractal analysis of ovarian tumor growth and does not evaluate 2D or 3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 861,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study concerns 3-D fractal analysis of ovarian tumor growth and does not evaluate 2D or 3D saline infusion sonography for intracavitary lesions with hysteroscopy as reference."
+}

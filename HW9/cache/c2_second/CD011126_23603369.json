@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "23603369",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "612cc134cec043d597639f36949ba68a0aa3b486be37b8faf8bc028915caf2b8",
+ "abstract_chars": 1495,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T23:02:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates radiotherapy treatment outcomes in cervical cancer patients, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 977,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates radiotherapy treatment outcomes in cervical cancer patients, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions."
+}

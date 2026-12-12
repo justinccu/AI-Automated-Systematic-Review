@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "16637242",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3452d86f50d2c4ee64045c736de7a8eaceefc3b1153ecfba08272e7860d4637",
+ "abstract_chars": 779,
+ "latency_s": 2.26,
+ "timestamp": "2026-11-13T23:07:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on rotavirus surveillance in children with gastroenteritis, not on molecular diagnosis of bacterial or fungal sepsis in neonates.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 457,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on rotavirus surveillance in children with gastroenteritis, not on molecular diagnosis of bacterial or fungal sepsis in neonates."
+}

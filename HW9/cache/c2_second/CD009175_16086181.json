@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "16086181",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5bf4e096f735c6141c0e4953f092c450d84447c77a5f40313a6b6a4074e20601",
+ "abstract_chars": 1272,
+ "latency_s": 2.9,
+ "timestamp": "2026-11-13T22:48:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates CT imaging techniques for pulmonary nodule detection, not clinical symptoms and signs for diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates CT imaging techniques for pulmonary nodule detection, not clinical symptoms and signs for diagnosing Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

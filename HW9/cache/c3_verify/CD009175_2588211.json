@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "2588211",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "00b1dfd661e9127f3c19422d1c0670592811fd2d3e9b485b64a73eed988537e6",
+ "abstract_chars": 1029,
+ "latency_s": 2.28,
+ "timestamp": "2026-11-13T22:51:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of adults with cystic fibrosis rather than children and adolescents with community-acquired pneumonia, clearly failing the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of adults with cystic fibrosis rather than children and adolescents with community-acquired pneumonia, clearly failing the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "11928616",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9cd43580050df540cf9da414ccb1bd8864d0b4e5bada28c2740a7a9fb7f5ee1b",
+ "abstract_chars": 2449,
+ "latency_s": 2.93,
+ "timestamp": "2026-11-13T23:01:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 970,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This case report does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it fails the population and index test criteria."
+}

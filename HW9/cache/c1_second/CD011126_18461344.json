@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "18461344",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bacc4dbe34067c5fa02a56f0014f99f9d2430bf5237abd78d89ff003e9888b78",
+ "abstract_chars": 0,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:41:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a uterine malignancy (rhabdomyosarcoma) with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly does not meet the diagnostic accuracy study criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 565,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a uterine malignancy (rhabdomyosarcoma) with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy, so it clearly does not meet the diagnostic accuracy study criteria."
+}

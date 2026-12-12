@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "25240011",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "83c713b37e0a96b10d10ec865cfed9e2aabd3aaf05cccc08378a67b0f7ebc1d8",
+ "abstract_chars": 4226,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T23:06:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions against hysteroscopy; it examines endometrial thickness as a risk factor for placenta praevia after ART.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1680,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions against hysteroscopy; it examines endometrial thickness as a risk factor for placenta praevia after ART."
+}

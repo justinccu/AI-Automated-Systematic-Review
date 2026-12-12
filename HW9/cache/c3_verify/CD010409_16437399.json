@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "16437399",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7b127251f428c2cd5006db7161ad1356436995017aefb5b4f7d89e9a17afc97a",
+ "abstract_chars": 2211,
+ "latency_s": 5.8,
+ "timestamp": "2026-11-13T22:58:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node detection using traceable agents (radiocolloid and blue dye) with histological examination against complete inguinofemoral lymphadenectomy in vulvar cancer patients, and reports metastasis data that could plausibly allow construction of two-by-two tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 889,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node detection using traceable agents (radiocolloid and blue dye) with histological examination against complete inguinofemoral lymphadenectomy in vulvar cancer patients, and reports metastasis data that could plausibly allow construction of two-by-two tables."
+}

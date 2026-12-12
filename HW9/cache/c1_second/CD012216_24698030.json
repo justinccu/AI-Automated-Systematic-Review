@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "24698030",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bb51b130201c3fbcae1524a3283a517ba26258ec5ba4e668802dfdfa600b08ad",
+ "abstract_chars": 1274,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-13T22:42:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses scopolamine as a cognitive stress test in healthy older adults and does not evaluate 18F-florbetapir PET or the progression from MCI to dementia, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 666,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study uses scopolamine as a cognitive stress test in healthy older adults and does not evaluate 18F-florbetapir PET or the progression from MCI to dementia, so it clearly does not meet the review's selection criteria."
+}

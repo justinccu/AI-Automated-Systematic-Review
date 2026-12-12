@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "25549345",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2a4ad48d078c0ddb15ed5b29b8303ec839650766a7e8bd55b4e447f9aa70c4dc",
+ "abstract_chars": 1389,
+ "latency_s": 37.18,
+ "timestamp": "2026-11-13T23:14:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a cross-sectional comparison of regional tracer uptake between MCI, AD, and controls with no longitudinal follow-up assessing progression from MCI to dementia, so it does not evaluate the DTA of florbetapir PET for predicting progression.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study is a cross-sectional comparison of regional tracer uptake between MCI, AD, and controls with no longitudinal follow-up assessing progression from MCI to dementia, so it does not evaluate the DTA of florbetapir PET for predicting progression."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "1122493",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5098639a31283f36320d9551c89f5f5438c3b574d23263796382c1b5fc18ee27",
+ "abstract_chars": 418,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T22:57:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of malignant histiocytosis and does not evaluate sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy in women with vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 464,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of malignant histiocytosis and does not evaluate sentinel node assessment with traceable agents against inguinofemoral lymphadenectomy in women with vulval cancer, so it clearly fails the selection criteria."
+}

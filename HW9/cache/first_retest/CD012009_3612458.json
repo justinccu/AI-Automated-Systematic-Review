@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD012009",
+ "pmid": "3612458",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a960a362c25f4ec3a756d1ae610ae1de786aa5c40302ae846559e1599b4db087",
+ "abstract_chars": 1653,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:38:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective study of pancreatitis in children does not evaluate amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 35
+ },
+ "decision": "exclude",
+ "reason": "This retrospective study of pancreatitis in children does not evaluate amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection."
+}

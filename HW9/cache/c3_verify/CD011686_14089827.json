@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "14089827",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a872447373b702fe2536a250568c96aafb2a994abd5a1bd32ffe60a65d48b9e0",
+ "abstract_chars": 0,
+ "latency_s": 34.25,
+ "timestamp": "2026-11-13T23:08:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns congenital paraplegia from intrauterine injury, which is not a pediatric blunt trauma population and does not evaluate the NEXUS criteria or Canadian C-spine Rule against any reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 356,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record concerns congenital paraplegia from intrauterine injury, which is not a pediatric blunt trauma population and does not evaluate the NEXUS criteria or Canadian C-spine Rule against any reference standard."
+}

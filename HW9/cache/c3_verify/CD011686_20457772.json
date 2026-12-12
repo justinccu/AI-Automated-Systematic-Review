@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "20457772",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dcf30a5ffc833aefb879ea0f674e09143571a018791c8e87c927be4e7b43a963",
+ "abstract_chars": 1971,
+ "latency_s": 2.67,
+ "timestamp": "2026-11-13T23:09:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study explicitly enrolled adult trauma patients, so it does not meet the selection criterion requiring a pediatric population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 778,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "The study explicitly enrolled adult trauma patients, so it does not meet the selection criterion requiring a pediatric population."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "12269733",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cd086a3248eb897c53f374b7dc5513876c6754fa4ef6fc59d823b2561be0f950",
+ "abstract_chars": 1171,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-13T23:01:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a pediatric stroke case report and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 633,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record is a pediatric stroke case report and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly fails the population and index test criteria."
+}

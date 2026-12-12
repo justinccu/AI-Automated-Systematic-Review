@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "19238436",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4da8b3f35958fb58faf2e763345eb0b1bb713f6a3cae435674c59fcc5ab4cfb8",
+ "abstract_chars": 1004,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:39:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled hospitalized children with CAP defined by WHO guidelines and performed an extensive etiological workup that may include Mycoplasma pneumoniae, with clinical correlates, so it could plausibly meet the selection criteria and cannot be ruled out from the title/abstract.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled hospitalized children with CAP defined by WHO guidelines and performed an extensive etiological workup that may include Mycoplasma pneumoniae, with clinical correlates, so it could plausibly meet the selection criteria and cannot be ruled out from the title/abstract."
+}

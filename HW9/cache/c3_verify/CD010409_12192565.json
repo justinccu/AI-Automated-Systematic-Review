@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "12192565",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b4ba46b3785b92ae98a8b86668e27bb27ca295979463e2746b25b8b9aa142c3f",
+ "abstract_chars": 1178,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T22:57:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel lymph node detection using a traceable agent (technetium-99m nanocolloid) with histological examination compared against complete inguinofemoral lymphadenectomy in vulvar cancer patients, meeting the core comparison criterion, though the inclusion of melanoma cases and sufficiency of data for 2x2 tables require full-text verification.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 650,
+  "completion": 91
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel lymph node detection using a traceable agent (technetium-99m nanocolloid) with histological examination compared against complete inguinofemoral lymphadenectomy in vulvar cancer patients, meeting the core comparison criterion, though the inclusion of melanoma cases and sufficiency of data for 2x2 tables require full-text verification."
+}

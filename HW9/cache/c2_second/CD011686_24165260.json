@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "24165260",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b6bbe5cd5ff42ae440d9457936d8507f64b43063b0f937ed97037218b3dd7356",
+ "abstract_chars": 1816,
+ "latency_s": 2.25,
+ "timestamp": "2026-11-13T23:05:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates EMS personnel clinical clearance rather than the NEXUS criteria or Canadian C-spine Rule, and the population is not specified as pediatric.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 630,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates EMS personnel clinical clearance rather than the NEXUS criteria or Canadian C-spine Rule, and the population is not specified as pediatric."
+}

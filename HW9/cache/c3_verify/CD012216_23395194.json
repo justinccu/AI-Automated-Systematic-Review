@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23395194",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "84b603c49bdb914a076905218d05231c6fd8f5e1a917918b5669d03a03ab6800",
+ "abstract_chars": 1559,
+ "latency_s": 3.23,
+ "timestamp": "2026-11-13T23:18:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is AD patients and healthy controls rather than a prospectively defined MCI cohort, and the design is cross-sectional rather than evaluating progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 840,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study population is AD patients and healthy controls rather than a prospectively defined MCI cohort, and the design is cross-sectional rather than evaluating progression from MCI to dementia."
+}

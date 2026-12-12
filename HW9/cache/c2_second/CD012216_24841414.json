@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "24841414",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f7999d2d0b85d42093bb2a53408ab27648046aee27a9435d433a2cf45c2d1cc0",
+ "abstract_chars": 1873,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T23:13:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates 18F-florbetapir PET for cardiac amyloidosis, not for predicting progression from MCI to Alzheimer's disease dementia or other dementias, so it clearly does not meet the review's population or target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 974,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates 18F-florbetapir PET for cardiac amyloidosis, not for predicting progression from MCI to Alzheimer's disease dementia or other dementias, so it clearly does not meet the review's population or target condition criteria."
+}

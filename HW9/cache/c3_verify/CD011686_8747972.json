@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "8747972",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1c471776081d10988657ffc1b50041a41d3f6ad250a23b7f6139fcad20ca1f12",
+ "abstract_chars": 1001,
+ "latency_s": 4.1,
+ "timestamp": "2026-11-13T23:11:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report of an adult (18-year-old) with an odontoid fracture that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in a pediatric blunt trauma population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 546,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report of an adult (18-year-old) with an odontoid fracture that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in a pediatric blunt trauma population."
+}

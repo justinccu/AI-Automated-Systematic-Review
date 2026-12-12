@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "11173186",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b1569472395bd7fa9f02ff9e41c29765315d497705444b6648229404accb1293",
+ "abstract_chars": 916,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:35:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the diagnostic accuracy of a PCR assay versus serology, not the diagnostic accuracy of clinical symptoms and signs, and reports no data on symptoms/signs for constructing 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 546,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the diagnostic accuracy of a PCR assay versus serology, not the diagnostic accuracy of clinical symptoms and signs, and reports no data on symptoms/signs for constructing 2x2 tables."
+}

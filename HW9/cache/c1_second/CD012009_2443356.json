@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "2443356",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f2d2c98db80f30c011d70d0b6bc20afebcf0307982112af9f3dedb6dedc336b0",
+ "abstract_chars": 741,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:42:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an experimental animal (pig) transplantation study measuring urine amylase for graft function, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak in humans after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 420,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is an experimental animal (pig) transplantation study measuring urine amylase for graft function, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak in humans after pancreatic resection."
+}

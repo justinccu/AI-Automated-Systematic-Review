@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "17880793",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "af7f78b4365f0ae2271b4add36899b9a17bec24bdd725e886c0e0487ffd05911",
+ "abstract_chars": 3572,
+ "latency_s": 2.31,
+ "timestamp": "2026-11-13T23:07:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (16S rRNA gene real-time PCR) in neonates with suspected sepsis using blood culture as the reference standard, directly matching the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1090,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (16S rRNA gene real-time PCR) in neonates with suspected sepsis using blood culture as the reference standard, directly matching the review's selection criteria."
+}

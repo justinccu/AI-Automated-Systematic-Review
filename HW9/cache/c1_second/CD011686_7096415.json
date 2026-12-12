@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "7096415",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "be545f1c321567136e0bde396f761985cead875dd8f530b327fc242646a336bf",
+ "abstract_chars": 898,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:41:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns management and outcomes of os odontoideum, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 443,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study concerns management and outcomes of os odontoideum, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma."
+}

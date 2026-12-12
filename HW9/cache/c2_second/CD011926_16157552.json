@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "16157552",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e47d84fa931819ff9f0ec2904bb7d55ffd2c8df75f4b86fa959059c9960d7ee",
+ "abstract_chars": 1661,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-13T23:07:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates viral detection (human metapneumovirus) in children with respiratory infections, not molecular assays for bacterial/fungal sepsis diagnosis in neonates compared with microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates viral detection (human metapneumovirus) in children with respiratory infections, not molecular assays for bacterial/fungal sepsis diagnosis in neonates compared with microbial cultures."
+}

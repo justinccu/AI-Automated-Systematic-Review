@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "2048847",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c61415ac1425f07fb6bac7592e65b85e84ca20c48c1c5d2bc63e44eb4cf44baa",
+ "abstract_chars": 1403,
+ "latency_s": 2.49,
+ "timestamp": "2026-11-13T23:09:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines clinical predictors of cervical spine injury but does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which are the required index tests.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study examines clinical predictors of cervical spine injury but does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which are the required index tests."
+}

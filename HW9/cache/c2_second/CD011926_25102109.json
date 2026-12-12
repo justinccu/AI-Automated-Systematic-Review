@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "25102109",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "203d94209c3ad6cc15e068c8385d29a6b259e308dc8ac2f9fb3917d8ff5258c6",
+ "abstract_chars": 1401,
+ "latency_s": 31.78,
+ "timestamp": "2026-11-13T23:09:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (multiplex real-time PCR) for diagnosing neonatal late onset sepsis against blood culture as the reference standard, matching the review's index test, population, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (multiplex real-time PCR) for diagnosing neonatal late onset sepsis against blood culture as the reference standard, matching the review's index test, population, and reference standard criteria."
+}

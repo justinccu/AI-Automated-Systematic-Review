@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "12666454",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "544b9bf8b4e47d06a7d7123d2f3708a32f3319f12f7aafa91130f7c9b4729685",
+ "abstract_chars": 1668,
+ "latency_s": 9.95,
+ "timestamp": "2026-11-13T22:44:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of two imported typhoid fever cases in travellers (non-endemic setting) discussing differential diagnosis, not a diagnostic accuracy study of a rapid diagnostic test in symptomatic persons living in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of two imported typhoid fever cases in travellers (non-endemic setting) discussing differential diagnosis, not a diagnostic accuracy study of a rapid diagnostic test in symptomatic persons living in endemic areas."
+}

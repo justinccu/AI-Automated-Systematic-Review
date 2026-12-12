@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "20032253",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bf5e5fa481fc38a23f0ec442bcf5db676824e321e544da6364ad4f78a4acc7c1",
+ "abstract_chars": 2038,
+ "latency_s": 1.02,
+ "timestamp": "2026-11-13T22:39:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular characterization study of Salmonella Choleraesuis antimicrobial resistance, not a diagnostic accuracy study of an enteric fever RDT, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 717,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular characterization study of Salmonella Choleraesuis antimicrobial resistance, not a diagnostic accuracy study of an enteric fever RDT, so it clearly does not meet the selection criteria."
+}

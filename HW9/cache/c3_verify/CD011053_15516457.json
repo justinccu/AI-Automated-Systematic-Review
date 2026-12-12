@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "15516457",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "66ef05b3001f10510872626ef9eee83abb2ac7b7f48e0cebfb3662f9c839a2cd",
+ "abstract_chars": 1621,
+ "latency_s": 2.02,
+ "timestamp": "2026-11-13T23:01:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns management of cor triatriatum during pregnancy and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference test, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 695,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns management of cor triatriatum during pregnancy and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference test, so it clearly fails the selection criteria."
+}

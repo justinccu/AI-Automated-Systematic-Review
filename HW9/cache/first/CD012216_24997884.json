@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "24997884",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "10af90d246c82c8f4ef735efe790e02349e892f1facfe72be3ed7ac6d2b45bba",
+ "abstract_chars": 1865,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:38:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a news/regulatory summary of newly approved drugs and a biomarker, not a diagnostic accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with a dementia reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 766,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a news/regulatory summary of newly approved drugs and a biomarker, not a diagnostic accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with a dementia reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "21846694",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "49d33e07fc0de4723a93e3c666c1ec582560d7a12c6b25429bc15933a6a75ec1",
+ "abstract_chars": 1150,
+ "latency_s": 2.37,
+ "timestamp": "2026-11-13T23:02:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of aorto-arteritis in a non-pregnant patient with no suspected pulmonary embolism and none of the index tests (CTPA, lung scintigraphy, or MRA) applied for PE diagnosis, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 615,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of aorto-arteritis in a non-pregnant patient with no suspected pulmonary embolism and none of the index tests (CTPA, lung scintigraphy, or MRA) applied for PE diagnosis, so it clearly fails the selection criteria."
+}

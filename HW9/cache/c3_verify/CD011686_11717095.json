@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "11717095",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1538f0493c4417d0b78a15e502b68a7fee823b8c071a5adc988551629c980884",
+ "abstract_chars": 1710,
+ "latency_s": 2.16,
+ "timestamp": "2026-11-13T23:07:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the effectiveness of cervical spine CT in reducing repeat radiographs and does not assess the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which the selection criteria require.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 707,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the effectiveness of cervical spine CT in reducing repeat radiographs and does not assess the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, which the selection criteria require."
+}

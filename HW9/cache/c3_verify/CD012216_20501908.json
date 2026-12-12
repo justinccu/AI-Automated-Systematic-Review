@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "20501908",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ef9bcec452befe672c15178b632126f04e131a98f105ef5773d7f30dc79e34a9",
+ "abstract_chars": 2429,
+ "latency_s": 16.88,
+ "timestamp": "2026-11-13T23:18:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares AD patients with healthy controls rather than following a prospectively defined MCI cohort for progression to dementia, so it does not meet the review's population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1107,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study compares AD patients with healthy controls rather than following a prospectively defined MCI cohort for progression to dementia, so it does not meet the review's population criterion."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "17507435",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4a3bd7379efdd26a0a7d389353e1666fcddbafe965fce71d46238d0842be78da",
+ "abstract_chars": 1855,
+ "latency_s": 4.32,
+ "timestamp": "2026-11-13T22:58:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines placental molecular markers in preeclampsia and intrauterine growth restriction, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 813,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study examines placental molecular markers in preeclampsia and intrauterine growth restriction, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients."
+}

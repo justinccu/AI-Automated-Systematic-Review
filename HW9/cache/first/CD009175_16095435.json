@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "16095435",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7e5924ff274629785f84bfa747f723c7093132c900b493889bd7e8addf1e4f84",
+ "abstract_chars": 1734,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:35:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cluster randomized trial of an inpatient management/discharge strategy, not a study of diagnostic accuracy of symptoms and signs for M. pneumoniae, and it does not report clinical symptoms/signs data to construct 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 599,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a cluster randomized trial of an inpatient management/discharge strategy, not a study of diagnostic accuracy of symptoms and signs for M. pneumoniae, and it does not report clinical symptoms/signs data to construct 2x2 tables."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "23531677",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "207a59f148fdeb5e04b1133da50ed773db409dd7af4ed64c24c9cede5148755b",
+ "abstract_chars": 2015,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:55:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is a retrospective review of arterial embolism treatment outcomes and does not evaluate diagnostic accuracy of ultrasound versus CT for endoleak detection after EVAR, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 758,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This record is a retrospective review of arterial embolism treatment outcomes and does not evaluate diagnostic accuracy of ultrasound versus CT for endoleak detection after EVAR, so it clearly fails the selection criteria."
+}

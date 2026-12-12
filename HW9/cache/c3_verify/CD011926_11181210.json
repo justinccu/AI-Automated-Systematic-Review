@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "11181210",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2a86563c9c702edc57a4b1e5219f0b8e436b4db35312c1da30b0b6ebd6d421ea",
+ "abstract_chars": 1633,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-13T23:11:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses viral gastroenteritis in infants and children, not molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates, so it clearly fails the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 681,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record addresses viral gastroenteritis in infants and children, not molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates, so it clearly fails the population and target condition criteria."
+}

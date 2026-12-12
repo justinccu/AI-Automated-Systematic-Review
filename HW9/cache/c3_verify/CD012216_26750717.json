@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26750717",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b90eb15d678a5f66e2ab2951bd95e7b62b4b39d7940ffa55030d0bf45d5ef8ff",
+ "abstract_chars": 2106,
+ "latency_s": 9.52,
+ "timestamp": "2026-11-13T23:20:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is healthy older adults rather than people with MCI, and it assesses psychological impact of disclosing amyloid PET results rather than the diagnostic accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 844,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study population is healthy older adults rather than people with MCI, and it assesses psychological impact of disclosing amyloid PET results rather than the diagnostic accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia."
+}

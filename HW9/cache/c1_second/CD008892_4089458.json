@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "4089458",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bc14b133e23d6c9a50a791209167f2030937977a745fa60f284d3c738793b06b",
+ "abstract_chars": 0,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:39:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title concerns the Widal test for diagnosing salmonellosis, but with no abstract available it cannot be ruled out as an RDT diagnostic accuracy study in febrile patients in endemic areas, so it should be included for full-text review.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 286,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The title concerns the Widal test for diagnosing salmonellosis, but with no abstract available it cannot be ruled out as an RDT diagnostic accuracy study in febrile patients in endemic areas, so it should be included for full-text review."
+}

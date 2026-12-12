@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "25745744",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "efa79ba7f55b7e573d7cb7104dd12df520cd9fe24aaf21797f599023981d83a0",
+ "abstract_chars": 1380,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:41:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates normal postpartum endometrial cavity findings using transabdominal ultrasound, not 2D/3D saline infusion sonography for diagnosing focal intracavitary lesions with hysteroscopy as reference in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 835,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates normal postpartum endometrial cavity findings using transabdominal ultrasound, not 2D/3D saline infusion sonography for diagnosing focal intracavitary lesions with hysteroscopy as reference in women with AUB or subfertility."
+}

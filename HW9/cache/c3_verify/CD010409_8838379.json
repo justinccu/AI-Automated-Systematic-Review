@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "8838379",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bc4050bec4aa9b464200738634af6de82878571c8a5f3a3d53a8abbdcada292d",
+ "abstract_chars": 715,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T23:00:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of gastric MALT lymphoma with cervical lymph node involvement and does not evaluate sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 535,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of gastric MALT lymphoma with cervical lymph node involvement and does not evaluate sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer."
+}

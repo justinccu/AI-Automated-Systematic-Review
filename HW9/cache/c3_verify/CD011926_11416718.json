@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "11416718",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "928325aba398b9060b582e4e212e7d1c8e0fab2274f5654abc41a404f7bec00f",
+ "abstract_chars": 1994,
+ "latency_s": 2.87,
+ "timestamp": "2026-11-13T23:11:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates predictors of vertical HIV-1 transmission using PCR rather than the diagnostic accuracy of molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 860,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates predictors of vertical HIV-1 transmission using PCR rather than the diagnostic accuracy of molecular assays for culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it clearly fails the index test and target condition criteria."
+}

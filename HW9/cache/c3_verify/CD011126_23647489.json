@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23647489",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3ebcc6c6ef4a05806f813677d7013bcbb206e2b25383db737ebcab970a7b618f",
+ "abstract_chars": 1473,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T23:06:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This prospective study evaluates the diagnostic accuracy of 3D SIS against hysteroscopy as the reference standard in women with perimenopausal bleeding, and the selection criteria explicitly permit inclusion of studies evaluating 3D SIS alone.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 991,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This prospective study evaluates the diagnostic accuracy of 3D SIS against hysteroscopy as the reference standard in women with perimenopausal bleeding, and the selection criteria explicitly permit inclusion of studies evaluating 3D SIS alone."
+}

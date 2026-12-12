@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "19299299",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "033df8b86a4b85596bbcc9b433b31c61e3690e5194690d4936929861760f0182",
+ "abstract_chars": 393,
+ "latency_s": 3.52,
+ "timestamp": "2026-11-13T22:51:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled children with community-acquired pneumonia, tested for Mycoplasma, and examined clinical variables, so it cannot be ruled out from the title/abstract alone even though the abstract does not explicitly confirm serology confirmation or 2x2 table data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 484,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled children with community-acquired pneumonia, tested for Mycoplasma, and examined clinical variables, so it cannot be ruled out from the title/abstract alone even though the abstract does not explicitly confirm serology confirmation or 2x2 table data."
+}

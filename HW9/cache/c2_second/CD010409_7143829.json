@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "7143829",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2987c326274d59649a97329fddf9997d440565c2c4233e12a92ab7f97e9907f2",
+ "abstract_chars": 0,
+ "latency_s": 18.09,
+ "timestamp": "2026-11-13T22:58:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns transbronchial lung biopsy for sarcoidosis diagnosis, which is unrelated to sentinel node assessment for groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 318,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record concerns transbronchial lung biopsy for sarcoidosis diagnosis, which is unrelated to sentinel node assessment for groin lymph node metastasis in vulval cancer."
+}

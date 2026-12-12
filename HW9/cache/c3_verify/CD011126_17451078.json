@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "17451078",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ada388795e2efa9380c802711b6c6915185eea3e890e3742207cbc709fbc31f3",
+ "abstract_chars": 1606,
+ "latency_s": 3.59,
+ "timestamp": "2026-11-13T23:04:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The population (neonatal girls) and index test (transabdominal pelvic ultrasound, not 2D/3D saline infusion sonography) clearly do not meet the selection criteria of premenopausal/postmenopausal women with AUB or subfertility evaluated with SIS.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1039,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The population (neonatal girls) and index test (transabdominal pelvic ultrasound, not 2D/3D saline infusion sonography) clearly do not meet the selection criteria of premenopausal/postmenopausal women with AUB or subfertility evaluated with SIS."
+}

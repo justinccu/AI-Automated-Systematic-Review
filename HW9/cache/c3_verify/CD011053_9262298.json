@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "9262298",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "15ad101ca0c62e4ff129d33020574a63ae15ee43ab5ae941c7b8b9c496a24f39",
+ "abstract_chars": 2228,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-13T23:04:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record studies low-dose aspirin for recurrent miscarriage and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 966,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The record studies low-dose aspirin for recurrent miscarriage and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard."
+}

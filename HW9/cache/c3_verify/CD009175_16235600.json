@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "16235600",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "82ceb67f3bc9adcad4c7ed071fd66db3e90e473c162f2f5540011a02360e786a",
+ "abstract_chars": 908,
+ "latency_s": 3.72,
+ "timestamp": "2026-11-13T22:50:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is HIV-infected adults (mean age 37 years), not children and adolescents with community-acquired pneumonia tested for Mycoplasma pneumoniae, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study population is HIV-infected adults (mean age 37 years), not children and adolescents with community-acquired pneumonia tested for Mycoplasma pneumoniae, so it clearly fails the population and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26923024",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8cfe7e811fb6f7cec33c0a9a7402d654928cdab19caec7710f1b01de7f60dfee",
+ "abstract_chars": 1709,
+ "latency_s": 7.43,
+ "timestamp": "2026-11-13T23:20:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study uses 18F-florbetapir PET in a defined MCI cohort with follow-up for progression to AD, so it plausibly meets the DTA selection criteria and cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 845,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "The study uses 18F-florbetapir PET in a defined MCI cohort with follow-up for progression to AD, so it plausibly meets the DTA selection criteria and cannot be excluded at title/abstract screening."
+}

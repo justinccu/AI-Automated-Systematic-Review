@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26233262",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "07b25cb25c99888afa38c1d3307e9a538816af0c9a5ef13f3c02769a29d9ab95",
+ "abstract_chars": 1826,
+ "latency_s": 8.3,
+ "timestamp": "2026-11-13T23:20:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is cognitively normal older adults, not people with MCI, so it clearly does not meet the criterion requiring prospectively defined cohorts with MCI at time of testing.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 903,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study population is cognitively normal older adults, not people with MCI, so it clearly does not meet the criterion requiring prospectively defined cohorts with MCI at time of testing."
+}

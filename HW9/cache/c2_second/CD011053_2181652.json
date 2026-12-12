@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "2181652",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b4f77fb9d3d077c947db7ed022016dce167e8228a62617292a8e29adc490605f",
+ "abstract_chars": 1259,
+ "latency_s": 7.54,
+ "timestamp": "2026-11-13T22:59:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines Doppler ultrasound of umbilical cord abnormalities and fetoplacental circulation, which is unrelated to imaging for pulmonary embolism diagnosis in pregnant patients suspected of PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 563,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study examines Doppler ultrasound of umbilical cord abnormalities and fetoplacental circulation, which is unrelated to imaging for pulmonary embolism diagnosis in pregnant patients suspected of PE."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011686",
+ "pmid": "12944893",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5bd353448a098347a18651d23a15be146f25ce763159b7a0a4d42482b90c55bd",
+ "abstract_chars": 2110,
+ "latency_s": 1.42,
+ "timestamp": "2026-11-13T22:38:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled only adult patients (mean age 36.6 years, range 16-97), so it does not involve a pediatric population as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 719,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled only adult patients (mean age 36.6 years, range 16-97), so it does not involve a pediatric population as required by the selection criteria."
+}

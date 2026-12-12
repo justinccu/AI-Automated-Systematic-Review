@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "19776597",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "edc235e663be45d1d8690197e7dcb7823f9a1ef6e63f25d961bbb799556c59d9",
+ "abstract_chars": 1175,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:40:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns uterine artery Doppler and PAPP-A for preeclampsia/aneuploidy, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study concerns uterine artery Doppler and PAPP-A for preeclampsia/aneuploidy, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy."
+}

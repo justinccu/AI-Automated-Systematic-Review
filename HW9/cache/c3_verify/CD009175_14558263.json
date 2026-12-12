@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "14558263",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "698954ef6abf22bb6df832bb763372751cd8ed9bcee7c29f0694c78ad583a2b2",
+ "abstract_chars": 1163,
+ "latency_s": 2.68,
+ "timestamp": "2026-11-13T22:49:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of community-acquired pneumonia management in children and does not prospectively recruit patients or report clinical symptoms/signs data sufficient to construct 2x2 diagnostic accuracy tables for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 638,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of community-acquired pneumonia management in children and does not prospectively recruit patients or report clinical symptoms/signs data sufficient to construct 2x2 diagnostic accuracy tables for M. pneumoniae."
+}

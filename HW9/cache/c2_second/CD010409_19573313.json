@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "19573313",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "00c9808cf8875d9c8ce7f0f15985d5032a262fddc49c760707346ac9c65d0cf2",
+ "abstract_chars": 1899,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-13T22:56:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates the diagnostic accuracy of sentinel lymph node biopsy using traceable agents (blue dye and radioactive tracer) against histological examination of removed nodes in women with vulval cancer, providing sufficient data (false negative rate, negative predictive value) for construction of two-by-two tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 775,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "This study evaluates the diagnostic accuracy of sentinel lymph node biopsy using traceable agents (blue dye and radioactive tracer) against histological examination of removed nodes in women with vulval cancer, providing sufficient data (false negative rate, negative predictive value) for construction of two-by-two tables."
+}

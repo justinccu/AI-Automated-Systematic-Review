@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "15938002",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3b14f684ba4566004ea62f2c5c55cc03d50c548fdb92ba3ec3ba0036dd90a866",
+ "abstract_chars": 0,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:41:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns silent uterine rupture during vaginal delivery, which is unrelated to the diagnosis of focal intracavitary lesions by 2D/3D saline infusion sonography in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The title concerns silent uterine rupture during vaginal delivery, which is unrelated to the diagnosis of focal intracavitary lesions by 2D/3D saline infusion sonography in women with AUB or subfertility."
+}

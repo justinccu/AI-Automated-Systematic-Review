@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "15597241",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b04ec3613a10c3efc8dce7645a480578fa1d7d53a1ac8b420c2bb479ca101bb2",
+ "abstract_chars": 647,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T22:41:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a case of jejunal intussusception in the intestine, which is unrelated to the review's focus on uterine intracavitary lesions, saline infusion sonography, or women with abnormal uterine bleeding or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record describes a case of jejunal intussusception in the intestine, which is unrelated to the review's focus on uterine intracavitary lesions, saline infusion sonography, or women with abnormal uterine bleeding or subfertility."
+}

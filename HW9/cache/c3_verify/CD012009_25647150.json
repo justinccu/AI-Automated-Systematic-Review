@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "25647150",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "97ffaafa64c644a1df9171e1fc6ab0afd0aa2592853287c7773fa811b58d0f85",
+ "abstract_chars": 1404,
+ "latency_s": 3.94,
+ "timestamp": "2026-11-13T23:17:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pancreas transplant recipients with duodenal graft leaks, not patients who underwent pancreatic resection, so it fails the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The study population is pancreas transplant recipients with duodenal graft leaks, not patients who underwent pancreatic resection, so it fails the population criterion."
+}

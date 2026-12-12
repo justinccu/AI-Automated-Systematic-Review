@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "15985688",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1ad5783203b3f9d597f49959e7c3e6ccaf0d55736a086d62a5b308ae25554633",
+ "abstract_chars": 1513,
+ "latency_s": 9.62,
+ "timestamp": "2026-11-13T23:12:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (PCR-microarray targeting 16S rRNA) against blood culture as reference standard in suspected septicemia cases explicitly including neonatal sepsis, plausibly meeting the index test, reference standard, and participant criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 685,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (PCR-microarray targeting 16S rRNA) against blood culture as reference standard in suspected septicemia cases explicitly including neonatal sepsis, plausibly meeting the index test, reference standard, and participant criteria."
+}

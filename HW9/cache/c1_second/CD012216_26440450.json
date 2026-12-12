@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26440450",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ee052c8165072c0164d0f4f4e360a57e290d8f75a30787f360570a70dfa271a6",
+ "abstract_chars": 1173,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-13T22:42:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns 18F-flutemetamol PET, not 18F-florbetapir, so it does not meet the criterion requiring use of 18F-florbetapir scan.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This record concerns 18F-flutemetamol PET, not 18F-florbetapir, so it does not meet the criterion requiring use of 18F-florbetapir scan."
+}

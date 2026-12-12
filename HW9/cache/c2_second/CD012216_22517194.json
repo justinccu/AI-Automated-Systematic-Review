@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "22517194",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c89f36bac64c7db16ca6855d9e4bcf8b509f1dc705f96c3395d5fd21393c7ef1",
+ "abstract_chars": 784,
+ "latency_s": 2.26,
+ "timestamp": "2026-11-13T22:43:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a PSEN1 mutation carrier, not a prospective MCI cohort study evaluating diagnostic test accuracy for progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 558,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a PSEN1 mutation carrier, not a prospective MCI cohort study evaluating diagnostic test accuracy for progression to dementia."
+}

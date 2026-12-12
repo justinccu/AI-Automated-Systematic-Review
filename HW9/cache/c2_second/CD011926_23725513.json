@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "23725513",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aef56fc114fcf7362bbc6d40a0b787fb2c2406a668c6a28794892d379144f639",
+ "abstract_chars": 1608,
+ "latency_s": 4.69,
+ "timestamp": "2026-11-13T23:09:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes antimicrobial resistance genes in already-cultured bacterial isolates from a general hospital population, not a diagnostic accuracy study of molecular assays versus culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 737,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes antimicrobial resistance genes in already-cultured bacterial isolates from a general hospital population, not a diagnostic accuracy study of molecular assays versus culture in neonates with suspected sepsis."
+}

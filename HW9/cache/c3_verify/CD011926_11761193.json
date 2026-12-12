@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "11761193",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cb3fb169ec7eeb0a3339b0c59aee2389c35451f2df17b591bef018bec593005b",
+ "abstract_chars": 622,
+ "latency_s": 2.7,
+ "timestamp": "2026-11-13T23:11:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR ribotyping for typing Clostridium difficile isolates rather than assessing the diagnostic accuracy of a molecular assay for neonatal sepsis against microbial culture, so it does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 500,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR ribotyping for typing Clostridium difficile isolates rather than assessing the diagnostic accuracy of a molecular assay for neonatal sepsis against microbial culture, so it does not meet the selection criteria."
+}

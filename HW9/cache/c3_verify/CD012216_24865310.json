@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24865310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d934f141afd3daa2d5b219138e6213c6b7e56cfdfc9d0b808b0cd48767924672",
+ "abstract_chars": 2685,
+ "latency_s": 6.65,
+ "timestamp": "2026-11-13T23:19:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates associations between florbetapir PET amyloid burden and structural connectome topology rather than the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to Alzheimer's disease dementia or other dementias against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1054,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates associations between florbetapir PET amyloid burden and structural connectome topology rather than the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to Alzheimer's disease dementia or other dementias against a clinical reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "19562336",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0d88864a1f9935a9f5d275774dc8a4371490ac71fadd47be770c910be32d7139",
+ "abstract_chars": 1770,
+ "latency_s": 3.9,
+ "timestamp": "2026-11-13T23:02:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a guideline on V/Q scintigraphy methodology and interpretation, not a consecutive series of pregnant patients with suspected PE undergoing an index test with clinical follow-up or pulmonary angiography as reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a guideline on V/Q scintigraphy methodology and interpretation, not a consecutive series of pregnant patients with suspected PE undergoing an index test with clinical follow-up or pulmonary angiography as reference standard."
+}

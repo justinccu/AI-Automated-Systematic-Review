@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "22222866",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "46631c9807ac3987b02c80eba27c22ba7baf5eabe86f3b50993802d600aae476",
+ "abstract_chars": 524,
+ "latency_s": 17.69,
+ "timestamp": "2026-11-13T23:06:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses sonographic pitfalls of adnexal masses, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility with hysteroscopy as reference, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 776,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The record addresses sonographic pitfalls of adnexal masses, not the diagnostic accuracy of 2D or 3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility with hysteroscopy as reference, so it clearly fails the selection criteria."
+}

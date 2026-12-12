@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "7325630",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a4fa4abeacae4c62fedc10414d05deb6f9282313e08334d6e4326e4b107000df",
+ "abstract_chars": 1301,
+ "latency_s": 6.01,
+ "timestamp": "2026-11-13T22:48:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a therapeutic trial comparing antibiotics for chronic Salmonella bacteriuria, not a diagnostic accuracy study evaluating rapid diagnostic tests for enteric fever in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 663,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a therapeutic trial comparing antibiotics for chronic Salmonella bacteriuria, not a diagnostic accuracy study evaluating rapid diagnostic tests for enteric fever in symptomatic patients."
+}

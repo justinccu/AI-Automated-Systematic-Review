@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "7787126",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "254125724b74e786ea68946c2ad30d9d6c4531af151dcaf5b3c0978c0ae46a1d",
+ "abstract_chars": 0,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T23:03:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a placental venous lake case report with no abstract, and the title gives no indication of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 352,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a placental venous lake case report with no abstract, and the title gives no indication of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the population and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "9391798",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "faaef43d16b3de0ae3e8c78244533580fd85853cd82cc79cda1633f0f5ccce57",
+ "abstract_chars": 1351,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-13T23:07:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns surgical treatment of spinal cavernous angiomas, not diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This study concerns surgical treatment of spinal cavernous angiomas, not diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "19273654",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5b68e451e0286175bc40eea1de944949815d38e0a46c26625af94d866048c27c",
+ "abstract_chars": 0,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:41:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Title indicates evaluation of a multiplex real-time PCR molecular assay for diagnosing late-onset sepsis in newborns, which plausibly meets the participants and index test criteria, and the lack of an abstract prevents ruling it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 253,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "Title indicates evaluation of a multiplex real-time PCR molecular assay for diagnosing late-onset sepsis in newborns, which plausibly meets the participants and index test criteria, and the lack of an abstract prevents ruling it out."
+}

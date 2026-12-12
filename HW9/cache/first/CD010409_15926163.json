@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "15926163",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7bf29a19effaf1b4fe3c02e4af007338a6a0059fd5b231cb0345b5af567e00b1",
+ "abstract_chars": 588,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:36:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a follicular dendritic cell tumour in a child, with no evaluation of sentinel node assessment or groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 405,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a follicular dendritic cell tumour in a child, with no evaluation of sentinel node assessment or groin lymph node metastasis in vulval cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "16594924",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bb605149efa83af0711c5fed30cc8808716a0d34ea30575d91179f18b25907c5",
+ "abstract_chars": 1420,
+ "latency_s": 1.01,
+ "timestamp": "2026-11-13T22:41:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns preoperative diagnosis of ovarian tumors using imaging, not the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 820,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study concerns preoperative diagnosis of ovarian tumors using imaging, not the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as reference."
+}

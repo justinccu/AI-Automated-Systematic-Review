@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "11016730",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "af0b4b6b55b11ebf895db4dcd3789c77357982155a3a7211545ef74884060383",
+ "abstract_chars": 1646,
+ "latency_s": 3.4,
+ "timestamp": "2026-11-13T22:57:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node assessment using a traceable agent (technetium-99 lymphoscintigraphy with gamma probe) with histological examination against complete inguinofemoral lymphadenectomy in vulvar cancer patients, with sufficient data (positive/negative SN concordance with node status) to construct a two-by-two table, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 732,
+  "completion": 91
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node assessment using a traceable agent (technetium-99 lymphoscintigraphy with gamma probe) with histological examination against complete inguinofemoral lymphadenectomy in vulvar cancer patients, with sufficient data (positive/negative SN concordance with node status) to construct a two-by-two table, meeting the selection criteria."
+}

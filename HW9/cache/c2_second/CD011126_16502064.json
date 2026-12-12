@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "16502064",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "482ce231d038c0740ba65a8a79016a0d6ba7197e53ca9d62f5a0c8da628da0b3",
+ "abstract_chars": 573,
+ "latency_s": 2.44,
+ "timestamp": "2026-11-13T22:41:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns intratesticular varicocele ultrasound findings, which is unrelated to the review's focus on 3D SIS versus 2D SIS for diagnosing intracavitary uterine lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 709,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The record concerns intratesticular varicocele ultrasound findings, which is unrelated to the review's focus on 3D SIS versus 2D SIS for diagnosing intracavitary uterine lesions in women with AUB or subfertility."
+}

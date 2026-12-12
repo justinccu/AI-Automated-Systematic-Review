@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "23951368",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b2c716a7178215554272e64b297d8f19859b9dd74e2cb606d1763b671e35d7bd",
+ "abstract_chars": 2037,
+ "latency_s": 12.12,
+ "timestamp": "2026-11-13T22:47:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid test (TPTest) for typhoid/paratyphoid fever in patients with suspected enteric fever in an endemic area (Bangladesh), using blood culture as a Grade 2 reference standard, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 831,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid test (TPTest) for typhoid/paratyphoid fever in patients with suspected enteric fever in an endemic area (Bangladesh), using blood culture as a Grade 2 reference standard, meeting the selection criteria."
+}

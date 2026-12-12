@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24526759",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "53496b47a5668563e30fa78ee28c8243c6d2a5b8d720e3f9b5a1dcdf0d722641",
+ "abstract_chars": 805,
+ "latency_s": 7.07,
+ "timestamp": "2026-11-13T23:19:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The population is patients with established AD versus healthy volunteers rather than people with MCI, and the index test is FLES rather than 18F-florbetapir PET for predicting progression to dementia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 652,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The population is patients with established AD versus healthy volunteers rather than people with MCI, and the index test is FLES rather than 18F-florbetapir PET for predicting progression to dementia, so it clearly fails the selection criteria."
+}

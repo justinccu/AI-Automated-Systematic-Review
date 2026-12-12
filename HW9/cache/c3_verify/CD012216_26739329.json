@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26739329",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7bf5889cebed6b9bcf02e091d132469d297480827983f6596d853f6eddba7aeb",
+ "abstract_chars": 2502,
+ "latency_s": 6.89,
+ "timestamp": "2026-11-13T23:20:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This cross-sectional study measures amyloid burden and cognition in MDD patients with MCI but does not prospectively follow MCI participants to assess progression to dementia against a reference standard, so it fails the DTA progression criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1127,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This cross-sectional study measures amyloid burden and cognition in MDD patients with MCI but does not prospectively follow MCI participants to assess progression to dementia against a reference standard, so it fails the DTA progression criterion."
+}

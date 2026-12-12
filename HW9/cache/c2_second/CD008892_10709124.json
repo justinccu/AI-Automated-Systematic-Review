@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "10709124",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c36c7b6f6d17d8fcd10d213ceb0fa210f8d3325a598dd4e5ca6897efb6b58894",
+ "abstract_chars": 0,
+ "latency_s": 9.36,
+ "timestamp": "2026-11-13T22:39:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a rapid diagnostic test (latex agglutination) for typhoid fever, and with no abstract available the record cannot be ruled out as a diagnostic accuracy study meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 316,
+  "completion": 59
+ },
+ "decision": "include",
+ "reason": "The title indicates a rapid diagnostic test (latex agglutination) for typhoid fever, and with no abstract available the record cannot be ruled out as a diagnostic accuracy study meeting the selection criteria."
+}

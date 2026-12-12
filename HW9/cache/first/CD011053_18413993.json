@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "18413993",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f3eff696bf2a295ca0412e9ad3724cf9a30fd0c030addc652fd795004b8d5231",
+ "abstract_chars": 1467,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:36:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns aortic dissection, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 532,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This record concerns aortic dissection, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA, so it clearly does not meet the review's population or index test criteria."
+}

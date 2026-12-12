@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "23506294",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fbacfbb2f823f49287697556d49af6175e429464b3794b1fe597ce624a9d5ca8",
+ "abstract_chars": 2055,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:38:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates etiology of childhood diarrhea using stool specimens, not molecular assays for diagnosis of sepsis in neonates, so it clearly does not meet the participants or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates etiology of childhood diarrhea using stool specimens, not molecular assays for diagnosis of sepsis in neonates, so it clearly does not meet the participants or target condition criteria."
+}

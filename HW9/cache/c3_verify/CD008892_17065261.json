@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "17065261",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6bd4362579b489b4c233b4fc7af102a4994d2e001f9824266cd4efa9833b42d5",
+ "abstract_chars": 348,
+ "latency_s": 11.19,
+ "timestamp": "2026-11-13T23:25:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study evaluating commercially available rapid serological test kits (TUBEX, Typhidot, SD Bioline Typhoid) for typhoid fever in febrile patients in the Philippines (an endemic area) against a blood culture reference standard, meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 482,
+  "completion": 80
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study evaluating commercially available rapid serological test kits (TUBEX, Typhidot, SD Bioline Typhoid) for typhoid fever in febrile patients in the Philippines (an endemic area) against a blood culture reference standard, meeting the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23052730",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6d0b61390c34b8e058154ad146d58d7f8cf3944530b8565c892a0c1bf97f62ff",
+ "abstract_chars": 304,
+ "latency_s": 3.94,
+ "timestamp": "2026-11-13T23:06:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns gallbladder polyposis in a child with metachromatic leukodystrophy, which does not involve the population of women with AUB or subfertility nor the index tests of 2D/3D saline infusion sonography with hysteroscopy reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 752,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The record concerns gallbladder polyposis in a child with metachromatic leukodystrophy, which does not involve the population of women with AUB or subfertility nor the index tests of 2D/3D saline infusion sonography with hysteroscopy reference standard."
+}

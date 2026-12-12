@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17207906",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "49246394e5bbb38eff159cdddea93bc93161f2e863320de1c5b683ac05bf4bc9",
+ "abstract_chars": 1372,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:39:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns color Doppler US diagnosis of lung lesions in adults, not clinical symptoms/signs for Mycoplasma pneumoniae diagnosis in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 568,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study concerns color Doppler US diagnosis of lung lesions in adults, not clinical symptoms/signs for Mycoplasma pneumoniae diagnosis in children with community-acquired pneumonia."
+}

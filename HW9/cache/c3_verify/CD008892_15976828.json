@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "15976828",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c741bbaba13e6c814317373413e24b84eb0d22129bba8908b335eab3e11b2b11",
+ "abstract_chars": 1140,
+ "latency_s": 2.81,
+ "timestamp": "2026-11-13T22:45:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a clinical case series of culture-confirmed enteric fever cases and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, failing the inclusion criterion for diagnostic accuracy studies of RDTs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 606,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study is a clinical case series of culture-confirmed enteric fever cases and does not evaluate the diagnostic accuracy of any rapid diagnostic test against a reference standard, failing the inclusion criterion for diagnostic accuracy studies of RDTs."
+}

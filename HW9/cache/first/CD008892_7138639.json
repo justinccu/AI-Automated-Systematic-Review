@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "7138639",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8a35c7bf8309d4d602d12340387769dee9af07f28fe80c771fd23815d0528000",
+ "abstract_chars": 0,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:35:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a diagnostic accuracy study of blood culture and bone marrow culture (Grade 1 reference standard) in children with typhoid fever, and the lack of an abstract means it cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 283,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The title indicates a diagnostic accuracy study of blood culture and bone marrow culture (Grade 1 reference standard) in children with typhoid fever, and the lack of an abstract means it cannot be ruled out."
+}

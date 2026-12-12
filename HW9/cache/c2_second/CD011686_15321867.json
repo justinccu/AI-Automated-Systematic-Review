@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "15321867",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8c8f0035645e93dd784feea9e3543c73c4e157cc135075474ebb54ab702d8067",
+ "abstract_chars": 1391,
+ "latency_s": 1.97,
+ "timestamp": "2026-11-13T23:03:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines prevalence and risk factors for spinal injury in pediatric trauma but does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 573,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study examines prevalence and risk factors for spinal injury in pediatric trauma but does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule against a reference standard."
+}

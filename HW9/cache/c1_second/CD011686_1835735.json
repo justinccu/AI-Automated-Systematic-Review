@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "1835735",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c4da66d6be69523cd26497abeeb5d784fca99c57eea44c97020bb7df2a82f7b9",
+ "abstract_chars": 991,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:41:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines hope and depression in adults with physical disabilities and does not evaluate NEXUS or Canadian C-spine Rule accuracy for cervical spine injury in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 421,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study examines hope and depression in adults with physical disabilities and does not evaluate NEXUS or Canadian C-spine Rule accuracy for cervical spine injury in children."
+}

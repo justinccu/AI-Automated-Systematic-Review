@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "19344306",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "97811ba254be3b08690133271eab9e5cc2c206860610238edbe2929497c60100",
+ "abstract_chars": 1610,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:37:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns cerebral venous thrombosis diagnosis, not the accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 536,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This record concerns cerebral venous thrombosis diagnosis, not the accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "18226138",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2eb2946008b28d65eeb67652506e7aec221fc808d582c2896b825ea8d29e7da8",
+ "abstract_chars": 1004,
+ "latency_s": 2.89,
+ "timestamp": "2026-11-13T23:02:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a single case report of IVC filter placement for PE prevention and does not evaluate the diagnostic accuracy of CTPA, lung scintigraphy, or MRA against a reference standard in a consecutive series of pregnant patients suspected of PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record is a single case report of IVC filter placement for PE prevention and does not evaluate the diagnostic accuracy of CTPA, lung scintigraphy, or MRA against a reference standard in a consecutive series of pregnant patients suspected of PE."
+}

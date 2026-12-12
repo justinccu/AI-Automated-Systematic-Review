@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21046701",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0335c5106ef35242335a03cbf43c1b56a952acac1151b5a6b0b7784da196d3a0",
+ "abstract_chars": 1513,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-13T22:46:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study measures typhoid incidence using blood culture surveillance and does not evaluate the diagnostic accuracy of any rapid diagnostic test, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study measures typhoid incidence using blood culture surveillance and does not evaluate the diagnostic accuracy of any rapid diagnostic test, so it clearly fails the selection criteria."
+}

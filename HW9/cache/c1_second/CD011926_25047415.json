@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "25047415",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4e14f538d547ac46f22a793145c6d69511c1fb268dc1837ba77bba018bd8b4c1",
+ "abstract_chars": 1614,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:41:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluated a multiplex nested PCR assay against blood cultures in neonates and children with suspected candidaemia, which plausibly meets the criteria for molecular assays versus microbial cultures in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 540,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The study evaluated a multiplex nested PCR assay against blood cultures in neonates and children with suspected candidaemia, which plausibly meets the criteria for molecular assays versus microbial cultures in neonates with suspected sepsis."
+}

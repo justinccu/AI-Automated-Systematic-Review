@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "12719664",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "026b5ec63c13bd7e44d5e324668e491346c9c8002ee37d4c49350f611a4646b5",
+ "abstract_chars": 1259,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-13T22:41:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns diagnosis of childhood visceral leishmaniasis, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's participants and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 508,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This record concerns diagnosis of childhood visceral leishmaniasis, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's participants and target condition criteria."
+}

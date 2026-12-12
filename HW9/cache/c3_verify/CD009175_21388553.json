@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "21388553",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "08c265ca391a0518381af6d4dfc5f77c33541c75c55bdb44471b4c03974efbb4",
+ "abstract_chars": 1649,
+ "latency_s": 2.96,
+ "timestamp": "2026-11-13T22:51:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study in neonatal rats exposed to particulate matter, not a prospective study of children with community-acquired pneumonia evaluating clinical symptoms and signs against serologically confirmed M. pneumoniae, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study in neonatal rats exposed to particulate matter, not a prospective study of children with community-acquired pneumonia evaluating clinical symptoms and signs against serologically confirmed M. pneumoniae, so it clearly fails the selection criteria."
+}

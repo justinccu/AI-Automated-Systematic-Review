@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "22777304",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e2be445c11d7b6741560194a86330c52d77d656cc83af8338449db373ffb51e9",
+ "abstract_chars": 0,
+ "latency_s": 13.6,
+ "timestamp": "2026-11-13T23:18:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title mentions an amyloid imaging agent, which could plausibly be 18F-florbetapir PET, and with no abstract available there is insufficient information to rule out the study against the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 441,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The title mentions an amyloid imaging agent, which could plausibly be 18F-florbetapir PET, and with no abstract available there is insufficient information to rule out the study against the selection criteria."
+}

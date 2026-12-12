@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "11556595",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4bcced428cf5c23eaa134b4cc0aa9445ed652ed62e7012ffad28d354d2489d34",
+ "abstract_chars": 1239,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:35:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited hospitalized children with CAP, confirmed M. pneumoniae by serology, and reported clinical features (age, illness duration) associated with infection, plausibly meeting the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 622,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited hospitalized children with CAP, confirmed M. pneumoniae by serology, and reported clinical features (age, illness duration) associated with infection, plausibly meeting the selection criteria."
+}

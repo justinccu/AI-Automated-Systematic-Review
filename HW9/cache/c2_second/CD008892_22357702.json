@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "22357702",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "415fcac7dd93a16d0f373071647b62121a54728af11c89e511aafcfa0f248536",
+ "abstract_chars": 1832,
+ "latency_s": 34.52,
+ "timestamp": "2026-11-13T22:46:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an outbreak investigation describing epidemiology and clinical characteristics of typhoid fever, not a diagnostic accuracy study evaluating an RDT against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 701,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is an outbreak investigation describing epidemiology and clinical characteristics of typhoid fever, not a diagnostic accuracy study evaluating an RDT against a reference standard."
+}

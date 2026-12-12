@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "21307733",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "37d74f9ee449a79e1927183082f03ffa151ebbfd3f63165f72c74095add7cda7",
+ "abstract_chars": 1909,
+ "latency_s": 4.18,
+ "timestamp": "2026-11-13T23:09:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is adult (mean age 47.1 years) obtunded trauma patients and the index test is a CT-based clearance protocol, not the NEXUS criteria or Canadian C-spine Rule in children, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 794,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study population is adult (mean age 47.1 years) obtunded trauma patients and the index test is a CT-based clearance protocol, not the NEXUS criteria or Canadian C-spine Rule in children, so it clearly fails the selection criteria."
+}

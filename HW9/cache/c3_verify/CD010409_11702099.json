@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "11702099",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bdb5c1ec4f5ecf1052acf54757620d5c9ced8ba608a630c05d63f4dae7376950",
+ "abstract_chars": 2273,
+ "latency_s": 4.19,
+ "timestamp": "2026-11-13T22:57:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node assessment using a traceable agent (99mTc-phytate) with histological examination correlated against complete lymph node dissection in 18 vulvar cancer patients, plausibly meeting the criteria for diagnostic accuracy against IFL.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 941,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node assessment using a traceable agent (99mTc-phytate) with histological examination correlated against complete lymph node dissection in 18 vulvar cancer patients, plausibly meeting the criteria for diagnostic accuracy against IFL."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "16467212",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ce9080a1de00c648d742e88b1622c1209612bcf30b8987a7dd3a2b72248ef268",
+ "abstract_chars": 2096,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:37:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates scrotal US in infertile men with azoospermia, which does not match the population (women with AUB or subfertility) or the index tests (2D/3D saline infusion sonography) required by the review.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1107,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates scrotal US in infertile men with azoospermia, which does not match the population (women with AUB or subfertility) or the index tests (2D/3D saline infusion sonography) required by the review."
+}

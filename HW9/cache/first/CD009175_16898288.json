@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "16898288",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6b9b3e9df336b1edc81da27ea45ff05b72e19afd03654e66537eab652dad3eef",
+ "abstract_chars": 881,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-13T22:35:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns community-acquired pneumonia in the elderly, not children and adolescents, so it clearly fails the population criterion.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 453,
+  "completion": 36
+ },
+ "decision": "exclude",
+ "reason": "The study concerns community-acquired pneumonia in the elderly, not children and adolescents, so it clearly fails the population criterion."
+}

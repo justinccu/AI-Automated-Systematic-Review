@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "25022557",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e13181264ad28267597a54d4de6a00a775aa448cc2866026da71a3b3d277127b",
+ "abstract_chars": 1321,
+ "latency_s": 2.87,
+ "timestamp": "2026-11-13T23:06:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates 3D SIS (sonohysterography) against hysteroscopy as the reference standard in women with suspected endouterine disease, which meets the criterion allowing inclusion of studies assessing 3D SIS alone given the lack of comparative data.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1007,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The study evaluates 3D SIS (sonohysterography) against hysteroscopy as the reference standard in women with suspected endouterine disease, which meets the criterion allowing inclusion of studies assessing 3D SIS alone given the lack of comparative data."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "537489",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "62b7e53d37feb6f0ad69bcadc00eeac772770295dd452af1dd7b40c34116347e",
+ "abstract_chars": 0,
+ "latency_s": 3.26,
+ "timestamp": "2026-11-13T22:48:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title describes a clinical and therapeutic study of Salmonella strains isolated in 1961-1975, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 404,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The title describes a clinical and therapeutic study of Salmonella strains isolated in 1961-1975, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever, so it clearly does not meet the selection criteria."
+}

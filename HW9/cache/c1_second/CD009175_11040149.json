@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "11040149",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a403b9b84242e3fbfb679a777b1b5a8c426a4dae6ea1874514f3fc46d42f20e",
+ "abstract_chars": 1385,
+ "latency_s": 0.95,
+ "timestamp": "2026-11-13T22:39:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective study of children with community-acquired pneumonia that reports Mycoplasma pneumoniae and clinical/laboratory findings, and the abstract does not provide enough detail to rule out that it meets the criteria (consecutive recruitment, serology confirmation, and data for 2x2 tables).\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 594,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "This is a prospective study of children with community-acquired pneumonia that reports Mycoplasma pneumoniae and clinical/laboratory findings, and the abstract does not provide enough detail to rule out that it meets the criteria (consecutive recruitment, serology confirmation, and data for 2x2 tables)."
+}

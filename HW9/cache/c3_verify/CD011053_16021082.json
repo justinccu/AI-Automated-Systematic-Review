@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "16021082",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b838826feb6915fd2592dd73a0f5a575b6bfbf3fc15c72a4bb19bc7209b4c356",
+ "abstract_chars": 1026,
+ "latency_s": 2.38,
+ "timestamp": "2026-11-13T23:01:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study addresses deep vein thrombosis (not pulmonary embolism) and does not evaluate any index test (CTPA, lung scintigraphy, or MRA) for PE diagnosis, failing both the target condition and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 595,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study addresses deep vein thrombosis (not pulmonary embolism) and does not evaluate any index test (CTPA, lung scintigraphy, or MRA) for PE diagnosis, failing both the target condition and index test criteria."
+}

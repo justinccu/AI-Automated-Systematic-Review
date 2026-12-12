@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "24612893",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bf8e28e70ac97ed7df30c04321dce48beaaa111a29b9f570e60f9ff3d0ccd89b",
+ "abstract_chars": 4724,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:41:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares UAE versus laparoscopic myomectomy for ovarian reserve outcomes and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for diagnosing intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1798,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study compares UAE versus laparoscopic myomectomy for ovarian reserve outcomes and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for diagnosing intracavitary lesions."
+}

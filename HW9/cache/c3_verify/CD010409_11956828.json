@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "11956828",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "208dcc8d88a7f7dc88762e117440d90aef4da799c4a3ce9f577ac5598613365d",
+ "abstract_chars": 0,
+ "latency_s": 2.59,
+ "timestamp": "2026-11-13T22:57:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns Merkel cell carcinoma of the nipple, which does not involve women with vulval cancer or sentinel node assessment for groin lymph node metastasis, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 390,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record concerns Merkel cell carcinoma of the nipple, which does not involve women with vulval cancer or sentinel node assessment for groin lymph node metastasis, so it clearly fails the population and index test criteria."
+}

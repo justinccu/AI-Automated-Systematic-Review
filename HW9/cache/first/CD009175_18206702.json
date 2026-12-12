@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "18206702",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4cc876ddb7a0fe975af634bb90a636bc08070d7ac31719c8f4ec7570a61c075b",
+ "abstract_chars": 1420,
+ "latency_s": 1.5,
+ "timestamp": "2026-11-13T22:36:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns cause-specific mortality in epidermolysis bullosa and does not address diagnosis of Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 645,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This study concerns cause-specific mortality in epidermolysis bullosa and does not address diagnosis of Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

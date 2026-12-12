@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "4407231",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a00beedb851f5728d4904c37e40527411fb94d531d4b5d31fd1c9e866a946d96",
+ "abstract_chars": 0,
+ "latency_s": 3.01,
+ "timestamp": "2026-11-13T22:52:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available and a title indicating a study of pneumonia in young children, there is insufficient information to rule out that it prospectively recruited children with community-acquired pneumonia, confirmed M. pneumoniae by serology, and reported clinical symptoms and signs data, so it cannot be clearly excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 400,
+  "completion": 82
+ },
+ "decision": "include",
+ "reason": "With no abstract available and a title indicating a study of pneumonia in young children, there is insufficient information to rule out that it prospectively recruited children with community-acquired pneumonia, confirmed M. pneumoniae by serology, and reported clinical symptoms and signs data, so it cannot be clearly excluded at title/abstract screening."
+}

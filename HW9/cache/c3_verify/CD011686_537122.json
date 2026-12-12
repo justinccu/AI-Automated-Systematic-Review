@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "537122",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "43c2d1135cd335c703fb0d6d8a13adbbf8e0a1f1f90357f18784c219c538d5e7",
+ "abstract_chars": 269,
+ "latency_s": 12.64,
+ "timestamp": "2026-11-13T23:10:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients, failing the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 400,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients, failing the index test criterion."
+}

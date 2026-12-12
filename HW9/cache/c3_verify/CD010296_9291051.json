@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "9291051",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9d31e005b6496efa7229c35673766c14a43052251557b7e77acf2f014e0db25a",
+ "abstract_chars": 1661,
+ "latency_s": 3.03,
+ "timestamp": "2026-11-13T22:56:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates EVAR patients with both duplex ultrasound (with and without contrast) and contrast-enhanced CT for endoleak detection, meeting the criterion of a cross-sectional diagnostic study comparing ultrasound against CT.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 720,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study evaluates EVAR patients with both duplex ultrasound (with and without contrast) and contrast-enhanced CT for endoleak detection, meeting the criterion of a cross-sectional diagnostic study comparing ultrasound against CT."
+}

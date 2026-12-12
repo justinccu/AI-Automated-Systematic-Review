@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010296",
+ "pmid": "15943504",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a60d1e0e4fcf377c25f6dc452cae0bc6831331c1a28bc75dba4e3c60243a2728",
+ "abstract_chars": 1885,
+ "latency_s": 1.68,
+ "timestamp": "2026-11-13T22:36:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a systematic review/meta-analysis, not a primary cross-sectional diagnostic study evaluating individual participants by both ultrasound and CT, so it does not meet the selection criterion for included study design.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 654,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a systematic review/meta-analysis, not a primary cross-sectional diagnostic study evaluating individual participants by both ultrasound and CT, so it does not meet the selection criterion for included study design."
+}

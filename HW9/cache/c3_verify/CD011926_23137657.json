@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23137657",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4a62c2df13bfb02947775cd6210df4d2b53f4b25cea79d31852e04025c31ccfe",
+ "abstract_chars": 1562,
+ "latency_s": 3.75,
+ "timestamp": "2026-11-13T23:14:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates a molecular assay (LightCycler SeptiFast PCR) in neonates with suspected sepsis using blood culture as the reference standard, meeting the review's criteria for participants, index test, and reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 726,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates a molecular assay (LightCycler SeptiFast PCR) in neonates with suspected sepsis using blood culture as the reference standard, meeting the review's criteria for participants, index test, and reference standard."
+}

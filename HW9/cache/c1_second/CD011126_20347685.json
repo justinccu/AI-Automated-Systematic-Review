@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "20347685",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b2e2a75b861336f948003536c533a2b907408b94f1f59a660599b6e0fb361d63",
+ "abstract_chars": 2303,
+ "latency_s": 0.99,
+ "timestamp": "2026-11-13T22:41:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates CT venography for varicose vein surgery, not 3D/2D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1087,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates CT venography for varicose vein surgery, not 3D/2D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "13576623",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ab29ce33b33230415bad4265c83d46d5c95d6756d9b46de8a854d966b708a295",
+ "abstract_chars": 0,
+ "latency_s": 9.51,
+ "timestamp": "2026-11-13T22:57:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses tuberculosis of mesenteric lymph nodes, which clearly does not involve sentinel node assessment with traceable agents in women with vulval cancer as required by the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 385,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record addresses tuberculosis of mesenteric lymph nodes, which clearly does not involve sentinel node assessment with traceable agents in women with vulval cancer as required by the population and index test criteria."
+}

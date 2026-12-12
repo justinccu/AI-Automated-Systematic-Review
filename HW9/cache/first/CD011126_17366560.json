@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "17366560",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "968c1a363573903af174756fe1a40eb852e32886075611a8bf544f16bfe03e22",
+ "abstract_chars": 850,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:37:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a ruptured ovarian cyst mimicking OHSS, with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 736,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a ruptured ovarian cyst mimicking OHSS, with no evaluation of 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions."
+}

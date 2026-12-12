@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "2506392",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d1d60933c775ecfad5447f29d0f0027972241ff6ce47ab6a0dd0ef3a798d5933",
+ "abstract_chars": 902,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:37:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns Rh incompatibility management with plasma exchange and intrauterine transfusion, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 443,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns Rh incompatibility management with plasma exchange and intrauterine transfusion, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy."
+}

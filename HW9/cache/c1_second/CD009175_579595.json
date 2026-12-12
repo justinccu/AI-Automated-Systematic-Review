@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "579595",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b6ce1ab89ae48ee314e8870b0375ec60da81af8444f386e0383a02e11089f76e",
+ "abstract_chars": 608,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:40:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a postmortem case report on cerebral venous thrombosis and white matter necrosis, with no relation to Mycoplasma pneumoniae diagnosis or clinical symptoms/signs in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 408,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a postmortem case report on cerebral venous thrombosis and white matter necrosis, with no relation to Mycoplasma pneumoniae diagnosis or clinical symptoms/signs in children with community-acquired pneumonia."
+}

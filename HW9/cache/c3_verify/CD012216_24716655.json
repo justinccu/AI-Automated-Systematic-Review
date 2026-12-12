@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24716655",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "295271969552cef9f34a46d988c71b99b104d08167d3608d4e4597ba38e7e60d",
+ "abstract_chars": 1957,
+ "latency_s": 4.75,
+ "timestamp": "2026-11-13T23:19:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of patients with established AD, DLB, PD, and healthy controls rather than a prospectively defined MCI cohort, and it does not assess progression from MCI to dementia, so it fails the review's population and outcome criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 997,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of patients with established AD, DLB, PD, and healthy controls rather than a prospectively defined MCI cohort, and it does not assess progression from MCI to dementia, so it fails the review's population and outcome criteria."
+}

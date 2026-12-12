@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "21491103",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "53ecde52ff96f575d8dca42688e1ba36f2df104fb917811cf2ca6e8b7d27c34e",
+ "abstract_chars": 1458,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:42:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates drain amylase on POD 1 (not at 48 hours or more, i.e., POD 2 or later) and focuses on predictive risk factors rather than diagnostic accuracy, so it does not meet the criterion of assessing amylase at \u226548 hours for diagnosing pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 652,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates drain amylase on POD 1 (not at 48 hours or more, i.e., POD 2 or later) and focuses on predictive risk factors rather than diagnostic accuracy, so it does not meet the criterion of assessing amylase at \u226548 hours for diagnosing pancreatic leak."
+}

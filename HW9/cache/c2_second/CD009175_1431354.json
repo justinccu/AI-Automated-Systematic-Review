@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "1431354",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e032cbe3ffbbcba6cf00386f6bf9fae0a308c29cd77a1dae6115e62c8ca42ef4",
+ "abstract_chars": 735,
+ "latency_s": 5.39,
+ "timestamp": "2026-11-13T22:48:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on pneumonia due to Chlamydia psittaci, not Mycoplasma pneumoniae, and does not assess diagnostic accuracy of clinical symptoms and signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 509,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on pneumonia due to Chlamydia psittaci, not Mycoplasma pneumoniae, and does not assess diagnostic accuracy of clinical symptoms and signs for M. pneumoniae."
+}

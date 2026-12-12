@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "9873232",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f5881adf5321ee7508aa6c965de74456c5f7fe9a9ad782ffe7e416d25e717b15",
+ "abstract_chars": 1880,
+ "latency_s": 16.84,
+ "timestamp": "2026-11-13T23:04:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record studies placental vascular pharmacology and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 844,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record studies placental vascular pharmacology and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "8879774",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "94829f57d22b9b2fb9d45ab45e878a0169670ae854d5d54949c96a2791395ffa",
+ "abstract_chars": 842,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:36:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study does not prospectively and consecutively recruit children with community-acquired pneumonia to assess diagnostic accuracy of symptoms/signs, and it reports PCR detection of bacteremia rather than clinical symptoms and signs with 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 464,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study does not prospectively and consecutively recruit children with community-acquired pneumonia to assess diagnostic accuracy of symptoms/signs, and it reports PCR detection of bacteremia rather than clinical symptoms and signs with 2x2 data."
+}

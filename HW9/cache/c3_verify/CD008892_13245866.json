@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "13245866",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "412e38bdafee895bae23302e1e7aacf4dad3a16486b8e82956ffddd8f2affa79",
+ "abstract_chars": 0,
+ "latency_s": 2.42,
+ "timestamp": "2026-11-13T22:45:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available, the record cannot be ruled out as a diagnostic accuracy study of serological tests for typhoid fever, so it should proceed to full-text screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 378,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "With no abstract available, the record cannot be ruled out as a diagnostic accuracy study of serological tests for typhoid fever, so it should proceed to full-text screening."
+}

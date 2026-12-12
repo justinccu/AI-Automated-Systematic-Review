@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "20500938",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4a1718c7949a2b49254b5081b3867a911d94a8c303e550eda8a0345175b0c038",
+ "abstract_chars": 2089,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-13T23:05:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates sonographic lower uterine segment thickness for predicting uterine scar defects after Caesarean section, which does not match the required index tests (2D/3D saline infusion sonography), target condition (focal intracavitary lesions), or reference standard (hysteroscopy).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1204,
+  "completion": 79
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates sonographic lower uterine segment thickness for predicting uterine scar defects after Caesarean section, which does not match the required index tests (2D/3D saline infusion sonography), target condition (focal intracavitary lesions), or reference standard (hysteroscopy)."
+}

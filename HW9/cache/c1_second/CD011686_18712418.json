@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "18712418",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "166bd7a6d3c80613e6f79aeab2c7d3b344945d9160c23056aea6f2b22a8e11cb",
+ "abstract_chars": 420,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:41:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report on spinal cord compression in Scheuermann's disease and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric trauma patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 348,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a case report on spinal cord compression in Scheuermann's disease and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric trauma patients."
+}

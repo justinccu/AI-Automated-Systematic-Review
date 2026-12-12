@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "8814357",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5545d8c79b9f950589e74ec39ac326f95235e81a9fff06a23f831e7d49dc197c",
+ "abstract_chars": 1136,
+ "latency_s": 15.83,
+ "timestamp": "2026-11-13T23:18:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a laboratory study of amylase thermostability in solutions, not a diagnostic test accuracy study of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a laboratory study of amylase thermostability in solutions, not a diagnostic test accuracy study of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "12675623",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8b810c4ccf590d70619408b31d655d7985ea20ec014d5e06cd8d05803f47d8e6",
+ "abstract_chars": 2277,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T23:07:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a cervical spine clearance protocol in pediatric blunt trauma patients that may incorporate NEXUS or Canadian C-spine Rule criteria, and the abstract does not provide enough detail to rule out that it assesses these triage tools' accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 815,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "The study evaluates a cervical spine clearance protocol in pediatric blunt trauma patients that may incorporate NEXUS or Canadian C-spine Rule criteria, and the abstract does not provide enough detail to rule out that it assesses these triage tools' accuracy."
+}

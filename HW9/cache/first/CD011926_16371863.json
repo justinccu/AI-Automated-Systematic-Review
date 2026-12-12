@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "16371863",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1802553e2c8560eb64cfd430382751bf4b0aaf9386f150d682131e8f850d7ff3",
+ "abstract_chars": 1865,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:37:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates HCoV-NL respiratory infection in children using RT-PCR without assessing molecular assays for neonatal sepsis against microbial cultures, so it clearly does not meet the review's participants, target condition, or reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 649,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates HCoV-NL respiratory infection in children using RT-PCR without assessing molecular assays for neonatal sepsis against microbial cultures, so it clearly does not meet the review's participants, target condition, or reference standard criteria."
+}

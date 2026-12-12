@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "16750017",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "78a36d9f420ab6e61ece4582be5ae4a37b6747112b7b0f50e2a6db7901106f40",
+ "abstract_chars": 882,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T22:58:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates endoscopic ultrasonography and CT for staging esophageal cancer, not traceable-agent sentinel node assessment in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 606,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates endoscopic ultrasonography and CT for staging esophageal cancer, not traceable-agent sentinel node assessment in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

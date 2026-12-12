@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "17001484",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5eeead840be0a52cfecd79b2217d6e4f840b9221e3ce18424a0f07b47275c56e",
+ "abstract_chars": 932,
+ "latency_s": 29.91,
+ "timestamp": "2026-11-13T23:16:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The population is children with chronic pancreatitis and spontaneous pancreatic duct leaks, not patients who have undergone pancreatic resection, so it fails the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 556,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The population is children with chronic pancreatitis and spontaneous pancreatic duct leaks, not patients who have undergone pancreatic resection, so it fails the population criterion."
+}

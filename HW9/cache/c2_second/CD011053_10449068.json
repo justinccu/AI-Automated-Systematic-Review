@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "10449068",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "30069142cd820bd76dfb26ee52c5166023637a027f5b4bd6327193bfb6273ddc",
+ "abstract_chars": 2724,
+ "latency_s": 2.32,
+ "timestamp": "2026-11-13T22:40:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates heparin prophylaxis safety in craniotomy patients and does not involve pregnant patients or diagnostic imaging (CTPA, lung scintigraphy, or MRA) for pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 882,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates heparin prophylaxis safety in craniotomy patients and does not involve pregnant patients or diagnostic imaging (CTPA, lung scintigraphy, or MRA) for pulmonary embolism."
+}

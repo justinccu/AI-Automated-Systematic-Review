@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "23939565",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "741423d8ffe18aaba14f88c38a47fbdda3eb42d39c2e37e5f51efaac09e56407",
+ "abstract_chars": 1536,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:41:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of gynecologic procedures without original diagnostic accuracy data comparing 2D and 3D saline infusion sonography against hysteroscopy, so it clearly does not meet the study design or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 824,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of gynecologic procedures without original diagnostic accuracy data comparing 2D and 3D saline infusion sonography against hysteroscopy, so it clearly does not meet the study design or index test criteria."
+}

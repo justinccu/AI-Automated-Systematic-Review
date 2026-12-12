@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23966249",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "103690c3c98b0b0ff68c52e9626ebc2975a4c7f32dc3188e4f5456bfeaede529",
+ "abstract_chars": 1740,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T23:19:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey of investigators about disclosure of amyloid imaging results, not a prospective cohort study evaluating the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 773,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a survey of investigators about disclosure of amyloid imaging results, not a prospective cohort study evaluating the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia against a reference standard."
+}

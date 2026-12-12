@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "24218407",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3d8e0ccf6ae1f49c1b10e804693f1314506bd989368b7270ca2b91710d41ee2f",
+ "abstract_chars": 1257,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:47:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a typhoid IgM flow assay (RDT) in febrile children in Cambodia (endemic area) using blood culture and PCR reference standards consistent with Grade 2, so it meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a typhoid IgM flow assay (RDT) in febrile children in Cambodia (endemic area) using blood culture and PCR reference standards consistent with Grade 2, so it meets the selection criteria."
+}

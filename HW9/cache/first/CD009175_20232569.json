@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "20232569",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "db636a75800cd285ccee7db99da2b9c05e8ca001d72c94723de370841ada8dc7",
+ "abstract_chars": 1653,
+ "latency_s": 1.12,
+ "timestamp": "2026-11-13T22:36:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns Acinetobacter baumannii infection epidemiology in adults, not the diagnostic accuracy of symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 698,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study concerns Acinetobacter baumannii infection epidemiology in adults, not the diagnostic accuracy of symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

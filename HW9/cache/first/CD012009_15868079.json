@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "15868079",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "37631d61e17d5e121d0d22e118e5e98d68cbf643e430758acfb89a146f465e1c",
+ "abstract_chars": 1279,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-13T22:38:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a choledochoduodenal fistula with cholangiocarcinoma, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 537,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a choledochoduodenal fistula with cholangiocarcinoma, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

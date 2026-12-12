@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "16945260",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f4c9d122027beacf379a3426b2d21abf6520b1ac48e640cc7d11db9512140908",
+ "abstract_chars": 0,
+ "latency_s": 36.85,
+ "timestamp": "2026-11-13T23:02:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title addresses diagnostic imaging for pulmonary embolism and no abstract is available to determine whether it involves pregnant patients, index tests (CTPA, scintigraphy, MRA), or an appropriate reference standard, so it cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 340,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "The title addresses diagnostic imaging for pulmonary embolism and no abstract is available to determine whether it involves pregnant patients, index tests (CTPA, scintigraphy, MRA), or an appropriate reference standard, so it cannot be ruled out at title/abstract screening."
+}

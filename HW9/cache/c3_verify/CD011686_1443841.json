@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "1443841",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fb096401b6e34a57e7856cc325a80a38c725bd740019fd33cc4792230abd01b6",
+ "abstract_chars": 1881,
+ "latency_s": 41.35,
+ "timestamp": "2026-11-13T23:08:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a NEXUS-like clinical decision rule (low-risk criteria that became the NEXUS criteria) for cervical spine injury in blunt trauma patients, and the abstract does not specify age, so a pediatric population cannot be ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 723,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "The study evaluates a NEXUS-like clinical decision rule (low-risk criteria that became the NEXUS criteria) for cervical spine injury in blunt trauma patients, and the abstract does not specify age, so a pediatric population cannot be ruled out at title/abstract screening."
+}

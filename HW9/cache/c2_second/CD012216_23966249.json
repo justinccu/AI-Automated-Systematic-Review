@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "23966249",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "61eb0010dbd31181a0bcebe271db201e8019957078960fd42565b273d79b69e7",
+ "abstract_chars": 1740,
+ "latency_s": 5.1,
+ "timestamp": "2026-11-13T23:13:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey of investigators' attitudes about disclosing biomarker results, not a diagnostic test accuracy study evaluating 18F-florbetapir PET for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 702,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a survey of investigators' attitudes about disclosing biomarker results, not a diagnostic test accuracy study evaluating 18F-florbetapir PET for predicting progression from MCI to dementia."
+}

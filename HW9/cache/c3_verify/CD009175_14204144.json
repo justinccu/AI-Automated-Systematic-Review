@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "14204144",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ebd136800eedb38c03f6d0c8941b13838bd1936fa92cd65f0b007e5bbd61033e",
+ "abstract_chars": 0,
+ "latency_s": 4.2,
+ "timestamp": "2026-11-13T22:49:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns whooping cough (pertussis), not Mycoplasma pneumoniae in children with community-acquired pneumonia, so it clearly does not meet the review's target condition.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 415,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The record concerns whooping cough (pertussis), not Mycoplasma pneumoniae in children with community-acquired pneumonia, so it clearly does not meet the review's target condition."
+}

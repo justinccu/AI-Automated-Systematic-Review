@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "15257118",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4f322fd8c23a89305a87b7ed3c675f33454e2f790ce5e53e3ac4c478b5cb39a5",
+ "abstract_chars": 0,
+ "latency_s": 4.67,
+ "timestamp": "2026-11-13T22:48:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates this is a treatment-focused article on community-acquired pneumonia, not a diagnostic accuracy study of clinical symptoms and signs for M. pneumoniae, and no abstract is available to suggest otherwise.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 328,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The title indicates this is a treatment-focused article on community-acquired pneumonia, not a diagnostic accuracy study of clinical symptoms and signs for M. pneumoniae, and no abstract is available to suggest otherwise."
+}

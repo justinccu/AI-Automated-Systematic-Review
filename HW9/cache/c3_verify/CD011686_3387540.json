@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "3387540",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f50b7848900d524e1c52fd75190782bbf2ea2ee833b3151182937c9a6800fd52",
+ "abstract_chars": 0,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-13T23:10:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract available, the title alone (cervical spine of children in x-ray and clinical picture) cannot rule out a study evaluating diagnostic accuracy of clinical criteria against imaging reference standards in pediatric trauma, so it should proceed to full-text screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 346,
+  "completion": 68
+ },
+ "decision": "include",
+ "reason": "With no abstract available, the title alone (cervical spine of children in x-ray and clinical picture) cannot rule out a study evaluating diagnostic accuracy of clinical criteria against imaging reference standards in pediatric trauma, so it should proceed to full-text screening."
+}

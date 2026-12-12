@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "21340299",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b9089f7524aec7cdbce9b8f29701ca188d5a6a6878651272bf782c7b7ae0446d",
+ "abstract_chars": 1818,
+ "latency_s": 2.71,
+ "timestamp": "2026-11-13T22:45:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study evaluating rapid diagnostic tests (Typhidot M and Diazo) for typhoid fever in febrile children with suspected typhoid in an endemic setting, using blood culture as reference standard (Grade 2), meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 925,
+  "completion": 75
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study evaluating rapid diagnostic tests (Typhidot M and Diazo) for typhoid fever in febrile children with suspected typhoid in an endemic setting, using blood culture as reference standard (Grade 2), meeting the selection criteria."
+}

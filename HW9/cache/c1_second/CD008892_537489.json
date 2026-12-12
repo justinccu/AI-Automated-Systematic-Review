@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "537489",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f673996871e3c04902d04848cac2df8a6d4fedc8d1b1bacadf368d4b9d5906dc",
+ "abstract_chars": 0,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:39:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Title/abstract provides insufficient information to rule out eligibility, as it concerns typhoid fever clinical and therapeutic study of Salmonella strains without details on diagnostic test accuracy or reference standards.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 305,
+  "completion": 45
+ },
+ "decision": "include",
+ "reason": "Title/abstract provides insufficient information to rule out eligibility, as it concerns typhoid fever clinical and therapeutic study of Salmonella strains without details on diagnostic test accuracy or reference standards."
+}

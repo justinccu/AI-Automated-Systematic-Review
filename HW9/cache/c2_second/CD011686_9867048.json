@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "9867048",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "94da1bc18f617f7c7b49bcd7f0417ebc900ead6f04db65bfd57a2a7a54376595",
+ "abstract_chars": 1534,
+ "latency_s": 6.97,
+ "timestamp": "2026-11-13T23:07:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates agreement between EMTs and physicians using a local EMS protocol rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and the population is predominantly adults (mean age 34).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 629,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates agreement between EMTs and physicians using a local EMS protocol rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and the population is predominantly adults (mean age 34)."
+}

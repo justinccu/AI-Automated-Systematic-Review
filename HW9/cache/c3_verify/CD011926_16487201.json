@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "16487201",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2718a4632b002a483c6f985b02e15b243cb0cb1dada8a72f437940995b17df55",
+ "abstract_chars": 1913,
+ "latency_s": 2.59,
+ "timestamp": "2026-11-13T23:12:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates prenatal PCR diagnosis of congenital CMV infection in twin pregnancies, not molecular assays for diagnosing bacterial or fungal sepsis in neonates with suspected sepsis as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 792,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates prenatal PCR diagnosis of congenital CMV infection in twin pregnancies, not molecular assays for diagnosing bacterial or fungal sepsis in neonates with suspected sepsis as required by the selection criteria."
+}

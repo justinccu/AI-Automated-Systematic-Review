@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "19546768",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "412254f88461a5779f1d47691a6e58f5b7fdc44ad5a3ac1487ac526eb2462f03",
+ "abstract_chars": 2109,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:37:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study is a consecutive series of pregnant/postpartum women with suspected pulmonary embolism undergoing CTPA or ventilation-perfusion (index tests), so it could plausibly meet the selection criteria pending confirmation of a reference test.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 667,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study is a consecutive series of pregnant/postpartum women with suspected pulmonary embolism undergoing CTPA or ventilation-perfusion (index tests), so it could plausibly meet the selection criteria pending confirmation of a reference test."
+}

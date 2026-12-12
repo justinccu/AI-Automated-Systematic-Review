@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "21145845",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b5e00d42b01997726710dcdf722964e10ddb680e54586396dd57faa13561835",
+ "abstract_chars": 1712,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:41:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates viral and host factors in hepatitis E-related pregnancy outcomes, not molecular assays for diagnosis of neonatal sepsis against microbial culture.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates viral and host factors in hepatitis E-related pregnancy outcomes, not molecular assays for diagnosis of neonatal sepsis against microbial culture."
+}

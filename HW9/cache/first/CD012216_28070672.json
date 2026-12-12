@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "28070672",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "afcc62896da8eb82b68e00d8b10a425d0ee07ddbd01e270d97b6a9b39a67c3c4",
+ "abstract_chars": 1908,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:38:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a mechanistic/genetic study of progranulin and does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia in a prospectively defined MCI cohort.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 770,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a mechanistic/genetic study of progranulin and does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia in a prospectively defined MCI cohort."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "25713403",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "97eea404fde730d3128fb16a64d2e7197862726c917ae34d877595a4427ca105",
+ "abstract_chars": 187,
+ "latency_s": 1.52,
+ "timestamp": "2026-11-13T22:42:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a scientific commentary on another study, not a primary diagnostic test accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with a dementia reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 403,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a scientific commentary on another study, not a primary diagnostic test accuracy study of 18F-florbetapir PET in a prospectively defined MCI cohort with a dementia reference standard."
+}

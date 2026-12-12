@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "6532060",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8044064de5fbb233d20cef63b980918d4f4018b2bf66931eca7926ce04a2ea46",
+ "abstract_chars": 0,
+ "latency_s": 2.93,
+ "timestamp": "2026-11-13T23:00:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns radioisotope lymphography of gastric lymph flow in stomach cancer, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 403,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record concerns radioisotope lymphography of gastric lymph flow in stomach cancer, not sentinel node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

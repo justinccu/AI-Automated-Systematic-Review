@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "18556251",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "15e59e47474381bec5d6a5908d1fe02dc46fb046b036ffa067ae618eebcaf9a4",
+ "abstract_chars": 2176,
+ "latency_s": 3.0,
+ "timestamp": "2026-11-13T23:16:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares two surgical reconstruction techniques and uses drain amylase only as part of the fistula definition, not as an index test evaluated for diagnostic accuracy against a reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 902,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study compares two surgical reconstruction techniques and uses drain amylase only as part of the fistula definition, not as an index test evaluated for diagnostic accuracy against a reference standard, so it clearly does not meet the selection criteria."
+}

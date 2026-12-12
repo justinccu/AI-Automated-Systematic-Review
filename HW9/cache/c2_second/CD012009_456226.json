@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "456226",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e27eff1d168d871ade3194e73b46d04b374d5f7f7195a0651a0768faa6a2c42c",
+ "abstract_chars": 947,
+ "latency_s": 4.1,
+ "timestamp": "2026-11-13T23:12:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report about chronic pancreatitis and pancreatic duct arteriovenous fistula, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 499,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report about chronic pancreatitis and pancreatic duct arteriovenous fistula, not a diagnostic accuracy study of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

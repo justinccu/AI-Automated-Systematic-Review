@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "11040149",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a403b9b84242e3fbfb679a777b1b5a8c426a4dae6ea1874514f3fc46d42f20e",
+ "abstract_chars": 1385,
+ "latency_s": 2.3,
+ "timestamp": "2026-11-13T22:40:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on etiology and diagnostic tests for community-acquired pneumonia and does not report data on clinical symptoms and signs for diagnosing Mycoplasma pneumoniae in sufficient detail to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 661,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on etiology and diagnostic tests for community-acquired pneumonia and does not report data on clinical symptoms and signs for diagnosing Mycoplasma pneumoniae in sufficient detail to construct 2x2 tables."
+}

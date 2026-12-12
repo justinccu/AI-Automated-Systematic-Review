@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "12616512",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "56c4a02fb879f893bbf8f1a2d1223474d3a2fb8fca9009799888a2084a49c55d",
+ "abstract_chars": 701,
+ "latency_s": 3.67,
+ "timestamp": "2026-11-13T22:42:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates nerve transfer surgery for brachial plexus root avulsions, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 461,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates nerve transfer surgery for brachial plexus root avulsions, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients."
+}

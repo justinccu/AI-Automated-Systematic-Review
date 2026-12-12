@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "18651147",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7464a1e24668630d238423098f0cc62f674efa3891db0493d5561dcbcb7da208",
+ "abstract_chars": 1365,
+ "latency_s": 2.53,
+ "timestamp": "2026-11-13T22:58:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates contrast enhancement quality on CTPA rather than diagnostic accuracy against a reference standard, so it does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 566,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates contrast enhancement quality on CTPA rather than diagnostic accuracy against a reference standard, so it does not meet the selection criteria."
+}

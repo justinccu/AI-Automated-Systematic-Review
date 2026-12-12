@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "16637242",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6eb57d514860106dc4222f0847d7b2b9bd5a0f739474ce2ce7896165947de330",
+ "abstract_chars": 779,
+ "latency_s": 15.72,
+ "timestamp": "2026-11-13T23:12:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns rotavirus surveillance in children with gastroenteritis, which clearly does not meet the criteria for participants (neonates with suspected sepsis) or the target condition (culture-positive bacterial and fungal sepsis).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 527,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record concerns rotavirus surveillance in children with gastroenteritis, which clearly does not meet the criteria for participants (neonates with suspected sepsis) or the target condition (culture-positive bacterial and fungal sepsis)."
+}

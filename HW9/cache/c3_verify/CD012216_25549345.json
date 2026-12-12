@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25549345",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "15209c415adf263ca7446470f8d65353872bfed90e807820e190abc3b0cd754f",
+ "abstract_chars": 1389,
+ "latency_s": 9.98,
+ "timestamp": "2026-11-13T23:19:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a cross-sectional comparison of regional tracer uptake across AD, MCI, and control groups with no longitudinal follow-up, so it cannot assess progression from MCI to dementia as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 785,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study is a cross-sectional comparison of regional tracer uptake across AD, MCI, and control groups with no longitudinal follow-up, so it cannot assess progression from MCI to dementia as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "10953975",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "45efbe9ad3889f78d6de99acfb16ceecf7bf03bcea0abf1fb3e6d33d536b276d",
+ "abstract_chars": 1560,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:36:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns cytokine production in lymphoproliferative disorders and does not evaluate sentinel node assessment or diagnostic accuracy for groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study concerns cytokine production in lymphoproliferative disorders and does not evaluate sentinel node assessment or diagnostic accuracy for groin lymph node metastasis in vulval cancer."
+}

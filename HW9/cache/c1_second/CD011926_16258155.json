@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "16258155",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68ea35a50de69633c02d50b50521da5a0da08352689250072c32f44039563ee5",
+ "abstract_chars": 1428,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:41:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a real-time PCR molecular assay for detecting bacterial DNA in neonates with suspected sepsis against blood culture, matching the review's participants, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 537,
+  "completion": 47
+ },
+ "decision": "include",
+ "reason": "The study evaluates a real-time PCR molecular assay for detecting bacterial DNA in neonates with suspected sepsis against blood culture, matching the review's participants, index test, and reference standard criteria."
+}

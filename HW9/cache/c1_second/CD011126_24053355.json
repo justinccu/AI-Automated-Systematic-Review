@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "24053355",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4990fd01479f29d0f15c92ff4575c2df37516f81780df0a523494b1eb10cfd49",
+ "abstract_chars": 2156,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:41:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns the crystal structure and enzymology of Toxoplasma gondii thymidylate synthase-dihydrofolate reductase, with no relevance to 2D/3D saline infusion sonography, intracavitary uterine lesions, or hysteroscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 997,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This record concerns the crystal structure and enzymology of Toxoplasma gondii thymidylate synthase-dihydrofolate reductase, with no relevance to 2D/3D saline infusion sonography, intracavitary uterine lesions, or hysteroscopy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "12645443",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "548d7f04cbf362dbe3627c6c35b14ab2c602b660ece9fea81bbce2811a364f26",
+ "abstract_chars": 1462,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-13T22:37:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective review addresses respiratory management and weaning in children with spinal cord injuries and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 563,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This retrospective review addresses respiratory management and weaning in children with spinal cord injuries and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule."
+}

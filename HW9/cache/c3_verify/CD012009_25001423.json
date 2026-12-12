@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "25001423",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f1f95d77f2cfe88ff0803a6639d4ac5c649f3c73bae077d688a3cc8b34aff72c",
+ "abstract_chars": 1051,
+ "latency_s": 4.02,
+ "timestamp": "2026-11-13T23:17:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports sensitivity and specificity of drain amylase on POD5 (\u226548 hours) for diagnosing pancreatic fistula after pancreatic resection, meeting the review's criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 672,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study reports sensitivity and specificity of drain amylase on POD5 (\u226548 hours) for diagnosing pancreatic fistula after pancreatic resection, meeting the review's criteria."
+}

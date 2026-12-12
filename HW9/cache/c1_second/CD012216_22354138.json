@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "22354138",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "df85a7ad50b2e75f6ceed75fcc5a82a1bdd1da159c521a873013323d019eb096",
+ "abstract_chars": 1944,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:42:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an in vitro autoradiography study of postmortem brain tissue, not a prospective cohort of patients with MCI undergoing 18F-florbetapir PET with clinical follow-up to dementia, so it does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 770,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is an in vitro autoradiography study of postmortem brain tissue, not a prospective cohort of patients with MCI undergoing 18F-florbetapir PET with clinical follow-up to dementia, so it does not meet the selection criteria."
+}

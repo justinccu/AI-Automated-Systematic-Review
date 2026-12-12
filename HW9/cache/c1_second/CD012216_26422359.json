@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26422359",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abb625b49c2cde526e4afc97e92eaeaf885902b7a0a5874dbe389d9764a2bde3",
+ "abstract_chars": 1282,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:42:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study examines MCI patients with florbetapir and AD conversion outcomes, and the title/abstract do not clearly rule out meeting the criteria (e.g., prospective MCI cohort with reference-standard dementia diagnosis), so it warrants full-text assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 654,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The study examines MCI patients with florbetapir and AD conversion outcomes, and the title/abstract do not clearly rule out meeting the criteria (e.g., prospective MCI cohort with reference-standard dementia diagnosis), so it warrants full-text assessment."
+}

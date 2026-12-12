@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "12704745",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7edb22f2c263862b910bb5550aa58ca3e994b9c6aeb9de375bf5db32ceab0854",
+ "abstract_chars": 1728,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:40:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates fetal circulation in diabetic pregnancies and does not assess CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 562,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates fetal circulation in diabetic pregnancies and does not assess CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnant patients."
+}

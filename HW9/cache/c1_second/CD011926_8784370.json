@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "8784370",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0f602e9c3a1468289011189b0db80963c6a8f9370bfd50e70636a26c7c8ea9e0",
+ "abstract_chars": 1962,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:42:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates HIV-1 detection in breast milk for vertical transmission, not molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it clearly does not meet the review's population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 702,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates HIV-1 detection in breast milk for vertical transmission, not molecular assays for diagnosing bacterial or fungal sepsis in neonates, so it clearly does not meet the review's population and target condition criteria."
+}

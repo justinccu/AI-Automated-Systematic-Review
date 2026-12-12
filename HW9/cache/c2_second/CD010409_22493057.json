@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "22493057",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cf6b232d6f7c0f773d55644609788d54d8deb6068cd15b5889c41097ddc8f34c",
+ "abstract_chars": 1293,
+ "latency_s": 2.9,
+ "timestamp": "2026-11-13T22:56:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is about proton beam therapy for bronchial mucoepidermoid carcinoma, not vulval cancer, and does not involve sentinel node assessment or groin lymph node evaluation.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 583,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study is about proton beam therapy for bronchial mucoepidermoid carcinoma, not vulval cancer, and does not involve sentinel node assessment or groin lymph node evaluation."
+}

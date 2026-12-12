@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "11385329",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fd4e1938ab349faa7f40549f06203c72982df880c1ce5ce49507ef52c39be8bc",
+ "abstract_chars": 1706,
+ "latency_s": 2.22,
+ "timestamp": "2026-11-13T22:41:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a local EMS selective immobilization protocol rather than the NEXUS criteria or Canadian C-spine Rule, and it does not focus on a pediatric population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 649,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a local EMS selective immobilization protocol rather than the NEXUS criteria or Canadian C-spine Rule, and it does not focus on a pediatric population."
+}

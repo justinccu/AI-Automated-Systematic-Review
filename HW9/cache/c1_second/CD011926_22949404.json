@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "22949404",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7c644bf96ea69bb0aec3da7ff983b142d0471ec7d439b1997d3f18e3660e87c1",
+ "abstract_chars": 1545,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:41:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates respiratory viruses as predictors of bronchiolitis severity in infants, not molecular assays for diagnosing culture-positive sepsis in neonates, so it clearly does not meet the participants/index test/outcome criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 601,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates respiratory viruses as predictors of bronchiolitis severity in infants, not molecular assays for diagnosing culture-positive sepsis in neonates, so it clearly does not meet the participants/index test/outcome criteria."
+}

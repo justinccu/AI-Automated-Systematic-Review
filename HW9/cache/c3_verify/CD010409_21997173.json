@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "21997173",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cb61482bb2ecde185cc9dbcb9b8af558ecddcb0e652288bebe83c8f712a4fabd",
+ "abstract_chars": 1593,
+ "latency_s": 5.54,
+ "timestamp": "2026-11-13T22:59:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node procedures using traceable agents (blue dye, technetium, or combined) in women with vulvar cancer and reports false-negative rates, suggesting diagnostic accuracy data against nodal status could be extractable, so it cannot be clearly excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 709,
+  "completion": 76
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node procedures using traceable agents (blue dye, technetium, or combined) in women with vulvar cancer and reports false-negative rates, suggesting diagnostic accuracy data against nodal status could be extractable, so it cannot be clearly excluded at title/abstract screening."
+}

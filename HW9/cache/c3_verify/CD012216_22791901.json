@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "22791901",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ae0a93f627397b3a439227e8573a867750cd15682897fb094e88e0bc8e8d92db",
+ "abstract_chars": 817,
+ "latency_s": 7.54,
+ "timestamp": "2026-11-13T23:18:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares florbetapir and PiB in cognitively normal and AD patients, not in a prospectively defined MCI cohort with follow-up to dementia, so it does not meet the review's population or DTA design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study compares florbetapir and PiB in cognitively normal and AD patients, not in a prospectively defined MCI cohort with follow-up to dementia, so it does not meet the review's population or DTA design criteria."
+}

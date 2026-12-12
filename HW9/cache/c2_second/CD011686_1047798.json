@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "1047798",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ff8667da340abacd17a7101446719b0abd73a2abf29f7e0d9ea20764ae4233ec",
+ "abstract_chars": 0,
+ "latency_s": 2.15,
+ "timestamp": "2026-11-13T22:41:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on nursing care for totally dependent patients and does not involve pediatric trauma or diagnostic accuracy of cervical spine triage tools.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 290,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on nursing care for totally dependent patients and does not involve pediatric trauma or diagnostic accuracy of cervical spine triage tools."
+}

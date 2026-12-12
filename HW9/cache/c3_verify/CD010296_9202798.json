@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "9202798",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b17625b18426e1bce4de33b80eb371a06bca25122c8332b814813e53bb53a898",
+ "abstract_chars": 917,
+ "latency_s": 50.37,
+ "timestamp": "2026-11-13T22:57:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not evaluate endoleak detection after EVAR using ultrasound and CT scan, as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 545,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The study does not evaluate endoleak detection after EVAR using ultrasound and CT scan, as required by the selection criteria."
+}

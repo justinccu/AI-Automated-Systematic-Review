@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "23966249",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "61eb0010dbd31181a0bcebe271db201e8019957078960fd42565b273d79b69e7",
+ "abstract_chars": 1740,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:42:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey of investigators' attitudes about disclosing amyloid imaging results, not a diagnostic test accuracy study assessing progression from MCI to dementia with a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 669,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a survey of investigators' attitudes about disclosing amyloid imaging results, not a diagnostic test accuracy study assessing progression from MCI to dementia with a reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "3348242",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a6140b528fe60f3b09f27533a246a1e1fc6e2f7ecd26784a987f55ccf38d4d8",
+ "abstract_chars": 2600,
+ "latency_s": 1.51,
+ "timestamp": "2026-11-13T22:41:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates echocardiography, not one of the review's index tests (CTPA, lung scintigraphy, or MRA), and does not address pregnant patients suspected of pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates echocardiography, not one of the review's index tests (CTPA, lung scintigraphy, or MRA), and does not address pregnant patients suspected of pulmonary embolism."
+}

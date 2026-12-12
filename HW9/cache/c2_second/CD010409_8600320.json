@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "8600320",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4607227d93603d41eb56796e99978d22fcabc2df6ddb1d09f1e2e1bcbcf7feb7",
+ "abstract_chars": 2192,
+ "latency_s": 6.75,
+ "timestamp": "2026-11-13T22:58:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates HTLV-1 infection and thymic atrophy in a rabbit model of adult T cell leukemia-lymphoma, which is unrelated to sentinel lymph node assessment or vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 802,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This study investigates HTLV-1 infection and thymic atrophy in a rabbit model of adult T cell leukemia-lymphoma, which is unrelated to sentinel lymph node assessment or vulval cancer."
+}

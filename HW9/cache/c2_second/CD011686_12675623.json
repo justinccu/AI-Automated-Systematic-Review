@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "12675623",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2c25fdd06211bd3f1557d88e227f2b351acc51179341d1c27420dec21e10e560",
+ "abstract_chars": 2277,
+ "latency_s": 2.48,
+ "timestamp": "2026-11-13T23:03:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a modified adult cervical spine clearance protocol's impact on clinical outcomes (time to clearance, length of stay) rather than assessing the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 731,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a modified adult cervical spine clearance protocol's impact on clinical outcomes (time to clearance, length of stay) rather than assessing the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard."
+}

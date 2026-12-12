@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "17057892",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7c70c312963bb61edccd9ce2b58ed7707c702bae320dd0ade2a6a3a6dfb5701f",
+ "abstract_chars": 1431,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:41:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study addresses classification of thoracolumbar spine fractures and does not evaluate the NEXUS criteria or Canadian C-spine Rule in pediatric cervical spine injury.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 531,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study addresses classification of thoracolumbar spine fractures and does not evaluate the NEXUS criteria or Canadian C-spine Rule in pediatric cervical spine injury."
+}

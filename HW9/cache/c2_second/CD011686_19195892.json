@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "19195892",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "aa9c0fe8eb3b325ccdf12085c2c57a768a544a7774508e13672c602eeeb74c01",
+ "abstract_chars": 859,
+ "latency_s": 2.4,
+ "timestamp": "2026-11-13T23:04:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a benign tumor (osteochondroma) causing dysphagia and sleep apnea, not a study evaluating the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 467,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a benign tumor (osteochondroma) causing dysphagia and sleep apnea, not a study evaluating the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

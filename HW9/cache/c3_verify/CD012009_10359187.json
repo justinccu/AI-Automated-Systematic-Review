@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "10359187",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "88991147eb38c445d377c2e85ee6cfa1aae021b65d587822f5a5598d165fd2a2",
+ "abstract_chars": 3154,
+ "latency_s": 3.23,
+ "timestamp": "2026-11-13T23:15:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pediatric patients with blunt pancreatic trauma rather than people who have undergone pancreatic resection, and it does not evaluate amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1000,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study population is pediatric patients with blunt pancreatic trauma rather than people who have undergone pancreatic resection, and it does not evaluate amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak."
+}

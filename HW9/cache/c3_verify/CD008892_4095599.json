@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "4095599",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cb63febd0764619267ee153227d1253ba4bc85ef39f459cc1a0587c16d3fa484",
+ "abstract_chars": 832,
+ "latency_s": 7.43,
+ "timestamp": "2026-11-13T22:48:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses immunogenicity of a typhoid vaccine in healthy volunteers rather than diagnostic accuracy of an RDT in symptomatic patients in endemic areas, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study assesses immunogenicity of a typhoid vaccine in healthy volunteers rather than diagnostic accuracy of an RDT in symptomatic patients in endemic areas, so it clearly does not meet the selection criteria."
+}

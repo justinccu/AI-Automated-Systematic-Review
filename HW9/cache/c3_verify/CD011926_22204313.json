@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "22204313",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9909a651eee7849db6c417424faef502c50827ead3cc889c80cdc0592002b495",
+ "abstract_chars": 1996,
+ "latency_s": 2.59,
+ "timestamp": "2026-11-13T23:13:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PMTCT intervention uptake and HIV stigma in Kenyan mothers/infants, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial culture, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 836,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PMTCT intervention uptake and HIV stigma in Kenyan mothers/infants, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial culture, so it clearly fails the selection criteria."
+}

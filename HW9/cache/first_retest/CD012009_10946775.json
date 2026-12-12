@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD012009",
+ "pmid": "10946775",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a7b5954e1a4682d8d73cb7d205f632262aeee2a53ea9dc264a015cb9c8789a24",
+ "abstract_chars": 2394,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:38:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns pancreatic transplantation, not pancreatic resection, so it does not meet the criterion of evaluating patients who underwent pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 820,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "This study concerns pancreatic transplantation, not pancreatic resection, so it does not meet the criterion of evaluating patients who underwent pancreatic resection."
+}

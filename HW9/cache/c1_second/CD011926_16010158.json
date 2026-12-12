@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "16010158",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c2cbf30cc823869d1e20705982d0edb6ba0ffe82eb5dd605283229d32b0aa80c",
+ "abstract_chars": 1359,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-13T22:41:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates a p24 antigen assay for HIV-1 infection, not a molecular assay for bacterial or fungal sepsis, so it clearly does not meet the review's target condition and index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 542,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates a p24 antigen assay for HIV-1 infection, not a molecular assay for bacterial or fungal sepsis, so it clearly does not meet the review's target condition and index test criteria."
+}

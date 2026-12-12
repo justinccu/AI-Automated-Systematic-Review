@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "1480408",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "142270cd1ed346411751ab93673f7df174c221c7a1e6a7be49ed3836ebd6e3f7",
+ "abstract_chars": 622,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:41:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns virologic diagnosis of HIV infection in children, not molecular diagnosis of bacterial or fungal sepsis in neonates, so it clearly does not meet the participants/condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 368,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The record concerns virologic diagnosis of HIV infection in children, not molecular diagnosis of bacterial or fungal sepsis in neonates, so it clearly does not meet the participants/condition criteria."
+}

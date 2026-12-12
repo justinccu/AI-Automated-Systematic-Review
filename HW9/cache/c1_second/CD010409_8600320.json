@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "8600320",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4607227d93603d41eb56796e99978d22fcabc2df6ddb1d09f1e2e1bcbcf7feb7",
+ "abstract_chars": 2192,
+ "latency_s": 0.87,
+ "timestamp": "2026-11-13T22:40:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns HTLV-1 infection and ATLL in rabbits, with no relevance to sentinel node assessment or vulval cancer diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This record concerns HTLV-1 infection and ATLL in rabbits, with no relevance to sentinel node assessment or vulval cancer diagnosis."
+}

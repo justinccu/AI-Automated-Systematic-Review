@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23624169",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3458868653f2565a90fb21156c7baf63e8dc7226bb1a30a161ef31060566401f",
+ "abstract_chars": 1871,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T23:18:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional study of factors (ApoE4, age, cognitive status) affecting regional amyloid density across diagnostic groups, not a longitudinal DTA study evaluating 18F-florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 938,
+  "completion": 78
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional study of factors (ApoE4, age, cognitive status) affecting regional amyloid density across diagnostic groups, not a longitudinal DTA study evaluating 18F-florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard."
+}

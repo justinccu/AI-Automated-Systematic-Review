@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "12548055",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "289ee321312849e29f4abe2a5b6e5bba6c28510448f7118f6d2dfefebf47a022",
+ "abstract_chars": 2217,
+ "latency_s": 12.19,
+ "timestamp": "2026-11-13T23:15:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates management of childhood pancreatitis and does not assess amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 848,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates management of childhood pancreatitis and does not assess amylase in drain fluid for diagnosing pancreatic leak after pancreatic resection, so it clearly fails the selection criteria."
+}

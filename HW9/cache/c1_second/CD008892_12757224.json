@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "12757224",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "29bb06d63d55eab247b224557e35c55a95f52949dfb341896c0b0c21f6f85f89",
+ "abstract_chars": 1507,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:39:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive bacteriology/antibiotic-sensitivity survey of blood culture isolates with no evaluation of rapid diagnostic test accuracy against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 610,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive bacteriology/antibiotic-sensitivity survey of blood culture isolates with no evaluation of rapid diagnostic test accuracy against a reference standard."
+}

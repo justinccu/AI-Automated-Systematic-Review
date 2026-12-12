@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "22204313",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "80f62d631880851d27789fe2041e2800f94efbdd8f2920d4d7fa5a03d3b078e2",
+ "abstract_chars": 1996,
+ "latency_s": 10.48,
+ "timestamp": "2026-11-13T23:08:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates HIV-1 PCR for determining infant HIV status in the context of PMTCT uptake, not molecular assays for diagnosing bacterial or fungal sepsis in neonates with suspected sepsis against microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 761,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates HIV-1 PCR for determining infant HIV status in the context of PMTCT uptake, not molecular assays for diagnosing bacterial or fungal sepsis in neonates with suspected sepsis against microbial cultures."
+}

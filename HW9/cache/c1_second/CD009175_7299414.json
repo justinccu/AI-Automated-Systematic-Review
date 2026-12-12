@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "7299414",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "41966b53828e0f511c2087fa4fba38ba863502e6fd805710a162301e693a68bb",
+ "abstract_chars": 989,
+ "latency_s": 1.33,
+ "timestamp": "2026-11-13T22:40:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about seasonal mortality from cerebrovascular disease in England and Wales, not diagnostic accuracy of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 462,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "This study is about seasonal mortality from cerebrovascular disease in England and Wales, not diagnostic accuracy of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly fails the selection criteria."
+}

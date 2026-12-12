@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "3819836",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "661de8893230766c54d4ee0d4601347e31fa337ebfb99da6269425db5929784c",
+ "abstract_chars": 1579,
+ "latency_s": 2.24,
+ "timestamp": "2026-11-13T23:06:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates the biomechanics and pathology of shaken baby syndrome and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 587,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study investigates the biomechanics and pathology of shaken baby syndrome and does not evaluate the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule."
+}

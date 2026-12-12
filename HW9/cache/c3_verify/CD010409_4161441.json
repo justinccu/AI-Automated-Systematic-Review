@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "4161441",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b6be0add651fd4345b30036f0e3a9e6f481a2b8c98a9b95919e0fb8069c58c1e",
+ "abstract_chars": 0,
+ "latency_s": 4.46,
+ "timestamp": "2026-11-13T23:00:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns lymph nodes draining breast cancer, not vulval cancer, so it clearly fails the population criterion of women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 370,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The record concerns lymph nodes draining breast cancer, not vulval cancer, so it clearly fails the population criterion of women with vulval cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "9282488",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0e08cc19b495b3e54747290e0dd15691858e0fc67c11b8707279d0fb831c5ec0",
+ "abstract_chars": 2889,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T22:52:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not confirm M. pneumoniae using serology or other laboratory methods and does not report data on clinical symptoms and signs for constructing 2x2 diagnostic accuracy tables, as its focus is on mortality predictors in ALRI.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1129,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study does not confirm M. pneumoniae using serology or other laboratory methods and does not report data on clinical symptoms and signs for constructing 2x2 diagnostic accuracy tables, as its focus is on mortality predictors in ALRI."
+}

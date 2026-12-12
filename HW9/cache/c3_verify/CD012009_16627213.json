@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "16627213",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "53442c21326096a792f774b57c740cab5b859e10596c18cb8382245e46a45483",
+ "abstract_chars": 2658,
+ "latency_s": 14.02,
+ "timestamp": "2026-11-13T23:16:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain fluid amylase measured on or after postoperative day 5 (i.e., \u226548 hours) for diagnosing pancreatic leak in patients who underwent pancreaticoduodenectomy, meeting the review's index test, timing, and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1011,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain fluid amylase measured on or after postoperative day 5 (i.e., \u226548 hours) for diagnosing pancreatic leak in patients who underwent pancreaticoduodenectomy, meeting the review's index test, timing, and population criteria."
+}

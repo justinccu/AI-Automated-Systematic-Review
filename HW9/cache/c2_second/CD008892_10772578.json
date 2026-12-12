@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "10772578",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4774b76d9e19d52f8b342f121a750d7ca65df8483f1adfb5ba1bdceba38e958c",
+ "abstract_chars": 1246,
+ "latency_s": 8.06,
+ "timestamp": "2026-11-13T22:39:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of an antibody-based test (prototype RDT/ELISA) for detecting Salmonella Paratyphi A infection in febrile patients, using hemoculture as the reference standard, which plausibly meets the inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 601,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of an antibody-based test (prototype RDT/ELISA) for detecting Salmonella Paratyphi A infection in febrile patients, using hemoculture as the reference standard, which plausibly meets the inclusion criteria."
+}

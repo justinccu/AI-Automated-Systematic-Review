@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "22334008",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "dae0509f1d2824e82d52fb6cd94e15eff5c79791aad5d84cf5212560125c2f49",
+ "abstract_chars": 0,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:40:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns lung cancer lymph node mapping, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 297,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The record concerns lung cancer lymph node mapping, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population and intervention criteria."
+}

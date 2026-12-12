@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "16015408",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "925c273e59aacb1251f59607381bfb613076ebd19b76d86c8e3c7ff0fa2da7a6",
+ "abstract_chars": 2221,
+ "latency_s": 8.25,
+ "timestamp": "2026-11-13T22:58:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of patients with amaurosis fugax (retinal artery thrombi), not pregnant patients suspected of pulmonary embolism, and it does not evaluate the index tests (CTPA, lung scintigraphy, MRA) for diagnosing PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 858,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of patients with amaurosis fugax (retinal artery thrombi), not pregnant patients suspected of pulmonary embolism, and it does not evaluate the index tests (CTPA, lung scintigraphy, MRA) for diagnosing PE."
+}

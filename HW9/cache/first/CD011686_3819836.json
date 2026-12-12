@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "3819836",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "661de8893230766c54d4ee0d4601347e31fa337ebfb99da6269425db5929784c",
+ "abstract_chars": 1579,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-13T22:37:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns shaken baby syndrome and head injury mechanisms, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule for cervical spine injury.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 548,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study concerns shaken baby syndrome and head injury mechanisms, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule for cervical spine injury."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11222171",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "24c3c5e48ae547f8727061742266e54c941dd905b2d8e9bdb34b1199bcb5a1eb",
+ "abstract_chars": 1422,
+ "latency_s": 2.65,
+ "timestamp": "2026-11-13T22:49:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is not restricted to children and adolescents\u2014this adult outpatient clinic cohort (empirical cephalosporins/macrolides, Coxiella predominance, no pediatric indication) fails the criterion requiring children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 723,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study population is not restricted to children and adolescents\u2014this adult outpatient clinic cohort (empirical cephalosporins/macrolides, Coxiella predominance, no pediatric indication) fails the criterion requiring children with community-acquired pneumonia."
+}

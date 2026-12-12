@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "7570975",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "25416064623b9ed6296e221278bc364794b909b9d10e45479f11633ee6cf2ba2",
+ "abstract_chars": 1973,
+ "latency_s": 2.32,
+ "timestamp": "2026-11-13T22:52:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on bacterial pneumonia in bone marrow transplant recipients and does not address Mycoplasma pneumoniae diagnosis or diagnostic accuracy of symptoms/signs in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 839,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on bacterial pneumonia in bone marrow transplant recipients and does not address Mycoplasma pneumoniae diagnosis or diagnostic accuracy of symptoms/signs in children with community-acquired pneumonia."
+}

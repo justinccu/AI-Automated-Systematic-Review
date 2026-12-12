@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26537049",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "584f6433a8be10d3061a6909f621eb459bab96b63d11eb11383be6ae30e61918",
+ "abstract_chars": 1641,
+ "latency_s": 9.97,
+ "timestamp": "2026-11-13T23:20:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates associations between amyloid burden and blood pressure/cerebral blood flow regulation in aMCI, with no assessment of the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia and no reference standard for dementia diagnosis applied.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 828,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study investigates associations between amyloid burden and blood pressure/cerebral blood flow regulation in aMCI, with no assessment of the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia and no reference standard for dementia diagnosis applied."
+}

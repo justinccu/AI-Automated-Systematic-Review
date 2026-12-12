@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23137949",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a8129b1901605af7e7556b8dfbfdc8e366ce9e33178ead3a7759917302ca07fa",
+ "abstract_chars": 2887,
+ "latency_s": 2.98,
+ "timestamp": "2026-11-13T23:18:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a cross-sectional analysis of amyloid deposition in presenilin 1 mutation carriers and does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia using a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1127,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study is a cross-sectional analysis of amyloid deposition in presenilin 1 mutation carriers and does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia using a reference standard."
+}

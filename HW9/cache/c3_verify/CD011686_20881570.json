@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "20881570",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7c86f4be38fbc03ed496c82adab15cbe40bb17049bd04aedd0259608de05c91c",
+ "abstract_chars": 1487,
+ "latency_s": 3.29,
+ "timestamp": "2026-11-13T23:09:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This surgical case series on rotational vertebral artery syndrome does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients, failing the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 647,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This surgical case series on rotational vertebral artery syndrome does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients, failing the index test criterion."
+}

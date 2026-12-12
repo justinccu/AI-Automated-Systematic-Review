@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "22419635",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3577c6a39ff12809f3ac3cbc7566307de4ddf9b29747e3dfc0ab5f19033dd230",
+ "abstract_chars": 0,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:40:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a subdural haematoma complication after obstetric epidural anaesthesia and does not address imaging for suspected pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 259,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a subdural haematoma complication after obstetric epidural anaesthesia and does not address imaging for suspected pulmonary embolism in pregnancy."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "579595",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d271ed0b0815137a468aa2a2e93369b1f712075481d08f81eb0cf3ca99d9c053",
+ "abstract_chars": 608,
+ "latency_s": 3.55,
+ "timestamp": "2026-11-13T22:52:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a postmortem case report of cerebral venous thrombosis in an infant and does not involve children with community-acquired pneumonia, M. pneumoniae testing, or clinical symptoms/signs for its diagnosis, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The record is a postmortem case report of cerebral venous thrombosis in an infant and does not involve children with community-acquired pneumonia, M. pneumoniae testing, or clinical symptoms/signs for its diagnosis, so it clearly fails the selection criteria."
+}

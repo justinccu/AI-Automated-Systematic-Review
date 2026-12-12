@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "20447562",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "313098561bff30e1f11f3b97dd2201f330dffd51c1cf4c96298effe36e943dd0",
+ "abstract_chars": 1834,
+ "latency_s": 7.85,
+ "timestamp": "2026-11-13T21:55:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pilot study of safety, biodistribution, and dosimetry in healthy subjects and AD patients, not a prospective MCI cohort study assessing diagnostic accuracy for progression to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 891,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a pilot study of safety, biodistribution, and dosimetry in healthy subjects and AD patients, not a prospective MCI cohort study assessing diagnostic accuracy for progression to dementia."
+}

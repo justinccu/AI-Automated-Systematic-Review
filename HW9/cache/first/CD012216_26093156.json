@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "26093156",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c62f730df2556046b00919a1d7d963b978c985d9fcfb14937de7975a617af6b1",
+ "abstract_chars": 1206,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:38:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study uses 18F-florbetapir PET in an MCI cohort (ADNI2) to predict decline, and the abstract does not provide enough information to rule out meeting the DTA and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The study uses 18F-florbetapir PET in an MCI cohort (ADNI2) to predict decline, and the abstract does not provide enough information to rule out meeting the DTA and reference standard criteria."
+}

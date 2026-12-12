@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "17001543",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "aca2bd6f996b2aa7d5bd67425be9361af262216c0453b7d7bf22251b74edfb8b",
+ "abstract_chars": 1592,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T22:50:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children with general respiratory tract infections, not specifically community-acquired pneumonia as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 774,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The study population is children with general respiratory tract infections, not specifically community-acquired pneumonia as required by the selection criteria."
+}

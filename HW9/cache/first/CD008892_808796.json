@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "808796",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "73c5e2b7c09ed0bb22047d8319e76f3935f047ae3b6dbc0c7b24e4ffe9ba8240",
+ "abstract_chars": 369,
+ "latency_s": 1.38,
+ "timestamp": "2026-11-13T22:35:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series of primary bacterial aortic aneurysm, not a diagnostic accuracy study of enteric fever RDTs in febrile patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 347,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This is a case series of primary bacterial aortic aneurysm, not a diagnostic accuracy study of enteric fever RDTs in febrile patients."
+}

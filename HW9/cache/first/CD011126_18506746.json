@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "18506746",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "038cfc433a4fe0ac6b87de422578bb5e2aaad17271c1f3f16be526b3fbef0dc1",
+ "abstract_chars": 1402,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:37:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates preoperative sonography in girls with inguinal masses, not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 839,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates preoperative sonography in girls with inguinal masses, not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria."
+}

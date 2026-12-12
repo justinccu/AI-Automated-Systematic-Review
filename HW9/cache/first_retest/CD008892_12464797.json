@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD008892",
+ "pmid": "12464797",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d48c4b442303bfda52db5a164e494ed8a06192a7676743875f528f8317763f48",
+ "abstract_chars": 2177,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:38:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic mutagenicity study using Salmonella typhimurium strains, not a diagnostic accuracy study of enteric fever RDTs in febrile patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 851,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is a basic mutagenicity study using Salmonella typhimurium strains, not a diagnostic accuracy study of enteric fever RDTs in febrile patients."
+}

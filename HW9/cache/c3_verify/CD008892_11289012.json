@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "11289012",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d2fcec69a7c7ecf6329918f5f7ca20d5224b3b8ebe1a6a13e47097f7f2608f4b",
+ "abstract_chars": 1417,
+ "latency_s": 2.89,
+ "timestamp": "2026-11-13T22:44:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test is a dipstick assay for Leptospira-specific IgM (leptospirosis), not an RDT for Salmonella Typhi or Paratyphi A, so it fails the review's target condition/index test criterion despite including typhoid fever patients only as a comparator group.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 80
+ },
+ "decision": "exclude",
+ "reason": "The index test is a dipstick assay for Leptospira-specific IgM (leptospirosis), not an RDT for Salmonella Typhi or Paratyphi A, so it fails the review's target condition/index test criterion despite including typhoid fever patients only as a comparator group."
+}

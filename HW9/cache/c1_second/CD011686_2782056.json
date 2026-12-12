@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "2782056",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e01de402e7879373eaa82709268bbe260aef6f1c8144564d94fb0e19743ff64c",
+ "abstract_chars": 718,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:41:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about head posture and dentofacial asymmetries in muscular torticollis patients and does not evaluate the NEXUS criteria or Canadian C-spine Rule for cervical spine injury in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 391,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study is about head posture and dentofacial asymmetries in muscular torticollis patients and does not evaluate the NEXUS criteria or Canadian C-spine Rule for cervical spine injury in pediatric blunt trauma."
+}

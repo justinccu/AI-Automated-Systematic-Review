@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "18215758",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "40da4b9223173c91dc11f73325f4c513ff728a69ab8fdf0b3a9f3d183b64ec3f",
+ "abstract_chars": 1510,
+ "latency_s": 2.38,
+ "timestamp": "2026-11-13T22:58:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates traceable-agent sentinel node imaging techniques in vulvar cancer patients, and the abstract does not rule out comparison with histological examination after IFL or availability of 2x2 data, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The study evaluates traceable-agent sentinel node imaging techniques in vulvar cancer patients, and the abstract does not rule out comparison with histological examination after IFL or availability of 2x2 data, so it cannot be excluded at title/abstract screening."
+}

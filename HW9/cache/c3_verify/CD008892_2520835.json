@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "2520835",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6e53646984fe47de4ec601d900d4351ddf9218eccefc08a04c8270d3e8319ab9",
+ "abstract_chars": 1156,
+ "latency_s": 3.39,
+ "timestamp": "2026-11-13T22:47:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses the Widal test only as a phenotype in already bacteriologically confirmed typhoid cases and does not evaluate a commercially available rapid diagnostic test or prototype for detecting S. Typhi/Paratyphi in symptomatic patients, failing the review's index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study uses the Widal test only as a phenotype in already bacteriologically confirmed typhoid cases and does not evaluate a commercially available rapid diagnostic test or prototype for detecting S. Typhi/Paratyphi in symptomatic patients, failing the review's index test criterion."
+}

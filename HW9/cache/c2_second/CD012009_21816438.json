@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "21816438",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b01e7c6c4f2021224f70719e5fe24e12166e8ad617b26af0cceb3da347cab869",
+ "abstract_chars": 1411,
+ "latency_s": 3.82,
+ "timestamp": "2026-11-13T23:11:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase levels after pancreatoduodenectomy for predicting pancreatic fistula and complications, plausibly meeting the diagnostic accuracy criteria for amylase in drain fluid post-pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 567,
+  "completion": 62
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase levels after pancreatoduodenectomy for predicting pancreatic fistula and complications, plausibly meeting the diagnostic accuracy criteria for amylase in drain fluid post-pancreatic resection."
+}

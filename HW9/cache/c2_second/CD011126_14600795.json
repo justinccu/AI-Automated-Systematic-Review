@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "14600795",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "226f8ebb2f1e1e9010ca7245175a6aa525dd9045c1083549f46112f3a10b52f9",
+ "abstract_chars": 562,
+ "latency_s": 3.57,
+ "timestamp": "2026-11-13T22:41:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a case report of uterine lymphoma in a 15-month-old child using US and MRI, which does not involve the population of premenopausal/postmenopausal women with AUB or subfertility, nor does it evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 720,
+  "completion": 88
+ },
+ "decision": "exclude",
+ "reason": "The record describes a case report of uterine lymphoma in a 15-month-old child using US and MRI, which does not involve the population of premenopausal/postmenopausal women with AUB or subfertility, nor does it evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy."
+}

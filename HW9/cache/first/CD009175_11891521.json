@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "11891521",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "771e226d483f7ea0d8b3914205db935c5b3ded9080c2b69f2e599d6a297a4867",
+ "abstract_chars": 1063,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:35:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on chronic/recurrent pneumonia diagnosis and management, not a prospective consecutive study of children with community-acquired pneumonia reporting clinical symptoms/signs with M. pneumoniae 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 474,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on chronic/recurrent pneumonia diagnosis and management, not a prospective consecutive study of children with community-acquired pneumonia reporting clinical symptoms/signs with M. pneumoniae 2x2 data."
+}

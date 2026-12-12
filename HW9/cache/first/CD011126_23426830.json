@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "23426830",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6a6bdbd83ddc576ac3e653499b3350a0b6b6686ae0910f221de9249e4fd86dd5",
+ "abstract_chars": 1700,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:37:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serum AMH and ovarian ultrasound features in PCOS adolescents, not the diagnostic accuracy of 2D/3D saline infusion sonography against hysteroscopy for intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 949,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serum AMH and ovarian ultrasound features in PCOS adolescents, not the diagnostic accuracy of 2D/3D saline infusion sonography against hysteroscopy for intracavitary lesions."
+}

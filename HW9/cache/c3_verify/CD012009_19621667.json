@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "19621667",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3ccdb104ffb26813a9d5232b83a0226f65b7766e29cea31de61d9fcdb8328400",
+ "abstract_chars": 999,
+ "latency_s": 10.32,
+ "timestamp": "2026-11-13T23:16:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a surgical reconstruction method and reports high amylase levels in drainage fluid as an outcome, but does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 650,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a surgical reconstruction method and reports high amylase levels in drainage fluid as an outcome, but does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak."
+}

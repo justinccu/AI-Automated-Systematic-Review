@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "20041158",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ad879bc61e75504d3c55c05a8d72e846892c6efc89af89b3c93ff4829c8ccbb",
+ "abstract_chars": 2218,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:41:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a PCR assay for human rhinovirus respiratory infections, not molecular assays for bacterial or fungal sepsis in neonates, so it clearly does not meet the participants and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 716,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a PCR assay for human rhinovirus respiratory infections, not molecular assays for bacterial or fungal sepsis in neonates, so it clearly does not meet the participants and target condition criteria."
+}

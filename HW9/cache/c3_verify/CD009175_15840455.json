@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "15840455",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b21934c5f37854f6fae68b387ac22c30bb8aa7fdbcc6991954916678845f0c6f",
+ "abstract_chars": 1466,
+ "latency_s": 3.75,
+ "timestamp": "2026-11-13T22:50:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruits CAP patients and confirms M. pneumoniae with serology, but the abstract does not state the age range or whether symptom/sign data for 2x2 tables are reported, so it cannot be clearly ruled out at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 755,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruits CAP patients and confirms M. pneumoniae with serology, but the abstract does not state the age range or whether symptom/sign data for 2x2 tables are reported, so it cannot be clearly ruled out at title/abstract screening."
+}

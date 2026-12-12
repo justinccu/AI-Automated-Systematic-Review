@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "13478071",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e17a5ed25f681c5ba7f3e3d4983069da28cb537b0c71013841cedf5802e1721c",
+ "abstract_chars": 0,
+ "latency_s": 2.12,
+ "timestamp": "2026-11-13T22:44:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study evaluating typhoid vaccines and sera rather than a diagnostic accuracy study of rapid diagnostic tests in symptomatic humans in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 318,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study evaluating typhoid vaccines and sera rather than a diagnostic accuracy study of rapid diagnostic tests in symptomatic humans in endemic areas."
+}

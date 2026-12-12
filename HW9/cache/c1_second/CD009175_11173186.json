@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "11173186",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b1569472395bd7fa9f02ff9e41c29765315d497705444b6648229404accb1293",
+ "abstract_chars": 916,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:39:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the diagnostic accuracy of a 16S rDNA-PCR assay versus serology, not the accuracy of clinical symptoms and signs for diagnosing M. pneumoniae, so it does not address the review's target tests.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 546,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the diagnostic accuracy of a 16S rDNA-PCR assay versus serology, not the accuracy of clinical symptoms and signs for diagnosing M. pneumoniae, so it does not address the review's target tests."
+}

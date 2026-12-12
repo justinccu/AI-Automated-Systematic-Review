@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "20232569",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "db636a75800cd285ccee7db99da2b9c05e8ca001d72c94723de370841ada8dc7",
+ "abstract_chars": 1653,
+ "latency_s": 2.39,
+ "timestamp": "2026-11-13T22:49:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on Acinetobacter baumannii infections, not Mycoplasma pneumoniae in children with community-acquired pneumonia, and does not assess diagnostic accuracy of clinical symptoms and signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 739,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on Acinetobacter baumannii infections, not Mycoplasma pneumoniae in children with community-acquired pneumonia, and does not assess diagnostic accuracy of clinical symptoms and signs."
+}

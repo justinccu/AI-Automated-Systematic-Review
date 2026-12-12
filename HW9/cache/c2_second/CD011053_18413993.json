@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "18413993",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f3eff696bf2a295ca0412e9ad3724cf9a30fd0c030addc652fd795004b8d5231",
+ "abstract_chars": 1467,
+ "latency_s": 11.42,
+ "timestamp": "2026-11-13T22:58:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns diagnosis of aortic dissection, not imaging for pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "The record concerns diagnosis of aortic dissection, not imaging for pulmonary embolism in pregnant patients."
+}

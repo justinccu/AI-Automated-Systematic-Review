@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "11237229",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ad5ceae5a687afde689956695ccb65c508c622b20b41ec60b122e02a89113e8f",
+ "abstract_chars": 715,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:35:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment study of postpneumonic empyema that does not report diagnostic accuracy of symptoms/signs for M. pneumoniae or construct 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 473,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment study of postpneumonic empyema that does not report diagnostic accuracy of symptoms/signs for M. pneumoniae or construct 2x2 tables."
+}

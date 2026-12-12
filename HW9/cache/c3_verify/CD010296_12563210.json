@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "12563210",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0fa00d2c57f2a8159e19be0e5b3a6438047ca25d470705ee0da2aa81747945fc",
+ "abstract_chars": 2430,
+ "latency_s": 8.26,
+ "timestamp": "2026-11-13T22:53:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study is a cross-sectional diagnostic accuracy study of post-EVAR patients evaluated with both duplex ultrasound (with and without contrast) and CTA as reference standard, directly matching the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 873,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study is a cross-sectional diagnostic accuracy study of post-EVAR patients evaluated with both duplex ultrasound (with and without contrast) and CTA as reference standard, directly matching the selection criteria."
+}

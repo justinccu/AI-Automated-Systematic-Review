@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "18098335",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "146aa9fc5bef5e54d37ccc8ae2a7ced0a637a4b3020c67a9e0aa93c3cb981fec",
+ "abstract_chars": 1910,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:37:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes ovarian sex cord-stromal tumors using ultrasound, not 3D or 2D saline infusion sonography for intracavitary lesions with hysteroscopy as reference, so it clearly does not meet the index test, target condition, or reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1007,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This study describes ovarian sex cord-stromal tumors using ultrasound, not 3D or 2D saline infusion sonography for intracavitary lesions with hysteroscopy as reference, so it clearly does not meet the index test, target condition, or reference standard criteria."
+}

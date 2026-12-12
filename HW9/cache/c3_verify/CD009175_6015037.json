@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "6015037",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e6fccd4b02035268ccba655885708f5751ba42fb1f7bc7186afd46ab14ac476b",
+ "abstract_chars": 0,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T22:52:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns leptospirosis infection rather than children with community-acquired pneumonia and Mycoplasma pneumoniae diagnosis, so it clearly fails the population/condition selection criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 425,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record concerns leptospirosis infection rather than children with community-acquired pneumonia and Mycoplasma pneumoniae diagnosis, so it clearly fails the population/condition selection criterion."
+}

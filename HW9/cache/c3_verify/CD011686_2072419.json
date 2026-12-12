@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "2072419",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "95ac72f75db206acdd4f44cca34bb957ff425b11d0f79e6a6c7b0404b6817011",
+ "abstract_chars": 1301,
+ "latency_s": 2.2,
+ "timestamp": "2026-11-13T23:09:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates CT as an adjunct to plain radiography for cervical spine clearance rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and does not indicate a pediatric population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates CT as an adjunct to plain radiography for cervical spine clearance rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and does not indicate a pediatric population."
+}

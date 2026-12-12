@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "3962968",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "97b00cfd91be735f3cc021fc81a86693a4edcb1e86d8ab039546d823d770718c",
+ "abstract_chars": 831,
+ "latency_s": 6.04,
+ "timestamp": "2026-11-13T22:48:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a rapid diagnostic test (Widal slide agglutination, results within 45 minutes) for typhoid fever in febrile patients in an endemic area (Jakarta, Indonesia) against a reference standard, which plausibly meets the review's criteria for enteric fever RDT accuracy studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 83
+ },
+ "decision": "include",
+ "reason": "The study evaluates a rapid diagnostic test (Widal slide agglutination, results within 45 minutes) for typhoid fever in febrile patients in an endemic area (Jakarta, Indonesia) against a reference standard, which plausibly meets the review's criteria for enteric fever RDT accuracy studies."
+}

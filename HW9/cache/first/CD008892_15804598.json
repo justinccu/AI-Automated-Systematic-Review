@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "15804598",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d090f7bcddd4140656a1facb7d22b0c3cb70958cc84feb9e3fca167cd87f7e0e",
+ "abstract_chars": 1485,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:35:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cytokine production study in rheumatoid arthritis patients, not a diagnostic accuracy study of enteric fever RDTs in febrile patients in endemic areas.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 551,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a cytokine production study in rheumatoid arthritis patients, not a diagnostic accuracy study of enteric fever RDTs in febrile patients in endemic areas."
+}

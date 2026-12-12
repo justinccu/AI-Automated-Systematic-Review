@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19177758",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "983c6e72c8cb5dd8443a472c44e95328d7f2b15b9341f5983d8511a0df22d76e",
+ "abstract_chars": 824,
+ "latency_s": 33.85,
+ "timestamp": "2026-11-13T23:13:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses diagnosis of sexually transmitted diseases in children rather than molecular assays for bacterial or fungal sepsis in neonates, so it fails the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 499,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The record addresses diagnosis of sexually transmitted diseases in children rather than molecular assays for bacterial or fungal sepsis in neonates, so it fails the population and target condition criteria."
+}

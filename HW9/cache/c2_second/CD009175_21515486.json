@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "21515486",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "544382e809e89dda8bf52c77cad1afe17044b00e2bf5abe9dde993b2cfe7d5aa",
+ "abstract_chars": 1754,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-13T22:50:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study recruited only children with already-confirmed M. pneumoniae or C. pneumoniae pneumonia (case-control design) rather than prospectively and consecutively recruiting children with community-acquired pneumonia, so 2x2 tables for clinical signs versus an unselected CAP cohort cannot be constructed.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 752,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The study recruited only children with already-confirmed M. pneumoniae or C. pneumoniae pneumonia (case-control design) rather than prospectively and consecutively recruiting children with community-acquired pneumonia, so 2x2 tables for clinical signs versus an unselected CAP cohort cannot be constructed."
+}

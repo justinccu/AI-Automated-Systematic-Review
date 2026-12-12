@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "9620399",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "084e094586f0288d318ce3f01f1d94f65c1122d95befe52c33f025e8059e13c9",
+ "abstract_chars": 807,
+ "latency_s": 0.93,
+ "timestamp": "2026-11-13T22:36:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of Flexispira rappini bacteremia, not a prospective consecutive study of children with CAP confirmed for M. pneumoniae with reported symptom/sign data for 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 464,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of Flexispira rappini bacteremia, not a prospective consecutive study of children with CAP confirmed for M. pneumoniae with reported symptom/sign data for 2x2 tables."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25541191",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0ef2b7b6ca25491de1cc66a27cc5742520eafe91211caf90f9875d538deb9509",
+ "abstract_chars": 2710,
+ "latency_s": 6.57,
+ "timestamp": "2026-11-13T23:19:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines associations between CSF and florbetapir PET amyloid biomarkers and other AD markers (cross-sectionally and longitudinally) but does not evaluate the diagnostic test accuracy of florbetapir PET for predicting progression from MCI to Alzheimer's dementia or other dementias against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1050,
+  "completion": 84
+ },
+ "decision": "exclude",
+ "reason": "The study examines associations between CSF and florbetapir PET amyloid biomarkers and other AD markers (cross-sectionally and longitudinally) but does not evaluate the diagnostic test accuracy of florbetapir PET for predicting progression from MCI to Alzheimer's dementia or other dementias against a clinical reference standard."
+}

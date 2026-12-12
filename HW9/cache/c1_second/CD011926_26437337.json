@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "26437337",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14a288ed0db67b56ae50c0915229966b56286f237d687c3eb02bc59b5123980b",
+ "abstract_chars": 1803,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:41:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates vaginal Candida colonization in pregnant women and infant oral colonization, not molecular diagnosis of sepsis in neonates against microbial cultures.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 37
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates vaginal Candida colonization in pregnant women and infant oral colonization, not molecular diagnosis of sepsis in neonates against microbial cultures."
+}

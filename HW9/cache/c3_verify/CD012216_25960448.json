@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25960448",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "589b3d9d8c560abc7752fc3216ca968e31a287bcde84eb83fda7b0f4da6cf24e",
+ "abstract_chars": 1099,
+ "latency_s": 6.24,
+ "timestamp": "2026-11-13T23:19:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines APOE effects on biomarkers in cognitively normal/SMC participants and does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia against a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "The study examines APOE effects on biomarkers in cognitively normal/SMC participants and does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia against a reference standard, so it clearly fails the selection criteria."
+}

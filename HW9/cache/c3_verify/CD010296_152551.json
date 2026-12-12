@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "152551",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8d25deb10e0991106cb6bbcbb440f8dad8241837a109eef0fea4b5970c374b55",
+ "abstract_chars": 1029,
+ "latency_s": 4.82,
+ "timestamp": "2026-11-13T22:54:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative clinical review of open AAA surgery and diagnosis from 1969-1976, not a cross-sectional diagnostic accuracy study evaluating ultrasound against CT for endoleak detection after EVAR.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 589,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative clinical review of open AAA surgery and diagnosis from 1969-1976, not a cross-sectional diagnostic accuracy study evaluating ultrasound against CT for endoleak detection after EVAR."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "19195892",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6f6a868c95d6796ada5051ace8bd1f4638100b0858f1d492815a70c8b28f625e",
+ "abstract_chars": 859,
+ "latency_s": 18.22,
+ "timestamp": "2026-11-13T23:09:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a benign spinal tumor (osteochondroma) with no pediatric blunt trauma population and no evaluation of NEXUS criteria or Canadian C-spine Rule accuracy, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 544,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a benign spinal tumor (osteochondroma) with no pediatric blunt trauma population and no evaluation of NEXUS criteria or Canadian C-spine Rule accuracy, so it clearly fails the selection criteria."
+}

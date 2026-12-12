@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "1739176",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a4da189b9426573d27cbc1556130bd5f4f345e6333448912c499c74cbc875af9",
+ "abstract_chars": 1028,
+ "latency_s": 3.32,
+ "timestamp": "2026-11-13T23:16:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The population is patients with internal pancreatic fistulae due to inflammatory pancreatic disease, not people who have undergone pancreatic resection, so it clearly fails the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 587,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The population is patients with internal pancreatic fistulae due to inflammatory pancreatic disease, not people who have undergone pancreatic resection, so it clearly fails the population criterion."
+}

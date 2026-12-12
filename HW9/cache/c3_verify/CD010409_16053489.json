@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "16053489",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ea8e01086943903d566ebb1331f5065ae4edb46594ad9b9e40f47c5e84e23c57",
+ "abstract_chars": 523,
+ "latency_s": 2.98,
+ "timestamp": "2026-11-13T22:58:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns a case report of paraesophageal lymph node metastasis from prostatic adenocarcinoma in esophageal cancer, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 508,
+  "completion": 81
+ },
+ "decision": "exclude",
+ "reason": "The record concerns a case report of paraesophageal lymph node metastasis from prostatic adenocarcinoma in esophageal cancer, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer, so it clearly fails the population and index test criteria."
+}

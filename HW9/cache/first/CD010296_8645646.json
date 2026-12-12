@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010296",
+ "pmid": "8645646",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bd534ab09eee0381a42c621f2daebb5b1df6cdaa204d2497df903abe2797df28",
+ "abstract_chars": 1980,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:36:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns fetal haemodynamics in post-term pregnancies, not endoleak detection after EVAR, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 710,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study concerns fetal haemodynamics in post-term pregnancies, not endoleak detection after EVAR, so it clearly does not meet the review's population or index test criteria."
+}

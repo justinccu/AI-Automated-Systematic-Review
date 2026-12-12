@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "19562336",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1e8f8e7dfb5d92f99bbcacec2d2fe1c380dbe952e7cf9a94dc40dcc624d0f74b",
+ "abstract_chars": 1770,
+ "latency_s": 38.53,
+ "timestamp": "2026-11-13T22:59:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a guideline on ventilation/perfusion scintigraphy methodology, not a diagnostic accuracy study of pregnant patients suspected of pulmonary embolism.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 701,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a guideline on ventilation/perfusion scintigraphy methodology, not a diagnostic accuracy study of pregnant patients suspected of pulmonary embolism."
+}

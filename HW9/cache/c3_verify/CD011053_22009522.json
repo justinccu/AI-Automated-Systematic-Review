@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "22009522",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4750ce4d536815d5371ebb9714d35486de227fae7cf9e1e3420ebc5db58cb3fb",
+ "abstract_chars": 1298,
+ "latency_s": 3.54,
+ "timestamp": "2026-11-13T23:02:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates multivariable models for predicting late pre-eclampsia, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates multivariable models for predicting late pre-eclampsia, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients, so it clearly fails the index test and target condition criteria."
+}

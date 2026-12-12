@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11237229",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "23fedce313c32981e1375f752ddddf7f25871f1843e97e074c6916ca82f786df",
+ "abstract_chars": 715,
+ "latency_s": 2.19,
+ "timestamp": "2026-11-13T22:49:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates antibiotic treatment of postpneumonic empyema and does not assess diagnostic accuracy of symptoms/signs for M. pneumoniae or provide data for 2x2 tables, clearly failing the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates antibiotic treatment of postpneumonic empyema and does not assess diagnostic accuracy of symptoms/signs for M. pneumoniae or provide data for 2x2 tables, clearly failing the selection criteria."
+}

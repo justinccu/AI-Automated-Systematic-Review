@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23918547",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dd24e3d8a231adb2fcd2558303b4c72c749c44d4255bb7749e21b3db5a97d7a5",
+ "abstract_chars": 1669,
+ "latency_s": 10.28,
+ "timestamp": "2026-11-13T23:14:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR detection of norovirus in children under 5 years with diarrhoea, not molecular assays for bacterial or fungal sepsis in neonates with suspected sepsis compared against microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 744,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR detection of norovirus in children under 5 years with diarrhoea, not molecular assays for bacterial or fungal sepsis in neonates with suspected sepsis compared against microbial cultures."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "2126711",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a262154161fb6896d77d51b53f304126e85e6fdeb79ebf3569cbc511d3c88b99",
+ "abstract_chars": 1640,
+ "latency_s": 2.24,
+ "timestamp": "2026-11-13T22:53:07",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a bioprosthetic aortic valve using Doppler echocardiography, not endoleak detection after EVAR with ultrasound and CT.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 773,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a bioprosthetic aortic valve using Doppler echocardiography, not endoleak detection after EVAR with ultrasound and CT."
+}

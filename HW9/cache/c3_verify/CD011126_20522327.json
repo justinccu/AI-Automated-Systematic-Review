@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "20522327",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "dd53f9d6e0c05a661220c4854183e8660a741a26f3506ed86058ea2f1de554eb",
+ "abstract_chars": 1382,
+ "latency_s": 7.27,
+ "timestamp": "2026-11-13T23:05:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses ovarian reserve markers against histological primordial follicle count and does not evaluate 2D SIS, 3D SIS, or intracavitary lesions with hysteroscopy as the reference standard, so it clearly falls outside the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 984,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study assesses ovarian reserve markers against histological primordial follicle count and does not evaluate 2D SIS, 3D SIS, or intracavitary lesions with hysteroscopy as the reference standard, so it clearly falls outside the selection criteria."
+}

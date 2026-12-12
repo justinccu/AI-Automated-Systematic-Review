@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17128838",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "20f5103f381f5db9ace1c7576a913058edb1fa150fcf264b8dfd9e3fee42c75d",
+ "abstract_chars": 1331,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:39:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively compared clinical features between M. pneumoniae-positive and -negative children with CAP using serology-based diagnosis, potentially providing symptom/sign data for 2x2 tables, and the abstract does not clearly rule out eligibility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 532,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study prospectively compared clinical features between M. pneumoniae-positive and -negative children with CAP using serology-based diagnosis, potentially providing symptom/sign data for 2x2 tables, and the abstract does not clearly rule out eligibility."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "10234647",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cfae4ee92011e7464c8e7c0c8f04e685aa2eae361c23e9cb0e5533b231b84892",
+ "abstract_chars": 602,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-13T22:37:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record evaluates PCR for enterovirus (Coxsackie B4) detection and outbreak containment, not for diagnosis of culture-positive bacterial or fungal sepsis as required by the review's participants and target condition.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 362,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This record evaluates PCR for enterovirus (Coxsackie B4) detection and outbreak containment, not for diagnosis of culture-positive bacterial or fungal sepsis as required by the review's participants and target condition."
+}

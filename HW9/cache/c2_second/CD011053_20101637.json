@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "20101637",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5f3d91865109ee85f366b8110e3c2225fe0ac74deecff8b04a8a918e8aa71a14",
+ "abstract_chars": 1670,
+ "latency_s": 8.08,
+ "timestamp": "2026-11-13T22:59:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines Doppler velocimetry and biomarkers in pre-eclampsia, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly does not meet the index test or target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 676,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study examines Doppler velocimetry and biomarkers in pre-eclampsia, not CTPA, lung scintigraphy, or MRA for suspected pulmonary embolism in pregnancy, so it clearly does not meet the index test or target condition criteria."
+}

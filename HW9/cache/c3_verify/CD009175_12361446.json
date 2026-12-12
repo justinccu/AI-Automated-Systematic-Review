@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "12361446",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "4555628b7198c9a914b543f8db85bded8b73403d45e3e8ba26dafe61e29c3a6c",
+ "abstract_chars": 1788,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-13T22:49:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Prospective cohort of children with radiologically confirmed CAP using paired-serum serology as the gold standard for M. pneumoniae and reporting clinical symptoms/signs (fever duration, age) as predictors, plausibly allowing 2x2 table construction, so it meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 801,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "Prospective cohort of children with radiologically confirmed CAP using paired-serum serology as the gold standard for M. pneumoniae and reporting clinical symptoms/signs (fever duration, age) as predictors, plausibly allowing 2x2 table construction, so it meets the selection criteria."
+}

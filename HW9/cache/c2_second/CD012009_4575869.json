@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "4575869",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d0fbb08a998dd8b08cd6a4d5129087d6b76736b23f14fd6d960e345326719a6",
+ "abstract_chars": 0,
+ "latency_s": 2.39,
+ "timestamp": "2026-11-13T23:12:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns pancreas transplantation, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 312,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "The study concerns pancreas transplantation, not diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

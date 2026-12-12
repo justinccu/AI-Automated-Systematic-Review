@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "10835603",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cac0e80617d65858441ffbfb4d1ca08090b32af4b684ca871396a086fe69a91a",
+ "abstract_chars": 826,
+ "latency_s": 1.77,
+ "timestamp": "2026-11-13T22:39:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a vaccine development study using a recombinant Salmonella Typhi strain, not a diagnostic accuracy study of an enteric fever RDT in febrile patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 418,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This is a vaccine development study using a recombinant Salmonella Typhi strain, not a diagnostic accuracy study of an enteric fever RDT in febrile patients."
+}

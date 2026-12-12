@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "7427706",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "13b75e6867fc627d6e72428f729ec83ec453508ddbc133d01a622fd753e27a6e",
+ "abstract_chars": 519,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-13T22:51:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a case report of only two infants with Chlamydia trachomatis pneumonia, not a prospective study of children with community-acquired pneumonia assessing diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 469,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study is a case report of only two infants with Chlamydia trachomatis pneumonia, not a prospective study of children with community-acquired pneumonia assessing diagnostic accuracy of symptoms/signs for Mycoplasma pneumoniae."
+}

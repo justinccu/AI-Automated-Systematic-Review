@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010296",
+ "pmid": "22430681",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9970b297dbf7294b1907ab4258801021ba1d1794cb75aa18ac69f632ec9b5fc3",
+ "abstract_chars": 1446,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:36:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cross-sectional diagnostic accuracy study comparing CEUS with CTA for endoleak detection in EVAR patients, directly matching the review's population, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 549,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "This is a cross-sectional diagnostic accuracy study comparing CEUS with CTA for endoleak detection in EVAR patients, directly matching the review's population, index test, and reference standard criteria."
+}

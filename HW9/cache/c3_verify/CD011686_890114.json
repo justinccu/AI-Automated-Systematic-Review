@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "890114",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "37dbfff9f0f26496d6c7f187b05e9b31aaf60b56ae49205549263f1cd622de34",
+ "abstract_chars": 0,
+ "latency_s": 2.96,
+ "timestamp": "2026-11-13T23:11:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns medical and social adaptation in dwarfing conditions, which clearly does not involve evaluation of the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 353,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The record concerns medical and social adaptation in dwarfing conditions, which clearly does not involve evaluation of the NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury in pediatric blunt trauma patients."
+}

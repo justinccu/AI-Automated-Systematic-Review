@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "16163461",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f4c469ad3f200aed0d3c9936a93dfb62b387b9ea00eeae6551a3214e90b4ef99",
+ "abstract_chars": 1273,
+ "latency_s": 12.11,
+ "timestamp": "2026-11-13T22:48:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the diagnostic accuracy of PCR for M. pneumoniae detection, not the diagnostic accuracy of clinical symptoms and signs as required by the review's selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 629,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the diagnostic accuracy of PCR for M. pneumoniae detection, not the diagnostic accuracy of clinical symptoms and signs as required by the review's selection criteria."
+}

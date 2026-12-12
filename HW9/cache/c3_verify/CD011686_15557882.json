@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "15557882",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "47539fbc579a1f9262316e0879791f38d72a8b57dd667f6ec0d2fc4af3078e81",
+ "abstract_chars": 1254,
+ "latency_s": 3.97,
+ "timestamp": "2026-11-13T23:08:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of a congenital cervicothoracic meningocele in an infant and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in children following blunt trauma, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 627,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of a congenital cervicothoracic meningocele in an infant and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in children following blunt trauma, so it clearly fails the selection criteria."
+}

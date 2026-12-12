@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17982719",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "096e2ab85f628f27a1bea9bac812f15073011332740228b349579c1fddf931cc",
+ "abstract_chars": 1993,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:39:58",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates PCR-based optimization of antimicrobial chemotherapy rather than reporting diagnostic accuracy of clinical symptoms and signs with 2x2 data, and it does not clearly describe prospective consecutive recruitment for that purpose.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 825,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates PCR-based optimization of antimicrobial chemotherapy rather than reporting diagnostic accuracy of clinical symptoms and signs with 2x2 data, and it does not clearly describe prospective consecutive recruitment for that purpose."
+}

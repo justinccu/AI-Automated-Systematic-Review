@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "21069252",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "eca525aa95f095da09942907525f0f1fe09e72dce247555487bd70b2bc967e36",
+ "abstract_chars": 1442,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:40:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study compares clinical, hematological and radiographic findings between children with Mycoplasma pneumoniae pneumonia (confirmed by ELISA serology) and those with other etiologies, potentially providing symptom/sign data for 2x2 tables, and the abstract does not clarify whether recruitment was prospective and consecutive, so it cannot be ruled out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 76
+ },
+ "decision": "include",
+ "reason": "The study compares clinical, hematological and radiographic findings between children with Mycoplasma pneumoniae pneumonia (confirmed by ELISA serology) and those with other etiologies, potentially providing symptom/sign data for 2x2 tables, and the abstract does not clarify whether recruitment was prospective and consecutive, so it cannot be ruled out."
+}

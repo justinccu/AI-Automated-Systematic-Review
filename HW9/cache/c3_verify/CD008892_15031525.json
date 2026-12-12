@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "15031525",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6b76a56d7b204d3002c12ae53e233e2d52b551b5ef209d5bff7527d48577559a",
+ "abstract_chars": 1578,
+ "latency_s": 4.63,
+ "timestamp": "2026-11-13T22:45:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a rapid antigen-detection ELISA for typhoid fever in febrile patients with blood culture as reference standard, which plausibly meets the criteria for enteric fever RDT evaluation.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 737,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a rapid antigen-detection ELISA for typhoid fever in febrile patients with blood culture as reference standard, which plausibly meets the criteria for enteric fever RDT evaluation."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "25881987",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "912530d343fd3beae76fc1e5b3f967cbe688b7d912a58e1b5a7e2b18c92af3e4",
+ "abstract_chars": 2304,
+ "latency_s": 4.42,
+ "timestamp": "2026-11-13T23:07:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses ovarian reserve using 3D ultrasound parameters, not the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as the reference standard, so it clearly fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1225,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study assesses ovarian reserve using 3D ultrasound parameters, not the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions with hysteroscopy as the reference standard, so it clearly fails the index test and target condition criteria."
+}

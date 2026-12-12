@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "21801620",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "440cb16b09b4326ff53b5c93fbf33eb2a8bb6df2c75a5b6380d4a614b4b85844",
+ "abstract_chars": 810,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:41:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns EV68 detection in children with respiratory illness, not molecular diagnosis of bacterial/fungal sepsis in neonates against microbial culture.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 406,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "The study concerns EV68 detection in children with respiratory illness, not molecular diagnosis of bacterial/fungal sepsis in neonates against microbial culture."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "12748134",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "760034cba3ddad2a9d9ee40fce4637b047b092e485e41f0f71826a1ac905c689",
+ "abstract_chars": 711,
+ "latency_s": 0.8,
+ "timestamp": "2026-11-13T22:37:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses cervical spine radiography use and clinical findings but does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 388,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study assesses cervical spine radiography use and clinical findings but does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "23237512",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d3dc59454e35b4059d8e3c8bda9325461e46d5787d7001c967e52235a20b691f",
+ "abstract_chars": 1928,
+ "latency_s": 11.15,
+ "timestamp": "2026-11-13T23:14:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children under five years with lower respiratory tract infections, not neonates with suspected sepsis, so it clearly fails the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 768,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study population is children under five years with lower respiratory tract infections, not neonates with suspected sepsis, so it clearly fails the participants and target condition criteria."
+}

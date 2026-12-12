@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "893293",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "177e757c2d9874745c7086efdb7a4b311e1aa2389031ed4bdd9627fbf2374601",
+ "abstract_chars": 1274,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:41:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines thoracic reflexes and tidal volume regulation in cord-injured patients and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 496,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study examines thoracic reflexes and tidal volume regulation in cord-injured patients and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma."
+}

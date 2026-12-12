@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "20146956",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ffc7a3b6d5febf20a24bca45a9b84d13bda56f05e51ee8d1670efa5fa0b6ec55",
+ "abstract_chars": 1722,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T22:49:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of Nocardia farcinica infection in a cystic fibrosis patient, not a diagnostic accuracy study of clinical symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of Nocardia farcinica infection in a cystic fibrosis patient, not a diagnostic accuracy study of clinical symptoms/signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

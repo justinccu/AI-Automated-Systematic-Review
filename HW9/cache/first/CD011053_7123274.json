@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "7123274",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b20a9dfc28d85b3a67ab16994db419a43449ba117aa0ef16fa5f2ed3e83516be",
+ "abstract_chars": 0,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:37:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns placental sonographic-pathologic correlations, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 242,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "The title concerns placental sonographic-pathologic correlations, not CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy."
+}

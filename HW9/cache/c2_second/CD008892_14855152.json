@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "14855152",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "814f45b0193ec11e5e4f68da5d73a64513e3b6abd49603707b7b54f16b53770d",
+ "abstract_chars": 0,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-13T22:44:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title indicates a diagnostic evaluation of the Widal (Vidal) test for enteric fever, and with no abstract available it cannot be ruled out as a diagnostic accuracy study meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 306,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The title indicates a diagnostic evaluation of the Widal (Vidal) test for enteric fever, and with no abstract available it cannot be ruled out as a diagnostic accuracy study meeting the selection criteria."
+}

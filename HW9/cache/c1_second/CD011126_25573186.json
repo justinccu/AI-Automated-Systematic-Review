@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "25573186",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fa3a56a4ade9316f0fb5a6f1025bf2b9b26d0e2f28b346c3af927e4c097c0d9e",
+ "abstract_chars": 2206,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:41:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective study evaluates sonographic endometrial findings in postmenopausal women after endometrial ablation, not the diagnostic accuracy of 2D versus 3D saline infusion sonography with hysteroscopy as reference for focal intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1000,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This retrospective study evaluates sonographic endometrial findings in postmenopausal women after endometrial ablation, not the diagnostic accuracy of 2D versus 3D saline infusion sonography with hysteroscopy as reference for focal intracavitary lesions."
+}

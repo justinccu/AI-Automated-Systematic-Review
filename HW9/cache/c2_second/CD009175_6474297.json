@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "6474297",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5bb8404c231602f101cf5089a5567e96944393b0255a884a7cb1f6ed6eea8905",
+ "abstract_chars": 863,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:50:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This retrospective study examines long-term sequelae of pneumonia rather than the diagnostic accuracy of clinical symptoms and signs for identifying Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This retrospective study examines long-term sequelae of pneumonia rather than the diagnostic accuracy of clinical symptoms and signs for identifying Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

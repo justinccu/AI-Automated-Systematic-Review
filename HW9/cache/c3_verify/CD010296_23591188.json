@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "23591188",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "55a637a6fc2e5e91560ae68a17c75f71516831a5f9d89ff1a39aa52c6d6406c9",
+ "abstract_chars": 1451,
+ "latency_s": 2.88,
+ "timestamp": "2026-11-13T22:55:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cross-sectional diagnostic accuracy study of post-EVAR patients comparing contrast-enhanced ultrasound (index test) against MS-CT angiography (reference standard) for endoleak detection, directly satisfying the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a cross-sectional diagnostic accuracy study of post-EVAR patients comparing contrast-enhanced ultrasound (index test) against MS-CT angiography (reference standard) for endoleak detection, directly satisfying the selection criteria."
+}

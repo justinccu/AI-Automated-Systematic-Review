@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "23412134",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2a1a32830f38b3470eaf3448336f6bf57ff2bb11ddd3ba42e0a741d14921bab7",
+ "abstract_chars": 2475,
+ "latency_s": 3.12,
+ "timestamp": "2026-11-13T23:18:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a technical/methodological evaluation of MR-free spatial normalization templates in AD patients and controls, not a prospective MCI cohort study assessing 18F-florbetapir PET accuracy for predicting progression to dementia against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1018,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study is a technical/methodological evaluation of MR-free spatial normalization templates in AD patients and controls, not a prospective MCI cohort study assessing 18F-florbetapir PET accuracy for predicting progression to dementia against a clinical reference standard."
+}

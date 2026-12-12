@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011126",
+ "pmid": "24210439",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "85a2dd7e893b570601a3758a2a77d13791b820451b844a58aa08aba228b630f0",
+ "abstract_chars": 592,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:41:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This pictorial guide does not report a diagnostic test accuracy study comparing 2D and 3D saline infusion sonography against hysteroscopy in the specified population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 679,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This pictorial guide does not report a diagnostic test accuracy study comparing 2D and 3D saline infusion sonography against hysteroscopy in the specified population."
+}

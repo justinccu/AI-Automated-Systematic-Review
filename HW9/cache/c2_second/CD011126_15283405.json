@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "15283405",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "09d8d6dd6ae71f650af6f05bd2c5f0bdca618efd47b37bf5a0f4f1bde0348612",
+ "abstract_chars": 662,
+ "latency_s": 5.04,
+ "timestamp": "2026-11-13T22:41:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns Spigelian hernia diagnosis and surgical treatment, not 2D/3D saline infusion sonography for intracavitary uterine lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 745,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This study concerns Spigelian hernia diagnosis and surgical treatment, not 2D/3D saline infusion sonography for intracavitary uterine lesions in women with AUB or subfertility."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "8667593",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "38729bc7f4ffe328f604f3c5e42d4590e865df904c9c0848b5bdeac8cf381ef6",
+ "abstract_chars": 2506,
+ "latency_s": 17.53,
+ "timestamp": "2026-11-13T23:18:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a descriptive case series of 15 patients with established pancreatojejunal insufficiency that does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more against a reference standard, failing the DTA study design criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 979,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This is a descriptive case series of 15 patients with established pancreatojejunal insufficiency that does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more against a reference standard, failing the DTA study design criterion."
+}

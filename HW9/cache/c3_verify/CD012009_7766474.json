@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "7766474",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "19abac24a2995149b0af73a8a28bbdd4a2de969622c4589b6eabd2f44bf6467f",
+ "abstract_chars": 881,
+ "latency_s": 2.68,
+ "timestamp": "2026-11-13T23:17:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates percutaneous drainage treatment of post-traumatic pancreatic pseudocysts in children, not the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates percutaneous drainage treatment of post-traumatic pancreatic pseudocysts in children, not the diagnostic accuracy of drain fluid amylase at 48 hours or more for pancreatic leak after pancreatic resection."
+}

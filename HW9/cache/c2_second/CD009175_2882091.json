@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "2882091",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5ec8b0fc4bb9a14cf9e8d81096b3f1fd993b4a441dfdbf86196b46ae672e0869",
+ "abstract_chars": 907,
+ "latency_s": 7.79,
+ "timestamp": "2026-11-13T22:50:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is adults/general community pneumonia patients rather than children and adolescents, failing the review's population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "The study population is adults/general community pneumonia patients rather than children and adolescents, failing the review's population criterion."
+}

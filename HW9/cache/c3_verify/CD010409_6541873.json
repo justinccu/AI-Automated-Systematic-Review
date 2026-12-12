@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "6541873",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f4d3cc66ee6ba0480adb569775353f7254d1351145dc8e828c5cada39acf445f",
+ "abstract_chars": 973,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T23:00:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns thrombotic thrombocytopenic purpura and does not involve sentinel node assessment or vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 578,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record concerns thrombotic thrombocytopenic purpura and does not involve sentinel node assessment or vulval cancer, so it clearly fails the selection criteria."
+}

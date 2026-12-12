@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "3318756",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e0add52599f06f002fd56594754252e7932b6e2439e9c1df554fb686cd0f1712",
+ "abstract_chars": 1219,
+ "latency_s": 36.18,
+ "timestamp": "2026-11-13T23:00:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record studies in vitro T-cell activation against melanoma and involves neither vulval cancer nor sentinel node assessment with traceable agents, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 662,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record studies in vitro T-cell activation against melanoma and involves neither vulval cancer nor sentinel node assessment with traceable agents, so it clearly fails the selection criteria."
+}

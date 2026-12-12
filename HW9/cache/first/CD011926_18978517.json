@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "18978517",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9a35353eed73f882b936453ad909866a1e6168304d9ddbd940f2ef88620ea1a3",
+ "abstract_chars": 1407,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:37:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates human metapneumovirus respiratory infection in infants, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's population and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 538,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates human metapneumovirus respiratory infection in infants, not molecular assays for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's population and target condition criteria."
+}

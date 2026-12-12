@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "15059163",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "11ce16c4d7ba0a34d0dbf32a0a226135929878119e10be30aee21c4875db5dfa",
+ "abstract_chars": 1205,
+ "latency_s": 4.87,
+ "timestamp": "2026-11-13T23:04:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines clinical, biochemical, and ultrasonographic characteristics of women with PCOS and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for focal intracavitary lesions, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 966,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study examines clinical, biochemical, and ultrasonographic characteristics of women with PCOS and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy for focal intracavitary lesions, so it clearly fails the selection criteria."
+}

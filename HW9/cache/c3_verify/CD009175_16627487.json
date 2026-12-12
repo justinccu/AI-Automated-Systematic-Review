@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "16627487",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9c041e17ed3b6dd16495817d88798bc4f42484670477d76ae2cf6eacb3c03086",
+ "abstract_chars": 1555,
+ "latency_s": 3.4,
+ "timestamp": "2026-11-13T22:50:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled children with community-acquired pneumonia, confirmed M. pneumoniae with paired serology, and compared clinical signs and symptoms between infected and uninfected groups, so it plausibly provides data for 2x2 tables and meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 778,
+  "completion": 73
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled children with community-acquired pneumonia, confirmed M. pneumoniae with paired serology, and compared clinical signs and symptoms between infected and uninfected groups, so it plausibly provides data for 2x2 tables and meets the selection criteria."
+}

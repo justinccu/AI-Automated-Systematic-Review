@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "18940222",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b2203f9e754b158a51b08ba3d7863807356e264afaddbce315547ab8a381b6dc",
+ "abstract_chars": 1140,
+ "latency_s": 4.2,
+ "timestamp": "2026-11-13T22:49:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is a cost-of-illness analysis of influenza burden, not a diagnostic accuracy study of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 519,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study is a cost-of-illness analysis of influenza burden, not a diagnostic accuracy study of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "21747008",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "900623690a543efe1c89810b804a307d82127a30daa3d1731597e2c9cd06ce81",
+ "abstract_chars": 2368,
+ "latency_s": 3.46,
+ "timestamp": "2026-11-13T22:43:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study is cross-sectional, characterizing amyloid burden across diagnostic groups rather than evaluating the accuracy of florbetapir PET for predicting progression from MCI to dementia at follow-up.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1050,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study is cross-sectional, characterizing amyloid burden across diagnostic groups rather than evaluating the accuracy of florbetapir PET for predicting progression from MCI to dementia at follow-up."
+}

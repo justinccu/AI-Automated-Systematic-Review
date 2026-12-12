@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "6545591",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "64a341bf3e1e5830fe3cc9c104c950f4ee60701eb2d210e5c04f862ce6924c52",
+ "abstract_chars": 1726,
+ "latency_s": 0.97,
+ "timestamp": "2026-11-13T22:36:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment efficacy/tolerance study of ceftriaxone in serious childhood infections, not a study of diagnostic accuracy of symptoms and signs for M. pneumoniae in community-acquired pneumonia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 683,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment efficacy/tolerance study of ceftriaxone in serious childhood infections, not a study of diagnostic accuracy of symptoms and signs for M. pneumoniae in community-acquired pneumonia."
+}

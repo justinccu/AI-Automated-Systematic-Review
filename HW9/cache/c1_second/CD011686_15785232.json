@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "15785232",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6037fd27b4fb0b5004faae9a86d1adffedc86ad100863bab358ac589f6386d46",
+ "abstract_chars": 1997,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:41:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines gender effects on outcomes after cervical spinal cord injury and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study examines gender effects on outcomes after cervical spinal cord injury and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule."
+}

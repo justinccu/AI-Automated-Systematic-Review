@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "21854487",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5cfc9e592fc29f69465cf9a6b51b1266bf2138ed12fcaba963d632ebc6c79255",
+ "abstract_chars": 1785,
+ "latency_s": 2.97,
+ "timestamp": "2026-11-13T23:05:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines factors associated with CT imaging utilization rather than evaluating the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 691,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study examines factors associated with CT imaging utilization rather than evaluating the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against a reference standard."
+}

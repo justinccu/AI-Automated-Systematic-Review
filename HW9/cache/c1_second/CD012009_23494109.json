@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "23494109",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f23c9ee8d5f947f5ca57e761c4cc6ccac6519d3daa0dd1e37eefe8a084643937",
+ "abstract_chars": 1683,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:42:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase levels on POD 5 (>48 hours) as a predictor of clinically evident POPF after pancreaticoduodenectomy, which could plausibly meet the diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 695,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase levels on POD 5 (>48 hours) as a predictor of clinically evident POPF after pancreaticoduodenectomy, which could plausibly meet the diagnostic accuracy criteria."
+}

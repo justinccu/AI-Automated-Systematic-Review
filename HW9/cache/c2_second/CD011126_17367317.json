@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "17367317",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9fa606d58db550d036f353f2145c5d01c3bc5e1e597386a0dbe69616c912b1db",
+ "abstract_chars": 1597,
+ "latency_s": 2.92,
+ "timestamp": "2026-11-13T23:00:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates transvaginal ultrasound and LD isoenzyme analysis for endometrial carcinoma diagnosis, not 2D or 3D saline infusion sonography for focal intracavitary lesions as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 993,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates transvaginal ultrasound and LD isoenzyme analysis for endometrial carcinoma diagnosis, not 2D or 3D saline infusion sonography for focal intracavitary lesions as required by the selection criteria."
+}

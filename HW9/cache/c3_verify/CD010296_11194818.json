@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "11194818",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8cfb2a7c3dc081bc5f4b403ac7fc53d713dfe586a66b2329afee828e04417626",
+ "abstract_chars": 2139,
+ "latency_s": 5.86,
+ "timestamp": "2026-11-13T22:53:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (canine) study of stent healing and hemodynamics, not a cross-sectional diagnostic accuracy study of ultrasound versus CT for endoleak detection in participants after EVAR.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 855,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (canine) study of stent healing and hemodynamics, not a cross-sectional diagnostic accuracy study of ultrasound versus CT for endoleak detection in participants after EVAR."
+}

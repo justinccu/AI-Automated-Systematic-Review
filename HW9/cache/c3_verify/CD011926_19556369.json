@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19556369",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "379568e230183f9dccd1cb97c5c4a55f7727adc7f806b299406f1cce665a0171",
+ "abstract_chars": 1304,
+ "latency_s": 14.53,
+ "timestamp": "2026-11-13T23:13:11",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is not neonates with suspected sepsis, and the index test is antimicrobial resistance patterns rather than molecular assays for diagnosing sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 674,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study population is not neonates with suspected sepsis, and the index test is antimicrobial resistance patterns rather than molecular assays for diagnosing sepsis."
+}

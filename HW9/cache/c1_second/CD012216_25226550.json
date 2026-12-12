@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "25226550",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "63080e888cd0c75e4e46147c98bf51f00e4fba72784ef0ffcd62b1fb6fc5d6f2",
+ "abstract_chars": 2431,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:42:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a report of two clinical cases (one with CTE, one with FTD/TBI), not a prospectively defined cohort of patients with MCI, and it does not evaluate diagnostic test accuracy for progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 900,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a report of two clinical cases (one with CTE, one with FTD/TBI), not a prospectively defined cohort of patients with MCI, and it does not evaluate diagnostic test accuracy for progression from MCI to dementia."
+}

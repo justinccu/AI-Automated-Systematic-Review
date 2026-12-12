@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "9291172",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "18ff807d5c2950724901f29e3339cc274b47dc399fa6fdd6da7d1216ea86dedb",
+ "abstract_chars": 1331,
+ "latency_s": 13.93,
+ "timestamp": "2026-11-13T23:25:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record studies IVIg effects on T cells in experimental autoimmune encephalomyelitis, not sentinel node assessment with traceable agents versus inguinofemoral lymphadenectomy in women with vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 664,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record studies IVIg effects on T cells in experimental autoimmune encephalomyelitis, not sentinel node assessment with traceable agents versus inguinofemoral lymphadenectomy in women with vulval cancer."
+}

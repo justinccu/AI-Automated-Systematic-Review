@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "23933381",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "87438de32f4ea7f94d6894ee478fb70ef94fcac7d7d9bc6d4a12496e9d07ea06",
+ "abstract_chars": 1561,
+ "latency_s": 4.99,
+ "timestamp": "2026-11-13T23:13:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of molecular neuroimaging focused on 11C-PIB, not a prospective cohort study evaluating the DTA of 18F-florbetapir PET for progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 697,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a review of molecular neuroimaging focused on 11C-PIB, not a prospective cohort study evaluating the DTA of 18F-florbetapir PET for progression from MCI to dementia."
+}

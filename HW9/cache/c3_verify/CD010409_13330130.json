@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "13330130",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6f6b6b18d6409968521f5b2895ece71001b5c745b521adbc5f26e76fd162aafd",
+ "abstract_chars": 0,
+ "latency_s": 2.32,
+ "timestamp": "2026-11-13T22:57:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns lymph node reaction to BCG vaccination, not diagnostic accuracy of sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 385,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record concerns lymph node reaction to BCG vaccination, not diagnostic accuracy of sentinel node assessment for groin lymph node metastasis in vulval cancer, so it clearly fails the selection criteria."
+}

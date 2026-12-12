@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "2975661",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7b43306f19927fb5ec49660e816af6b5e15917fd5e7355681352be602ca62da3",
+ "abstract_chars": 1416,
+ "latency_s": 7.88,
+ "timestamp": "2026-11-13T23:17:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates urine amylase monitoring for rejection after pancreas transplantation, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates urine amylase monitoring for rejection after pancreas transplantation, not amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak after pancreatic resection."
+}

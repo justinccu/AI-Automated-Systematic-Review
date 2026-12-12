@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "21465249",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "29dbd73746f249487a1776b455dd181b8f09ac6608d853315821d2e1deb21b1a",
+ "abstract_chars": 1132,
+ "latency_s": 2.88,
+ "timestamp": "2026-11-13T22:59:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node detection using traceable agents (Tc99m-nanocolloid and methylene blue) against completion inguinofemoral lymphadenectomy in vulvar cancer patients, with sufficient data (false negatives, detection rates) to construct two-by-two tables for diagnostic accuracy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 77
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node detection using traceable agents (Tc99m-nanocolloid and methylene blue) against completion inguinofemoral lymphadenectomy in vulvar cancer patients, with sufficient data (false negatives, detection rates) to construct two-by-two tables for diagnostic accuracy."
+}

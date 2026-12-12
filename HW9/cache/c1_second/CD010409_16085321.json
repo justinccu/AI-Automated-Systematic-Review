@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "16085321",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "06743ac1c699f13d2017f288e69de2619df80df292da667ef5ee450f9653abc9",
+ "abstract_chars": 245,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:40:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns primary lacrimal sac lymphoma in a child, which clearly does not address sentinel node assessment for groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 339,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This record concerns primary lacrimal sac lymphoma in a child, which clearly does not address sentinel node assessment for groin lymph node metastasis in vulval cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "2681367",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e075736b78c3150456a173f062db9d7f0fe76c588bbf619f8479ea2e182d7cfb",
+ "abstract_chars": 1116,
+ "latency_s": 1.06,
+ "timestamp": "2026-11-13T22:41:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about sonographic detection of placental lesions, not about CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 456,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study is about sonographic detection of placental lesions, not about CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy."
+}

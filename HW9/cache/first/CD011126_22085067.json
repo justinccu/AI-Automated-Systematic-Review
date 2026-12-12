@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "22085067",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "caff9d52f59071a19dbd5ef150d02c299431f7453a0e94631a6569923388a45e",
+ "abstract_chars": 796,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:37:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cost-effectiveness study of transvaginal ultrasound in acute gynaecology, not a diagnostic test accuracy study comparing 2D and 3D saline infusion sonography with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 711,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a cost-effectiveness study of transvaginal ultrasound in acute gynaecology, not a diagnostic test accuracy study comparing 2D and 3D saline infusion sonography with hysteroscopy as reference."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "15001934",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "150d656a3dde61cbabef88f49b99c551d73707a3691373ede7ccedbebe70a9d6",
+ "abstract_chars": 1396,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T23:11:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study tests placental tissue (not neonates with suspected sepsis) and does not compare a molecular assay against microbial cultures as the reference standard, failing the participants and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 651,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study tests placental tissue (not neonates with suspected sepsis) and does not compare a molecular assay against microbial cultures as the reference standard, failing the participants and reference standard criteria."
+}

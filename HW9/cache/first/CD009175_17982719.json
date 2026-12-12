@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "17982719",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "096e2ab85f628f27a1bea9bac812f15073011332740228b349579c1fddf931cc",
+ "abstract_chars": 1993,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:36:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates PCR-based pathogen identification and antimicrobial optimization, not the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, and does not report symptom/sign data in sufficient detail to construct 2x2 tables.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 825,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates PCR-based pathogen identification and antimicrobial optimization, not the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, and does not report symptom/sign data in sufficient detail to construct 2x2 tables."
+}

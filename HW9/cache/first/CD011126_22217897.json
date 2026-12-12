@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "22217897",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4cb3ed8be70721208a0295ba4b8ffb1a74fbc2646081dcff5a6984a45ce286d1",
+ "abstract_chars": 1188,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:37:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case series concerns emergency ultrasound diagnosis of deep venous thrombosis in a pediatric ED, which does not address 2D/3D saline infusion sonography, women with AUB or subfertility, or hysteroscopy as reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 764,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This case series concerns emergency ultrasound diagnosis of deep venous thrombosis in a pediatric ED, which does not address 2D/3D saline infusion sonography, women with AUB or subfertility, or hysteroscopy as reference standard."
+}

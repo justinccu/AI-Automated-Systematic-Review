@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "6429780",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bb3cc1dfdd952f186c6aa312136a3ff8abc954f64bcfb7adbaef3c6b2b7801c8",
+ "abstract_chars": 552,
+ "latency_s": 4.5,
+ "timestamp": "2026-11-13T23:03:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes CT diagnosis of puerperal ovarian vein thrombophlebitis, not CTPA, lung scintigraphy, or MRA in pregnant patients suspected of pulmonary embolism, so it clearly fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The record describes CT diagnosis of puerperal ovarian vein thrombophlebitis, not CTPA, lung scintigraphy, or MRA in pregnant patients suspected of pulmonary embolism, so it clearly fails the index test and population criteria."
+}

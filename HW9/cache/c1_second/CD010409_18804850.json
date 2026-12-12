@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "18804850",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fe6b3391ba53f4a3d32178c90886bce887fe4ae30e2c2c8b2c244d759ab59902",
+ "abstract_chars": 1991,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:40:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This multicenter study evaluated sentinel node procedure accuracy (with histology) against complete inguinofemoral lymphadenectomy in vulvar cancer patients, matching the review's population, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 730,
+  "completion": 55
+ },
+ "decision": "include",
+ "reason": "This multicenter study evaluated sentinel node procedure accuracy (with histology) against complete inguinofemoral lymphadenectomy in vulvar cancer patients, matching the review's population, index test, and reference standard criteria."
+}

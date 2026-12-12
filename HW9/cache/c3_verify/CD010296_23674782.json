@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "23674782",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a3bbaa17c85bd2c7c41efac67051c37963d4ba28f63fcb8a275c8d3316a7f83f",
+ "abstract_chars": 1994,
+ "latency_s": 2.58,
+ "timestamp": "2026-11-13T22:55:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative imaging review of visceral aneurysms and pseudoaneurysms, not a cross-sectional diagnostic accuracy study comparing ultrasound against CT for endoleak detection after EVAR.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 755,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative imaging review of visceral aneurysms and pseudoaneurysms, not a cross-sectional diagnostic accuracy study comparing ultrasound against CT for endoleak detection after EVAR."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "23792603",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ec20ada904aa80073704c5846cdbc70e4b9ec938e72e9d72782c76cb2930edad",
+ "abstract_chars": 2012,
+ "latency_s": 3.27,
+ "timestamp": "2026-11-13T23:06:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates rectal dosimetry in 3D-planned brachytherapy for cervical cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1142,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates rectal dosimetry in 3D-planned brachytherapy for cervical cancer, not the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions, so it clearly does not meet the selection criteria."
+}

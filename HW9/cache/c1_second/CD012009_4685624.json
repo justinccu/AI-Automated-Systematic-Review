@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "4685624",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3cbb279d783e3f36bd1024e5880cf2014396370f8b1c9eab4835cc0f27087315",
+ "abstract_chars": 667,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:42:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns pancreaticopleural fistula diagnosis via contrast radiography, not diagnostic accuracy of drain fluid amylase at 48 hours or more after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 402,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This record concerns pancreaticopleural fistula diagnosis via contrast radiography, not diagnostic accuracy of drain fluid amylase at 48 hours or more after pancreatic resection."
+}

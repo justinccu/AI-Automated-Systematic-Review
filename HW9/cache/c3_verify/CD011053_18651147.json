@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "18651147",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e0b39d8367fdf2ebced5fcad9a057581d09cdc8e0f8d8217a9c47e474113d493",
+ "abstract_chars": 1365,
+ "latency_s": 15.56,
+ "timestamp": "2026-11-13T23:02:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study compares contrast enhancement (image quality) between pregnant and non-pregnant patients undergoing CTPA and does not report diagnostic accuracy against clinical follow-up or pulmonary angiography as a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 641,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study compares contrast enhancement (image quality) between pregnant and non-pregnant patients undergoing CTPA and does not report diagnostic accuracy against clinical follow-up or pulmonary angiography as a reference standard, so it clearly fails the selection criteria."
+}

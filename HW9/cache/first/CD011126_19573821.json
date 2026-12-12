@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "19573821",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1c5416d3d633ad8df07dcd88d12f9d0560601a2e5e3f4947ac18c71b6174fa7f",
+ "abstract_chars": 1897,
+ "latency_s": 0.98,
+ "timestamp": "2026-11-13T22:37:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates preoperative ultrasound of the umbilical region for detecting adhesions before laparoscopy, not 2D/3D saline infusion sonography for diagnosing intracavitary lesions with hysteroscopy as reference, so it clearly does not meet the population, index test, or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 964,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates preoperative ultrasound of the umbilical region for detecting adhesions before laparoscopy, not 2D/3D saline infusion sonography for diagnosing intracavitary lesions with hysteroscopy as reference, so it clearly does not meet the population, index test, or target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "23247979",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8405929ed97eaad1e0b752a32adb503f2fd63a153452e1e5bc5bb6484fe66d34",
+ "abstract_chars": 1119,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-13T22:41:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study of ancient Egyptian mummies does not involve children following blunt trauma or evaluate the NEXUS criteria or Canadian C-spine Rule.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 502,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This study of ancient Egyptian mummies does not involve children following blunt trauma or evaluate the NEXUS criteria or Canadian C-spine Rule."
+}

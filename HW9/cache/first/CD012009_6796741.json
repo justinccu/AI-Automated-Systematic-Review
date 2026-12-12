@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "6796741",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d64f91f16faa777088be8a0c86bbc48d7f35ebb76b08123958e67d42083af295",
+ "abstract_chars": 892,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:38:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines the effects of intravenous fat emulsion on pancreatic exocrine/endocrine function, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 475,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This study examines the effects of intravenous fat emulsion on pancreatic exocrine/endocrine function, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after resection."
+}

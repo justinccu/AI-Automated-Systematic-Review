@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "19643059",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "663d15a2bbaf9572e5591b45c037da7e10d9fab65766f25e58b66340ae874693",
+ "abstract_chars": 470,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-13T23:08:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study describes the epidemiology of influenza A(H1N1)v cases in Colombia and does not evaluate molecular assays for diagnosing bacterial or fungal sepsis in neonates against microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 403,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This study describes the epidemiology of influenza A(H1N1)v cases in Colombia and does not evaluate molecular assays for diagnosing bacterial or fungal sepsis in neonates against microbial cultures."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "9701204",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "076cc7d8fe30378fb08cdc881f544828ce8e13565ddac154f8ce04149d463bea",
+ "abstract_chars": 1422,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-13T22:36:53",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns primary peritoneal carcinoma, not vulval cancer, and does not evaluate sentinel node assessment against inguinofemoral lymphadenectomy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 572,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study concerns primary peritoneal carcinoma, not vulval cancer, and does not evaluate sentinel node assessment against inguinofemoral lymphadenectomy."
+}

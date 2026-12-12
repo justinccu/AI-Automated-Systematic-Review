@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "22334008",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6b0ea7cd18f7e03a5885ff3aea476ca4727fa129aaeeb6b9015a4f96443b3c8f",
+ "abstract_chars": 0,
+ "latency_s": 2.29,
+ "timestamp": "2026-11-13T22:59:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses lung cancer lymph node mapping from a radiation oncology perspective, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 397,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record addresses lung cancer lymph node mapping from a radiation oncology perspective, not sentinel node assessment with traceable agents for groin lymph node metastasis in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "24914354",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b4d3cd9547955b731fcf721f7e9a4a4a80cf0cd999ee4c6596962e0953e4d2c7",
+ "abstract_chars": 1600,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:37:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns gastric hamartomatous inverted polyps and endoscopy, not 3D/2D saline infusion sonography for intracavitary uterine lesions in women with AUB or subfertility.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 880,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This record concerns gastric hamartomatous inverted polyps and endoscopy, not 3D/2D saline infusion sonography for intracavitary uterine lesions in women with AUB or subfertility."
+}

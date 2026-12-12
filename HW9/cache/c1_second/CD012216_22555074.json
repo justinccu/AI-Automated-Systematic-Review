@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "22555074",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1a0cf98fe60f5d6b545a3cae8be47a16ee595caa3ef6081a4c4f05685145d5a6",
+ "abstract_chars": 0,
+ "latency_s": 0.79,
+ "timestamp": "2026-11-13T22:42:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Title/abstract provide insufficient information to rule out the study, as no abstract is available to assess MCI cohorts, 18F-florbetapir use, or reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 363,
+  "completion": 48
+ },
+ "decision": "include",
+ "reason": "Title/abstract provide insufficient information to rule out the study, as no abstract is available to assess MCI cohorts, 18F-florbetapir use, or reference standard."
+}

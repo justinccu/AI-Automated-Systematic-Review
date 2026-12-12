@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26440450",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "afc5d774f3a97df627cef1df7cf981a671da06ddeae8be01ffab91f6c651277e",
+ "abstract_chars": 1173,
+ "latency_s": 7.18,
+ "timestamp": "2026-11-13T23:20:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of 18F-flutemetamol, not a prospective cohort study using 18F-florbetapir PET to assess progression from MCI to dementia, so it fails the index test and study design criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 801,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of 18F-flutemetamol, not a prospective cohort study using 18F-florbetapir PET to assess progression from MCI to dementia, so it fails the index test and study design criteria."
+}

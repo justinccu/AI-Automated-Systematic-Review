@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "9314994",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "249802f261f5e4da6c0caed5f18bfb8bc32c8d7bed82efc196878dffb577c01b",
+ "abstract_chars": 1247,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:37:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates lumbosacral junction injury in pelvic fracture patients and does not assess the NEXUS criteria or Canadian C-spine Rule for cervical spine injury in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 520,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates lumbosacral junction injury in pelvic fracture patients and does not assess the NEXUS criteria or Canadian C-spine Rule for cervical spine injury in children."
+}

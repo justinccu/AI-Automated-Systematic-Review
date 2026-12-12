@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "20185548",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5841a030a523c26bd6a26e03cd8c629fc78c211536b209f238eb84c03e91f6bd",
+ "abstract_chars": 340,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T22:51:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a neonate, not a study that prospectively and consecutively recruited children with community-acquired pneumonia and reported symptoms/signs data sufficient for 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 495,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a neonate, not a study that prospectively and consecutively recruited children with community-acquired pneumonia and reported symptoms/signs data sufficient for 2x2 tables."
+}

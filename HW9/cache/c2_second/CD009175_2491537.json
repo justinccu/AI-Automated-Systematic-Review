@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "2491537",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c6a0403c723c6d1bad22c43516ebacdc125b4c308be50bc438912ff30941f04b",
+ "abstract_chars": 910,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:50:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates adenosine deaminase for diagnosing tuberculous pleurisy, not clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 560,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates adenosine deaminase for diagnosing tuberculous pleurisy, not clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

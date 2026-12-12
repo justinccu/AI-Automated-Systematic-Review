@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "25001423",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8985913538384b6985c29030dbf3f33dc061c66ddd1549e920525aa841c1e4c9",
+ "abstract_chars": 1051,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:42:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates amylase in drain fluid (including POD5, i.e., \u226548 hours) for diagnosing pancreatic fistula after pancreatic resection, which plausibly meets the review's test accuracy and population criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 561,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study evaluates amylase in drain fluid (including POD5, i.e., \u226548 hours) for diagnosing pancreatic fistula after pancreatic resection, which plausibly meets the review's test accuracy and population criteria."
+}

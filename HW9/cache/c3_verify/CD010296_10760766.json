@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "10760766",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "879ee656dc84d96836c2f35fb37830964a9ae71561a9c712b77baf88056acfa3",
+ "abstract_chars": 2435,
+ "latency_s": 4.4,
+ "timestamp": "2026-11-13T22:53:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves surgical lymph node dissection for cervical cancer staging, not patients who received EVAR, and does not evaluate ultrasonography against CT for endoleak detection, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 881,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study involves surgical lymph node dissection for cervical cancer staging, not patients who received EVAR, and does not evaluate ultrasonography against CT for endoleak detection, so it clearly fails the population and index test criteria."
+}

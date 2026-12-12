@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "20198786",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "93616e7ffe8cefe550e15e0a160156506e4a4b80b00a5637613f74f855414baf",
+ "abstract_chars": 466,
+ "latency_s": 12.07,
+ "timestamp": "2026-11-13T23:01:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a congenital M\u00fcllerian anomaly (HWWS) diagnosed by 3D transvaginal ultrasound, not a diagnostic accuracy study of 2D/3D saline infusion sonography for acquired intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 79
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a congenital M\u00fcllerian anomaly (HWWS) diagnosed by 3D transvaginal ultrasound, not a diagnostic accuracy study of 2D/3D saline infusion sonography for acquired intracavitary lesions in women with AUB or subfertility."
+}

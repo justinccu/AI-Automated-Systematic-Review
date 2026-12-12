@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "4103025",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ff2f712229b8606ba23899569caf8a6334da94d2aebbc82e45ad2f1a3e9cc41c",
+ "abstract_chars": 0,
+ "latency_s": 5.28,
+ "timestamp": "2026-11-13T23:00:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns demonstration of tubercle bacilli in tissue sections, which clearly does not involve sentinel node assessment with traceable agents or vulval cancer as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 380,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record concerns demonstration of tubercle bacilli in tissue sections, which clearly does not involve sentinel node assessment with traceable agents or vulval cancer as required by the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "22610707",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "26cb02f741b7d9074f8a9d364445565353113c2f6b81b3dbe8d390de68058820",
+ "abstract_chars": 1622,
+ "latency_s": 43.76,
+ "timestamp": "2026-11-13T23:14:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates diagnosis of congenital/perinatal cytomegalovirus (viral) infection, not culture-positive bacterial or fungal sepsis, so it clearly does not meet the review's target condition criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 749,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates diagnosis of congenital/perinatal cytomegalovirus (viral) infection, not culture-positive bacterial or fungal sepsis, so it clearly does not meet the review's target condition criterion."
+}

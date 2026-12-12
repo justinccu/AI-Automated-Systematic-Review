@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "5503646",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d4b64c574367ea3ced04e8e0935abc16d5a3ba783b25d321459a5b085ac1517",
+ "abstract_chars": 0,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-13T23:06:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a radiologic study of atlas-axis relations in children and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 288,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record describes a radiologic study of atlas-axis relations in children and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

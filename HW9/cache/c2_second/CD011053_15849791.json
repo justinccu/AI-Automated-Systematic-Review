@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "15849791",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "020c79a9989d50ea9552738fca7ac78483b04dfd2261c426f0ec06eb2239b32d",
+ "abstract_chars": 0,
+ "latency_s": 8.88,
+ "timestamp": "2026-11-13T22:58:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns prenatal diagnosis of a genetic syndrome (TAR) in a triplet pregnancy, not diagnostic imaging for suspected pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 299,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The record concerns prenatal diagnosis of a genetic syndrome (TAR) in a triplet pregnancy, not diagnostic imaging for suspected pulmonary embolism in pregnant patients."
+}

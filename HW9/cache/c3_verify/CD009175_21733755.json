@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "21733755",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "20ba9e544afbe33b2989d316cb5e7b79098f71a1495472cc2852f0c0e3cbdccd",
+ "abstract_chars": 2018,
+ "latency_s": 2.79,
+ "timestamp": "2026-11-13T22:51:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a pathology review of post primary tuberculosis in adults, not a prospective study of children with community-acquired pneumonia reporting clinical symptoms and signs for diagnosing Mycoplasma pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 777,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a pathology review of post primary tuberculosis in adults, not a prospective study of children with community-acquired pneumonia reporting clinical symptoms and signs for diagnosing Mycoplasma pneumoniae."
+}

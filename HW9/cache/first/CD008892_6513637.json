@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "6513637",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "868f9953de71309c81a23fcbc34b5fcbb5d3cf55df863bb5db6be06810ce055e",
+ "abstract_chars": 0,
+ "latency_s": 1.2,
+ "timestamp": "2026-11-13T22:35:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title suggests a serologic diagnostic study of typhoid fever, so it cannot be ruled out against the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 277,
+  "completion": 40
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title suggests a serologic diagnostic study of typhoid fever, so it cannot be ruled out against the selection criteria."
+}

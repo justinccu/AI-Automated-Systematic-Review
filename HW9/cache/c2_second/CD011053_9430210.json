@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "9430210",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "29e6c61c3ae15a080b2c9dccf54bcb4107dbb6230197f42f14fb75a4aec928b0",
+ "abstract_chars": 731,
+ "latency_s": 3.07,
+ "timestamp": "2026-11-13T23:00:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns fetal brain imaging after co-twin death, not diagnostic imaging for suspected pulmonary embolism in pregnant patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 453,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The record concerns fetal brain imaging after co-twin death, not diagnostic imaging for suspected pulmonary embolism in pregnant patients."
+}

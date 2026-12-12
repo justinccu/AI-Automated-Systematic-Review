@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "15380025",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fc1419e338eae576071f5b9236e62cd029f08f80f8ad890b505170ad3dd5c5bb",
+ "abstract_chars": 1998,
+ "latency_s": 2.12,
+ "timestamp": "2026-11-13T22:45:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case series on antibiotic susceptibility and treatment outcomes, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 909,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a case series on antibiotic susceptibility and treatment outcomes, not a diagnostic accuracy study of rapid diagnostic tests for enteric fever."
+}

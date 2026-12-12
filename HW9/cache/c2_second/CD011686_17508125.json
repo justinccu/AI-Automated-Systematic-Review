@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "17508125",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69d67232f48822fcd226bf6f2b361289947055c7d280cf1d064ad81b01fd9e1c",
+ "abstract_chars": 1025,
+ "latency_s": 3.23,
+ "timestamp": "2026-11-13T23:04:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes congenital craniocervical instability due to sacral agenesis and odontoid anomalies, not blunt trauma, and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 489,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This case report describes congenital craniocervical instability due to sacral agenesis and odontoid anomalies, not blunt trauma, and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "15974882",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b0522c5e91122fbdcd2394df48fa8fc01a890e852a05fecfdcbe3ee532cf1973",
+ "abstract_chars": 1940,
+ "latency_s": 2.57,
+ "timestamp": "2026-11-13T23:01:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses pharmacologic prevention of preeclampsia and involves neither pregnant patients suspected of pulmonary embolism nor any of the index tests (CTPA, lung scintigraphy, MRA), so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 762,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record addresses pharmacologic prevention of preeclampsia and involves neither pregnant patients suspected of pulmonary embolism nor any of the index tests (CTPA, lung scintigraphy, MRA), so it clearly fails the selection criteria."
+}

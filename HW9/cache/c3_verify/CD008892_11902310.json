@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "11902310",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b3a4f94c51a5c91ab0b9f69da060fc363a592938cb2ed687eae580bcd0cad16b",
+ "abstract_chars": 668,
+ "latency_s": 2.37,
+ "timestamp": "2026-11-13T22:45:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of bone marrow findings in one child and does not evaluate the diagnostic accuracy of a rapid diagnostic test for enteric fever, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 511,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of bone marrow findings in one child and does not evaluate the diagnostic accuracy of a rapid diagnostic test for enteric fever, so it clearly fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "18268190",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9ea5969ca8207d6147c9d3fb2ca115f856717d2f5008906f0fb84eac1b1c68dc",
+ "abstract_chars": 2300,
+ "latency_s": 2.98,
+ "timestamp": "2026-11-13T22:58:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on transient focal neurologic symptoms and cerebral imaging (MRI/MRV) in pregnancy, not on pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA for PE diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 801,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on transient focal neurologic symptoms and cerebral imaging (MRI/MRV) in pregnancy, not on pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA for PE diagnosis."
+}

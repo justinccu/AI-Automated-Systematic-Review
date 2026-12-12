@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "2429219",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d934e281f219633e61f8d42b36c2b29ee4b44d029982d3aa52f9bc1f4139190",
+ "abstract_chars": 0,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:41:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns diagnosis and treatment of articular process fractures of the cervical vertebrae, with no indication that it evaluates NEXUS criteria or the Canadian C-spine Rule in a pediatric blunt trauma population.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 263,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The title concerns diagnosis and treatment of articular process fractures of the cervical vertebrae, with no indication that it evaluates NEXUS criteria or the Canadian C-spine Rule in a pediatric blunt trauma population."
+}

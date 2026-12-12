@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "9430210",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ae2866c7ac300280f9e190b6e3fab2436f3e8a866bde2b468262ff9d0c872cdb",
+ "abstract_chars": 731,
+ "latency_s": 4.17,
+ "timestamp": "2026-11-13T23:04:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not concern diagnosis of pulmonary embolism in pregnant patients using CTPA, lung scintigraphy, or MRA, but rather fetal brain imaging after twin demise.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 525,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record does not concern diagnosis of pulmonary embolism in pregnant patients using CTPA, lung scintigraphy, or MRA, but rather fetal brain imaging after twin demise."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "12008828",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8cf5c1d31ad57087166dd3047c90f592c4e0956c423d43c4afec7c47b593e990",
+ "abstract_chars": 0,
+ "latency_s": 1.07,
+ "timestamp": "2026-11-13T22:40:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns a thrombosed venous malformation with subdural hematoma, not imaging for suspected pulmonary embolism in pregnancy, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 254,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The title concerns a thrombosed venous malformation with subdural hematoma, not imaging for suspected pulmonary embolism in pregnancy, so it clearly does not meet the selection criteria."
+}

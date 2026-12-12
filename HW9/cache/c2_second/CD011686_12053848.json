@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "12053848",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "68f91be68fd1713c017ad891fd004fbe43ee3900de896f37d10ee6c49f9134cb",
+ "abstract_chars": 1187,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T22:42:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a radiographic clearance protocol (three-view plain radiographs with supplementary imaging) rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and does not specify a pediatric population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 492,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a radiographic clearance protocol (three-view plain radiographs with supplementary imaging) rather than the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule, and does not specify a pediatric population."
+}

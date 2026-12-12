@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "9310464",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9e95ff1ed9cbf6fc3fda86afcfa23c472cfee642cbc4c548238ab04e6b0cb7db",
+ "abstract_chars": 0,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:41:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a study of MRI of bone marrow in hematologic malignancies, which does not involve children following blunt trauma or evaluation of NEXUS/Canadian C-spine Rule accuracy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 259,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a study of MRI of bone marrow in hematologic malignancies, which does not involve children following blunt trauma or evaluation of NEXUS/Canadian C-spine Rule accuracy."
+}

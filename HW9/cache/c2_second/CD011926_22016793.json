@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "22016793",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "59d61c2f6028af63da9e88f4af35bf48d3fc84476abed6447e701edbb204ca97",
+ "abstract_chars": 2044,
+ "latency_s": 2.21,
+ "timestamp": "2026-11-13T23:08:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates molecular assays for bacterial identification in tracheal aspirates of ventilated preterm infants to study BPD pathogenesis, not for diagnosing suspected sepsis against a microbial culture reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 734,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates molecular assays for bacterial identification in tracheal aspirates of ventilated preterm infants to study BPD pathogenesis, not for diagnosing suspected sepsis against a microbial culture reference standard."
+}

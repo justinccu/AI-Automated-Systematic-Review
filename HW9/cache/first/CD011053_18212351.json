@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "18212351",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6ea3011d974b196d9dd20519505372948b215f40b6c507560b44e6afbc70c65c",
+ "abstract_chars": 1273,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:36:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a basic science study of placental vascular physiology, not a diagnostic accuracy study of CTPA, lung scintigraphy, or MRA in pregnant patients with suspected pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a basic science study of placental vascular physiology, not a diagnostic accuracy study of CTPA, lung scintigraphy, or MRA in pregnant patients with suspected pulmonary embolism."
+}

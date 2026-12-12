@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "6155900",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "486bb0252cc96082adb913941da5b02a3b0adb6410b15dd7862aa7c94b97498a",
+ "abstract_chars": 725,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T23:17:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes pancreatic serous effusions as a complication of pancreatitis rather than evaluating the diagnostic accuracy of drain fluid amylase for pancreatic leak in patients who have undergone pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 508,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record describes pancreatic serous effusions as a complication of pancreatitis rather than evaluating the diagnostic accuracy of drain fluid amylase for pancreatic leak in patients who have undergone pancreatic resection."
+}

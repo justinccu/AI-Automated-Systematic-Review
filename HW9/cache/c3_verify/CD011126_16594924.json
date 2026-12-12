@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "16594924",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ff609fa87e55f03bdfc316775a159356143dd3ef17116953f2374e1c39986521",
+ "abstract_chars": 1420,
+ "latency_s": 3.26,
+ "timestamp": "2026-11-13T23:04:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates imaging of ovarian tumors rather than 2D/3D saline infusion sonography for focal intracavitary lesions, so it does not meet the index test or target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 956,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates imaging of ovarian tumors rather than 2D/3D saline infusion sonography for focal intracavitary lesions, so it does not meet the index test or target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "17510773",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69e4773cac0e381440a391c95833107ec1a669b266bec0eeb1e0bcad8bbf4ad5",
+ "abstract_chars": 1414,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:38:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (porcine) study evaluating a surgical technique, not a diagnostic test accuracy study of drain fluid amylase in humans who underwent pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 553,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (porcine) study evaluating a surgical technique, not a diagnostic test accuracy study of drain fluid amylase in humans who underwent pancreatic resection."
+}

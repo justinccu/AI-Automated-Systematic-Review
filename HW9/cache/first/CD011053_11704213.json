@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "11704213",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5d67a160340841a35d0a6d8281c5e74e4a5166de094346f125d3b15da0494626",
+ "abstract_chars": 853,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:36:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of a placental anomaly causing fetal growth restriction, with no mention of pulmonary embolism suspicion, imaging index tests (CTPA, scintigraphy, MRA), or diagnostic accuracy, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 405,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of a placental anomaly causing fetal growth restriction, with no mention of pulmonary embolism suspicion, imaging index tests (CTPA, scintigraphy, MRA), or diagnostic accuracy, so it clearly does not meet the review's selection criteria."
+}

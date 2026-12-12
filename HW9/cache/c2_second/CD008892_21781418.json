@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "21781418",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1ca453556a6bcfd553d2e9d7484b0ac4f706c575f65c996744a1b715d9896cb2",
+ "abstract_chars": 1127,
+ "latency_s": 2.54,
+ "timestamp": "2026-11-13T22:45:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a commercial rapid test (Enterocheck WB) for typhoid fever in patients with suspected typhoid fever, using blood culture as the reference standard (Grade 2), which meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 585,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a commercial rapid test (Enterocheck WB) for typhoid fever in patients with suspected typhoid fever, using blood culture as the reference standard (Grade 2), which meets the selection criteria."
+}

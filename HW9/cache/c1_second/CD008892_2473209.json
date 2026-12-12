@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "2473209",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5e341f0173627fb58dd051326049efa81fbd9baa38641ed20b08f6d4ffd44494",
+ "abstract_chars": 1150,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:39:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record describes a rapid adherence test detecting IgM antibodies against S. typhi, which is a prototype enteric fever RDT evaluated for diagnostic accuracy, so it could plausibly meet the criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 539,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The record describes a rapid adherence test detecting IgM antibodies against S. typhi, which is a prototype enteric fever RDT evaluated for diagnostic accuracy, so it could plausibly meet the criteria."
+}

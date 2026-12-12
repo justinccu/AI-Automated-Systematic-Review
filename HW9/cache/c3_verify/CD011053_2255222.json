@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "2255222",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e9498b265248338267a5b35975afaf7a2a7e510a08177d52866bf010c1357111",
+ "abstract_chars": 2111,
+ "latency_s": 25.27,
+ "timestamp": "2026-11-13T23:03:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review of neurologic complications in pregnancy and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 818,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review of neurologic complications in pregnancy and does not involve pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria."
+}

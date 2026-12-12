@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "308238",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d0e11a2009f966956a0b556bfedc1c4b8a93cb30b5a5118c92842c8b023443a0",
+ "abstract_chars": 386,
+ "latency_s": 3.99,
+ "timestamp": "2026-11-13T23:10:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns vertebral manifestations of histiocytosis X, a non-traumatic condition, and does not evaluate the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 427,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The record concerns vertebral manifestations of histiocytosis X, a non-traumatic condition, and does not evaluate the NEXUS criteria or Canadian C-spine Rule in children with blunt trauma, so it clearly fails the selection criteria."
+}

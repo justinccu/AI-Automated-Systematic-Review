@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20846583",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "350ce2f3b2d376d486746b681c420b32b60cad68ec4a4b6df23921008ff0f984",
+ "abstract_chars": 1154,
+ "latency_s": 5.7,
+ "timestamp": "2026-11-13T23:13:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children under 5 with diarrhea and the target condition is diarrheagenic E. coli infection, not neonates with suspected sepsis evaluated against microbial culture, so it fails the participants and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 707,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study population is children under 5 with diarrhea and the target condition is diarrheagenic E. coli infection, not neonates with suspected sepsis evaluated against microbial culture, so it fails the participants and target condition criteria."
+}

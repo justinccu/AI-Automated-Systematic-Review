@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "19718589",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "efc9311a39e7527d6eeca96f80aca5488e7f6525aff56f60ae27925b60bc5bc2",
+ "abstract_chars": 485,
+ "latency_s": 1.49,
+ "timestamp": "2026-11-13T22:37:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of congenital cytomegalovirus infection, not a study evaluating molecular assays against microbial cultures for neonatal sepsis, so it clearly does not meet the participants/reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 345,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of congenital cytomegalovirus infection, not a study evaluating molecular assays against microbial cultures for neonatal sepsis, so it clearly does not meet the participants/reference standard criteria."
+}

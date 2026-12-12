@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "8613339",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6da1981e50a8469bda3ded0430f5c3735fe15158930342f9d9dd6cc804050dcd",
+ "abstract_chars": 0,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:35:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates the Widal reaction in Kala-azar, which is not a study of enteric fever RDTs in febrile patients in endemic areas.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 277,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The title indicates the Widal reaction in Kala-azar, which is not a study of enteric fever RDTs in febrile patients in endemic areas."
+}

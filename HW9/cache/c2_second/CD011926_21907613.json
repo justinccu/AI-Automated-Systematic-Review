@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "21907613",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5fcc8aa77411a78b3e4a9b9b2c3cc243bff285304fdd962585dfdd55445c4dd6",
+ "abstract_chars": 1349,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-13T23:19:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates viral detection in children with acute gastroenteritis, not molecular assays for diagnosing bacterial or fungal sepsis in neonates against culture reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 648,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates viral detection in children with acute gastroenteritis, not molecular assays for diagnosing bacterial or fungal sepsis in neonates against culture reference standard."
+}

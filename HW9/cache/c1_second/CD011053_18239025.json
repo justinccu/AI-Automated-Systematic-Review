@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "18239025",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1c2c570b984037211210ccd3799794ea17f110e4eb65592abb24a2a419bb7ea9",
+ "abstract_chars": 805,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:40:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report concerns fetal dural sinus malformation diagnosed by MRI, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA for PE diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 398,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This case report concerns fetal dural sinus malformation diagnosed by MRI, not pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA for PE diagnosis."
+}

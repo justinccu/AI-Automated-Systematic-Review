@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "12017394",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2d1e811bb0e3ef03c39e3a1dc0782ce92c7c83fe2f5889dcc5e6fc6a00aeb460",
+ "abstract_chars": 2718,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-13T22:47:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a review of the antimicrobial agent cefdinir, not a diagnostic accuracy study of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 905,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a review of the antimicrobial agent cefdinir, not a diagnostic accuracy study of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

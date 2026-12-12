@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "22726974",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c300fa9a65000a4593dfe2284c0294e277a9e9df8647056bb37d1471c81ba519",
+ "abstract_chars": 1350,
+ "latency_s": 0.9,
+ "timestamp": "2026-11-13T22:36:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates sonographic texture analysis of lymph nodes, not sentinel node assessment with traceable agents compared with complete inguinofemoral lymphadenectomy in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 546,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates sonographic texture analysis of lymph nodes, not sentinel node assessment with traceable agents compared with complete inguinofemoral lymphadenectomy in vulval cancer."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "11829280",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9187a5ade260f22b1bf207c7a24e7464e2985561c5c13d5de9154fe8eac80dc0",
+ "abstract_chars": 1981,
+ "latency_s": 2.33,
+ "timestamp": "2026-11-13T22:57:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is melanoma patients, not women with vulval cancer, and it evaluates dendritic cell marker expression rather than diagnostic accuracy of sentinel node assessment against complete inguinofemoral lymphadenectomy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 760,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study population is melanoma patients, not women with vulval cancer, and it evaluates dendritic cell marker expression rather than diagnostic accuracy of sentinel node assessment against complete inguinofemoral lymphadenectomy."
+}

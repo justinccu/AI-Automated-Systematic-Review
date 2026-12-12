@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "21074687",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "03fc406fafbcd8cd357c92df2f3e98c4f40db5c2c4e978932a5c205c42827c02",
+ "abstract_chars": 1593,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-13T22:36:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns bile duct-like differentiation in teratoma and does not evaluate sentinel node assessment or groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 619,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This study concerns bile duct-like differentiation in teratoma and does not evaluate sentinel node assessment or groin lymph node metastasis in vulval cancer."
+}

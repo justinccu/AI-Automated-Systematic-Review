@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "25336548",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e498e25ead01e5875f152254210c1e3705c6339ccb80053b4d635dac626fb6ac",
+ "abstract_chars": 706,
+ "latency_s": 2.99,
+ "timestamp": "2026-11-13T22:47:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report of unusual typhoid fever presentations, not a diagnostic accuracy study evaluating an RDT against a Grade 1 or Grade 2 reference standard in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 515,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report of unusual typhoid fever presentations, not a diagnostic accuracy study evaluating an RDT against a Grade 1 or Grade 2 reference standard in symptomatic patients."
+}

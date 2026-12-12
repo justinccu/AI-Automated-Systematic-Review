@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19091813",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "04239d0507f5f2dea90e8fc492759778d832be63a941a65bd5866b71864d9da5",
+ "abstract_chars": 1815,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-13T23:12:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study tests positive blood culture bottles from a general (not neonatal suspected-sepsis) population and evaluates organism identification against culture-based identification rather than diagnostic accuracy of molecular assays versus microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study tests positive blood culture bottles from a general (not neonatal suspected-sepsis) population and evaluates organism identification against culture-based identification rather than diagnostic accuracy of molecular assays versus microbial culture in neonates with suspected sepsis."
+}

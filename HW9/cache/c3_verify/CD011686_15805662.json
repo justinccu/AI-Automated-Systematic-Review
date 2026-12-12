@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "15805662",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d90b9565876b64a45e834576cab5ea9b264982a62f72e53f7d3e8db54bdf66a9",
+ "abstract_chars": 1761,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T23:08:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a surgical case series on spinal tuberculosis treatment, not a study of diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 713,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The record is a surgical case series on spinal tuberculosis treatment, not a study of diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

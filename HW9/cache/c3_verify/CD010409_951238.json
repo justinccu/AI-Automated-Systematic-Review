@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "951238",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "71259c1b247fd60082c6a8f3689fd7896299c764b7918aa4029e8b18757b0491",
+ "abstract_chars": 0,
+ "latency_s": 5.08,
+ "timestamp": "2026-11-13T23:01:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns Hodgkin's disease rather than sentinel lymph node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 381,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record concerns Hodgkin's disease rather than sentinel lymph node assessment with traceable agents in women with vulval cancer, so it clearly fails the population and index test criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "17624098",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9c12d2d10ba63a1cee842cbf3a493c282e1a6f685428e93aa97351b284866620",
+ "abstract_chars": 660,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:37:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of endometrial carcinoma presenting as hematometra and does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 684,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of endometrial carcinoma presenting as hematometra and does not evaluate the diagnostic accuracy of 2D or 3D saline infusion sonography against hysteroscopy."
+}

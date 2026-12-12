@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "18502502",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6ced3904ee66e5e66cbead9fee9e1a412a028a2a61644dd6d7dd9f650dcaa7c7",
+ "abstract_chars": 2020,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:40:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study of pre-eclampsia pathophysiology with no human pregnant patients suspected of pulmonary embolism and none of the index tests (CTPA, lung scintigraphy, MRA), so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 668,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study of pre-eclampsia pathophysiology with no human pregnant patients suspected of pulmonary embolism and none of the index tests (CTPA, lung scintigraphy, MRA), so it clearly does not meet the selection criteria."
+}

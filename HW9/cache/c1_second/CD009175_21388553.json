@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "21388553",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e3adbc76b71895ad0e9a11c96fbdc4393fa46ce6dfd383466fa6c87851ad01cb",
+ "abstract_chars": 1649,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:40:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal study on environmentally persistent free radicals in neonatal rats, with no data on children with community-acquired pneumonia or diagnostic accuracy of symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 604,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is an animal study on environmentally persistent free radicals in neonatal rats, with no data on children with community-acquired pneumonia or diagnostic accuracy of symptoms/signs for M. pneumoniae."
+}

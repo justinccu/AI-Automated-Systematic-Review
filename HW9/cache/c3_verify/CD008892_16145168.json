@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "16145168",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "aac45999395c930fe6562b3c2f5e34f089e9c6fd365bf5ca86fa1dec67c7bd95",
+ "abstract_chars": 275,
+ "latency_s": 2.22,
+ "timestamp": "2026-11-13T22:45:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a serological ELISA detecting anti-LPS IgG with paired serum samples, which is not a rapid diagnostic test or RDT prototype as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 445,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a serological ELISA detecting anti-LPS IgG with paired serum samples, which is not a rapid diagnostic test or RDT prototype as required by the selection criteria."
+}

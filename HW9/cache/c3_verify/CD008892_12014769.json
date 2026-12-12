@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "12014769",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ab5581d29b49bfc879465be0d4769e4f8e961812b5dc65a73239ae258a0da6a2",
+ "abstract_chars": 769,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T22:45:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study reports Typhidot (a commercially available enteric fever RDT) results in children with bacteriologically confirmed typhoid fever in an endemic area, which plausibly provides diagnostic accuracy data against a culture-based reference standard, and the abstract lacks sufficient detail to rule out eligibility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "The study reports Typhidot (a commercially available enteric fever RDT) results in children with bacteriologically confirmed typhoid fever in an endemic area, which plausibly provides diagnostic accuracy data against a culture-based reference standard, and the abstract lacks sufficient detail to rule out eligibility."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "4103025",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5a61183492d4170a57f3bef0e248b6d7de9880303ebd9a5668cb3add3ba745db",
+ "abstract_chars": 0,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:36:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns detection of tubercle bacilli in tissue sections, which is unrelated to sentinel node assessment or vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 294,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "The title concerns detection of tubercle bacilli in tissue sections, which is unrelated to sentinel node assessment or vulval cancer."
+}

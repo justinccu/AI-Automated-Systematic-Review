@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "10339860",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ecb4650c2562e9531707711da3663e53c926852d769c2deb51d67bebfb28cce7",
+ "abstract_chars": 928,
+ "latency_s": 7.09,
+ "timestamp": "2026-11-13T23:15:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates amylase concentration in drain fluid for diagnosing pancreatic leak in patients after Whipple's operation (pancreatic resection), which plausibly meets the review's criteria for assessing diagnostic accuracy of drain fluid amylase, and the timing of measurement cannot be ruled out from the abstract.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 586,
+  "completion": 82
+ },
+ "decision": "include",
+ "reason": "The study evaluates amylase concentration in drain fluid for diagnosing pancreatic leak in patients after Whipple's operation (pancreatic resection), which plausibly meets the review's criteria for assessing diagnostic accuracy of drain fluid amylase, and the timing of measurement cannot be ruled out from the abstract."
+}

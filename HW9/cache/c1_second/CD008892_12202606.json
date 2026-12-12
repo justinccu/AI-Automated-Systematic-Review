@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "12202606",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3122699f3230ba85904c3e8912e00fb25bbc3ada9ff14455a95cd0060a286ef6",
+ "abstract_chars": 376,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:39:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This evaluates a rapid dipstick serologic test for typhoid fever, which could plausibly meet the criteria for enteric fever RDT diagnostic accuracy studies, and the abstract lacks detail to rule it out.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 357,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This evaluates a rapid dipstick serologic test for typhoid fever, which could plausibly meet the criteria for enteric fever RDT diagnostic accuracy studies, and the abstract lacks detail to rule it out."
+}

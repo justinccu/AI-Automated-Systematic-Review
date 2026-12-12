@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "2209661",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "edd10f72c4bda6141a0560c145f035604b5fa7c064ac56f1b20c7279f25b92e0",
+ "abstract_chars": 411,
+ "latency_s": 2.65,
+ "timestamp": "2026-11-13T23:05:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study addresses calcifying discopathy, a non-traumatic spinal condition, rather than evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 364,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The study addresses calcifying discopathy, a non-traumatic spinal condition, rather than evaluating the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "16829629",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1d3ef8587212680db3f5338b6db13a035192f283cf723b1e55abb64c74002b52",
+ "abstract_chars": 2284,
+ "latency_s": 1.32,
+ "timestamp": "2026-11-13T22:39:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (rat) study of VEGF treatment in hyperoxic lung injury with no human children, no community-acquired pneumonia, no Mycoplasma pneumoniae testing, and no diagnostic accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 813,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (rat) study of VEGF treatment in hyperoxic lung injury with no human children, no community-acquired pneumonia, no Mycoplasma pneumoniae testing, and no diagnostic accuracy data."
+}

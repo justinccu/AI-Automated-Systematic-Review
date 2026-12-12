@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "16123083",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6da6d03b0b123c39153f7c8cf4f61985929bea40598589ef2cb1c8fb52a215d0",
+ "abstract_chars": 1430,
+ "latency_s": 2.53,
+ "timestamp": "2026-11-13T22:41:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates 3D power Doppler ultrasound for predicting IVF pregnancy outcomes rather than the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions against hysteroscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 909,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates 3D power Doppler ultrasound for predicting IVF pregnancy outcomes rather than the diagnostic accuracy of 2D/3D saline infusion sonography for focal intracavitary lesions against hysteroscopy."
+}

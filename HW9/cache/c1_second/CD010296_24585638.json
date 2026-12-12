@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010296",
+ "pmid": "24585638",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "afefae9dd5d69d22e0bfdeda7d2691d65fe1d04230742d156341c40ddbfa895e",
+ "abstract_chars": 1622,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:40:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates local complications of brachial artery cannulation during aortic arch surgery and does not assess ultrasound versus CT for endoleak detection after EVAR.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 585,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates local complications of brachial artery cannulation during aortic arch surgery and does not assess ultrasound versus CT for endoleak detection after EVAR."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "15472543",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3ac1ecbe464a6ac44b8e69f39c514cdc75f39f5adaecb3a7e084060450f819fb",
+ "abstract_chars": 2527,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:42:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (porcine) study evaluating a sealant for preventing pancreatic leak, not a diagnostic test accuracy study of drain amylase in people undergoing pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 811,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (porcine) study evaluating a sealant for preventing pancreatic leak, not a diagnostic test accuracy study of drain amylase in people undergoing pancreatic resection."
+}

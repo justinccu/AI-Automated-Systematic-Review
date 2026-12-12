@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "14966073",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7ff338ffa31dd60d8645fb905772485b5c866ea6251bf10765aed3a9aa83c816",
+ "abstract_chars": 761,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:36:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of myocardial infarction/paradoxical embolus without evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in a consecutive series of pregnant patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 387,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of myocardial infarction/paradoxical embolus without evaluation of CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in a consecutive series of pregnant patients."
+}

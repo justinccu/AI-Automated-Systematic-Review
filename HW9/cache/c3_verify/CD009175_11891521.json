@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11891521",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "019c1a0cd2bb780881806baffc07db852680b34a8ed698c35b3a0df3cb3fac8a",
+ "abstract_chars": 1063,
+ "latency_s": 2.55,
+ "timestamp": "2026-11-13T22:49:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of chronic/recurrent pneumonia management that does not prospectively recruit children with community-acquired pneumonia or report clinical symptoms/signs against serology-confirmed M. pneumoniae to allow 2x2 table construction.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of chronic/recurrent pneumonia management that does not prospectively recruit children with community-acquired pneumonia or report clinical symptoms/signs against serology-confirmed M. pneumoniae to allow 2x2 table construction."
+}

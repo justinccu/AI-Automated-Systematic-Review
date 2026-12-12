@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "15380273",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3b61ddab77f29203b65b5cff6887a5cd6afd7432e128e12e8091e2b1041cf88a",
+ "abstract_chars": 1038,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:41:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a real-time PCR assay (molecular index test) for detecting GBS in neonatal blood, potentially against culture, in neonates with suspected sepsis, consistent with the review's criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 459,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The study evaluates a real-time PCR assay (molecular index test) for detecting GBS in neonatal blood, potentially against culture, in neonates with suspected sepsis, consistent with the review's criteria."
+}

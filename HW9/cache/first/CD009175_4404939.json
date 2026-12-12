@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "4404939",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e6260db8e64368a2afd693319f1d514af77d48c8262e2e135947a78538185ef2",
+ "abstract_chars": 1121,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:36:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial of ampicillin dosage and prednisolone for pneumonia, not a diagnostic accuracy study of symptoms and signs for M. pneumoniae, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial of ampicillin dosage and prednisolone for pneumonia, not a diagnostic accuracy study of symptoms and signs for M. pneumoniae, so it clearly does not meet the selection criteria."
+}

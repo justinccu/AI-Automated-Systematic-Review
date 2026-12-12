@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "1866037",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ea301869165059585f42066e02ee5a47b74c7e4406654910122a5794c52580ae",
+ "abstract_chars": 572,
+ "latency_s": 2.48,
+ "timestamp": "2026-11-13T23:16:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns internal pancreatic fistulas diagnosed by amylase assay in ascitic or pleural fluid, not amylase in drain fluid at 48 hours or more after pancreatic resection, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 494,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record concerns internal pancreatic fistulas diagnosed by amylase assay in ascitic or pleural fluid, not amylase in drain fluid at 48 hours or more after pancreatic resection, so it clearly fails the population and index test criteria."
+}

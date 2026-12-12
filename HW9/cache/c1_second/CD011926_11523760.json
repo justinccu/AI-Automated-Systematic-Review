@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "11523760",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4eed954545e5107eeab376925367c885b158608cf0602ad912fa5f6c495ef2c3",
+ "abstract_chars": 1399,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:41:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates thrombocytopenia as a marker for HIV exposure, not a molecular assay for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's index test and target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 552,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates thrombocytopenia as a marker for HIV exposure, not a molecular assay for culture-positive bacterial or fungal sepsis in neonates, so it clearly does not meet the review's index test and target condition criteria."
+}

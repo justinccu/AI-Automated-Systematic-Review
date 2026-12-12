@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "19531943",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "480e57d83df2d9493bd31d727c2a162989f86e87ac519a6b5efee00e358dde55",
+ "abstract_chars": 2422,
+ "latency_s": 1.17,
+ "timestamp": "2026-11-13T22:41:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This cross-sectional study evaluates a quantitative PCR molecular assay against blood/body fluid culture in preterm neonates with suspected late-onset sepsis, matching the review's participants, index test, reference standard, and design criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "This cross-sectional study evaluates a quantitative PCR molecular assay against blood/body fluid culture in preterm neonates with suspected late-onset sepsis, matching the review's participants, index test, reference standard, and design criteria."
+}

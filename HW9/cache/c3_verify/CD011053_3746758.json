@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "3746758",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9599860aca99825c84f7a35114651f1a190b763eb349b1deda1102df4ba4d4d4",
+ "abstract_chars": 478,
+ "latency_s": 3.27,
+ "timestamp": "2026-11-13T23:03:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes CT diagnosis of ovarian vein thrombophlebitis in postpartum patients, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients suspected of PE.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 471,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record describes CT diagnosis of ovarian vein thrombophlebitis in postpartum patients, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients suspected of PE."
+}

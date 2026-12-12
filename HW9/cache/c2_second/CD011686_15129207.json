@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "15129207",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b8f119b4a46c60934fe05bd0ea0a30fd684976c24b735b6a24b63241d307dbfd",
+ "abstract_chars": 1930,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-13T23:03:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report of an adult patient receiving chiropractic treatment for neurological disorders does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 652,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This case report of an adult patient receiving chiropractic treatment for neurological disorders does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric trauma patients."
+}

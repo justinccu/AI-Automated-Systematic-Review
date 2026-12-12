@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "19010996",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e2fe2ba610398c73bb4daffc5444add275e20b714dadc7b783f0ad205465ee6b",
+ "abstract_chars": 1418,
+ "latency_s": 2.72,
+ "timestamp": "2026-11-13T23:12:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children with chronic respiratory diseases, not neonates with suspected sepsis, so it clearly fails the participants criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 685,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "The study population is children with chronic respiratory diseases, not neonates with suspected sepsis, so it clearly fails the participants criterion."
+}

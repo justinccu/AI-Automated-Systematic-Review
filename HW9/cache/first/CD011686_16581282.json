@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "16581282",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "311ea190996fd160009b6ee96458d1b773085a64f3495e2925eb025e6cf3232d",
+ "abstract_chars": 1755,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:37:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of lumbosacral ependymoma metastasis, not a study evaluating NEXUS or Canadian C-spine Rule accuracy in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 617,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of lumbosacral ependymoma metastasis, not a study evaluating NEXUS or Canadian C-spine Rule accuracy in pediatric blunt trauma."
+}

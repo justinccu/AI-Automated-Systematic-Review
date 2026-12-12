@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "1480408",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "49dc1dd6b00016901e4db46fdd30bbfea54eb44886b6a2b0cfbd7f64859704c1",
+ "abstract_chars": 622,
+ "latency_s": 2.6,
+ "timestamp": "2026-11-13T23:11:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates virologic diagnosis of HIV infection in children rather than molecular assays for bacterial or fungal sepsis in neonates, failing the population and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates virologic diagnosis of HIV infection in children rather than molecular assays for bacterial or fungal sepsis in neonates, failing the population and target condition criteria."
+}

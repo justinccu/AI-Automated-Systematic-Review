@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "21612779",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e64f94d954b23b01bc4c913e92b772270d4fd03cc10a73d7b2562da41b40f97e",
+ "abstract_chars": 1001,
+ "latency_s": 3.51,
+ "timestamp": "2026-11-13T23:09:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines injury patterns in adult military personnel from motor vehicle accidents and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in a pediatric population, failing to meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 551,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study examines injury patterns in adult military personnel from motor vehicle accidents and does not evaluate the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule in a pediatric population, failing to meet the selection criteria."
+}

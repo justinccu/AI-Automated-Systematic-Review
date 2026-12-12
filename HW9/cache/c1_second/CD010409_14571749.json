@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "14571749",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a2be7ed2d8b09b1157bed6b8aeedbdb253992ab2ff329ef5c41258b9b013468c",
+ "abstract_chars": 1680,
+ "latency_s": 1.46,
+ "timestamp": "2026-11-13T22:40:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns esophageal carcinoma and lymph node micrometastasis detection by RT-PCR, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 600,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study concerns esophageal carcinoma and lymph node micrometastasis detection by RT-PCR, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population or index test criteria."
+}

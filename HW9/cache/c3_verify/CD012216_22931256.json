@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "22931256",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "05031f1a10e39cb7b359216a6e94186717218ca53f33290b52550f8391b6ba94",
+ "abstract_chars": 0,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T23:18:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a commentary on FDA approval of florbetapir F18 with no abstract, providing no evidence of a prospectively defined MCI cohort or diagnostic accuracy data against a reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 466,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The record is a commentary on FDA approval of florbetapir F18 with no abstract, providing no evidence of a prospectively defined MCI cohort or diagnostic accuracy data against a reference standard, so it clearly does not meet the selection criteria."
+}

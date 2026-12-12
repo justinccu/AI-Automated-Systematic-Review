@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "11236048",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cfaa13086269cbf2cea0ba9091462d92e22aafbf6634e4503375f271de3f624f",
+ "abstract_chars": 1440,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-13T23:11:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (PCR and reverse hybridization of the 16S rRNA gene) in clinical samples from neonates with suspected septicemia, using microbial culture as the reference standard, which plausibly meets the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 659,
+  "completion": 67
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (PCR and reverse hybridization of the 16S rRNA gene) in clinical samples from neonates with suspected septicemia, using microbial culture as the reference standard, which plausibly meets the selection criteria."
+}

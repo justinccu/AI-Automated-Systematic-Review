@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "19875161",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "091c12c626aa866e08734be2980fa661abf6a67bf64170c30eca992cb24dbe65",
+ "abstract_chars": 1563,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:40:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns cervical cancer and pelvic lymphadenectomy, not vulval cancer with groin lymph node assessment, so it clearly does not meet the population/setting criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 643,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The study concerns cervical cancer and pelvic lymphadenectomy, not vulval cancer with groin lymph node assessment, so it clearly does not meet the population/setting criteria."
+}

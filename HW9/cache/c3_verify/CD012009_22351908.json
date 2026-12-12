@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "22351908",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "53e491d9d5ea665a4739d97e88b1c82f903245b607103788ce8609ebb033101c",
+ "abstract_chars": 1911,
+ "latency_s": 2.5,
+ "timestamp": "2026-11-13T23:16:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a surgical technique to prevent pancreatic fistula rather than assessing the diagnostic accuracy of amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 826,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a surgical technique to prevent pancreatic fistula rather than assessing the diagnostic accuracy of amylase in drain fluid at 48 hours or more for diagnosing pancreatic leak."
+}

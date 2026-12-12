@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011126",
+ "pmid": "15059163",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2e1f7f1f5361bf8a7366ed6db4adc6efc2af50b24271a69631c63f61679959fc",
+ "abstract_chars": 1205,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-13T22:38:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns clinical, biochemical, and ultrasonographic characteristics of PCOS women and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 842,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study concerns clinical, biochemical, and ultrasonographic characteristics of PCOS women and does not evaluate 2D or 3D saline infusion sonography against hysteroscopy for intracavitary lesions."
+}

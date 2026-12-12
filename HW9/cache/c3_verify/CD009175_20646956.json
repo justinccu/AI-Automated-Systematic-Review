@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "20646956",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cd8cca3bcf630cf25fea7282a4fe2a6c2a039902ba71ddce0fe9f6bdc3f2201e",
+ "abstract_chars": 1796,
+ "latency_s": 3.14,
+ "timestamp": "2026-11-13T22:51:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates viral load and co-infections in relation to disease severity in children with LRTIs, not the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, and does not confirm M. pneumoniae with serology or report 2x2 data for symptoms/signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 804,
+  "completion": 79
+ },
+ "decision": "exclude",
+ "reason": "The study investigates viral load and co-infections in relation to disease severity in children with LRTIs, not the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, and does not confirm M. pneumoniae with serology or report 2x2 data for symptoms/signs."
+}

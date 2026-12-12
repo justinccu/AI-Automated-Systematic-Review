@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD010409",
+ "pmid": "9708512",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "53c88842984cbb0e792c3421c2b17773b94485fd8a56b93a711ff254e2a8b975",
+ "abstract_chars": 2528,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-13T22:38:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node identification with a traceable agent (99mTc-nanocolloid) compared with histopathology of non-SILNs after complete inguinofemoral lymphadenectomy in vulval cancer patients, matching the review's diagnostic accuracy criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 826,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node identification with a traceable agent (99mTc-nanocolloid) compared with histopathology of non-SILNs after complete inguinofemoral lymphadenectomy in vulval cancer patients, matching the review's diagnostic accuracy criteria."
+}

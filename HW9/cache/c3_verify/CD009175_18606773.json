@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "18606773",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "10f74b18649fbc4dbc8ec777f8772639408da7480cbf2e3dbe65730bcd87a8ec",
+ "abstract_chars": 1083,
+ "latency_s": 2.91,
+ "timestamp": "2026-11-13T22:50:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited children with CAP, confirmed M. pneumoniae using serology and PCR, and mentions clinical differentiation of atypical pneumonia, so it cannot be ruled out from the title and abstract as potentially reporting symptom/sign data for 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 640,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited children with CAP, confirmed M. pneumoniae using serology and PCR, and mentions clinical differentiation of atypical pneumonia, so it cannot be ruled out from the title and abstract as potentially reporting symptom/sign data for 2x2 tables."
+}

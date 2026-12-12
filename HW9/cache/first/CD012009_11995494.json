@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "11995494",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "432d0b24fd03a0190b34520803ef99fad54a0c3cdef5f3138931dd5a3e829eb3",
+ "abstract_chars": 1576,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:38:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates amylase level in drainage fluid after pancreatectomy for detecting pancreatic anastomotic leakage, which plausibly meets the review's criteria for drain fluid amylase in diagnosing pancreatic leak post-resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 636,
+  "completion": 52
+ },
+ "decision": "include",
+ "reason": "The study evaluates amylase level in drainage fluid after pancreatectomy for detecting pancreatic anastomotic leakage, which plausibly meets the review's criteria for drain fluid amylase in diagnosing pancreatic leak post-resection."
+}

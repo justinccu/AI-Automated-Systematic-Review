@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "25301343",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "9411845c75dd0b17c2ee45ea49323af9662c6004e346f9bf2e11ae691719786f",
+ "abstract_chars": 2401,
+ "latency_s": 1.19,
+ "timestamp": "2026-11-13T22:38:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on the use of drains in pancreatic surgery and does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 687,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on the use of drains in pancreatic surgery and does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more for diagnosing pancreatic leak."
+}

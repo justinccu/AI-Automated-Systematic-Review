@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "17510773",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "69e4773cac0e381440a391c95833107ec1a669b266bec0eeb1e0bcad8bbf4ad5",
+ "abstract_chars": 1414,
+ "latency_s": 7.21,
+ "timestamp": "2026-11-13T23:10:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an animal (porcine) study evaluating a surgical technique to prevent pancreatic leak rather than a diagnostic test accuracy study of drain fluid amylase in humans after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 608,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is an animal (porcine) study evaluating a surgical technique to prevent pancreatic leak rather than a diagnostic test accuracy study of drain fluid amylase in humans after pancreatic resection."
+}

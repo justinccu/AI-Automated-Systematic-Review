@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "21633509",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d6ec5b387a3a7d7a1be67d910e49b584b6a1311d314cb5acb37eb4cf11d3aa31",
+ "abstract_chars": 1873,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:37:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes prophage DNA diversity and phylogenetics of GBS isolates and does not evaluate a molecular assay's diagnostic accuracy against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 688,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes prophage DNA diversity and phylogenetics of GBS isolates and does not evaluate a molecular assay's diagnostic accuracy against microbial culture in neonates with suspected sepsis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010296",
+ "pmid": "8645646",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bd534ab09eee0381a42c621f2daebb5b1df6cdaa204d2497df903abe2797df28",
+ "abstract_chars": 1980,
+ "latency_s": 2.49,
+ "timestamp": "2026-11-13T22:54:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is post-term fetuses, not participants who received endoluminal abdominal aortic aneurysm repair (EVAR), and it does not evaluate endoleak detection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 775,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study population is post-term fetuses, not participants who received endoluminal abdominal aortic aneurysm repair (EVAR), and it does not evaluate endoleak detection."
+}

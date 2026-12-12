@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "9673565",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8bb122bf77507a5610121a02d92bee7824a078ddcf93c8d4ad5383e156a0adf6",
+ "abstract_chars": 1957,
+ "latency_s": 0.82,
+ "timestamp": "2026-11-13T22:38:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study concerns urologic complications of pancreas transplantation and management by cystoenteric conversion, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 722,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study concerns urologic complications of pancreas transplantation and management by cystoenteric conversion, not the diagnostic accuracy of drain fluid amylase for pancreatic leak after pancreatic resection."
+}

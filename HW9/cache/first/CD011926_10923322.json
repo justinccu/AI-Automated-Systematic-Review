@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "10923322",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5e22565c14e8d370b1ba85eeea6591e236b4abacf598a6538cc61c3bb40fdecd",
+ "abstract_chars": 817,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:37:49",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates molecular assays for diagnosis of HIV-1 infection, not bacterial or fungal sepsis, so it clearly does not meet the review's target condition/participants criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 424,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates molecular assays for diagnosis of HIV-1 infection, not bacterial or fungal sepsis, so it clearly does not meet the review's target condition/participants criteria."
+}

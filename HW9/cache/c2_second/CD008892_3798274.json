@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "3798274",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "cfa41a39e7ed7e7e8a3abf37eb6fde23139a1e01ce3224481f1a265adcc5ecea",
+ "abstract_chars": 583,
+ "latency_s": 2.19,
+ "timestamp": "2026-11-13T22:46:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report describing typhoid fever diagnosed by culture, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 456,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report describing typhoid fever diagnosed by culture, not a diagnostic accuracy study evaluating a rapid diagnostic test against a reference standard."
+}

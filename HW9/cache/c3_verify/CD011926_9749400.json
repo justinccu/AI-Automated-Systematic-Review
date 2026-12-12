@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "9749400",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cd963ecf3ad104b2b8c31c2e2ba6312900f0084701c687dd65b3551af5ba582f",
+ "abstract_chars": 1745,
+ "latency_s": 3.84,
+ "timestamp": "2026-11-13T23:15:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses RAPD typing for outbreak epidemiology and resistance mechanism analysis rather than evaluating a molecular assay's diagnostic accuracy against microbial culture in neonates with suspected sepsis, so it fails the index test/reference standard criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 735,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study uses RAPD typing for outbreak epidemiology and resistance mechanism analysis rather than evaluating a molecular assay's diagnostic accuracy against microbial culture in neonates with suspected sepsis, so it fails the index test/reference standard criterion."
+}

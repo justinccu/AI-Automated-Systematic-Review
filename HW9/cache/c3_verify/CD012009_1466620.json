@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "1466620",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cd56f74c160160a4d3ad7731caf0df25b4043357db2fb2e4e8eda2cce5df79a9",
+ "abstract_chars": 2685,
+ "latency_s": 2.21,
+ "timestamp": "2026-11-13T23:16:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves pancreas transplant recipients undergoing drainage conversion, not patients who underwent pancreatic resection, and it does not evaluate drain fluid amylase for diagnosing pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 983,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study involves pancreas transplant recipients undergoing drainage conversion, not patients who underwent pancreatic resection, and it does not evaluate drain fluid amylase for diagnosing pancreatic leak."
+}

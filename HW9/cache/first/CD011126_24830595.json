@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "24830595",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "925fc71fa9acf38312c40a5e5dd59c3f7d9df83ae88c0bcfd6733ee77376fb19",
+ "abstract_chars": 1761,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:37:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review on PCOS diagnosis and metabolic management, not a diagnostic test accuracy study evaluating 2D/3D saline infusion sonography against hysteroscopy for intracavitary lesions.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 884,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review on PCOS diagnosis and metabolic management, not a diagnostic test accuracy study evaluating 2D/3D saline infusion sonography against hysteroscopy for intracavitary lesions."
+}

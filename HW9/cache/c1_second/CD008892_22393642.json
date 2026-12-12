@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "22393642",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0de776979c4e994707a96dc1d7e7c39b01c4eef51aeaaf1bb7a175cb05761d8b",
+ "abstract_chars": 1403,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:39:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a cross-sectional epidemiological/clinical study of salmonellosis diagnosed by clinical and serological criteria, not a diagnostic accuracy study of RDTs against a Grade 1 or Grade 2 reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 596,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is a cross-sectional epidemiological/clinical study of salmonellosis diagnosed by clinical and serological criteria, not a diagnostic accuracy study of RDTs against a Grade 1 or Grade 2 reference standard."
+}

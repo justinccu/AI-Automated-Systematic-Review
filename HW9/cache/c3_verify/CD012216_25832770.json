@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25832770",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bdb0f6ecae0c8ce0ba3cdc4e48f09a7e577fe4db9afe73536b155155194198a8",
+ "abstract_chars": 1622,
+ "latency_s": 8.77,
+ "timestamp": "2026-11-13T23:19:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is clinically normal adults (including young adults), not a prospectively defined MCI cohort, and it does not assess progression to dementia, failing the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 765,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The study population is clinically normal adults (including young adults), not a prospectively defined MCI cohort, and it does not assess progression to dementia, failing the selection criteria."
+}

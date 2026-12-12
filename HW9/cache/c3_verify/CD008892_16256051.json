@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "16256051",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c902fac1244a0e9b055743a85ac014100cae8c602d1b254494a97bf32593696d",
+ "abstract_chars": 1934,
+ "latency_s": 7.89,
+ "timestamp": "2026-11-13T22:45:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological study of typhoid fever cases and antibiotic susceptibility patterns, not a diagnostic accuracy study evaluating rapid diagnostic tests against a reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 790,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological study of typhoid fever cases and antibiotic susceptibility patterns, not a diagnostic accuracy study evaluating rapid diagnostic tests against a reference standard, so it clearly does not meet the selection criteria."
+}

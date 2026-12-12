@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "20209853",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "728a0c4adacda16f4df64dfd00e978998113b5abf5b1482b3021de69075d123b",
+ "abstract_chars": 1613,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:40:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Prospective study of children with community-acquired pneumonia reporting clinical symptoms/signs associated with Mycoplasma pneumoniae, which could plausibly meet the selection criteria pending confirmation of consecutive recruitment and 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 615,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "Prospective study of children with community-acquired pneumonia reporting clinical symptoms/signs associated with Mycoplasma pneumoniae, which could plausibly meet the selection criteria pending confirmation of consecutive recruitment and 2x2 data."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "15514528",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fc53a56834a3d0dde96f41a6e088926b2dd366d46dca98591705bb08f4c71faa",
+ "abstract_chars": 1644,
+ "latency_s": 2.38,
+ "timestamp": "2026-11-13T22:48:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines risk factors for post-traumatic pneumonia in trauma patients, not the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 714,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study examines risk factors for post-traumatic pneumonia in trauma patients, not the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children with community-acquired pneumonia."
+}

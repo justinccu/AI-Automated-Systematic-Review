@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "26437337",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "14a288ed0db67b56ae50c0915229966b56286f237d687c3eb02bc59b5123980b",
+ "abstract_chars": 1803,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T23:09:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is pregnant women and their infants' oral colonisation, not neonates with suspected sepsis, and it does not evaluate molecular assays for diagnosing culture-positive sepsis against a microbial culture reference standard in that clinical context.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study population is pregnant women and their infants' oral colonisation, not neonates with suspected sepsis, and it does not evaluate molecular assays for diagnosing culture-positive sepsis against a microbial culture reference standard in that clinical context."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "12898318",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b2aae27f4889cf33e8fa780ef14afea5f11ad6d47e381c3d5fe02cc662dc8eff",
+ "abstract_chars": 1177,
+ "latency_s": 100.33,
+ "timestamp": "2026-11-13T23:09:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of cervical myelopathy due to neurofibromatosis-related kyphosis, not a study evaluating the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 602,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of cervical myelopathy due to neurofibromatosis-related kyphosis, not a study evaluating the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

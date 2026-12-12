@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "14600795",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6bd70462ec5d8e4aa45242e12f873d34086057d56f370bbc1394d4788d17c595",
+ "abstract_chars": 562,
+ "latency_s": 7.87,
+ "timestamp": "2026-11-13T23:04:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of uterine lymphoma in a 15-month-old child, which does not meet the population criterion (premenopausal women with AUB or subfertility, or postmenopausal women with AUB) and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 796,
+  "completion": 90
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of uterine lymphoma in a 15-month-old child, which does not meet the population criterion (premenopausal women with AUB or subfertility, or postmenopausal women with AUB) and does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy."
+}

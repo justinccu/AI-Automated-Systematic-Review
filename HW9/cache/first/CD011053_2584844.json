@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "2584844",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6231c305fa2dc79a7f8c5a8ab7ded163a46859ca11fd67e71d49f7444bd0eba3",
+ "abstract_chars": 458,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:37:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a general review of diagnosis and treatment of pulmonary thromboembolism in pregnancy without reporting a consecutive series of patients undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 317,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record is a general review of diagnosis and treatment of pulmonary thromboembolism in pregnancy without reporting a consecutive series of patients undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it does not meet the selection criteria."
+}

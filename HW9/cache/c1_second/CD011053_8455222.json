@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "8455222",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "099586d6bd69f1518f99fa4054ddd173a2b1828677a93780521b02f52766bcd3",
+ "abstract_chars": 0,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:41:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns fetal inferior vena cava thrombus imaging, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA in pregnant patients with suspected pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 249,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The record concerns fetal inferior vena cava thrombus imaging, not diagnostic accuracy of CTPA, lung scintigraphy, or MRA in pregnant patients with suspected pulmonary embolism."
+}

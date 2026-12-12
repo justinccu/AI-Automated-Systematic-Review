@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "13568863",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "734bc0c64a7a416eec7da5937bd67d59eea8f438b6f12f2ba69e113277b0fd11",
+ "abstract_chars": 0,
+ "latency_s": 5.13,
+ "timestamp": "2026-11-13T22:55:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a study of hilar disease (lung), which is unrelated to sentinel node assessment for groin lymph node involvement in vulval cancer.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 314,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a study of hilar disease (lung), which is unrelated to sentinel node assessment for groin lymph node involvement in vulval cancer."
+}

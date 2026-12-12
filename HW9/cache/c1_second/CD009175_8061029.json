@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "8061029",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "612a0e994dd82d0fcede2b2afd562bca4904842fd191269294117ab3dfa98b5c",
+ "abstract_chars": 1745,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-13T22:40:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates OKT3 therapy for acute lung rejection in transplant patients and does not concern children with community-acquired pneumonia or diagnostic accuracy of symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 672,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates OKT3 therapy for acute lung rejection in transplant patients and does not concern children with community-acquired pneumonia or diagnostic accuracy of symptoms/signs for M. pneumoniae."
+}

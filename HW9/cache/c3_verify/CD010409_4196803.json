@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "4196803",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "19ff6c6e0f978b88984d4d7ae1510e57d4682b8489d1862bf621069220651f2d",
+ "abstract_chars": 0,
+ "latency_s": 2.15,
+ "timestamp": "2026-11-13T23:00:24",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"With no abstract and a non-informative title, there is insufficient information to rule out eligibility, so the record cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 361,
+  "completion": 51
+ },
+ "decision": "include",
+ "reason": "With no abstract and a non-informative title, there is insufficient information to rule out eligibility, so the record cannot be excluded at title/abstract screening."
+}

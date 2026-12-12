@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "11905414",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "76a73c1334844daf740a72881667b64101e161859fbc6cc23ddbc3bfe752e28d",
+ "abstract_chars": 2618,
+ "latency_s": 3.61,
+ "timestamp": "2026-11-13T22:57:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is vulvar melanoma rather than vulval cancer as specified in the review, and complete IFL was performed only in sentinel-node-positive patients, so no diagnostic accuracy comparison against complete lymphadenectomy with two-by-two data is available.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 915,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study population is vulvar melanoma rather than vulval cancer as specified in the review, and complete IFL was performed only in sentinel-node-positive patients, so no diagnostic accuracy comparison against complete lymphadenectomy with two-by-two data is available."
+}

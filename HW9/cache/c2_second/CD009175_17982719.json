@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "17982719",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "096e2ab85f628f27a1bea9bac812f15073011332740228b349579c1fddf931cc",
+ "abstract_chars": 1993,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T22:49:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR-based pathogen identification for optimizing antimicrobial therapy rather than assessing the diagnostic accuracy of clinical symptoms and signs against a serologic reference standard for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 884,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR-based pathogen identification for optimizing antimicrobial therapy rather than assessing the diagnostic accuracy of clinical symptoms and signs against a serologic reference standard for M. pneumoniae."
+}

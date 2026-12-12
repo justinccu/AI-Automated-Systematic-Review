@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "11878291",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8137b16c84707e3aea51f2b74f80bb3f10dd4060be9ec0f2806a7d560b485592",
+ "abstract_chars": 1316,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:39:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a molecular epidemiological/typing study of Salmonella Paratyphi B isolates, not a diagnostic accuracy study of rapid diagnostic tests, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 546,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This is a molecular epidemiological/typing study of Salmonella Paratyphi B isolates, not a diagnostic accuracy study of rapid diagnostic tests, so it clearly does not meet the review's selection criteria."
+}

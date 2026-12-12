@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "11860765",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a5f9aab47a19992ab90a56e4ccce163147d60680e3be0def6b2d9dc1ab933661",
+ "abstract_chars": 1588,
+ "latency_s": 1.22,
+ "timestamp": "2026-11-13T22:41:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates Helicobacter pylori infection and related gastrointestinal diseases in children, not molecular assays for culture-positive sepsis in neonates, so it clearly does not meet the participants or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 673,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates Helicobacter pylori infection and related gastrointestinal diseases in children, not molecular assays for culture-positive sepsis in neonates, so it clearly does not meet the participants or target condition criteria."
+}

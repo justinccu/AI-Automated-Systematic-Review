@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "5432563",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ba51b5414f4734db27a0fa4c6c40382205cb2b78410f05af72ee44c00559445d",
+ "abstract_chars": 0,
+ "latency_s": 5.27,
+ "timestamp": "2026-11-13T23:06:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a non-traumatic atlanto-axial displacement after tonsillectomy, which does not involve blunt trauma or the evaluation of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 292,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record describes a non-traumatic atlanto-axial displacement after tonsillectomy, which does not involve blunt trauma or the evaluation of NEXUS criteria or Canadian C-spine Rule for detecting cervical spine injury."
+}

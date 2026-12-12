@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "15307976",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "00d6ed8f9628047bdae075b4e4a2f5e9955333ec543447d6b37ab4e451f5f2f1",
+ "abstract_chars": 1772,
+ "latency_s": 2.73,
+ "timestamp": "2026-11-13T22:41:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record evaluates ovarian cancer screening tests (CA125 and ultrasound) in asymptomatic postmenopausal women, which does not match the review's focus on 2D/3D saline infusion sonography for diagnosing focal intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 959,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "This record evaluates ovarian cancer screening tests (CA125 and ultrasound) in asymptomatic postmenopausal women, which does not match the review's focus on 2D/3D saline infusion sonography for diagnosing focal intracavitary lesions in women with AUB or subfertility."
+}

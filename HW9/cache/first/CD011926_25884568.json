@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "25884568",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f27ac84239c39507bc08f21631fa6f4b3f11c10fcaefc8998d7e8b6ad9da6391",
+ "abstract_chars": 1620,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:38:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an epidemiological surveillance study of enterovirus infections in children, not an evaluation of molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates with microbial cultures as the reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 577,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is an epidemiological surveillance study of enterovirus infections in children, not an evaluation of molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates with microbial cultures as the reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "22021496",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0b397c8cdcf23f84f3a4ad06d252a691def08f1eaa86edc3f02a7251bf75cc5a",
+ "abstract_chars": 1765,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-13T22:37:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares image quality of two CTA protocols and does not report diagnostic accuracy against a reference test (clinical follow-up or pulmonary angiography), so it does not meet the review's requirement for accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study compares image quality of two CTA protocols and does not report diagnostic accuracy against a reference test (clinical follow-up or pulmonary angiography), so it does not meet the review's requirement for accuracy data."
+}

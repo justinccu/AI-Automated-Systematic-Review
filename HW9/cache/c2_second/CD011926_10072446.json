@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "10072446",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f401ef52829b4726ae5885642811d01c9725539fb3a4516cd32307a4f20adb41",
+ "abstract_chars": 1550,
+ "latency_s": 2.98,
+ "timestamp": "2026-11-13T22:42:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates therapeutic antibody development for RSV immunotherapy, not molecular assays for diagnosing sepsis in neonates compared to microbial cultures.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 642,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates therapeutic antibody development for RSV immunotherapy, not molecular assays for diagnosing sepsis in neonates compared to microbial cultures."
+}

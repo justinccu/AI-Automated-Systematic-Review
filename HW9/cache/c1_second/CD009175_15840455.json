@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "15840455",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1568ad2efd2417b3edfc564ed24feaa35311825298b55623b045ce220c20abe2",
+ "abstract_chars": 1466,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:39:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study enrolled patients with CAP across all ages (not restricted to children/adolescents) and does not report clinical symptoms and signs in sufficient detail to construct 2x2 tables for diagnostic accuracy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 607,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study enrolled patients with CAP across all ages (not restricted to children/adolescents) and does not report clinical symptoms and signs in sufficient detail to construct 2x2 tables for diagnostic accuracy."
+}

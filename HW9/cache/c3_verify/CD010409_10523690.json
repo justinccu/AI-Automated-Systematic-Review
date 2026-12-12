@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "10523690",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "723a3aa8bb4ea2e717febaf02821e9c5b6782cf0e11da9a24752984168642683",
+ "abstract_chars": 921,
+ "latency_s": 3.79,
+ "timestamp": "2026-11-13T22:57:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node biopsy using traceable agents (blue dye, lymphoscintigraphy, gamma probe) in women with vulval cancer, and the abstract does not clearly rule out comparison with complete inguinofemoral lymphadenectomy or availability of two-by-two data, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 597,
+  "completion": 85
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node biopsy using traceable agents (blue dye, lymphoscintigraphy, gamma probe) in women with vulval cancer, and the abstract does not clearly rule out comparison with complete inguinofemoral lymphadenectomy or availability of two-by-two data, so it cannot be excluded at title/abstract screening."
+}

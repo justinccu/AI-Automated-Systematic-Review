@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "14558263",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7a61a3af059d944aab756ca256b25f2082f594b538046d12280c2474e166caa2",
+ "abstract_chars": 1163,
+ "latency_s": 0.88,
+ "timestamp": "2026-11-13T22:35:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review/overview without prospectively and consecutively recruited children with CAP or reported 2x2 diagnostic accuracy data for symptoms and signs of M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 519,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review/overview without prospectively and consecutively recruited children with CAP or reported 2x2 diagnostic accuracy data for symptoms and signs of M. pneumoniae."
+}

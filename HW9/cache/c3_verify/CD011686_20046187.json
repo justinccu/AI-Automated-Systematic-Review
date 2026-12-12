@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "20046187",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "20fcd6eea6a3755686bfad70725956e38566d84c0b57bfe2b4d7c516061523ca",
+ "abstract_chars": 1774,
+ "latency_s": 3.17,
+ "timestamp": "2026-11-13T23:09:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes vertebral compression fractures from leukemia, not a diagnostic accuracy study of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 721,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This case report describes vertebral compression fractures from leukemia, not a diagnostic accuracy study of NEXUS criteria or the Canadian C-spine Rule in pediatric blunt trauma patients."
+}

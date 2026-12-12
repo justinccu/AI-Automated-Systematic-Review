@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "20009681",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "91f3bbe3a7169cc299976b6ef14120679a6fa410515c5da6590d1ca8647075fc",
+ "abstract_chars": 2436,
+ "latency_s": 46.16,
+ "timestamp": "2026-11-13T23:05:38",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a clinical examination protocol rather than the NEXUS criteria or Canadian C-spine Rule, and includes patients older than 13 years (adults) rather than focusing on a pediatric population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 795,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a clinical examination protocol rather than the NEXUS criteria or Canadian C-spine Rule, and includes patients older than 13 years (adults) rather than focusing on a pediatric population."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "6307787",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "867b27e59f2beb0752fff88a413674d2cd734bd54a6b8ad708a33f95ed34bcc6",
+ "abstract_chars": 2024,
+ "latency_s": 7.01,
+ "timestamp": "2026-11-13T22:48:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a vaccine immunogenicity study of Ty21a measuring antibody responses in healthy volunteers, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients with suspected enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 852,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "This is a vaccine immunogenicity study of Ty21a measuring antibody responses in healthy volunteers, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients with suspected enteric fever."
+}

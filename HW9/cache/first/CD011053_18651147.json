@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "18651147",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7464a1e24668630d238423098f0cc62f674efa3891db0493d5561dcbcb7da208",
+ "abstract_chars": 1365,
+ "latency_s": 1.44,
+ "timestamp": "2026-11-13T22:37:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates contrast enhancement quality in CTPA, not the diagnostic accuracy of CTPA/lung scintigraphy/MRA against a reference test, so it does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 512,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates contrast enhancement quality in CTPA, not the diagnostic accuracy of CTPA/lung scintigraphy/MRA against a reference test, so it does not meet the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "10445893",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6aa886c36b354de948dac5c7b809e74120cb7e56ad461f15305c139dc6bc5530",
+ "abstract_chars": 389,
+ "latency_s": 3.79,
+ "timestamp": "2026-11-13T22:40:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of two patients with aplastic anemia complicating M. pneumoniae infection, not a prospective study of children with community-acquired pneumonia evaluating diagnostic accuracy of clinical symptoms and signs.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 414,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of two patients with aplastic anemia complicating M. pneumoniae infection, not a prospective study of children with community-acquired pneumonia evaluating diagnostic accuracy of clinical symptoms and signs."
+}

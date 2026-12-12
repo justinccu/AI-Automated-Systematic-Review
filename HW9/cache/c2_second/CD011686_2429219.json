@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "2429219",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d934e281f219633e61f8d42b36c2b29ee4b44d029982d3aa52f9bc1f4139190",
+ "abstract_chars": 0,
+ "latency_s": 2.56,
+ "timestamp": "2026-11-13T23:05:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record focuses on the diagnosis and treatment of cervical vertebral fractures rather than evaluating the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in a pediatric trauma population.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 291,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The record focuses on the diagnosis and treatment of cervical vertebral fractures rather than evaluating the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule in a pediatric trauma population."
+}

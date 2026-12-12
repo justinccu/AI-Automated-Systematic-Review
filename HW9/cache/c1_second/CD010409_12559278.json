@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "12559278",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7710fa386c796fafc0f45294c304f8bc715c0f37f261e3673ec52f0083efdc6b",
+ "abstract_chars": 1033,
+ "latency_s": 1.11,
+ "timestamp": "2026-11-13T22:40:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study concerns bladder cancer and radical cystectomy with pelvic lymph node dissection, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population and intervention criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 461,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study concerns bladder cancer and radical cystectomy with pelvic lymph node dissection, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's population and intervention criteria."
+}

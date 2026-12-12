@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "20846965",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "97862674c792ac2853e0ba7ad903de069ef0934d2cb4f412492ad3e527b5156d",
+ "abstract_chars": 1775,
+ "latency_s": 7.66,
+ "timestamp": "2026-11-13T23:09:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study examines conus medullaris terminus location for spinal anaesthesia safety in adults with vertebral disorders, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 706,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study examines conus medullaris terminus location for spinal anaesthesia safety in adults with vertebral disorders, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

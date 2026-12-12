@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "11855886",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1eea0c752a3f8aa9cfd6d633d0dbd15cf0bf854cccaed93129440437b269b6f6",
+ "abstract_chars": 1740,
+ "latency_s": 3.53,
+ "timestamp": "2026-11-13T22:57:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node detection using a traceable agent (technetium-99m microcolloid with gamma probe) against histopathology after complete groin dissection in vulvar cancer patients, meeting the review's index test and reference standard criteria with data for 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 753,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node detection using a traceable agent (technetium-99m microcolloid with gamma probe) against histopathology after complete groin dissection in vulvar cancer patients, meeting the review's index test and reference standard criteria with data for 2x2 tables."
+}

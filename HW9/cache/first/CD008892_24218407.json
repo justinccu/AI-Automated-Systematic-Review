@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "24218407",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c9b573a4266baa21f46dba10ff1289179bfdb27b56fae07ea925ecda90b4b4af",
+ "abstract_chars": 1257,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:35:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a typhoid IgM rapid assay in febrile children in an endemic area (Cambodia), using blood culture and PCR reference standards consistent with Grade 2, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 610,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a typhoid IgM rapid assay in febrile children in an endemic area (Cambodia), using blood culture and PCR reference standards consistent with Grade 2, so it plausibly meets the selection criteria."
+}

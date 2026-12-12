@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "23412134",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7aa2c5669191c4bc10f6337a8b8446cb827019ae311f6025aa17ed08335fc0bf",
+ "abstract_chars": 2475,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:38:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a methodological study on spatial normalization templates for amyloid PET imaging, not a diagnostic test accuracy study of 18F-florbetapir PET for progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 909,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a methodological study on spatial normalization templates for amyloid PET imaging, not a diagnostic test accuracy study of 18F-florbetapir PET for progression from MCI to dementia."
+}

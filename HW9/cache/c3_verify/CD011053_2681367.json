@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "2681367",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "333a22edf6df0ed5f1b6be611efdf12a0bb845014947517405a0571e1b2868e4",
+ "abstract_chars": 1116,
+ "latency_s": 34.42,
+ "timestamp": "2026-11-13T23:04:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates ultrasound of placental anomalies rather than CTPA, lung scintigraphy, or MRA in pregnant patients suspected of pulmonary embolism, so it clearly fails the index test and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 587,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates ultrasound of placental anomalies rather than CTPA, lung scintigraphy, or MRA in pregnant patients suspected of pulmonary embolism, so it clearly fails the index test and population criteria."
+}

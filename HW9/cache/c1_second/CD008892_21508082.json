@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "21508082",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "5fec38e780b1df1e0dbe7243b24e105b32b34e1fa1b3138c09653e60171616c1",
+ "abstract_chars": 434,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:39:36",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates an IgM lateral flow assay (an enteric fever RDT) against blood culture in febrile children in an endemic area, which could plausibly meet the diagnostic accuracy selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 376,
+  "completion": 50
+ },
+ "decision": "include",
+ "reason": "The study evaluates an IgM lateral flow assay (an enteric fever RDT) against blood culture in febrile children in an endemic area, which could plausibly meet the diagnostic accuracy selection criteria."
+}

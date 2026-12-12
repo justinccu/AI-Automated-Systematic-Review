@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "10408516",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "25f3e1c40c1bb9f504a6aff721de4af82312c868473b50aaeab9107f0c120b70",
+ "abstract_chars": 0,
+ "latency_s": 3.29,
+ "timestamp": "2026-11-13T23:01:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title 'Thrombosis in pregnancy' does not provide enough information to rule out a study of pregnant patients with suspected pulmonary embolism undergoing CTPA, scintigraphy, or MRA, so it cannot be excluded at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 350,
+  "completion": 72
+ },
+ "decision": "include",
+ "reason": "The title 'Thrombosis in pregnancy' does not provide enough information to rule out a study of pregnant patients with suspected pulmonary embolism undergoing CTPA, scintigraphy, or MRA, so it cannot be excluded at title/abstract screening."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "10816634",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7219799ce075ad1428f016a98fff272677c000fe28a1816362b28de0765dc570",
+ "abstract_chars": 3517,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:38:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective chart review of children with pancreas divisum and recurrent pancreatitis, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 918,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective chart review of children with pancreas divisum and recurrent pancreatitis, not a diagnostic accuracy study of drain fluid amylase after pancreatic resection."
+}

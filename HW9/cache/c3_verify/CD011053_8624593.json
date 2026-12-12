@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "8624593",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1c5fc4a2c300cd4946ebfe53b2eddb559d1b6112db6cee4c6cb8e1ea3e84988a",
+ "abstract_chars": 962,
+ "latency_s": 33.72,
+ "timestamp": "2026-11-13T23:04:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns intrauterine transfusion outcomes in fetal erythroblastosis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an appropriate reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The record concerns intrauterine transfusion outcomes in fetal erythroblastosis, not a consecutive series of pregnant patients suspected of pulmonary embolism undergoing CTPA, lung scintigraphy, or MRA with an appropriate reference standard."
+}

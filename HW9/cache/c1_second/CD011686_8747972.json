@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "8747972",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b7c9131a99df5ef67f9636a92f85051098a7e2629fbe3db1fc1aaffc37e0e404",
+ "abstract_chars": 1001,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:41:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report describing a single adult patient's odontoid fracture classification, not a study evaluating NEXUS or Canadian C-spine Rule accuracy in children.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 443,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This is a case report describing a single adult patient's odontoid fracture classification, not a study evaluating NEXUS or Canadian C-spine Rule accuracy in children."
+}

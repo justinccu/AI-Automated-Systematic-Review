@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "24233127",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "71a8839ed81bbf762408e92fe46bec11a329d0a3729466b7ca546e0b5247d907",
+ "abstract_chars": 1732,
+ "latency_s": 2.94,
+ "timestamp": "2026-11-13T23:19:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is depressed patients versus nondepressed controls without AD or amnestic MCI, not a prospectively defined MCI cohort followed for progression to dementia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 903,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study population is depressed patients versus nondepressed controls without AD or amnestic MCI, not a prospectively defined MCI cohort followed for progression to dementia, so it clearly fails the selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26199870",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "05ebe48e56a4af13806b8b0121a514e6786dc21912b0bee814707dd426eaf22f",
+ "abstract_chars": 1965,
+ "latency_s": 9.2,
+ "timestamp": "2026-11-13T23:20:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively follows MCI subjects (ADNI-2) and uses AV45-PET (18F-florbetapir) to predict conversion to Alzheimer's dementia, plausibly meeting the DTA selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 863,
+  "completion": 64
+ },
+ "decision": "include",
+ "reason": "The study prospectively follows MCI subjects (ADNI-2) and uses AV45-PET (18F-florbetapir) to predict conversion to Alzheimer's dementia, plausibly meeting the DTA selection criteria."
+}

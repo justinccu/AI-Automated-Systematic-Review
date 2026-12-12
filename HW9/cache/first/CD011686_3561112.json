@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "3561112",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0e523c1dc29d6fb9083b34c6030774a1dd75d8cb8f785e48b7e49216a206b015",
+ "abstract_chars": 0,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-13T22:37:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns internal fixation and length of stay for cervical spinal injuries, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 267,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "The title concerns internal fixation and length of stay for cervical spinal injuries, not the diagnostic accuracy of NEXUS or Canadian C-spine Rule, so it clearly does not meet the review's selection criteria."
+}

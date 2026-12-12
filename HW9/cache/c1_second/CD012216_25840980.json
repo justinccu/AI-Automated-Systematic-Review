@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "25840980",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "456c2b92f78c6725b162259147066be1844dfaf86166430e5065c360d05bc1f4",
+ "abstract_chars": 2545,
+ "latency_s": 1.36,
+ "timestamp": "2026-11-13T22:42:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study uses TSPO PET imaging to examine neuroinflammation and does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 943,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "This study uses TSPO PET imaging to examine neuroinflammation and does not evaluate the diagnostic test accuracy of 18F-florbetapir PET for progression from MCI to dementia."
+}

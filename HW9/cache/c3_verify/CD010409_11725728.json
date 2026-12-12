@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "11725728",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ecb9fd209d5ec1f520a1af1f2d58272253043ed7449c03802eb184c42c64a2df",
+ "abstract_chars": 1706,
+ "latency_s": 3.21,
+ "timestamp": "2026-11-13T22:57:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates sentinel node assessment using traceable agents (lymphoscintigraphy, blue dye, gamma probe) with histological examination in vulval cancer, and although the abstract does not confirm complete inguinofemoral lymphadenectomy as the reference standard, it does not provide enough information to rule out that sufficient two-by-two data exist.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 773,
+  "completion": 88
+ },
+ "decision": "include",
+ "reason": "The study evaluates sentinel node assessment using traceable agents (lymphoscintigraphy, blue dye, gamma probe) with histological examination in vulval cancer, and although the abstract does not confirm complete inguinofemoral lymphadenectomy as the reference standard, it does not provide enough information to rule out that sufficient two-by-two data exist."
+}

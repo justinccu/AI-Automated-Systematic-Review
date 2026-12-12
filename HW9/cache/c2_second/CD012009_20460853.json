@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "20460853",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "739525b2d79f34b8bcfc21f94116508336d05bd94b30a22ef8908f2c6a799912",
+ "abstract_chars": 929,
+ "latency_s": 11.05,
+ "timestamp": "2026-11-13T23:11:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of a pancreaticopleural fistula with pleural effusion amylase measurement, not a diagnostic accuracy study of drain fluid amylase at 48 hours or more after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 516,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of a pancreaticopleural fistula with pleural effusion amylase measurement, not a diagnostic accuracy study of drain fluid amylase at 48 hours or more after pancreatic resection."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "24492812",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f2d40aa9fff2590c577d48c21c04a88c0d81234a4812c759b926b878f5dd7b14",
+ "abstract_chars": 998,
+ "latency_s": 5.65,
+ "timestamp": "2026-11-13T23:03:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record addresses diagnosis and management of cerebrovascular disorders/stroke in pregnancy, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 547,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The record addresses diagnosis and management of cerebrovascular disorders/stroke in pregnancy, not the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnant patients, so it clearly fails the selection criteria."
+}

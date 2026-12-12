@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "1988272",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "eb8c43e9bf52cb44899e127bdc9c3c4f47e550510dad8f231c28b43e013a6420",
+ "abstract_chars": 804,
+ "latency_s": 44.55,
+ "timestamp": "2026-11-13T23:17:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes a case report of pancreatic ascites in an infant with no pancreatic resection and no assessment of drain fluid amylase for diagnosing postoperative pancreatic leak, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 555,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record describes a case report of pancreatic ascites in an infant with no pancreatic resection and no assessment of drain fluid amylase for diagnosing postoperative pancreatic leak, so it clearly fails the population and index test criteria."
+}

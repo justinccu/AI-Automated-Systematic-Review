@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "20400091",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ba8b73dbe29365722aaed1669058b0e5fec2cd52fa472579e696dfb6fa03d020",
+ "abstract_chars": 1424,
+ "latency_s": 3.95,
+ "timestamp": "2026-11-13T23:13:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates dried blood spot testing for congenital CMV infection prevalence rather than molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it does not meet the target condition or participants criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 726,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates dried blood spot testing for congenital CMV infection prevalence rather than molecular assays for diagnosing culture-positive bacterial or fungal sepsis in neonates with suspected sepsis, so it does not meet the target condition or participants criteria."
+}

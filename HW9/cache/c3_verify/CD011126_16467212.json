@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "16467212",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fc1f698f58525ca16cdb9ef6f1f82a0790df4805699ea8c7d8b9980f9ca819ac",
+ "abstract_chars": 2096,
+ "latency_s": 3.05,
+ "timestamp": "2026-11-13T23:04:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The population (infertile men with azoospermia) and index test (scrotal ultrasonography) clearly do not match the required population (women with AUB or subfertility) or index tests (2D/3D saline infusion sonography).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1247,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "The population (infertile men with azoospermia) and index test (scrotal ultrasonography) clearly do not match the required population (women with AUB or subfertility) or index tests (2D/3D saline infusion sonography)."
+}

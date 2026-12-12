@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "23025959",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6356eedc44700e38b309046951852796a95c8885ee3b8ba20fa8a3e9ea5561d1",
+ "abstract_chars": 1223,
+ "latency_s": 3.08,
+ "timestamp": "2026-11-13T23:16:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase levels at multiple postoperative time points (including POD 3 and 5, which are \u226548 hours) for diagnosing pancreatic fistula after pancreaticoduodenectomy, plausibly meeting the review's criteria for diagnostic accuracy of drain fluid amylase at 48 hours or more.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 694,
+  "completion": 82
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase levels at multiple postoperative time points (including POD 3 and 5, which are \u226548 hours) for diagnosing pancreatic fistula after pancreaticoduodenectomy, plausibly meeting the review's criteria for diagnostic accuracy of drain fluid amylase at 48 hours or more."
+}

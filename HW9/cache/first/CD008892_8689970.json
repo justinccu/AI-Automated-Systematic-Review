@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "8689970",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "571eb7b5f32a85633ec447f9e989ed477ff8e1300626af4398862b86fd7afb98",
+ "abstract_chars": 1075,
+ "latency_s": 1.21,
+ "timestamp": "2026-11-13T22:35:50",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study analyzes Widal agglutinin titres in healthy individuals and bacteriologically confirmed cases, not the diagnostic accuracy of rapid diagnostic tests against a Grade 1 or Grade 2 reference standard in symptomatic patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 527,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study analyzes Widal agglutinin titres in healthy individuals and bacteriologically confirmed cases, not the diagnostic accuracy of rapid diagnostic tests against a Grade 1 or Grade 2 reference standard in symptomatic patients."
+}

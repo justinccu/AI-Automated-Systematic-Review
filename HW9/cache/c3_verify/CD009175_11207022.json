@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "11207022",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5f65f0b6c3d9420e6b3a9b35bc5000c331e9037e0b0b373a5f0dcd1fd369b18e",
+ "abstract_chars": 1209,
+ "latency_s": 3.52,
+ "timestamp": "2026-11-13T22:49:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates the yield and clinical impact of blood cultures in CAP rather than the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, and does not confirm M. pneumoniae with serology or report symptom/sign data to construct 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 692,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates the yield and clinical impact of blood cultures in CAP rather than the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae, and does not confirm M. pneumoniae with serology or report symptom/sign data to construct 2x2 tables."
+}

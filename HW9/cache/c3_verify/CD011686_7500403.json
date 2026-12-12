@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "7500403",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "93ffe69aca78a2f7b2e8c4b951999a39be5f88a84fa650dcfa1f3b628eda2d4f",
+ "abstract_chars": 944,
+ "latency_s": 2.74,
+ "timestamp": "2026-11-13T23:10:46",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates thoracolumbar (not cervical) spine fractures, does not assess the NEXUS criteria or Canadian C-spine Rule, and does not focus on a pediatric population, so it clearly falls outside the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 540,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates thoracolumbar (not cervical) spine fractures, does not assess the NEXUS criteria or Canadian C-spine Rule, and does not focus on a pediatric population, so it clearly falls outside the selection criteria."
+}

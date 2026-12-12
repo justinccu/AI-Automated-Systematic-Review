@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "11557158",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "92bd72e0dbf9e15d20eeac331b8ac923afc668c1703205f676e0251b77c90cfc",
+ "abstract_chars": 1061,
+ "latency_s": 1.14,
+ "timestamp": "2026-11-13T22:39:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns genetic engineering of a Salmonella vaccine strain in pigs, not a diagnostic accuracy study of a rapid diagnostic test for enteric fever in symptomatic patients.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This record concerns genetic engineering of a Salmonella vaccine strain in pigs, not a diagnostic accuracy study of a rapid diagnostic test for enteric fever in symptomatic patients."
+}

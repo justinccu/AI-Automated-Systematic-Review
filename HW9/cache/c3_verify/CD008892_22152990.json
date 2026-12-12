@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "22152990",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6c2a8754c7e61416bc2acbd0cf5058f202b7a354d6ef124b02bcb9cc46e99a65",
+ "abstract_chars": 1285,
+ "latency_s": 38.28,
+ "timestamp": "2026-11-13T22:47:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The record describes a rapid immunochromatographic test for detecting Salmonella Typhi in human serum, which could plausibly be a prototype RDT evaluated in symptomatic patients, and the abstract lacks sufficient detail to rule out meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 727,
+  "completion": 69
+ },
+ "decision": "include",
+ "reason": "The record describes a rapid immunochromatographic test for detecting Salmonella Typhi in human serum, which could plausibly be a prototype RDT evaluated in symptomatic patients, and the abstract lacks sufficient detail to rule out meeting the selection criteria."
+}

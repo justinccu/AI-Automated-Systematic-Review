@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "24306817",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ebf086e38b38aebe22c7f464a4f80412df18757f41c5f1188f83c89ac72cb02c",
+ "abstract_chars": 1956,
+ "latency_s": 1.35,
+ "timestamp": "2026-11-13T22:38:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain pancreatic amylase for diagnosing pancreatic fistula after pancreaticoduodenectomy, which could plausibly meet the review's criteria for amylase in drain fluid for pancreatic leak, though timing (POD 1-3) and prospective design details need full-text assessment.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 793,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain pancreatic amylase for diagnosing pancreatic fistula after pancreaticoduodenectomy, which could plausibly meet the review's criteria for amylase in drain fluid for pancreatic leak, though timing (POD 1-3) and prospective design details need full-text assessment."
+}

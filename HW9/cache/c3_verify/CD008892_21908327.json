@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "21908327",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a7364a1e07b307cce59ae9a9bc7312d51deba663c2408d6e705f942cf28a34d6",
+ "abstract_chars": 1354,
+ "latency_s": 3.33,
+ "timestamp": "2026-11-13T22:46:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record evaluates a test for Salmonella Typhimurium and Enteritidis in culture medium and chicken/veterinary samples, not for Salmonella Typhi or Paratyphi A in symptomatic patients, so it clearly fails the target condition and population criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 72
+ },
+ "decision": "exclude",
+ "reason": "The record evaluates a test for Salmonella Typhimurium and Enteritidis in culture medium and chicken/veterinary samples, not for Salmonella Typhi or Paratyphi A in symptomatic patients, so it clearly fails the target condition and population criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "340855",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "ce4eb533220beafec4299012777f56a89e82b0b7fef17bedb6ae526fca027e72",
+ "abstract_chars": 386,
+ "latency_s": 13.51,
+ "timestamp": "2026-11-13T22:48:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an environmental surveillance study isolating Salmonella from sewage samples, not a diagnostic accuracy study of RDTs in symptomatic patients, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 471,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This is an environmental surveillance study isolating Salmonella from sewage samples, not a diagnostic accuracy study of RDTs in symptomatic patients, so it clearly fails the selection criteria."
+}

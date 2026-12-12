@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "15651502",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "24472d759f0691d89fc2df61950a84bdfb32ffb1e021deabbb43c13e1126c8c2",
+ "abstract_chars": 776,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T22:45:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of Salmonella Typhimurium (non-typhoidal) infection evaluated with FDG-PET, not a diagnostic accuracy study of an RDT for Salmonella Typhi or Paratyphi A in febrile patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 555,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of Salmonella Typhimurium (non-typhoidal) infection evaluated with FDG-PET, not a diagnostic accuracy study of an RDT for Salmonella Typhi or Paratyphi A in febrile patients in endemic areas."
+}

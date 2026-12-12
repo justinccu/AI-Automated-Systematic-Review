@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "8888088",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "fedf252eedee6f87bee2831bd1bbd252eb13b5726c9d9db116a650e512c10cdf",
+ "abstract_chars": 1722,
+ "latency_s": 2.66,
+ "timestamp": "2026-11-13T22:51:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates antibiotic pharmacokinetics in critically ill adult trauma patients with pneumonia, not the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children and adolescents with community-acquired pneumonia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 712,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates antibiotic pharmacokinetics in critically ill adult trauma patients with pneumonia, not the diagnostic accuracy of clinical symptoms and signs for Mycoplasma pneumoniae in children and adolescents with community-acquired pneumonia."
+}

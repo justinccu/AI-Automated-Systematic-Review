@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "16008956",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "aa0c7ae08c85b97b466616dc5fb860977cb608bb8aa72098a1b9ef0e66bbb56a",
+ "abstract_chars": 1565,
+ "latency_s": 5.52,
+ "timestamp": "2026-11-13T22:58:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates lymph node examination counts for TNM staging in gastric cancer, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 768,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates lymph node examination counts for TNM staging in gastric cancer, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer, so it clearly fails the population and index test criteria."
+}

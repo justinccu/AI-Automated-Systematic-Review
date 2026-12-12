@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "1466842",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c88ac93997e9c1f6a235e71f2354d1cb0d03715c98e7f4c03c5e1ad17d54242d",
+ "abstract_chars": 1285,
+ "latency_s": 2.78,
+ "timestamp": "2026-11-13T23:11:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PCR for vertical HIV-1 transmission in infants of HIV-infected mothers, not molecular assays for diagnosing bacterial or fungal sepsis in neonates with suspected sepsis, so it fails the participants and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 657,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PCR for vertical HIV-1 transmission in infants of HIV-infected mothers, not molecular assays for diagnosing bacterial or fungal sepsis in neonates with suspected sepsis, so it fails the participants and index test criteria."
+}

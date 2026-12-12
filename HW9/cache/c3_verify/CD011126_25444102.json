@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "25444102",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2ea3737b2c920519742dcd034cabca67e537957dcd801bc0e043dc0fea9ee15d",
+ "abstract_chars": 396,
+ "latency_s": 6.27,
+ "timestamp": "2026-11-13T23:06:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of ultrasound for pelvic pain, not a diagnostic accuracy study evaluating 2D or 3D saline infusion sonography against hysteroscopy for focal intracavitary lesions in women with AUB or subfertility.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 728,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of ultrasound for pelvic pain, not a diagnostic accuracy study evaluating 2D or 3D saline infusion sonography against hysteroscopy for focal intracavitary lesions in women with AUB or subfertility."
+}

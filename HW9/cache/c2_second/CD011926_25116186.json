@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "25116186",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "935a52128e2856ce1116e2e4f40bb61350ade7ed5150641ff1b7250c970c9ab2",
+ "abstract_chars": 1801,
+ "latency_s": 6.19,
+ "timestamp": "2026-11-13T23:09:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates dengue virus surveillance in a general patient population, not molecular assays for bacterial/fungal sepsis in neonates, so it does not meet the participant or index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 743,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates dengue virus surveillance in a general patient population, not molecular assays for bacterial/fungal sepsis in neonates, so it does not meet the participant or index test criteria."
+}

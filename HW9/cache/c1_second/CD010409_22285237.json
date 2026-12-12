@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "22285237",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2973fe16c98870a45686b2ef320e10d6961cc238f368b4e6799fa21214736d9f",
+ "abstract_chars": 0,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:40:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title indicates a breast cancer nomogram study, which clearly does not meet the criterion of evaluating sentinel node diagnostic accuracy in women with vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 300,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "The title indicates a breast cancer nomogram study, which clearly does not meet the criterion of evaluating sentinel node diagnostic accuracy in women with vulval cancer."
+}

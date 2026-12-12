@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "26345639",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d74d87d9f8dd4d86bee3f7fc5d49b79c126901fc7944493f638bb4f2e91f9b9e",
+ "abstract_chars": 1289,
+ "latency_s": 1.1,
+ "timestamp": "2026-11-13T22:42:14",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates a pancreatic stump closure method and reports drain amylase descriptively but does not assess the diagnostic accuracy of drain amylase at 48 hours or more for diagnosing pancreatic leak.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 603,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates a pancreatic stump closure method and reports drain amylase descriptively but does not assess the diagnostic accuracy of drain amylase at 48 hours or more for diagnosing pancreatic leak."
+}

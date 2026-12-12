@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "17044548",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2a740acabdb2cc973175fca110febce50b0baaf2d574eaeccc0b931786769dcb",
+ "abstract_chars": 883,
+ "latency_s": 3.03,
+ "timestamp": "2026-11-13T22:50:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is an economic costing study of pneumonia/meningitis treatment that reports no clinical symptoms or signs and no M. pneumoniae diagnostic confirmation data, so it clearly fails the selection criteria requiring clinical sign/symptom data sufficient for 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The record is an economic costing study of pneumonia/meningitis treatment that reports no clinical symptoms or signs and no M. pneumoniae diagnostic confirmation data, so it clearly fails the selection criteria requiring clinical sign/symptom data sufficient for 2x2 tables."
+}

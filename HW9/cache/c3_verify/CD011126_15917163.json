@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "15917163",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bd81c605d64101c040b790b549ad879c50c686b9bda804b13edb7a89db798286",
+ "abstract_chars": 1135,
+ "latency_s": 2.41,
+ "timestamp": "2026-11-13T23:04:27",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of two patients that does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy, so it fails the eligible study design and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 921,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of two patients that does not evaluate the diagnostic accuracy of 2D SIS or 3D SIS against hysteroscopy, so it fails the eligible study design and index test criteria."
+}

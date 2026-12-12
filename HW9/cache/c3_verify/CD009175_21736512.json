@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "21736512",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "30721a77a332c7d78602616cde0ccb135c7da055f78a118a7da70efdf473e56c",
+ "abstract_chars": 1851,
+ "latency_s": 2.36,
+ "timestamp": "2026-11-13T22:51:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is children with acute otitis media with otorrhoea, not children with community-acquired pneumonia, so it fails the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 828,
+  "completion": 51
+ },
+ "decision": "exclude",
+ "reason": "The study population is children with acute otitis media with otorrhoea, not children with community-acquired pneumonia, so it fails the population criterion."
+}

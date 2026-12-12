@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "4089458",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6c9633a54858ddd5dbbfbd7b94557a88acb3ad34752292db870b730bb1237aa3",
+ "abstract_chars": 0,
+ "latency_s": 13.3,
+ "timestamp": "2026-11-13T22:48:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The review is limited to rapid diagnostic tests (RDTs) and prototypes for enteric fever, whereas the Widal test is a conventional serological assay rather than a commercially available RDT or prototype.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 386,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The review is limited to rapid diagnostic tests (RDTs) and prototypes for enteric fever, whereas the Widal test is a conventional serological assay rather than a commercially available RDT or prototype."
+}

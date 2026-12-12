@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "24162711",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3f524b359b5ecb19a58cc00182ed22b0d8b50d77d9e9455746b7e1267f714ff5",
+ "abstract_chars": 824,
+ "latency_s": 26.33,
+ "timestamp": "2026-11-13T23:07:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record describes an esophageal leiomyoma case report, which does not involve the population of women with AUB or subfertility nor the index tests 2D/3D SIS with hysteroscopy reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 866,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The record describes an esophageal leiomyoma case report, which does not involve the population of women with AUB or subfertility nor the index tests 2D/3D SIS with hysteroscopy reference standard."
+}

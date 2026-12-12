@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "15001934",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2d3c96a2f02ef73d8afbcd34a17d5b3d4ff1b35582449a78dd991fcfbedb5390",
+ "abstract_chars": 1396,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:37:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study tests placental tissue for infectious agents and correlates with neonatal outcome, not evaluating a molecular assay for diagnosis of sepsis in neonates against microbial cultures as required.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 510,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study tests placental tissue for infectious agents and correlates with neonatal outcome, not evaluating a molecular assay for diagnosis of sepsis in neonates against microbial cultures as required."
+}

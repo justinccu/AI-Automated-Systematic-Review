@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "10597805",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "724fb8c7a5aa862c73b965cd8dbd5509e55e6518b26a03e1cedfea523c2445ed",
+ "abstract_chars": 1615,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-13T22:41:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study assesses spasticity in adults with established spinal cord injury and does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 609,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study assesses spasticity in adults with established spinal cord injury and does not evaluate the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric trauma patients."
+}

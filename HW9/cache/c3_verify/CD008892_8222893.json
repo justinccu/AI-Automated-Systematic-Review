@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "8222893",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e993d20ad7aa30700bcef264c0c3b39a3af1deac0f9d34bdbc8e1a2904d992b0",
+ "abstract_chars": 922,
+ "latency_s": 3.19,
+ "timestamp": "2026-11-13T22:48:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a molecular epidemiologic outbreak investigation of Salmonella typhimurium (a non-typhoidal serovar) in neonates, not a diagnostic accuracy study of a rapid diagnostic test for Salmonella Typhi or Paratyphi A against a blood/bone marrow culture reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 644,
+  "completion": 80
+ },
+ "decision": "exclude",
+ "reason": "The record is a molecular epidemiologic outbreak investigation of Salmonella typhimurium (a non-typhoidal serovar) in neonates, not a diagnostic accuracy study of a rapid diagnostic test for Salmonella Typhi or Paratyphi A against a blood/bone marrow culture reference standard."
+}

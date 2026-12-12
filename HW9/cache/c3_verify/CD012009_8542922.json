@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "8542922",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "917861335c9d841a50d2aad448f6b7f5f5e100cd4d1c779e84b50ae944943aaf",
+ "abstract_chars": 906,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-13T23:18:00",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates octreotide's effect on pancreatic secretion rather than the diagnostic accuracy of drain fluid amylase for pancreatic leak, so it clearly does not meet the diagnostic test accuracy selection criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 581,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates octreotide's effect on pancreatic secretion rather than the diagnostic accuracy of drain fluid amylase for pancreatic leak, so it clearly does not meet the diagnostic test accuracy selection criterion."
+}

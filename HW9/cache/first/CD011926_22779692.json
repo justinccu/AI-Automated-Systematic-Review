@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "22779692",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bdd551ad16981bbab6f0f4b34b7577d7971b5e4c94f5cec7c51804152e249925",
+ "abstract_chars": 1634,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:38:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates adenovirus detection by PCR in children with acute respiratory tract infections, not molecular assays for diagnosis of culture-positive sepsis in neonates, so it clearly does not meet the participants or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 582,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates adenovirus detection by PCR in children with acute respiratory tract infections, not molecular assays for diagnosis of culture-positive sepsis in neonates, so it clearly does not meet the participants or target condition criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "17507435",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9020cbc971966ea3d7595ca7936691b92bd77aa700ab86c43fdb6ed5f120d21d",
+ "abstract_chars": 1855,
+ "latency_s": 3.13,
+ "timestamp": "2026-11-13T23:02:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study investigates placental molecular biology in IUGR/preeclampsia and does not involve pregnant patients suspected of pulmonary embolism undergoing any index imaging test (CTPA, lung scintigraphy, or MRA), so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 898,
+  "completion": 73
+ },
+ "decision": "exclude",
+ "reason": "The study investigates placental molecular biology in IUGR/preeclampsia and does not involve pregnant patients suspected of pulmonary embolism undergoing any index imaging test (CTPA, lung scintigraphy, or MRA), so it clearly fails the selection criteria."
+}

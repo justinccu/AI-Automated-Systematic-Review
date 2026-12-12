@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "12916686",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "83ef99c781754d3c2b7314b4af31ba45afd064f89111589510d84c6cff4ce39d",
+ "abstract_chars": 1406,
+ "latency_s": 2.63,
+ "timestamp": "2026-11-13T22:49:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is newborns (neonates, not children/adolescents with community-acquired pneumonia) and the index etiologies are respiratory viruses, with no M. pneumoniae confirmation by serology or symptom/sign data for 2x2 tables, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 693,
+  "completion": 79
+ },
+ "decision": "exclude",
+ "reason": "The study population is newborns (neonates, not children/adolescents with community-acquired pneumonia) and the index etiologies are respiratory viruses, with no M. pneumoniae confirmation by serology or symptom/sign data for 2x2 tables, so it clearly fails the selection criteria."
+}

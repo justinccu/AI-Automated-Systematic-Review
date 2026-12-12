@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "21055300",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abb5c23f1243767166aa7493ff5a59516c2f4ed2505a96f409e5860ffc117a99",
+ "abstract_chars": 2310,
+ "latency_s": 1.47,
+ "timestamp": "2026-11-13T22:36:06",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates human bocavirus detection and co-infection rather than reporting clinical symptoms and signs for diagnosing Mycoplasma pneumoniae with 2x2 accuracy data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 804,
+  "completion": 43
+ },
+ "decision": "exclude",
+ "reason": "This study investigates human bocavirus detection and co-infection rather than reporting clinical symptoms and signs for diagnosing Mycoplasma pneumoniae with 2x2 accuracy data."
+}

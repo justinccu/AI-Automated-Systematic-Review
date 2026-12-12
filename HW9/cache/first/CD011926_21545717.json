@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "21545717",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0a730a0d1a17c4eb3f06bb3a002a652814d401cd4ad8e6606a48486a6b566886",
+ "abstract_chars": 2747,
+ "latency_s": 1.23,
+ "timestamp": "2026-11-13T22:37:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study characterizes antibiotic resistance and molecular epidemiology of S. aureus isolates, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial culture as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 838,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "This study characterizes antibiotic resistance and molecular epidemiology of S. aureus isolates, not the diagnostic accuracy of molecular assays for neonatal sepsis against microbial culture as required by the selection criteria."
+}

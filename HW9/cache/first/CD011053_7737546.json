@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "7737546",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "28ecbd72f748176cbe1e2253d5417aaa98b16547ae2b1416f21bcf2f283ce22b",
+ "abstract_chars": 1027,
+ "latency_s": 1.28,
+ "timestamp": "2026-11-13T22:37:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a general review of peripheral vascular disease management in pregnancy with no evaluation of CTPA, lung scintigraphy, or MRA diagnostic accuracy for pulmonary embolism.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 436,
+  "completion": 45
+ },
+ "decision": "exclude",
+ "reason": "This is a general review of peripheral vascular disease management in pregnancy with no evaluation of CTPA, lung scintigraphy, or MRA diagnostic accuracy for pulmonary embolism."
+}

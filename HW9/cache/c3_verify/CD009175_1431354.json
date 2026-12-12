@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "1431354",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f99bdfa7dce71280cc327d832a7c8ff39f8488763178b063b0292f886441f15b",
+ "abstract_chars": 735,
+ "latency_s": 2.52,
+ "timestamp": "2026-11-13T22:49:43",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on Chlamydia psittaci pneumonia and does not assess clinical symptoms or signs for diagnosing Mycoplasma pneumoniae, so it clearly fails the review's index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 577,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on Chlamydia psittaci pneumonia and does not assess clinical symptoms or signs for diagnosing Mycoplasma pneumoniae, so it clearly fails the review's index test and target condition criteria."
+}

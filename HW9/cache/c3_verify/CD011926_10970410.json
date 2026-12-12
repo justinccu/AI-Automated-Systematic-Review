@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "10970410",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6833832e629bdc429bd616ca2f21fc3e856c415dab165e7686325e4a1da06e1f",
+ "abstract_chars": 411,
+ "latency_s": 28.97,
+ "timestamp": "2026-11-13T23:12:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates astrovirus detection in stool samples from children with gastroenteritis, which does not involve neonates with suspected sepsis, bacterial/fungal pathogens, or comparison against microbial cultures as the reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 450,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates astrovirus detection in stool samples from children with gastroenteritis, which does not involve neonates with suspected sepsis, bacterial/fungal pathogens, or comparison against microbial cultures as the reference standard."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "20447562",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "313098561bff30e1f11f3b97dd2201f330dffd51c1cf4c96298effe36e943dd0",
+ "abstract_chars": 1834,
+ "latency_s": 1.93,
+ "timestamp": "2026-11-13T21:55:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a safety/biodistribution/radiation dosimetry pilot study of [18F]AV-45 in healthy elderly and AD/control subjects, not a diagnostic test accuracy study of progression from MCI to dementia with a clinical reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 842,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "This is a safety/biodistribution/radiation dosimetry pilot study of [18F]AV-45 in healthy elderly and AD/control subjects, not a diagnostic test accuracy study of progression from MCI to dementia with a clinical reference standard."
+}

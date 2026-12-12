@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "23494109",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c711e43c84337dd07a07079ff9dd8ce3bb929047fcf6b08c520ee2833b8b2d40",
+ "abstract_chars": 1683,
+ "latency_s": 3.11,
+ "timestamp": "2026-11-13T23:16:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates drain amylase levels at POD 5 (\u226548 hours) as a predictor of pancreatic fistula after pancreaticoduodenectomy, plausibly meeting the review's criteria for diagnostic accuracy of drain amylase at 48 hours or more for pancreatic leak.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 838,
+  "completion": 74
+ },
+ "decision": "include",
+ "reason": "The study evaluates drain amylase levels at POD 5 (\u226548 hours) as a predictor of pancreatic fistula after pancreaticoduodenectomy, plausibly meeting the review's criteria for diagnostic accuracy of drain amylase at 48 hours or more for pancreatic leak."
+}

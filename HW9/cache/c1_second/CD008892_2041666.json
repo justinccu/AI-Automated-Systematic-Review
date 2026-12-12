@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "2041666",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "3f67e2576dc0d775144a10d9a0c870686d17539711a4119b6bc6813b662f455e",
+ "abstract_chars": 806,
+ "latency_s": 0.91,
+ "timestamp": "2026-11-13T22:39:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about scrub and murine typhus in children with obscure fever, not diagnostic accuracy of RDTs for Salmonella Typhi or Paratyphi A, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 452,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "This study is about scrub and murine typhus in children with obscure fever, not diagnostic accuracy of RDTs for Salmonella Typhi or Paratyphi A, so it clearly does not meet the review's selection criteria."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26280102",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d7106e4a7c6db3753906164a8c9f359cc47f5b10e9962753c055ab8f0698a206",
+ "abstract_chars": 2782,
+ "latency_s": 10.02,
+ "timestamp": "2026-11-13T23:20:13",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates 18F-florbetapir PET in a defined MCI cohort to predict progression to Alzheimer's dementia, matching the review's index test, population, and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1168,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates 18F-florbetapir PET in a defined MCI cohort to predict progression to Alzheimer's dementia, matching the review's index test, population, and target condition criteria."
+}

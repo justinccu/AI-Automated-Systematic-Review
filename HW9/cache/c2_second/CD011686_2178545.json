@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011686",
+ "pmid": "2178545",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e2938669b3d52512754d1b100dd173c9bb494fc329b1ba490045d3b9e2eea60a",
+ "abstract_chars": 894,
+ "latency_s": 9.2,
+ "timestamp": "2026-11-13T23:05:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates lumbar disk hernias and CT accuracy for disk hernia localization in surgical patients, not cervical spine injury triage tools (NEXUS or Canadian C-spine Rule) in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 479,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates lumbar disk hernias and CT accuracy for disk hernia localization in surgical patients, not cervical spine injury triage tools (NEXUS or Canadian C-spine Rule) in pediatric blunt trauma patients."
+}

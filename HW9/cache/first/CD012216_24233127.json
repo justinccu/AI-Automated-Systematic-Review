@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012216",
+ "pmid": "24233127",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d17234257fb2c182db7de8194ae0ed3add79f6b8c3b76bf51dcb5de137d8bff0",
+ "abstract_chars": 1732,
+ "latency_s": 1.26,
+ "timestamp": "2026-11-13T22:38:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study compares florbetapir uptake in depressed versus nondepressed subjects and does not involve a prospectively defined MCI cohort with follow-up to dementia using a reference standard, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 779,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study compares florbetapir uptake in depressed versus nondepressed subjects and does not involve a prospectively defined MCI cohort with follow-up to dementia using a reference standard, so it clearly does not meet the selection criteria."
+}

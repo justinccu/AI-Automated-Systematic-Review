@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "9580511",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d19fe48961380d24062c5aebeb533b11905bb6ed26b6c1558963063239a55b94",
+ "abstract_chars": 1631,
+ "latency_s": 1.41,
+ "timestamp": "2026-11-13T22:36:12",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited children with respiratory infections including pneumonia and measured M. pneumoniae antibodies, and reports clinical features (e.g., cryoagglutinins predictive value), so it could plausibly meet the criteria and cannot be clearly excluded from the title/abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 623,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited children with respiratory infections including pneumonia and measured M. pneumoniae antibodies, and reports clinical features (e.g., cryoagglutinins predictive value), so it could plausibly meet the criteria and cannot be clearly excluded from the title/abstract alone."
+}

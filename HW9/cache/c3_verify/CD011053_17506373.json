@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "17506373",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "30e17aeedcafa6f757a12cc4d17e97f020286e3d78e1de43cee11947339f2e32",
+ "abstract_chars": 872,
+ "latency_s": 38.75,
+ "timestamp": "2026-11-13T23:02:20",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a case report of congenital cytomegalovirus infection in twins and does not involve pregnant patients suspected of pulmonary embolism or any index test (CTPA, lung scintigraphy, MRA) with a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 553,
+  "completion": 75
+ },
+ "decision": "exclude",
+ "reason": "The record is a case report of congenital cytomegalovirus infection in twins and does not involve pregnant patients suspected of pulmonary embolism or any index test (CTPA, lung scintigraphy, MRA) with a reference standard, so it clearly fails the selection criteria."
+}

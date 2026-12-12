@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "16371863",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "0cba84e5b094b825e4c8227030d7dbf74bf0494e05566f78778ae992bab13d9f",
+ "abstract_chars": 1865,
+ "latency_s": 3.44,
+ "timestamp": "2026-11-13T23:12:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates RT-PCR detection of a respiratory virus (HCoV-NL) in hospitalized children with respiratory infections, not molecular assays for diagnosing bacterial/fungal sepsis in neonates against microbial culture, so it fails the participants, target condition, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 792,
+  "completion": 77
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates RT-PCR detection of a respiratory virus (HCoV-NL) in hospitalized children with respiratory infections, not molecular assays for diagnosing bacterial/fungal sepsis in neonates against microbial culture, so it fails the participants, target condition, and reference standard criteria."
+}

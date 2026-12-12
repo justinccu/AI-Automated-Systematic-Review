@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "24474149",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "755b2dac4ce3b86e55a72f3956233d0b4d7f7021d60bce4405f4febb0070d972",
+ "abstract_chars": 965,
+ "latency_s": 3.75,
+ "timestamp": "2026-11-13T23:09:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates viral (enterovirus) detection in CSF rather than molecular assays for bacterial or fungal sepsis in neonates compared against microbial culture.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 524,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates viral (enterovirus) detection in CSF rather than molecular assays for bacterial or fungal sepsis in neonates compared against microbial culture."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "7299414",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "91fb7597cae453ac753c7f12c32dec42782d1285f4b70c6145e430bf7f7b2e6e",
+ "abstract_chars": 989,
+ "latency_s": 2.82,
+ "timestamp": "2026-11-13T22:52:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines seasonal mortality patterns from cerebrovascular and other diseases and does not prospectively recruit children with community-acquired pneumonia or report diagnostic accuracy of symptoms and signs for M. pneumoniae.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 580,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study examines seasonal mortality patterns from cerebrovascular and other diseases and does not prospectively recruit children with community-acquired pneumonia or report diagnostic accuracy of symptoms and signs for M. pneumoniae."
+}

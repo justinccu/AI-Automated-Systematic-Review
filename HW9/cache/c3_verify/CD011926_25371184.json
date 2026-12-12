@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25371184",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8fe0860e1bad7f74bfff34862bb2df91688b596fbb48992a93b8bd1680204ffe",
+ "abstract_chars": 754,
+ "latency_s": 2.4,
+ "timestamp": "2026-11-13T23:14:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of vertical Bartonella transmission, not a cohort or cross-sectional study evaluating the diagnostic accuracy of a molecular assay against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 520,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of vertical Bartonella transmission, not a cohort or cross-sectional study evaluating the diagnostic accuracy of a molecular assay against microbial culture in neonates with suspected sepsis."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "1266594",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0d234402d26ee117755aed49823f925ec4caa16ed31a823436414d0d26a549f5",
+ "abstract_chars": 152,
+ "latency_s": 1.27,
+ "timestamp": "2026-11-13T22:37:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of cervical spondylolisthesis with no evaluation of NEXUS criteria or Canadian C-spine Rule accuracy, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 287,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of cervical spondylolisthesis with no evaluation of NEXUS criteria or Canadian C-spine Rule accuracy, so it clearly does not meet the review's selection criteria."
+}

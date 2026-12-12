@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "17367317",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cfe7352e9c99bd80e6f4e615b8f9f13eb92fb0c8892d2ca746c161424c2ab8cc",
+ "abstract_chars": 1597,
+ "latency_s": 2.26,
+ "timestamp": "2026-11-13T23:04:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates transvaginal ultrasound and LDH isoenzyme analysis for endometrial carcinoma, not 2D or 3D saline infusion sonography for focal intracavitary lesions, so it fails the index test and target condition criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1081,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates transvaginal ultrasound and LDH isoenzyme analysis for endometrial carcinoma, not 2D or 3D saline infusion sonography for focal intracavitary lesions, so it fails the index test and target condition criteria."
+}

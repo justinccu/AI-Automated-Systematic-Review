@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "15728859",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3105b55402aa9ec940534bf3a5aba03ac2e435436e0e3b2762052a7d75e412b4",
+ "abstract_chars": 379,
+ "latency_s": 2.69,
+ "timestamp": "2026-11-13T22:45:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively evaluates a rapid multi-test strip immunoassay that includes Salmonella Typhi detection in febrile patients in an endemic area (Thailand), plausibly meeting the criteria for an enteric fever RDT accuracy study, though the reference standard grade would need full-text verification.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 486,
+  "completion": 79
+ },
+ "decision": "include",
+ "reason": "The study prospectively evaluates a rapid multi-test strip immunoassay that includes Salmonella Typhi detection in febrile patients in an endemic area (Thailand), plausibly meeting the criteria for an enteric fever RDT accuracy study, though the reference standard grade would need full-text verification."
+}

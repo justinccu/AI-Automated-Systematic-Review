@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "9696077",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "5cc125871312cb75f1c2267e27ad2e5ae51d1d508d639cc53f391a61b4137986",
+ "abstract_chars": 2195,
+ "latency_s": 2.61,
+ "timestamp": "2026-11-13T23:11:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates surgical management of spinal cord compression from plexiform neurofibromas in neurofibromatosis 1, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 762,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates surgical management of spinal cord compression from plexiform neurofibromas in neurofibromatosis 1, not the diagnostic accuracy of NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

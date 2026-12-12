@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "11988656",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "57c5f12c46d42dcaa5fb22a8daa2d9e4e2afc6b89f5fe19af36ac91f444f6fef",
+ "abstract_chars": 2741,
+ "latency_s": 2.46,
+ "timestamp": "2026-11-13T23:07:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates DVT prophylaxis and vena cava filters in spinal cord injury patients and does not assess the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for detecting cervical spine injury, failing the index test criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1016,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates DVT prophylaxis and vena cava filters in spinal cord injury patients and does not assess the diagnostic accuracy of NEXUS criteria or the Canadian C-spine Rule for detecting cervical spine injury, failing the index test criterion."
+}

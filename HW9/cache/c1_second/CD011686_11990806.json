@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011686",
+ "pmid": "11990806",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6be4f68902105c69e721fb5bf781a2f3c556c9fcee51477e587bc23d700edd3e",
+ "abstract_chars": 2041,
+ "latency_s": 1.18,
+ "timestamp": "2026-11-13T22:41:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is about MRI/atlas-based stereotactic targeting for deep brain stimulation in dystonia, not about the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 689,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This study is about MRI/atlas-based stereotactic targeting for deep brain stimulation in dystonia, not about the diagnostic accuracy of NEXUS or Canadian C-spine Rule in pediatric blunt trauma."
+}

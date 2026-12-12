@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012009",
+ "pmid": "2893556",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7dfe04c4f5eb157761c5f2fad1d7755bded0242e4a76ed80f507521c94ecada2",
+ "abstract_chars": 1477,
+ "latency_s": 2.27,
+ "timestamp": "2026-11-13T23:17:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a treatment study of somatostatin analog for pancreatic cutaneous fistulas and does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more after pancreatic resection.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The record is a treatment study of somatostatin analog for pancreatic cutaneous fistulas and does not evaluate the diagnostic accuracy of drain fluid amylase at 48 hours or more after pancreatic resection."
+}

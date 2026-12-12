@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "18219132",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ec30d3e99881645d64b00521cb5a19e3566e577c3ac700db4b0fc8933177f966",
+ "abstract_chars": 1424,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-13T22:36:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively recruited children with pneumonia, confirmed M. pneumoniae by serology, and reports clinical symptoms (fever, prolonged cough), so it could plausibly meet the selection criteria pending assessment of consecutive recruitment and 2x2 data.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 624,
+  "completion": 60
+ },
+ "decision": "include",
+ "reason": "The study prospectively recruited children with pneumonia, confirmed M. pneumoniae by serology, and reports clinical symptoms (fever, prolonged cough), so it could plausibly meet the selection criteria pending assessment of consecutive recruitment and 2x2 data."
+}

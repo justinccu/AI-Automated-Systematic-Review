@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "7036590",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abe243941aeeb58fb7acf62193e7b30676ff9eb7333d4b65152866c468b2ff86",
+ "abstract_chars": 2152,
+ "latency_s": 2.62,
+ "timestamp": "2026-11-13T22:47:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates serodiagnosis of Serratia marcescens infections, not rapid diagnostic tests for Salmonella Typhi or Paratyphi A (enteric fever) in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1002,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates serodiagnosis of Serratia marcescens infections, not rapid diagnostic tests for Salmonella Typhi or Paratyphi A (enteric fever) in symptomatic patients."
+}

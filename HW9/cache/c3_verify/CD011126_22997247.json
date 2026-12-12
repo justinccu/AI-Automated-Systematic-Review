@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "22997247",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f3ceb2dff64a285ceca86bdbbec25369024c85c155ea256a6beae7d2602979a4",
+ "abstract_chars": 4025,
+ "latency_s": 4.28,
+ "timestamp": "2026-11-13T23:06:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses the prognostic impact of ultrasound-diagnosed adenomyosis on IVF outcomes and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or 2D+3D SIS against hysteroscopy for focal intracavitary lesions as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1541,
+  "completion": 84
+ },
+ "decision": "exclude",
+ "reason": "The study assesses the prognostic impact of ultrasound-diagnosed adenomyosis on IVF outcomes and does not evaluate the diagnostic accuracy of 2D SIS, 3D SIS, or 2D+3D SIS against hysteroscopy for focal intracavitary lesions as required by the selection criteria."
+}

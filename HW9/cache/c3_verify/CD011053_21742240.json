@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "21742240",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6ed032cba7e2ea2820c81a95b75b284619c0244a70f2109dac353aa53240b58e",
+ "abstract_chars": 1147,
+ "latency_s": 14.64,
+ "timestamp": "2026-11-13T23:02:55",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a general narrative review of PE diagnostic strategies with no indication of a consecutive series of pregnant patients undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 566,
+  "completion": 66
+ },
+ "decision": "exclude",
+ "reason": "The record is a general narrative review of PE diagnostic strategies with no indication of a consecutive series of pregnant patients undergoing CTPA, lung scintigraphy, or MRA with a reference standard, so it clearly fails the selection criteria."
+}

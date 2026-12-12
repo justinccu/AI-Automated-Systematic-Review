@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "3276918",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "fd7f863f919dbb1eab85e40e371a9e377d27847a40fcf125871ce3cc503464ee",
+ "abstract_chars": 0,
+ "latency_s": 3.43,
+ "timestamp": "2026-11-13T23:03:35",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns sonography for iliac venous thrombosis, which is not one of the eligible index tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 363,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record concerns sonography for iliac venous thrombosis, which is not one of the eligible index tests (CTPA, lung scintigraphy, or MRA) for diagnosing pulmonary embolism in pregnancy."
+}

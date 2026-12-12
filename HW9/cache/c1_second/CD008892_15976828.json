@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD008892",
+ "pmid": "15976828",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "b44072aa4a62ceb148a27899048907b31dfe17dbed65444be119d3394a2a5888",
+ "abstract_chars": 1140,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-13T22:39:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a clinical case series describing children with culture-confirmed typhoid/paratyphoid, not a diagnostic accuracy study evaluating enteric fever RDTs against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 497,
+  "completion": 49
+ },
+ "decision": "exclude",
+ "reason": "This is a clinical case series describing children with culture-confirmed typhoid/paratyphoid, not a diagnostic accuracy study evaluating enteric fever RDTs against a reference standard."
+}

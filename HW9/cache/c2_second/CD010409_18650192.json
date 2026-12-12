@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD010409",
+ "pmid": "18650192",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6d6dc246ea4806fbb573ee0fa92aebba6fc7e648f37667152de8a0724af49724",
+ "abstract_chars": 940,
+ "latency_s": 4.26,
+ "timestamp": "2026-11-13T22:56:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns sentinel lymph node evaluation in colon cancer, not vulval cancer, so it clearly does not meet the review's population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 479,
+  "completion": 46
+ },
+ "decision": "exclude",
+ "reason": "The record concerns sentinel lymph node evaluation in colon cancer, not vulval cancer, so it clearly does not meet the review's population criterion."
+}

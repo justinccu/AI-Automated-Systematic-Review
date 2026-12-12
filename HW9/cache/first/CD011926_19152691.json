@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "19152691",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e7b82369661b467eb27c3930be17ccd192d57eff9227643d04c7476dc1ab8b33",
+ "abstract_chars": 2463,
+ "latency_s": 0.83,
+ "timestamp": "2026-11-13T22:37:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This case-control study evaluated 16S rDNA PCR against blood culture for diagnosing neonatal sepsis, matching the review's index test, reference standard, and participant criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 726,
+  "completion": 44
+ },
+ "decision": "include",
+ "reason": "This case-control study evaluated 16S rDNA PCR against blood culture for diagnosing neonatal sepsis, matching the review's index test, reference standard, and participant criteria."
+}

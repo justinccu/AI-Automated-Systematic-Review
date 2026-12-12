@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011053",
+ "pmid": "19562336",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "1e8f8e7dfb5d92f99bbcacec2d2fe1c380dbe952e7cf9a94dc40dcc624d0f74b",
+ "abstract_chars": 1770,
+ "latency_s": 1.48,
+ "timestamp": "2026-11-13T22:37:01",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a guideline/methodology report on V/P scintigraphy interpretation, not a consecutive series of pregnant patients with suspected PE undergoing an index test with clinical follow-up or pulmonary angiography as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 642,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a guideline/methodology report on V/P scintigraphy interpretation, not a consecutive series of pregnant patients with suspected PE undergoing an index test with clinical follow-up or pulmonary angiography as reference."
+}

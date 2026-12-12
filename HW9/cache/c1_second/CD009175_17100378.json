@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "17100378",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e56e1c7c6b760f3232e082f092f7f1f038b7bd6a85d92fb321d92854a0c2d65d",
+ "abstract_chars": 1317,
+ "latency_s": 1.58,
+ "timestamp": "2026-11-13T22:39:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"Prospective study of children with CAP that used serology to confirm M. pneumoniae and reported clinical findings (e.g., absence of dyspnea, lobar consolidation, age \u22655 years) that may allow construction of 2x2 tables, so it plausibly meets the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 556,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "Prospective study of children with CAP that used serology to confirm M. pneumoniae and reported clinical findings (e.g., absence of dyspnea, lobar consolidation, age \u22655 years) that may allow construction of 2x2 tables, so it plausibly meets the selection criteria."
+}

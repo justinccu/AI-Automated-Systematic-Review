@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "16498123",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "82b10cc11fe18a5b5e94cc11795a280fee7fca851fb385644b13bb10e13e0179",
+ "abstract_chars": 1538,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:40:54",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a phantom dosimetry study of radiation exposure, not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing index testing with a clinical follow-up or pulmonary angiography reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 626,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This is a phantom dosimetry study of radiation exposure, not a consecutive series of pregnant patients with suspected pulmonary embolism undergoing index testing with a clinical follow-up or pulmonary angiography reference standard."
+}

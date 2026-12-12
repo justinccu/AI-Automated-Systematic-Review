@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012009",
+ "pmid": "7766474",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f0a506c4cb1ab5c648120c3ba693ef6b27286335f95e27ef0a65d67e5b088b56",
+ "abstract_chars": 881,
+ "latency_s": 0.81,
+ "timestamp": "2026-11-13T22:42:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns treatment of post-traumatic pancreatic pseudocysts by percutaneous drainage, not diagnostic test accuracy of drain-fluid amylase after pancreatic resection.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 434,
+  "completion": 40
+ },
+ "decision": "exclude",
+ "reason": "This record concerns treatment of post-traumatic pancreatic pseudocysts by percutaneous drainage, not diagnostic test accuracy of drain-fluid amylase after pancreatic resection."
+}

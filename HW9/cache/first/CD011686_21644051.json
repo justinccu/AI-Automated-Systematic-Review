@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "21644051",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "46b9b40c1d399da8fdefab4d85829ea552285dc86a7288299ca950ed7e4517c2",
+ "abstract_chars": 1875,
+ "latency_s": 1.54,
+ "timestamp": "2026-11-13T22:37:39",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study is in adult (\u226516 years) major trauma patients and does not evaluate NEXUS or the Canadian C-spine Rule, so it clearly does not meet the pediatric population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 855,
+  "completion": 54
+ },
+ "decision": "exclude",
+ "reason": "This study is in adult (\u226516 years) major trauma patients and does not evaluate NEXUS or the Canadian C-spine Rule, so it clearly does not meet the pediatric population or index test criteria."
+}

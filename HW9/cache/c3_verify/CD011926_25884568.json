@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "25884568",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a1af796a2b8baf296d7bf36d3cd8a2789026c86a75f0e42ac0e02b029a4ce669",
+ "abstract_chars": 1620,
+ "latency_s": 3.11,
+ "timestamp": "2026-11-13T23:14:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates enterovirus epidemiology in children (not neonates with suspected sepsis) and does not compare molecular assays against microbial cultures for bacterial/fungal sepsis diagnosis, failing the population, index test purpose, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 713,
+  "completion": 70
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates enterovirus epidemiology in children (not neonates with suspected sepsis) and does not compare molecular assays against microbial cultures for bacterial/fungal sepsis diagnosis, failing the population, index test purpose, and reference standard criteria."
+}

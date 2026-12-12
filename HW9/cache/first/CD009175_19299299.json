@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD009175",
+ "pmid": "19299299",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ae48e7ae21b3635dc190968b7dac250cf6e1d080f5c54e1be319b45f4ca87326",
+ "abstract_chars": 393,
+ "latency_s": 1.16,
+ "timestamp": "2026-11-13T22:36:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study prospectively enrolled children with community-acquired pneumonia, tested for Mycoplasma, and reported clinical variables, so it could plausibly meet the selection criteria and cannot be ruled out from the title/abstract alone.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 366,
+  "completion": 54
+ },
+ "decision": "include",
+ "reason": "The study prospectively enrolled children with community-acquired pneumonia, tested for Mycoplasma, and reported clinical variables, so it could plausibly meet the selection criteria and cannot be ruled out from the title/abstract alone."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "15258822",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7c760169d0af80480f2cb27efddb0fa8b27a179cadfa7f3105e14c8f24a72263",
+ "abstract_chars": 1762,
+ "latency_s": 4.97,
+ "timestamp": "2026-11-13T23:04:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population (patients with gallbladder lesions) and index test (volume contrast ultrasound of the gallbladder) do not match the required population (women with AUB or subfertility) or index tests (2D/3D saline infusion sonography for intracavitary uterine lesions).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1067,
+  "completion": 81
+ },
+ "decision": "exclude",
+ "reason": "The study population (patients with gallbladder lesions) and index test (volume contrast ultrasound of the gallbladder) do not match the required population (women with AUB or subfertility) or index tests (2D/3D saline infusion sonography for intracavitary uterine lesions)."
+}

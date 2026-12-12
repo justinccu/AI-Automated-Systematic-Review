@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "8668848",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c78cabe90c6d849dd86a4f5fa42a4011a8bbb7363ba9c50e47e6ec24bd062374",
+ "abstract_chars": 1018,
+ "latency_s": 3.89,
+ "timestamp": "2026-11-13T23:10:15",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on CMV pneumonia in immunocompromised hosts (e.g., bone marrow transplant recipients, AIDS patients), not molecular assays for bacterial/fungal sepsis in neonates.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 483,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on CMV pneumonia in immunocompromised hosts (e.g., bone marrow transplant recipients, AIDS patients), not molecular assays for bacterial/fungal sepsis in neonates."
+}

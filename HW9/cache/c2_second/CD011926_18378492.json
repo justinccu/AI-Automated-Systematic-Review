@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011926",
+ "pmid": "18378492",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "d1940b0436d35af0b182ad62251366a03ec90d88fdd1c38c85552c44a768537c",
+ "abstract_chars": 1323,
+ "latency_s": 47.12,
+ "timestamp": "2026-11-13T23:08:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates a PCR assay for a respiratory virus (human bocavirus) in patients with respiratory infections, not for bacterial/fungal sepsis in neonates, and does not use microbial culture as a reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 607,
+  "completion": 65
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates a PCR assay for a respiratory virus (human bocavirus) in patients with respiratory infections, not for bacterial/fungal sepsis in neonates, and does not use microbial culture as a reference standard."
+}

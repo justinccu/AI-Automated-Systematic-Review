@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "2941139",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8948b030491f025ab1df4b90693eb0b912f764256cf121f19ee435d86229e1e9",
+ "abstract_chars": 1492,
+ "latency_s": 1.15,
+ "timestamp": "2026-11-13T22:36:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns Hodgkin's disease in AIDS patients and does not evaluate sentinel node assessment for groin lymph node metastasis in vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 599,
+  "completion": 41
+ },
+ "decision": "exclude",
+ "reason": "This record concerns Hodgkin's disease in AIDS patients and does not evaluate sentinel node assessment for groin lymph node metastasis in vulval cancer."
+}

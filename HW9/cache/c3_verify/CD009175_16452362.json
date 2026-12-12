@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "16452362",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2ef8ca5a23ab2b71cfcd4c2f468bdcd7e736c9f58389a9eafae5f2c67b120539",
+ "abstract_chars": 2334,
+ "latency_s": 3.24,
+ "timestamp": "2026-11-13T22:50:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study investigates breastfeeding duration as a risk factor for respiratory infections rather than assessing the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae in children with community-acquired pneumonia, and it does not confirm M. pneumoniae with serology or provide data for 2x2 tables.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 939,
+  "completion": 76
+ },
+ "decision": "exclude",
+ "reason": "This study investigates breastfeeding duration as a risk factor for respiratory infections rather than assessing the diagnostic accuracy of clinical symptoms and signs for M. pneumoniae in children with community-acquired pneumonia, and it does not confirm M. pneumoniae with serology or provide data for 2x2 tables."
+}

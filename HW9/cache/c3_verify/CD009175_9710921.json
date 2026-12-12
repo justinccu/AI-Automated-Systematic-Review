@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "9710921",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "885bd8d4f1f1a80b5fb2ba92eff4a7342cd736b84a4a5ba386bea098039da865",
+ "abstract_chars": 1267,
+ "latency_s": 6.79,
+ "timestamp": "2026-11-13T22:52:48",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a veterinary intervention study in newborn calves, so it clearly fails the selection criteria requiring prospectively recruited children/adolescents with community-acquired pneumonia and clinical symptom/sign data for M. pneumoniae diagnosis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 678,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The record is a veterinary intervention study in newborn calves, so it clearly fails the selection criteria requiring prospectively recruited children/adolescents with community-acquired pneumonia and clinical symptom/sign data for M. pneumoniae diagnosis."
+}

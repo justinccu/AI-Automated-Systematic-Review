@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011686",
+ "pmid": "11177091",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "94c9dce92356b3bd6a233321fb19eb4ceb693001bc1b487301fbd2d11ccd8d2a",
+ "abstract_chars": 1918,
+ "latency_s": 1.25,
+ "timestamp": "2026-11-13T22:37:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a survey of practice patterns and does not evaluate the diagnostic accuracy of NEXUS or the Canadian C-spine Rule against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 625,
+  "completion": 42
+ },
+ "decision": "exclude",
+ "reason": "This is a survey of practice patterns and does not evaluate the diagnostic accuracy of NEXUS or the Canadian C-spine Rule against a reference standard."
+}

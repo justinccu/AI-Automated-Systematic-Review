@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD012216",
+ "pmid": "26093156",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c62f730df2556046b00919a1d7d963b978c985d9fcfb14937de7975a617af6b1",
+ "abstract_chars": 1206,
+ "latency_s": 1.04,
+ "timestamp": "2026-11-13T22:42:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study uses 18F-florbetapir PET in an MCI cohort (ADNI2) to predict decline, which could plausibly address the review's DTA question, and the abstract does not provide enough information to rule out use of an acceptable reference standard for dementia diagnosis.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 598,
+  "completion": 70
+ },
+ "decision": "include",
+ "reason": "The study uses 18F-florbetapir PET in an MCI cohort (ADNI2) to predict decline, which could plausibly address the review's DTA question, and the abstract does not provide enough information to rule out use of an acceptable reference standard for dementia diagnosis."
+}

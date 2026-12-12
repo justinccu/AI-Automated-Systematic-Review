@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "14711111",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "561edb49089b61eca4a52fdf2df41e784fea48e935b823c4ea5e7bd2d07859a7",
+ "abstract_chars": 512,
+ "latency_s": 1.0,
+ "timestamp": "2026-11-13T22:40:52",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of intracranial hemorrhage in autoimmune thrombocytopenic purpura, not a study of imaging test accuracy for pulmonary embolism in pregnancy, so it clearly does not meet the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 333,
+  "completion": 53
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of intracranial hemorrhage in autoimmune thrombocytopenic purpura, not a study of imaging test accuracy for pulmonary embolism in pregnancy, so it clearly does not meet the selection criteria."
+}

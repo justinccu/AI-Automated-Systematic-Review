@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "25482269",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "be84b05771329975efec9a10cb92b650600fe02ffd2a85726d6fb1983dfedd13",
+ "abstract_chars": 2364,
+ "latency_s": 4.75,
+ "timestamp": "2026-11-13T21:55:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates PET quantification methodology (reference regions and partial volume correction) and does not assess the accuracy of 18F-florbetapir PET for predicting clinical progression from MCI to Alzheimer's or other dementias against a clinical reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1011,
+  "completion": 69
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates PET quantification methodology (reference regions and partial volume correction) and does not assess the accuracy of 18F-florbetapir PET for predicting clinical progression from MCI to Alzheimer's or other dementias against a clinical reference standard."
+}

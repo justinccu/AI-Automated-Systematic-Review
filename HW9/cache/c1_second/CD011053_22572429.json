@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "22572429",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8ecbea4acb1ede1650e415bc514ce5eaff8056b5a7309c789a8b19ec34d26451",
+ "abstract_chars": 565,
+ "latency_s": 1.05,
+ "timestamp": "2026-11-13T22:40:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a case report of thrombolytic therapy for prosthetic valve thrombosis, not a diagnostic accuracy study of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 336,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This is a case report of thrombolytic therapy for prosthetic valve thrombosis, not a diagnostic accuracy study of CTPA, lung scintigraphy, or MRA for pulmonary embolism in pregnancy."
+}

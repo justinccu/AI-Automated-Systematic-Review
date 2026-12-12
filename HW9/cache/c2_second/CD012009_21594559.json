@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012009",
+ "pmid": "21594559",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7529d93d43201777a2c8b02011204a1dc3618321f4c63726284ca5155a22fce7",
+ "abstract_chars": 1630,
+ "latency_s": 4.43,
+ "timestamp": "2026-11-13T23:11:16",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This study evaluates drain amylase measurements on POD3 (\u226548 hours) as a predictor of pancreatic fistula after pancreatic resection, which plausibly meets the review's criteria for diagnostic accuracy of drain fluid amylase at 48 hours or more.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 718,
+  "completion": 71
+ },
+ "decision": "include",
+ "reason": "This study evaluates drain amylase measurements on POD3 (\u226548 hours) as a predictor of pancreatic fistula after pancreatic resection, which plausibly meets the review's criteria for diagnostic accuracy of drain fluid amylase at 48 hours or more."
+}

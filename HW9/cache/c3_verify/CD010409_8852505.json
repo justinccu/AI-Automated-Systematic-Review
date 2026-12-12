@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "8852505",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7504ef73ce142ce1a93f4cd5c463a3b64f5acbf0a0b6c1c12cd4da05a3e997ca",
+ "abstract_chars": 0,
+ "latency_s": 20.0,
+ "timestamp": "2026-11-13T23:01:08",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns systemic lupus erythematosus with nephrotic syndrome and mediastinal lymphadenopathy, which clearly does not involve women with vulval cancer or sentinel node assessment with traceable agents as required by the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 409,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The record concerns systemic lupus erythematosus with nephrotic syndrome and mediastinal lymphadenopathy, which clearly does not involve women with vulval cancer or sentinel node assessment with traceable agents as required by the selection criteria."
+}

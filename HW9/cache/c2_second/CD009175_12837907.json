@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD009175",
+ "pmid": "12837907",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7b292459bfd336b0f190d4334ed8a3b27400e53ca3db37cac0f896f2ba618817",
+ "abstract_chars": 923,
+ "latency_s": 17.64,
+ "timestamp": "2026-11-13T22:48:02",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This case report describes a family cluster of group A streptococcal pneumonia and does not prospectively recruit children with community-acquired pneumonia to assess clinical symptoms/signs against Mycoplasma pneumoniae confirmation.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 556,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "This case report describes a family cluster of group A streptococcal pneumonia and does not prospectively recruit children with community-acquired pneumonia to assess clinical symptoms/signs against Mycoplasma pneumoniae confirmation."
+}

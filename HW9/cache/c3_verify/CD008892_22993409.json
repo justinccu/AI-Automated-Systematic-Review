@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "22993409",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "adfe8f17dae1eeff460588ed55254719da4519cd8ae10d59f02b163bd0492772",
+ "abstract_chars": 1378,
+ "latency_s": 3.22,
+ "timestamp": "2026-11-13T22:47:28",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This diagnostic accuracy study evaluates commercially available RDTs (Tubex, TyphiDot) and a prototype (TyphiRapid TR-02) in febrile outpatients in an endemic area (Papua New Guinea) using a blood culture and PCR composite reference standard, meeting the review's inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 703,
+  "completion": 84
+ },
+ "decision": "include",
+ "reason": "This diagnostic accuracy study evaluates commercially available RDTs (Tubex, TyphiDot) and a prototype (TyphiRapid TR-02) in febrile outpatients in an endemic area (Papua New Guinea) using a blood culture and PCR composite reference standard, meeting the review's inclusion criteria."
+}

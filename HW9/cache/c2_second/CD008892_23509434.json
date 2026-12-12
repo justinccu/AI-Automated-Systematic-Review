@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "23509434",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "805d868d45553954ae34985b10ef0e40a8d331c0e17f0cefc4b562fc03770dec",
+ "abstract_chars": 1246,
+ "latency_s": 8.47,
+ "timestamp": "2026-11-13T22:46:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study develops and evaluates a rapid immunodiagnostic kit for typhoid fever in Indian patients (endemic area), and while the reference standard appears to be clinical diagnosis rather than blood culture, the abstract does not provide enough methodological detail to definitively rule out eligibility at title/abstract screening.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 574,
+  "completion": 78
+ },
+ "decision": "include",
+ "reason": "The study develops and evaluates a rapid immunodiagnostic kit for typhoid fever in Indian patients (endemic area), and while the reference standard appears to be clinical diagnosis rather than blood culture, the abstract does not provide enough methodological detail to definitively rule out eligibility at title/abstract screening."
+}

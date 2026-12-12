@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011126",
+ "pmid": "18506746",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f28b8472d0d35791184dbd6f04beeafdf78e5b0d9a32829ba33b7f437257c9fc",
+ "abstract_chars": 1402,
+ "latency_s": 43.01,
+ "timestamp": "2026-11-13T23:05:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The population (pediatric girls with inguinal masses) and index test (preoperative sonography for hernia content) do not match the review's criteria of premenopausal/postmenopausal women with AUB or subfertility undergoing 2D/3D saline infusion sonography for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 978,
+  "completion": 85
+ },
+ "decision": "exclude",
+ "reason": "The population (pediatric girls with inguinal masses) and index test (preoperative sonography for hernia content) do not match the review's criteria of premenopausal/postmenopausal women with AUB or subfertility undergoing 2D/3D saline infusion sonography for intracavitary lesions."
+}

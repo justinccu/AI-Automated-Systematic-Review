@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD010409",
+ "pmid": "1469779",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2ae157013c43d849e217b7f8490343e4cc956e291c8e825174f9c9ee4d60816b",
+ "abstract_chars": 0,
+ "latency_s": 1.08,
+ "timestamp": "2026-11-13T22:40:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The title concerns multicentric Castleman's disease, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 294,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "The title concerns multicentric Castleman's disease, not sentinel node assessment in vulval cancer, so it clearly does not meet the review's selection criteria."
+}

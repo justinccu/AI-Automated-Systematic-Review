@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "11475610",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b9dff078670a5eaf020e856840c52ccce3c168dff49b582722b39e3e2f930a73",
+ "abstract_chars": 1519,
+ "latency_s": 2.49,
+ "timestamp": "2026-11-13T22:57:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is patients with cutaneous malignant melanoma of the head and neck, not women with vulval cancer undergoing groin sentinel node assessment, so it clearly fails the population criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 691,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study population is patients with cutaneous malignant melanoma of the head and neck, not women with vulval cancer undergoing groin sentinel node assessment, so it clearly fails the population criterion."
+}

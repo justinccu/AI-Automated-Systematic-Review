@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "23091252",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8dd008333bf91491b878141297e38b2d964891417481d43a0cb6c7a1f500faf7",
+ "abstract_chars": 465,
+ "latency_s": 1.37,
+ "timestamp": "2026-11-13T22:37:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns sonographic diagnosis of ovarian torsion, not 2D/3D saline infusion sonography for focal intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 641,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "This record concerns sonographic diagnosis of ovarian torsion, not 2D/3D saline infusion sonography for focal intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria."
+}

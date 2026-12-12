@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "11382432",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "db6b6f0325a4b0a349558480c759958025c5f16f7685a7f53de00f51aa36c650",
+ "abstract_chars": 0,
+ "latency_s": 2.75,
+ "timestamp": "2026-11-13T23:07:33",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single-patient case report of cervico-thoracic dislocation that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 361,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "This is a single-patient case report of cervico-thoracic dislocation that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

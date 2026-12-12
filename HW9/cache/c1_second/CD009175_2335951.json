@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD009175",
+ "pmid": "2335951",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "abdf51d2ba28f0ecc240660fe1262e3a913f4b513cae6f6845fd792a9919f2e5",
+ "abstract_chars": 371,
+ "latency_s": 1.39,
+ "timestamp": "2026-11-13T22:40:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record does not specify that it prospectively and consecutively recruited children with community-acquired pneumonia or that M. pneumoniae was confirmed by serology, and it reports an overall etiological algorithm rather than diagnostic accuracy of symptoms/signs for M. pneumoniae.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 372,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The record does not specify that it prospectively and consecutively recruited children with community-acquired pneumonia or that M. pneumoniae was confirmed by serology, and it reports an overall etiological algorithm rather than diagnostic accuracy of symptoms/signs for M. pneumoniae."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "23109153",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "216f2799ce6916c5cad37425f9816fe5ea7bab0c662a9f9c2506f341f5aeb89f",
+ "abstract_chars": 2020,
+ "latency_s": 2.56,
+ "timestamp": "2026-11-13T22:43:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines longitudinal cognitive decline (ADAS-cog change) rather than progression from MCI to a clinical diagnosis of Alzheimer's or other dementia using an accepted reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 838,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study examines longitudinal cognitive decline (ADAS-cog change) rather than progression from MCI to a clinical diagnosis of Alzheimer's or other dementia using an accepted reference standard."
+}

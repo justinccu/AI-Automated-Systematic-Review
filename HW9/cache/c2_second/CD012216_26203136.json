@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD012216",
+ "pmid": "26203136",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a6b47b5dc9441a975d7de343bd26b335b274caaa3548e1a77e02698de3a24aeb",
+ "abstract_chars": 2714,
+ "latency_s": 7.73,
+ "timestamp": "2026-11-13T23:14:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population consists of cognitively normal individuals (preclinical AD), not people with MCI, and it does not evaluate progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 933,
+  "completion": 52
+ },
+ "decision": "exclude",
+ "reason": "The study population consists of cognitively normal individuals (preclinical AD), not people with MCI, and it does not evaluate progression from MCI to dementia."
+}

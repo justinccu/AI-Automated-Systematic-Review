@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD011926",
+ "pmid": "23918547",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "56a99e753fbe9ca508de9d9aabad052761eca6bab64ba4155f03358d4f1f3b8c",
+ "abstract_chars": 1669,
+ "latency_s": 1.13,
+ "timestamp": "2026-11-13T22:38:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates norovirus detection in children with diarrhoea, not molecular assays for bacterial/fungal sepsis in neonates, so it clearly does not meet the participants or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 612,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates norovirus detection in children with diarrhoea, not molecular assays for bacterial/fungal sepsis in neonates, so it clearly does not meet the participants or target condition criteria."
+}

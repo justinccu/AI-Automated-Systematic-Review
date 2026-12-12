@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "18301348",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "886162d7ea15618c999b2a0103341fcfe9d5285c6b1cbad2028dcd6c73f43276",
+ "abstract_chars": 2058,
+ "latency_s": 2.76,
+ "timestamp": "2026-11-13T23:08:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study retrospectively evaluates the sensitivity of the NEXUS criteria in pediatric patients with cervical spine injuries following trauma, using radiographic reference standards, which matches the review's population, index test, and reference standard criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 751,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "The study retrospectively evaluates the sensitivity of the NEXUS criteria in pediatric patients with cervical spine injuries following trauma, using radiographic reference standards, which matches the review's population, index test, and reference standard criteria."
+}

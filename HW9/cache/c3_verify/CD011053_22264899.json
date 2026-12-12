@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "22264899",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1ba3a0909097968783f36fc26a4fb76ef15f8a9ed941a6ae2d87e50e210566bf",
+ "abstract_chars": 709,
+ "latency_s": 18.75,
+ "timestamp": "2026-11-13T23:03:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a narrative review discussing pros and cons of imaging approaches, not a consecutive series of pregnant patients with an index test and reference standard, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 489,
+  "completion": 55
+ },
+ "decision": "exclude",
+ "reason": "The record is a narrative review discussing pros and cons of imaging approaches, not a consecutive series of pregnant patients with an index test and reference standard, so it clearly fails the selection criteria."
+}

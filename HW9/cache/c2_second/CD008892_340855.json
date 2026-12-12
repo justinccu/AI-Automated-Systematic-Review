@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "340855",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "7d54e0077030c0984ff4611f87ea38d835383f5caffa8d9901342eb0a8a8f507",
+ "abstract_chars": 386,
+ "latency_s": 2.0,
+ "timestamp": "2026-11-13T22:46:42",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an environmental study isolating Salmonella from sewage/water samples, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 409,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is an environmental study isolating Salmonella from sewage/water samples, not a diagnostic accuracy study of rapid diagnostic tests in symptomatic patients."
+}

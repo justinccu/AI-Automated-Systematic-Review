@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD010409",
+ "pmid": "1690580",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "deb988af5bc7b04359ff7b88f5575a72d42debf16523d93fca3f6b8da3484e01",
+ "abstract_chars": 890,
+ "latency_s": 1.31,
+ "timestamp": "2026-11-13T22:36:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns CD5 and immunoglobulin V gene expression in B-cell lymphomas and CLL, with no relevance to sentinel node assessment or vulval cancer.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 488,
+  "completion": 44
+ },
+ "decision": "exclude",
+ "reason": "This record concerns CD5 and immunoglobulin V gene expression in B-cell lymphomas and CLL, with no relevance to sentinel node assessment or vulval cancer."
+}

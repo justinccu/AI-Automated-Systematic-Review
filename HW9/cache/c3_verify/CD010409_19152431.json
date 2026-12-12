@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "19152431",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7bf5fd201c734e947a8585d6a3a593324261ca2e4cdd3df42c80a9507e650bc0",
+ "abstract_chars": 1706,
+ "latency_s": 21.57,
+ "timestamp": "2026-11-13T22:59:09",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study population is bladder urothelial carcinoma patients and the study concerns survival by pathologic T-stage, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer, so it clearly fails the population and index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 834,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The study population is bladder urothelial carcinoma patients and the study concerns survival by pathologic T-stage, not sentinel node assessment with traceable agents for groin lymph node metastasis in vulval cancer, so it clearly fails the population and index test criteria."
+}

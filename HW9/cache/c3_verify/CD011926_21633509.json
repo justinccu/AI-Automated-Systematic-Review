@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "21633509",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9ff6d453ffe119d3f92c799d84a56513d0568cb59c430d9711f14115bd4ad6ba",
+ "abstract_chars": 1873,
+ "latency_s": 2.8,
+ "timestamp": "2026-11-13T23:13:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study characterizes prophage DNA diversity of GBS isolates from confirmed invasive disease and does not evaluate the diagnostic accuracy of a molecular assay against microbial culture in neonates with suspected sepsis.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 839,
+  "completion": 59
+ },
+ "decision": "exclude",
+ "reason": "The study characterizes prophage DNA diversity of GBS isolates from confirmed invasive disease and does not evaluate the diagnostic accuracy of a molecular assay against microbial culture in neonates with suspected sepsis."
+}

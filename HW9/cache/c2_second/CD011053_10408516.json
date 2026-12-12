@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "10408516",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "e1d271f40a123b5a25a74d1987067adb03cca8a0a9ba39280faa7c92f3796905",
+ "abstract_chars": 0,
+ "latency_s": 2.21,
+ "timestamp": "2026-11-13T22:40:57",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The title 'Thrombosis in pregnancy' does not provide enough information to rule out a study of imaging for pulmonary embolism in pregnancy, and no abstract is available to clarify.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 281,
+  "completion": 56
+ },
+ "decision": "include",
+ "reason": "The title 'Thrombosis in pregnancy' does not provide enough information to rule out a study of imaging for pulmonary embolism in pregnancy, and no abstract is available to clarify."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26936941",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "3a0ab65c369a779d89d4ef18ab8f6b271ce52ff1a7f3053f0256b53310fb5772",
+ "abstract_chars": 2713,
+ "latency_s": 7.33,
+ "timestamp": "2026-11-13T23:20:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study examines rates of amyloid accumulation and biomarker ordering in non-demented subjects rather than evaluating the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard (e.g., NINCDS-ADRDA or DSM-IV).\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1054,
+  "completion": 82
+ },
+ "decision": "exclude",
+ "reason": "The study examines rates of amyloid accumulation and biomarker ordering in non-demented subjects rather than evaluating the diagnostic test accuracy of 18F-florbetapir PET for predicting progression from MCI to dementia against a clinical reference standard (e.g., NINCDS-ADRDA or DSM-IV)."
+}

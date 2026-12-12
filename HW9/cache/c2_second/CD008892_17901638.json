@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD008892",
+ "pmid": "17901638",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "6bc934dc4de331a3e839422d291dd3e7d46bdb8dbb78daabd15b86e71ae8dd14",
+ "abstract_chars": 937,
+ "latency_s": 8.3,
+ "timestamp": "2026-11-13T22:45:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates the clinical impact and incubation duration of blood cultures (a reference standard), not the diagnostic accuracy of a rapid diagnostic test for enteric fever.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 494,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates the clinical impact and incubation duration of blood cultures (a reference standard), not the diagnostic accuracy of a rapid diagnostic test for enteric fever."
+}

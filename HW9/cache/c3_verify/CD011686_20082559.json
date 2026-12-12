@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "20082559",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8a3616ef269a9481037f4fd534c75941e39244fac7e22723e3cfd3b73dd6138a",
+ "abstract_chars": 617,
+ "latency_s": 3.45,
+ "timestamp": "2026-11-13T23:09:21",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report of carotid pseudoaneurysm management that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against any reference standard in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 492,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report of carotid pseudoaneurysm management that does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule against any reference standard in pediatric blunt trauma patients."
+}

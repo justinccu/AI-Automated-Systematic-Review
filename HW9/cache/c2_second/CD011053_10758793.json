@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "10758793",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "45e1bd5749ae7867f3cf60a4360522d54b1164badca655290d77538f34d28d54",
+ "abstract_chars": 1460,
+ "latency_s": 2.25,
+ "timestamp": "2026-11-13T22:40:59",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study focuses on postpartum ovarian vein thrombosis, not on the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism during pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 578,
+  "completion": 56
+ },
+ "decision": "exclude",
+ "reason": "The study focuses on postpartum ovarian vein thrombosis, not on the diagnostic accuracy of CTPA, lung scintigraphy, or MRA for pulmonary embolism during pregnancy."
+}

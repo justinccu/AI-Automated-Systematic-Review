@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "9730299",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "d3345cd8b8f0f7f184ae801babf5db4db5dff7921f95c6a45aa5d5a19ec225b6",
+ "abstract_chars": 1433,
+ "latency_s": 9.27,
+ "timestamp": "2026-11-13T23:15:31",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study uses molecular methods (genotyping) for epidemiological outbreak investigation rather than evaluating a molecular assay's diagnostic accuracy against microbial culture in neonates with suspected sepsis, so it does not meet the index test/reference standard criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "The study uses molecular methods (genotyping) for epidemiological outbreak investigation rather than evaluating a molecular assay's diagnostic accuracy against microbial culture in neonates with suspected sepsis, so it does not meet the index test/reference standard criterion."
+}

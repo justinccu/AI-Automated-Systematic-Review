@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "15199774",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "bc9f54c7000354687e8c1705cfe2b5b263b9b26db3acc746fbb162c6d9bf645b",
+ "abstract_chars": 883,
+ "latency_s": 3.62,
+ "timestamp": "2026-11-13T23:08:23",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves predominantly adult patients (15-85 years) with penetrating rather than blunt trauma and does not evaluate the NEXUS criteria or Canadian C-spine Rule, failing all inclusion criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 527,
+  "completion": 57
+ },
+ "decision": "exclude",
+ "reason": "The study involves predominantly adult patients (15-85 years) with penetrating rather than blunt trauma and does not evaluate the NEXUS criteria or Canadian C-spine Rule, failing all inclusion criteria."
+}

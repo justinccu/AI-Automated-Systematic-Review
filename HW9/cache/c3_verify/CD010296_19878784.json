@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "19878784",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "13ebaca942f2fc33d6514176d9b1ed45e77fde5c5adc61cae7a81cce47525421",
+ "abstract_chars": 2396,
+ "latency_s": 43.97,
+ "timestamp": "2026-11-13T22:55:25",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates EVAR patients with paired CDU and CT scans at intervals, reporting sensitivity and specificity for endoleak detection, which matches the selection criteria for cross-sectional diagnostic accuracy studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 951,
+  "completion": 57
+ },
+ "decision": "include",
+ "reason": "The study evaluates EVAR patients with paired CDU and CT scans at intervals, reporting sensitivity and specificity for endoleak detection, which matches the selection criteria for cross-sectional diagnostic accuracy studies."
+}

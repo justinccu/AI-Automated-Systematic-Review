@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "15482666",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "31080a7eaac684a68d73fa7ed4edbc9dc65e83e19ec691f82b043f12a53fbab7",
+ "abstract_chars": 2304,
+ "latency_s": 0.84,
+ "timestamp": "2026-11-13T22:37:51",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study evaluates a molecular assay (16SrRNA PCR plus genechip hybridization) in neonates with suspected sepsis against blood culture as reference standard, matching the review's participants, index test, and reference standard criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 746,
+  "completion": 53
+ },
+ "decision": "include",
+ "reason": "The study evaluates a molecular assay (16SrRNA PCR plus genechip hybridization) in neonates with suspected sepsis against blood culture as reference standard, matching the review's participants, index test, and reference standard criteria."
+}

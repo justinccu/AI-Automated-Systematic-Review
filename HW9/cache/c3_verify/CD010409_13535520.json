@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010409",
+ "pmid": "13535520",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b79f99fa3e9bf2cfd75481563da0360a045d1391b7b415b9953ab05ac3dd30ab",
+ "abstract_chars": 0,
+ "latency_s": 2.27,
+ "timestamp": "2026-11-13T22:57:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns mediastinal lymph node tuberculosis, which clearly does not meet the population criterion of women with vulval cancer undergoing sentinel node assessment.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 379,
+  "completion": 48
+ },
+ "decision": "exclude",
+ "reason": "The record concerns mediastinal lymph node tuberculosis, which clearly does not meet the population criterion of women with vulval cancer undergoing sentinel node assessment."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD012216",
+ "pmid": "26560336",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "f25f0c84f13d2bdc794c59a67c366627b3139b64c1ddc74830bc969419081459",
+ "abstract_chars": 2388,
+ "latency_s": 7.33,
+ "timestamp": "2026-11-13T23:20:26",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The index test under evaluation is ASL-MRI and FDG-PET, not 18F-florbetapir PET, which is only used to define amyloid-\u03b2 positivity, and the study assesses discrimination between A\u03b2+ subjects and controls rather than florbetapir's accuracy for predicting progression from MCI to dementia.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 992,
+  "completion": 88
+ },
+ "decision": "exclude",
+ "reason": "The index test under evaluation is ASL-MRI and FDG-PET, not 18F-florbetapir PET, which is only used to define amyloid-\u03b2 positivity, and the study assesses discrimination between A\u03b2+ subjects and controls rather than florbetapir's accuracy for predicting progression from MCI to dementia."
+}

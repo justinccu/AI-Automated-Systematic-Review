@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "20572065",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "2b1c0302e29fc0cc8bec1e4c60cfb097fbdc5913a6456412af7460a0ebfe7ef4",
+ "abstract_chars": 1859,
+ "latency_s": 2.96,
+ "timestamp": "2026-11-13T23:01:34",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an educational survey study about ultrasound training needs for medical students and residents, not a diagnostic test accuracy study evaluating 2D or 3D SIS for intracavitary lesions.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 923,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is an educational survey study about ultrasound training needs for medical students and residents, not a diagnostic test accuracy study evaluating 2D or 3D SIS for intracavitary lesions."
+}

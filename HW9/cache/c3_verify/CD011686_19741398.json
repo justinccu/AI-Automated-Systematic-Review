@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "19741398",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "6df5f82987e19dca7be018cc4a9932110d93c0e23698159a2befd10377320a61",
+ "abstract_chars": 1669,
+ "latency_s": 19.79,
+ "timestamp": "2026-11-13T23:09:29",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study develops and validates a novel weighted clinical prediction score rather than evaluating the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which are the only index tests specified in the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 729,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study develops and validates a novel weighted clinical prediction score rather than evaluating the diagnostic accuracy of the NEXUS criteria or the Canadian C-spine Rule, which are the only index tests specified in the selection criteria."
+}

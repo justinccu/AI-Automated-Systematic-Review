@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "9070138",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b675bcb7d618c1c52acfce328d198a9e2a8a7d8ee1d9946ffb9a63e1a06e46c3",
+ "abstract_chars": 1134,
+ "latency_s": 17.73,
+ "timestamp": "2026-11-13T23:04:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study does not involve pregnant patients suspected of pulmonary embolism nor does it evaluate CTPA, lung scintigraphy, or MRA, as it focuses on postpartum deep venous ultrasound measurements.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 592,
+  "completion": 61
+ },
+ "decision": "exclude",
+ "reason": "The study does not involve pregnant patients suspected of pulmonary embolism nor does it evaluate CTPA, lung scintigraphy, or MRA, as it focuses on postpartum deep venous ultrasound measurements."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "10670569",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "309eb2bbf3967431c4f81afc2313abda68c2ae712b5708f571ff1cd318f1c2ce",
+ "abstract_chars": 1416,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T23:11:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study involves children with diarrhoea (not neonates with suspected sepsis) and characterizes E. coli clonal groups rather than evaluating the diagnostic accuracy of a molecular assay against microbial culture.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 711,
+  "completion": 60
+ },
+ "decision": "exclude",
+ "reason": "The study involves children with diarrhoea (not neonates with suspected sepsis) and characterizes E. coli clonal groups rather than evaluating the diagnostic accuracy of a molecular assay against microbial culture."
+}

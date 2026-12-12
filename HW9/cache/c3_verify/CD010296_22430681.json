@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "22430681",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "de9e658c117643aa143c9366fa82a575db4c6fa5982354825b197980b57f01b5",
+ "abstract_chars": 1446,
+ "latency_s": 3.3,
+ "timestamp": "2026-11-13T22:55:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a prospective cross-sectional diagnostic accuracy study of EVAR patients evaluated with contrast-enhanced ultrasound (index test) against CTA (reference standard), reporting sensitivity and specificity for endoleak detection, which directly matches all selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 686,
+  "completion": 66
+ },
+ "decision": "include",
+ "reason": "This is a prospective cross-sectional diagnostic accuracy study of EVAR patients evaluated with contrast-enhanced ultrasound (index test) against CTA (reference standard), reporting sensitivity and specificity for endoleak detection, which directly matches all selection criteria."
+}

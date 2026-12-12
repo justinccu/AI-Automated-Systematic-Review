@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011926",
+ "pmid": "26437337",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "7cb68c44496e2f5e90ca49364ce7141620023052d274f2f96b4f19a9dfd3e7bf",
+ "abstract_chars": 1803,
+ "latency_s": 5.37,
+ "timestamp": "2026-11-13T23:15:03",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study assesses Candida colonization in pregnant women's vaginal swabs and infants' oral swabs, not molecular assays for diagnosing sepsis in neonates with suspected sepsis against a culture reference standard.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 768,
+  "completion": 63
+ },
+ "decision": "exclude",
+ "reason": "The study assesses Candida colonization in pregnant women's vaginal swabs and infants' oral swabs, not molecular assays for diagnosing sepsis in neonates with suspected sepsis against a culture reference standard."
+}

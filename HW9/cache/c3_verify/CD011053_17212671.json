@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011053",
+ "pmid": "17212671",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "c91cd7d9390032522f3cf30d5b8d614af99809e05345d889ce0626b60f223deb",
+ "abstract_chars": 591,
+ "latency_s": 38.61,
+ "timestamp": "2026-11-13T23:02:17",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns cerebral and hepatic venous thrombosis, not pulmonary embolism, and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing PE in pregnant patients suspected of PE, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 496,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "The record concerns cerebral and hepatic venous thrombosis, not pulmonary embolism, and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing PE in pregnant patients suspected of PE, so it clearly fails the selection criteria."
+}

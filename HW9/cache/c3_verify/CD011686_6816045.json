@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD011686",
+ "pmid": "6816045",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "a666e9cbc3a3f1969fe9b2241d898b8dfcc2afdf0acb33303337c6c9be0a70bd",
+ "abstract_chars": 0,
+ "latency_s": 10.08,
+ "timestamp": "2026-11-13T23:10:47",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record concerns CT metrizamide myelography in Morquio syndrome and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 357,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "The record concerns CT metrizamide myelography in Morquio syndrome and does not evaluate the diagnostic accuracy of the NEXUS criteria or Canadian C-spine Rule in pediatric blunt trauma patients."
+}

@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011053",
+ "pmid": "8624593",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "f2e2bb49ccfab8319fd447b113d8d8d24eb54093680bed7aba32576003ad91e6",
+ "abstract_chars": 962,
+ "latency_s": 1.29,
+ "timestamp": "2026-11-13T22:41:04",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record concerns intrauterine transfusion outcomes in fetal erythroblastosis and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 463,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This record concerns intrauterine transfusion outcomes in fetal erythroblastosis and does not evaluate CTPA, lung scintigraphy, or MRA for diagnosing pulmonary embolism in pregnancy."
+}

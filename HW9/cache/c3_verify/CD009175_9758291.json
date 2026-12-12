@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "9758291",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "cdd8287daad62c51a1e9df8b02a1ca9214fd1be78e4905d908d97390e2afda5d",
+ "abstract_chars": 1480,
+ "latency_s": 2.68,
+ "timestamp": "2026-11-13T22:52:44",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is an antibiotic treatment trial in community-acquired pneumonia that does not report diagnostic accuracy data on clinical symptoms and signs against M. pneumoniae confirmation in children, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 772,
+  "completion": 58
+ },
+ "decision": "exclude",
+ "reason": "This is an antibiotic treatment trial in community-acquired pneumonia that does not report diagnostic accuracy data on clinical symptoms and signs against M. pneumoniae confirmation in children, so it clearly fails the selection criteria."
+}

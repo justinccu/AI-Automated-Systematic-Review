@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD012009",
+ "pmid": "1279373",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "097289eccb804e15887005ed3e3cbb4eed1d82b73d4adca8f78b8da34ff0d572",
+ "abstract_chars": 1195,
+ "latency_s": 1.24,
+ "timestamp": "2026-11-13T22:38:10",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"The study measures peritoneal (drain) amylase after major abdominal surgery including pancreatic surgery, and the title/abstract do not clearly rule out pancreatic resection patients or specify timing, so it cannot be confidently excluded at title/abstract screening.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 526,
+  "completion": 58
+ },
+ "decision": "include",
+ "reason": "The study measures peritoneal (drain) amylase after major abdominal surgery including pancreatic surgery, and the title/abstract do not clearly rule out pancreatic resection patients or specify timing, so it cannot be confidently excluded at title/abstract screening."
+}

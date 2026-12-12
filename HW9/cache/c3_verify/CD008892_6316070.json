@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "6316070",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "9e2b421df2e3e91fb3eec6a3a6a6b9ab40db3a69ad7cb678d7572fb8e9c48524",
+ "abstract_chars": 390,
+ "latency_s": 2.83,
+ "timestamp": "2026-11-13T22:48:22",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The record is a clinical case series of typhoid fever describing epidemiology and serodiagnosis, not a diagnostic accuracy study of a rapid diagnostic test against the specified reference standards, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 474,
+  "completion": 62
+ },
+ "decision": "exclude",
+ "reason": "The record is a clinical case series of typhoid fever describing epidemiology and serodiagnosis, not a diagnostic accuracy study of a rapid diagnostic test against the specified reference standards, so it clearly fails the selection criteria."
+}

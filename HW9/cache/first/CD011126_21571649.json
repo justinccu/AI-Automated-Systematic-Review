@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011126",
+ "pmid": "21571649",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "4b263a1930ad9b61da1b21bdcee03761faf31dfc967f44b7a9325c1714fe6459",
+ "abstract_chars": 1195,
+ "latency_s": 1.03,
+ "timestamp": "2026-11-13T22:37:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a narrative review of CT/MR enhancement patterns, not a diagnostic accuracy study of 2D or 3D saline infusion sonography with hysteroscopy as reference.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 761,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This is a narrative review of CT/MR enhancement patterns, not a diagnostic accuracy study of 2D or 3D saline infusion sonography with hysteroscopy as reference."
+}

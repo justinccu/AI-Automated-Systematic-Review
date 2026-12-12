@@ -1,0 +1,24 @@
+{
+ "agent": "first_retest",
+ "topic": "CD008892",
+ "pmid": "14840662",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "ac6b09165a77b1fe93055f906a3b7e5e110c5183c76a3a66e9a7a9db89b40c59",
+ "abstract_chars": 0,
+ "latency_s": 1.43,
+ "timestamp": "2026-11-13T22:38:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"No abstract is available and the title describes a serological diagnostic method for Salmonella typhi, so it cannot be ruled out against the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 295,
+  "completion": 40
+ },
+ "decision": "include",
+ "reason": "No abstract is available and the title describes a serological diagnostic method for Salmonella typhi, so it cannot be ruled out against the selection criteria."
+}

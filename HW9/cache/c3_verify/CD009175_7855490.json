@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "7855490",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "8d90306b4fcd533d825db1980ba81658b9a8a34bad9257b6a983080c199bdd1e",
+ "abstract_chars": 1323,
+ "latency_s": 3.26,
+ "timestamp": "2026-11-13T22:52:37",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The abstract reports etiology and severity data for pneumonia but does not indicate that clinical symptoms and signs are reported against M. pneumoniae confirmation in sufficient detail to construct 2x2 tables, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 693,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The abstract reports etiology and severity data for pneumonia but does not indicate that clinical symptoms and signs are reported against M. pneumoniae confirmation in sufficient detail to construct 2x2 tables, so it clearly fails the selection criteria."
+}

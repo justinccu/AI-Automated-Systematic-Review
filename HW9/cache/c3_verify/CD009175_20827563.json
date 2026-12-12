@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "20827563",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "2c4cd2b8a4134be0e55ae53805bc1789c59b08c483372df81d29a89edb3baafb",
+ "abstract_chars": 1568,
+ "latency_s": 2.77,
+ "timestamp": "2026-11-13T22:51:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study confirms infection with pandemic (H1N1) 2009 virus by RT-PCR rather than confirming M. pneumoniae using serology, so it clearly does not meet the index condition/reference standard criterion.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 751,
+  "completion": 64
+ },
+ "decision": "exclude",
+ "reason": "The study confirms infection with pandemic (H1N1) 2009 virus by RT-PCR rather than confirming M. pneumoniae using serology, so it clearly does not meet the index condition/reference standard criterion."
+}

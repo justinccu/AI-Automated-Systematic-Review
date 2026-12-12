@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "21484352",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a9c233e5c43eba146f2fe3ed6eeb62007e3358bf4ed5af36eaf5e1ecf80f7611",
+ "abstract_chars": 1321,
+ "latency_s": 53.56,
+ "timestamp": "2026-11-13T23:02:32",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates MRI versus ultrasound for late pregnancy bleeding (placental causes), not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 885,
+  "completion": 74
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates MRI versus ultrasound for late pregnancy bleeding (placental causes), not 2D/3D saline infusion sonography for intracavitary lesions in women with AUB or subfertility, so it clearly does not meet the population or index test criteria."
+}

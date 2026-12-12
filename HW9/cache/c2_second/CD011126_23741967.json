@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011126",
+ "pmid": "23741967",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "bf7fe4274e5665f49b7026cfc1fb7aedb445e0cfd7812405973eb71344e259e9",
+ "abstract_chars": 955,
+ "latency_s": 3.0,
+ "timestamp": "2026-11-13T23:02:41",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a single case report on adenomyosis within a uterine septum diagnosed by MRI/HSG and laparoscopy/hysteroscopy, not a diagnostic accuracy study evaluating 2D SIS and/or 3D SIS against hysteroscopy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 807,
+  "completion": 71
+ },
+ "decision": "exclude",
+ "reason": "This is a single case report on adenomyosis within a uterine septum diagnosed by MRI/HSG and laparoscopy/hysteroscopy, not a diagnostic accuracy study evaluating 2D SIS and/or 3D SIS against hysteroscopy."
+}

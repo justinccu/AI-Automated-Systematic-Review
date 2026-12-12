@@ -1,0 +1,24 @@
+{
+ "agent": "c2_second",
+ "topic": "CD011053",
+ "pmid": "18688105",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "a2ea1f0ce405641a988542588195a8d3bcc68f23f8bbb67e9d2b395394e98749",
+ "abstract_chars": 5139,
+ "latency_s": 2.11,
+ "timestamp": "2026-11-13T22:58:40",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This record is about liposuction guidelines, not diagnostic imaging for pulmonary embolism in pregnancy.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 1280,
+  "completion": 38
+ },
+ "decision": "exclude",
+ "reason": "This record is about liposuction guidelines, not diagnostic imaging for pulmonary embolism in pregnancy."
+}

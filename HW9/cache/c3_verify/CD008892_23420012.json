@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "23420012",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "e8c98f2db8db06b1bf6c14007966e53a4b6cc81ac7b5b1b9ff5b77edede295fa",
+ "abstract_chars": 1117,
+ "latency_s": 3.97,
+ "timestamp": "2026-11-13T22:47:30",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a diagnostic accuracy study of a serology-based dipstick RDT for typhoid fever in febrile patients with culture-confirmed reference standard, which meets the criteria for enteric fever RDT accuracy studies.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 660,
+  "completion": 63
+ },
+ "decision": "include",
+ "reason": "This is a diagnostic accuracy study of a serology-based dipstick RDT for typhoid fever in febrile patients with culture-confirmed reference standard, which meets the criteria for enteric fever RDT accuracy studies."
+}

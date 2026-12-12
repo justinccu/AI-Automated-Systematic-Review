@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD010296",
+ "pmid": "11107086",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "69b73d0bf48e0493bb8b4a51e312cf33e7a318de2b56792c4e93d5430d963c09",
+ "abstract_chars": 2166,
+ "latency_s": 3.09,
+ "timestamp": "2026-11-13T22:53:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"include\", \"reason\": \"This is a cross-sectional diagnostic study of EVAR patients imaged with both duplex ultrasound and CT angiography at regular intervals, reporting sensitivity and specificity of duplex for endoleak detection against CT, directly meeting the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 852,
+  "completion": 65
+ },
+ "decision": "include",
+ "reason": "This is a cross-sectional diagnostic study of EVAR patients imaged with both duplex ultrasound and CT angiography at regular intervals, reporting sensitivity and specificity of duplex for endoleak detection against CT, directly meeting the selection criteria."
+}

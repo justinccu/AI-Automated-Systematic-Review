@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD011926",
+ "pmid": "26407431",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "0503bf1f19683b29e18d97fa7cf1296e6b0d45a0bb332db6f376f957e2779c23",
+ "abstract_chars": 342,
+ "latency_s": 1.34,
+ "timestamp": "2026-11-13T22:38:05",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates norovirus detection in stool from children with gastroenteritis, not molecular assays for bacterial/fungal sepsis in neonates, so it clearly does not meet the participants or target condition criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 323,
+  "completion": 50
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates norovirus detection in stool from children with gastroenteritis, not molecular assays for bacterial/fungal sepsis in neonates, so it clearly does not meet the participants or target condition criteria."
+}

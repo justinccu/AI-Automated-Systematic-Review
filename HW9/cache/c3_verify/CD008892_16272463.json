@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD008892",
+ "pmid": "16272463",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "1048743a939b4eaacad9aa765c5637ce50318a4dfd09c35b91d0e974dc903678",
+ "abstract_chars": 1919,
+ "latency_s": 41.16,
+ "timestamp": "2026-11-13T22:46:19",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"The study evaluates biochemical kinetic biotyping for determining strain relatedness among Salmonella isolates of pig origin, not the diagnostic accuracy of a rapid diagnostic test for detecting Salmonella Typhi or Paratyphi A in symptomatic patients in endemic areas.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 797,
+  "completion": 68
+ },
+ "decision": "exclude",
+ "reason": "The study evaluates biochemical kinetic biotyping for determining strain relatedness among Salmonella isolates of pig origin, not the diagnostic accuracy of a rapid diagnostic test for detecting Salmonella Typhi or Paratyphi A in symptomatic patients in endemic areas."
+}

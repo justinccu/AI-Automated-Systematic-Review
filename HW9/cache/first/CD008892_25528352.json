@@ -1,0 +1,24 @@
+{
+ "agent": "first",
+ "topic": "CD008892",
+ "pmid": "25528352",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "c3ec9ae523cb5b0a101aef6cf2d3d341b5172db97760be79d3173c737cefad8d",
+ "abstract_chars": 2165,
+ "latency_s": 1.45,
+ "timestamp": "2026-11-13T22:35:45",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a retrospective surveillance/antibiogram study of Salmonella bloodstream infections with no evaluation of rapid diagnostic test accuracy against a reference standard.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 831,
+  "completion": 39
+ },
+ "decision": "exclude",
+ "reason": "This is a retrospective surveillance/antibiogram study of Salmonella bloodstream infections with no evaluation of rapid diagnostic test accuracy against a reference standard."
+}

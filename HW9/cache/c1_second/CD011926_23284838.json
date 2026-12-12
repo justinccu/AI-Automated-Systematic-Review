@@ -1,0 +1,24 @@
+{
+ "agent": "c1_second",
+ "topic": "CD011926",
+ "pmid": "23284838",
+ "config": {
+  "provider": "deepseek",
+  "temperature": 0.6,
+  "prompt": "screen"
+ },
+ "prompt_sha256": "8b492603c7922a90d9cb30f51c79930f81afd811c0c71ea49712dc21605b644f",
+ "abstract_chars": 2143,
+ "latency_s": 1.4,
+ "timestamp": "2026-11-13T22:41:56",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This study evaluates fecal carriage prevalence of ESBL-producing bacteria in children, not the diagnostic accuracy of a molecular assay for neonatal sepsis against microbial culture as required by the selection criteria.\"}",
+ "model_returned": "deepseek-flash",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 695,
+  "completion": 47
+ },
+ "decision": "exclude",
+ "reason": "This study evaluates fecal carriage prevalence of ESBL-producing bacteria in children, not the diagnostic accuracy of a molecular assay for neonatal sepsis against microbial culture as required by the selection criteria."
+}

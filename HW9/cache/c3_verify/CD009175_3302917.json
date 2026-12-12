@@ -1,0 +1,24 @@
+{
+ "agent": "c3_verify",
+ "topic": "CD009175",
+ "pmid": "3302917",
+ "config": {
+  "provider": "kimi",
+  "temperature": null,
+  "prompt": "verify"
+ },
+ "prompt_sha256": "b4e676ebcd14ae44ed1f25147e464f9d5c09d554ca03c57fa04990579eb4f225",
+ "abstract_chars": 1587,
+ "latency_s": 34.2,
+ "timestamp": "2026-11-13T22:52:18",
+ "status": "ok",
+ "raw": "{\"decision\": \"exclude\", \"reason\": \"This is a treatment trial of antibiotics for Pseudomonas infections in cystic fibrosis patients, not a diagnostic accuracy study of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly fails the selection criteria.\"}",
+ "model_returned": "kimi-k3",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt": 766,
+  "completion": 67
+ },
+ "decision": "exclude",
+ "reason": "This is a treatment trial of antibiotics for Pseudomonas infections in cystic fibrosis patients, not a diagnostic accuracy study of symptoms/signs for M. pneumoniae in children with community-acquired pneumonia, so it clearly fails the selection criteria."
+}
